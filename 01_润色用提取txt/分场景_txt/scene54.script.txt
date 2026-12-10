@@ -12,7 +12,7 @@
 
 [scene54.script.txt:12] <对话>
 [原文] "Paul Strings! You are under arrest{n}for the crime of aiding the escape{n}of a convicted felon!"
-[译文] "高旋草 宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
+[译文] "高旋草宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
 
 [scene54.script.txt:14] <对话>
 [原文] "One has not only a legal, but a{n}moral responsibility to obey just{n}laws."
@@ -28,7 +28,7 @@
 
 [scene54.script.txt:19] <对话>
 [原文] "I acknowledge my guilt for aiding in{n}the unlawful escape of Robert{n}Erlenmeyer."
-[译文] "我承认，我{n}协助罪幸 绍平非法越狱。"
+[译文] "我承认，我{n}协助罪幸绍平非法越狱。"
 
 [scene54.script.txt:20] <对话>
 [原文] "{ethinking}However, my actions, I believe,{n}served a greater purpose."

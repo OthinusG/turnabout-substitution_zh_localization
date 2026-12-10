@@ -120,7 +120,7 @@
 
 [scene21.script.txt:83] <对话>
 [原文] "Four months ago, Robert Erlenmeyer{n}was convicted as the serial killer{n}behind the Mysterious Bust Killings."
-[译文] "四个月前，罪幸 绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
+[译文] "四个月前，罪幸绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
 
 [scene21.script.txt:85] <对话>
 [原文] "Although some might view{n}this as a righteous deed,{n}I certainly do not."

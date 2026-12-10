@@ -464,7 +464,7 @@
 
 [scene86-witnesscall.script.txt:320] <对话>
 [原文] "Of course, all I'll talk{n}about is {sfX/Key.ogg}{f}how Erlenmeyer is{n}guilty!"
-[译文] "当然，我只谈{sfX/Key.ogg}{f}绍平{n}有罪的部分！"
+[译文] "当然，我只谈{sfX/Key.ogg}{f}罪幸{n}有罪的部分！"
 
 [scene86-witnesscall.script.txt:323] <对话>
 [原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly.{n}What were you thinking?"

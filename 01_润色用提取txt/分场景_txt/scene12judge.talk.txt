@@ -20,7 +20,7 @@
 
 [scene12judge.talk.txt:17] <对话>
 [原文] "His name is Paul Strings.{n}He's the new {sfx/Key.ogg}{c900}Chief Justice{c}."
-[译文] "他叫高旋草 宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
+[译文] "他叫高旋草宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
 
 [scene12judge.talk.txt:19] <对话>
 [原文] "A very powerful man..."
@@ -112,7 +112,7 @@
 
 [scene12judge.talk.txt:74] <对话>
 [原文] "Arthur Chambers - Judge's{n}{sfx/Ding.ogg}{c900}younger brother{c}."
-[译文] "述之 卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
+[译文] "述之卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
 
 [scene12judge.talk.txt:76] <对话>
 [原文] "{sfx/Smack.ogg}Wait... y-you dont mean...{n}h-he wasn't... was he?"
@@ -124,7 +124,7 @@
 
 [scene12judge.talk.txt:82] <对话>
 [原文] "Yes. Arthur Chambers was one{n}of Erlenmeyer's {sfx/Dunnn.ogg}{c900}victims{c}."
-[译文] "是的。述之 卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
+[译文] "是的。述之卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
 
 [scene12judge.talk.txt:85] <对话>
 [原文] "{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
@@ -240,7 +240,7 @@
 
 [scene12judge.talk.txt:152] <对话>
 [原文] "First, you were told{n}to meet Robert Erlenmeyer{n}armed with a {c900}gun{c}."
-[译文] "首先，有人让您带着那把{c900}枪{c}{n}去见罪幸 绍平。"
+[译文] "首先，有人让您带着那把{c900}枪{c}{n}去见罪幸绍平。"
 
 [scene12judge.talk.txt:153] <对话>
 [原文] "Then, once in his cell,{n}you suddenly {c900}lost consciousness{c}."
@@ -264,7 +264,7 @@
 
 [scene12judge.talk.txt:162] <对话>
 [原文] "{sfx/Shing.ogg}Aaaaaaaaaaah!!!{n}{sfx/Dunnn.ogg}{c900}Robert Erlenmeyer{c}!"
-[译文] "{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸 绍平{c}！"
+[译文] "{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸绍平{c}！"
 
 [scene12judge.talk.txt:164] <对话>
 [原文] "No. Unless it was an elaborate{n}suicide, Erlenmeyer is the only{n}one who couldn't have done it."

@@ -176,7 +176,7 @@
 
 [scene76.examine.txt:175] <对话>
 [原文] "It's a lamp. ...Rhea,{n}what are you doing?"
-[译文] "是盏台灯。……政实，你干嘛呢？"
+[译文] "是盏台灯。……安挞番，你干嘛呢？"
 
 [scene76.examine.txt:178] <对话>
 [原文] "Rubbing it to see if a genie{n}will come out!"
@@ -260,7 +260,7 @@
 
 [scene76.examine.txt:243] <对话>
 [原文] "{sfx/Ding.ogg}{c099}Tranquilizer given to Rhea."
-[译文] "{sfx/Ding.ogg}{c099}把镇静剂交给了政实。"
+[译文] "{sfx/Ding.ogg}{c099}把镇静剂交给了安挞番。"
 
 [scene76.examine.txt:250] <对话>
 [原文] "Anyway, this green one is{n}apparently a soporific."

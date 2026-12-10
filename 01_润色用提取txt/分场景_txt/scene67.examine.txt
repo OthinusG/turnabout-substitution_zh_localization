@@ -20,7 +20,7 @@
 
 [scene67.examine.txt:20] <对话>
 [原文] "Nathan Wits...{n}To me, he's only one victim."
-[译文] "安挞番 宾飞……对我来说，他只是一个受害者。"
+[译文] "安挞番宾飞……对我来说，他只是一个受害者。"
 
 [scene67.examine.txt:21] <对话>
 [原文] "To Rhea, he's the only{n}victim that mattered."

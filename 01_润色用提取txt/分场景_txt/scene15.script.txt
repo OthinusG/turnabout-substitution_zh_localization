@@ -4,7 +4,7 @@
 
 [scene15.script.txt:5] <对话>
 [原文] "{c090}{center}{type}December 26{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
-[译文] "{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番 政实的办公室"
+[译文] "{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番政实的办公室"
 
 [scene15.script.txt:8] <对话>
 [原文] "{sfx/Ding.ogg}Tadaaa! Behold - my office!"
@@ -36,7 +36,7 @@
 
 [scene15.script.txt:26] <对话>
 [原文] "That's... a picture of{n}Robert Erlenmeyer, isn't it?"
-[译文] "这是……罪幸 绍平的照片，对吧？"
+[译文] "这是……罪幸绍平的照片，对吧？"
 
 [scene15.script.txt:27] <对话>
 [原文] "Talk about a creepy{n}looking sociopath."

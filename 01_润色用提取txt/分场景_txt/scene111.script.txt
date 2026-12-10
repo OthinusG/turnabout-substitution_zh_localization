@@ -108,11 +108,11 @@
 
 [scene111.script.txt:74] <对话>
 [原文] "And {sfx/Shing.ogg}{f}{s 12 12}that, ladies and gentlemen{n}of the jury, is how{n}{f}Rhea Wits,"
-[译文] "以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番 政实，"
+[译文] "以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番政实，"
 
 [scene111.script.txt:75] <对话>
 [原文] "the woman you see now,{n}{s 10 10}murdered a dozen people,{n}{s 10 10}tricked Robert Erlenmeyer"
-[译文] "也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸 绍平，"
+[译文] "也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸绍平，"
 
 [scene111.script.txt:76] <对话>
 [原文] "into believing he was the{n}Mysterious Bust killer, and{n}then"

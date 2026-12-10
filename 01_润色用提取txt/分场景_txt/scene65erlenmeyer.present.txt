@@ -4,7 +4,7 @@
 
 [scene65erlenmeyer.present.txt:12] <对话>
 [原文] "My magic hat... and my magic{n}mask. With both I am Robert{n}Erlenmeyer... with neither"
-[译文] "我的魔术帽……还有我的{n}魔术面具。两样都戴上，{n}我就是绍平罪幸……两样都没有，"
+[译文] "我的魔术帽……还有我的{n}魔术面具。两样都戴上，{n}我就是罪幸绍平……两样都没有，"
 
 [scene65erlenmeyer.present.txt:13] <对话>
 [原文] "I am Shawn Fisher.{n}With one, I am nobody."

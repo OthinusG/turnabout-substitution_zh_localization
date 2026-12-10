@@ -12,11 +12,11 @@
 
 [scene30.script.txt:23] <对话>
 [原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, sir!"
-[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，长官！"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是原灰进，长官！"
 
 [scene30.script.txt:25] <对话>
 [原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, sir!"
-[译文] "本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰 进，长官！"
+[译文] "本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰进，长官！"
 
 [scene30.script.txt:27] <对话>
 [原文] "..."
@@ -44,7 +44,7 @@
 
 [scene30.script.txt:39] <对话>
 [原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, ma'am!"
-[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，女士！"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是原灰进，女士！"
 
 [scene30.script.txt:41] <对话>
 [原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, ma'am!"

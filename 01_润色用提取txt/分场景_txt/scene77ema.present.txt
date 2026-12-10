@@ -120,7 +120,7 @@
 
 [scene77ema.present.txt:62] <对话>
 [原文] "Hey, Ema, I found these pieces of{n}gum while investigating the scene."
-[译文] "嘿，茜，我在现场调查时发现了这些{n}口香糖碎块。"
+[译文] "嘿，宝月，我在现场调查时发现了这些{n}口香糖碎块。"
 
 [scene77ema.present.txt:64] <对话>
 [原文] "Really? I didn't see them."
@@ -236,7 +236,7 @@
 
 [scene77ema.present.txt:114] <对话>
 [原文] "This looks pretty bad for{n}Erlenmeyer... but there still isn't any{n}evidence proving he wasn't framed.)"
-[译文] "这对绍平来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
+[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
 
 [scene77ema.present.txt:120] <对话>
 [原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"

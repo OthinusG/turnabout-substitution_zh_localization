@@ -4,7 +4,7 @@
 
 [scene103.script.txt:19] <对话>
 [原文] "Court is back in session for{n}the trial of Robert{n}Erlenmeyer!"
-[译文] "现在继续开庭，{n}审理绍平{n}罪幸一案！"
+[译文] "现在继续开庭，{n}审理罪幸{n}罪幸一案！"
 
 [scene103.script.txt:20] <对话>
 [原文] "{eserious}Are you ready, Mr. Justice?"

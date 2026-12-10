@@ -104,7 +104,7 @@
 
 [scene84jaketestimony1.script.txt:100] <对话>
 [原文] "Yeah, I have that feeling too.{n}I hope Ema's okay."
-[译文] "嗯，我也有同感。{n}希望茜没事。"
+[译文] "嗯，我也有同感。{n}希望宝月没事。"
 
 [scene84jaketestimony1.script.txt:101] <对话>
 [原文] "...{p30} But for now, we need to{n}concentrate on this guy."

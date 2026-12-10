@@ -36,7 +36,7 @@
 
 [scene3.script.txt:33] <对话>
 [原文] "...By the way, my name is{n}Judge Chambers. But you{n}can call me Judge."
-[译文] "……顺便说一下，我的名字是{n}述之  审判长。不过你叫我{n}审判长就好。"
+[译文] "……顺便说一下，我的名字是{n}述之审判长。不过你叫我{n}审判长就好。"
 
 [scene3.script.txt:35] <对话>
 [原文] "Ok... Judge... Let's start{n}with a few questions then."

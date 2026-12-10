@@ -72,7 +72,7 @@
 
 [scene7ema.present.txt:57] <对话>
 [原文] "{sfx/Ding.ogg}Absolutely. One bullet{n}missed - the other is still{n}in Erlenmeyer's body."
-[译文] "{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在绍平体内。"
+[译文] "{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在罪幸体内。"
 
 [scene7ema.present.txt:59] <对话>
 [原文] "How could he miss at{n}such close range?"

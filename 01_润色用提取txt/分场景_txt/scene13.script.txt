@@ -64,7 +64,7 @@
 
 [scene13.script.txt:36] <对话>
 [原文] "{c099}(Please grow up, Rhea.)"
-[译文] "{c099}（政实，拜托你快点长大吧。）"
+[译文] "{c099}（安挞番，拜托你快点长大吧。）"
 
 [scene13.script.txt:37] <对话>
 [原文] "{c099}(...Well, I guess there's no{n}harm in looking around a bit...)

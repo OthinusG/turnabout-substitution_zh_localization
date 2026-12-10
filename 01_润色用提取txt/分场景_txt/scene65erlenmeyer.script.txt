@@ -16,7 +16,7 @@
 
 [scene65erlenmeyer.script.txt:16] <对话>
 [原文] "{c099}(This is it, the infamous serial killer{n}Robert Erlenmeyer...)"
-[译文] "{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸 绍平……）"
+[译文] "{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸绍平……）"
 
 [scene65erlenmeyer.script.txt:18] <对话>
 [原文] "{center}..."

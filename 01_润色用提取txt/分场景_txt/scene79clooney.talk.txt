@@ -8,7 +8,7 @@
 
 [scene79clooney.talk.txt:15] <对话>
 [原文] "Director Clooney, could you please{n}tell us where the psychological{n}profiles of your patients are"
-[译文] "剑域凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
+[译文] "凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
 
 [scene79clooney.talk.txt:16] <对话>
 [原文] "kept? We are conducting a murder{n}investigation, and believe it is{n}essential. We need the profile of"
@@ -92,7 +92,7 @@
 
 [scene79clooney.talk.txt:67] <对话>
 [原文] "{c099}(Rhea is getting kind of harsh...{n}Not that this guy doesn't{n}deserve it.)"
-[译文] "{c099}（政实还真够狠的……{n}不过这家伙确实活该。）"
+[译文] "{c099}（安挞番还真够狠的……{n}不过这家伙确实活该。）"
 
 [scene79clooney.talk.txt:70] <对话>
 [原文] "Oooh... When you're angry...{n}you're sexy."

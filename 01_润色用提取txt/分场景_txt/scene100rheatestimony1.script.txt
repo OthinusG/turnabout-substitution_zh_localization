@@ -8,7 +8,7 @@
 
 [scene100rheatestimony1.script.txt:16] <对话>
 [原文] "As Apollo just mentioned, it says{n}'Rhea Wits, Funeral Director'{n}on my business card."
-[译文] "正如法介先生刚才提到的，{n}我的名片上写着‘安挞番·政实，{n}入殓师’。"
+[译文] "正如法介先生刚才提到的，{n}我的名片上写着‘安挞番政实，{n}入殓师’。"
 
 [scene100rheatestimony1.script.txt:18] <对话>
 [原文] "And on that night the defendant{n}tried to kill you, and then you{n}saw him murder the victim?"
@@ -212,7 +212,7 @@
 
 [scene100rheatestimony1.script.txt:185] <对话>
 [原文] "You may continue your testimony,{n}Ms. Wits."
-[译文] "你可以继续作证了，{n}政实女士。"
+[译文] "你可以继续作证了，{n}安挞番女士。"
 
 [scene100rheatestimony1.script.txt:193] <对话>
 [原文] "Did you see this attacker's face?"
@@ -312,7 +312,7 @@
 
 [scene100rheatestimony1.script.txt:273] <对话>
 [原文] "Yes...{p30} Please go on, Ms. Wits."
-[译文] "确实……{p30} 请继续，政实女士。"
+[译文] "确实……{p30} 请继续，安挞番女士。"
 
 [scene100rheatestimony1.script.txt:283] <对话>
 [原文] "{p20}{enormal-nobrac}You said Erlenmeyer carried you in{n}the {f}trunk of his car, but that{n}{sfx/Shing.ogg}{f}{s 10 10}doesn't make sense!"
@@ -384,7 +384,7 @@
 
 [scene100rheatestimony1.script.txt:322] <对话>
 [原文] "Besides, I believe what Ms. Wits{n}actually witnessed is a bit more{n}important than how she thinks"
-[译文] "此外，我认为比起他是如何去墓地的，政实女士实际{n}目睹的事情更为关键。"
+[译文] "此外，我认为比起他是如何去墓地的，安挞番女士实际{n}目睹的事情更为关键。"
 
 [scene100rheatestimony1.script.txt:323] <对话>
 [原文] "she got to the cemetery."
@@ -868,7 +868,7 @@
 
 [scene100rheatestimony1.script.txt:652] <对话>
 [原文] "Please continue, Ms. Wits."
-[译文] "请继续作证，政实女士。"
+[译文] "请继续作证，安挞番女士。"
 
 [scene100rheatestimony1.script.txt:664] <对话>
 [原文] "{sfx/Smack.ogg}{s 10 10}C'mon, Apollo.{p20} That's no{n}reason for Erlenmeyer not{n}to be wearing gloves."
@@ -880,7 +880,7 @@
 
 [scene100rheatestimony1.script.txt:673] <对话>
 [原文] "What happened next, Ms. Wits?"
-[译文] "后来发生了什么，政实女士？"
+[译文] "后来发生了什么，安挞番女士？"
 
 [scene100rheatestimony1.script.txt:682] <对话>
 [原文] "I {f}{s 8 8}don't buy that Erlenmeyer{n}just took off gloves in the{n}middle of this!"
@@ -988,7 +988,7 @@
 
 [scene100rheatestimony1.script.txt:767] <对话>
 [原文] "enough to cast {f}doubt on Ms. Wits?"
-[译文] "难道还不足以让人对政实女士{n}心生{f}怀疑吗？"
+[译文] "难道还不足以让人对安挞番女士{n}心生{f}怀疑吗？"
 
 [scene100rheatestimony1.script.txt:770] <对话>
 [原文] "Perhaps...{p30}{n}But, {sfx/Ding.ogg}{f}what should we do about it?"
@@ -1008,7 +1008,7 @@
 
 [scene100rheatestimony1.script.txt:779] <对话>
 [原文] "And a second testimony will help{n}her credibility.{p30} Ms. Wits, you{n}have heard the defense's request:"
-[译文] "那么第二份证词也将有助于{n}确立她的可信度。{p30}政实女士，辩方的请求你也{n}听到了："
+[译文] "那么第二份证词也将有助于{n}确立她的可信度。{p30}安挞番女士，辩方请求你也{n}听到了："
 
 [scene100rheatestimony1.script.txt:780] <对话>
 [原文] "please testify about the moment{n}in which the defendant ran over{n}the victim!"
@@ -1036,4 +1036,4 @@
 
 [scene100rheatestimony1.script.txt:808] <对话>
 [原文] "What happened next, Ms. Wits?"
-[译文] "后来发生了什么，政实女士？"
+[译文] "后来发生了什么，安挞番女士？"

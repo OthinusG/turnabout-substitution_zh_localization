@@ -16,7 +16,7 @@
 
 [scene60a.script.txt:15] <对话>
 [原文] "Court is now in session for the{n}trial of Robert Erlenmeyer. Honorable{n}Judge Chambers presiding."
-[译文] "现在开庭审理{n}罪幸 绍平一案。{n}由述之审判长主持。"
+[译文] "现在开庭审理{n}罪幸绍平一案。{n}由述之审判长主持。"
 
 [scene60a.script.txt:19] <对话>
 [原文] "The prosecution is ready, Your{n}Honor."
@@ -80,7 +80,7 @@
 
 [scene60a.script.txt:74] <对话>
 [原文] "Name...{p20} Robert, that's my name. I'm{n}a biology teacher...{p20} oh, and the{n}{c900}Mysterious Bust Killer{sfx/jury.ogg}."
-[译文] "名字……{p20}罪幸，我叫罪幸。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
+[译文] "名字……{p20}绍平，我叫绍平。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
 
 [scene60a.script.txt:75] <对话>
 [原文] "I think that counts...{p20} not sure..."
@@ -100,7 +100,7 @@
 
 [scene60a.script.txt:92] <对话>
 [原文] "My name is Vivian Snow, Mr.{n}Erlenmeyer. I don't know{n}any Charles."
-[译文] "我叫未实 雪见，罪幸先生。{n}我不认识什么查尔斯。"
+[译文] "我叫雪见未实，罪幸先生。{n}我不认识什么查尔斯。"
 
 [scene60a.script.txt:96] <对话>
 [原文] "No, not...{p20} person...{p20} tack...{p20} rrrrrr..."
@@ -228,7 +228,7 @@
 
 [scene60a.script.txt:186] <对话>
 [原文] "The prosecution calls Rhea Wits, the{n}sister of Erlenmeyer's last victim,{n}to the stand."
-[译文] "控方传唤罪幸最后一位受害者的妹妹，{n}安挞番 政实，{n}出庭作证。"
+[译文] "控方传唤罪幸最后一位受害者的妹妹，{n}安挞番政实，{n}出庭作证。"
 
 [scene60a.script.txt:196] <对话>
 [原文] "..."
@@ -240,7 +240,7 @@
 
 [scene60a.script.txt:204] <对话>
 [原文] "My name is Rhea Wits. I work at the{n}funeral home."
-[译文] "我叫安挞番 政实。在{n}殡仪馆工作。"
+[译文] "我叫安挞番政实。在{n}殡仪馆工作。"
 
 [scene60a.script.txt:208] <对话>
 [原文] "I understand that these{n}last few days have{n}been hard for you..."
@@ -328,7 +328,7 @@
 
 [scene60a.script.txt:269] <对话>
 [原文] "was the killer himself, who would{n}be none other than Robert{n}{sfx/sfx general/sfx-shouting.wav}Erlenmeyer!"
-[译文] "就是凶手本人——{n}除了绍平  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
+[译文] "就是凶手本人——{n}除了罪幸  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
 
 [scene60a.script.txt:270] <对话>
 [原文] "The victim would have to be shirtless{n}for the killer to take the photos, and{n}yet the photos do not show his back."

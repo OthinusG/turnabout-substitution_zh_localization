@@ -8,7 +8,7 @@
 
 [scene77ema.script.txt:14] <对话>
 [原文] "{c099}(Ema's waiting for us, just like{n}she's promised. Maybe we'll start{n}to get to the bottom of"
-[译文] "{c099}（茜小姐正等着我们，就像她说的那样。{n}也许我们终于要……"
+[译文] "{c099}（宝月小姐正等着我们，就像她说的那样。{n}也许我们终于要……"
 
 [scene77ema.script.txt:15] <对话>
 [原文] "{c099}this mystery...)"

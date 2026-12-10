@@ -20,7 +20,7 @@
 
 [scene54Ema.talk.txt:15] <对话>
 [原文] "By the time we got here, though,{n}Paul Strings and Robert Erlenmeyer{n}were both gone."
-[译文] "可等我们赶到的时候，{n}高旋草 宗先和罪幸 绍平{n}都不见了。"
+[译文] "可等我们赶到的时候，{n}高旋草宗先和罪幸绍平{n}都不见了。"
 
 [scene54Ema.talk.txt:16] <对话>
 [原文] "We searched everywhere and{n}couldn't find a trace of Erlenmeyer.{n}So we made ourselves scarce and,"

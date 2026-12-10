@@ -18,7 +18,7 @@
 [译文] "{s}{sfx/Shock.ogg}啊啊啊啊啊！{n}{c099}（他从哪儿冒出来的？！）"
 
 [scene79clooney.script.txt:25] <对话>
-[译文] "我是{sfx/Key.ogg}剑域凤芝院长，没错……"
+[译文] "我是{sfx/Key.ogg}凤芝院长，没错……"
 
 [scene79clooney.script.txt:28] <对话>
 [译文] "就像牌子上写的那样……{n}剑域凤芝监狱。"

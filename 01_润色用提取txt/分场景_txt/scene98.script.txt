@@ -54,7 +54,7 @@
 [译文] "{sfx/Owned.ogg}{s 20 20}我恨你！！"
 
 [scene98.script.txt:71] <对话>
-[译文] "{sfx/Smack.ogg}{s 10 10}政实，等等！！"
+[译文] "{sfx/Smack.ogg}{s 10 10}安挞番，等等！！"
 
 [scene98.script.txt:73] <对话>
 [译文] "{s 8 8}正义小弟，{n}您的私人恩怨可以等审判结束后{s 8 8}再解决……"

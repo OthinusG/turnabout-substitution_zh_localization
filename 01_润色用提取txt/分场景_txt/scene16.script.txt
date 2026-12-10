@@ -20,7 +20,7 @@
 
 [scene16.script.txt:18] <对话>
 [原文] "{sfx/Ding.ogg}{f}Ah! I'm Rhea Wits.{n}Very pleased to meet you, sir."
-[译文] "{sfx/Ding.ogg}{f}啊！我是安挞番 政实。{n}非常荣幸见到您，先生。"
+[译文] "{sfx/Ding.ogg}{f}啊！我是安挞番政实。{n}非常荣幸见到您，先生。"
 
 [scene16.script.txt:20] <对话>
 [原文] "...I summoned you here today{n}to urge you not to defend{n}Mr. Chambers in court tomorrow."

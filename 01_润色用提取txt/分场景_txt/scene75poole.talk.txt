@@ -4,7 +4,7 @@
 
 [scene75poole.talk.txt:7] <选项·无result同步原标签>
 [原文] li Erlenmeyer's Trial
-[译文] li 绍平案的庭审
+[译文] li 罪幸案的庭审
 
 [scene75poole.talk.txt:8] <选项·无result同步原标签>
 [原文] li A Suggestion
@@ -12,7 +12,7 @@
 
 [scene75poole.talk.txt:17] <对话>
 [原文] "I don't get it... Yesterday you{n}said that you were going to{n}resign because of your actions"
-[译文] "我不明白……昨天你还说{n}因为自己在绍平庭审中的所作所为要辞职，"
+[译文] "我不明白……昨天你还说{n}因为自己在罪幸庭审中的所作所为要辞职，"
 
 [scene75poole.talk.txt:18] <对话>
 [原文] "during Erlenmeyer's trial, and{n}now you're prosecuting him again?!"
@@ -60,15 +60,15 @@
 
 [scene75poole.talk.txt:41] <对话>
 [原文] "...So you're still convinced that{n}Erlenmeyer is the Mysterious Bust{n}killer?"
-[译文] "……所以你还是认定绍平{n}就是那个神秘半身像连环杀手？"
+[译文] "……所以你还是认定罪幸{n}就是那个神秘半身像连环杀手？"
 
 [scene75poole.talk.txt:44] <对话>
 [原文] "You're having doubts, Ms. Wits?{n}I must give you credit, Antennas:{n}I never thought you'd convince"
-[译文] "你有疑虑吗，政实小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
+[译文] "你有疑虑吗，安挞番小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
 
 [scene75poole.talk.txt:45] <对话>
 [原文] "anyone that Erlenmeyer wasn't{n}guilty, least of all..."
-[译文] "任何人相信绍平是无辜的，{n}更别说是……"
+[译文] "任何人相信罪幸是无辜的，{n}更别说是……"
 
 [scene75poole.talk.txt:50] <对话>
 [原文] "{sfx/Ding.ogg}her.{p30}"
@@ -76,7 +76,7 @@
 
 [scene75poole.talk.txt:53] <对话>
 [原文] "like Erlenmeyer."
-[译文] "你得像可怜的高旋草 宗先那样疯了才行……{n}你会为一个像绍平那样的{n}精神病患者辩护，我倒不意外。"
+[译文] "你得像可怜的高旋草宗先那样疯了才行……{n}你会为一个像罪幸那样的{n}精神病患者辩护，我倒不意外。"
 
 [scene75poole.talk.txt:54] <对话>
 [原文] "You like lost causes, even when{n}the truth is right there{n}in front of you!"

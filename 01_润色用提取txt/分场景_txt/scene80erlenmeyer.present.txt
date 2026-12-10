@@ -96,7 +96,7 @@
 
 [scene80erlenmeyer.present.txt:77] <对话>
 [原文] "M-Mr. Erlenmeyer!{n}...What's going on?!{n}...{s}{sfx/Bwaaah.ogg}R-ROBERT!!!"
-[译文] "罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、绍平！！！”
+[译文] "罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、罪幸！！！”
 
 [scene80erlenmeyer.present.txt:80] <对话>
 [原文] "..."

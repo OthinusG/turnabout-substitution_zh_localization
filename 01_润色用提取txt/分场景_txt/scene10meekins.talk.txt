@@ -224,7 +224,7 @@
 
 [scene10meekins.talk.txt:114] <对话>
 [原文] "{sfx/Ding.ogg}If Mike Meekins takes the{n}witness stand tomorrow..."
-[译文] "{sfx/Ding.ogg}要是原灰 进明天{n}站上证人席……"
+[译文] "{sfx/Ding.ogg}要是原灰进明天{n}站上证人席……"
 
 [scene10meekins.talk.txt:115] <对话>
 [原文] "...then the prosecution will{n}be able to prove the{n}murder was {sfx/Key.ogg}{c900}premeditated{c}."

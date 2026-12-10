@@ -108,7 +108,7 @@
 
 [scene99.script.txt:109] <对话>
 [原文] "'Rhea Wits...{p30} {f}Funeral Director.'"
-[译文] "“安挞番·政实……{p30} {f}葬礼负责人。”"
+[译文] "“安挞番政实……{p30} {f}葬礼负责人。”"
 
 [scene99.script.txt:114] <对话>
 [原文] "That's right: funeral director.{p30}{n}I dropped the gum on one of my{n}many {f}visits to that cemetery."
@@ -256,7 +256,7 @@
 
 [scene99.script.txt:216] <对话>
 [原文] "murder...{n}Ms. Wits, please come up to the{n}witness stand!"
-[译文] "政实女士，{n}请上证人席！"
+[译文] "安挞番女士，{n}请上证人席！"
 
 [scene99.script.txt:225] <对话>
 [原文] "Come on, Apollo.{p20} All that proves{n}is that you have no idea what{n}you're talking about."

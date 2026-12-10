@@ -24,7 +24,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:20] <对话>
 [原文] "{judge}{eshocked}Uh... Thank you very much for{n}your gibb--{p90}{sfx /Ding.ogg}{f}{n}testimony, Mr. Erlenmeyer."
-[译文] "{eshocked}呃……非常感谢你{n}的胡言乱——{p90}{sfx /Ding.ogg}{f}{n}证词，绍平先生。"
+[译文] "{eshocked}呃……非常感谢你{n}的胡言乱——{p90}{sfx /Ding.ogg}{f}{n}证词，罪幸先生。"
 
 [scene89erlenmeyertestimony1.script.txt:21] <对话>
 [原文] "{enormal}You may begin your{n}cross-examination,{n}Mr. Justice."
@@ -56,7 +56,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:66] <对话>
 [原文] "{helper}Don't forget that Erlenmeyer is your{n}client, Polly. "
-[译文] "法介，别忘了绍平是你的当事人。"
+[译文] "法介，别忘了罪幸是你的当事人。"
 
 [scene89erlenmeyertestimony1.script.txt:67] <对话>
 [原文] "If you find a contradiction, think it{n}through and first make sure it{n}doesn't hurt your case!"
@@ -92,7 +92,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:91] <对话>
 [原文] "{ehandsondesk-nobrac}Please, Mr. Erlenmeyer!"
-[译文] "{ehandsondesk-nobrac}求你了，绍平先生！"
+[译文] "{ehandsondesk-nobrac}求你了，罪幸先生！"
 
 [scene89erlenmeyertestimony1.script.txt:92] <对话>
 [原文] "This isn't helping your case...{p40}{n}Yesterday you said that you're{n}innocent, and always have been."
@@ -312,7 +312,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:240] <对话>
 [原文] "Erlenmeyer walked to the cemetery{n}and {sfx/Shing.ogg}{f}{s 10 10}murdered Judge Chambers in cold{n}blood, fully aware of everything!"
-[译文] "绍平走到墓地，{n}冷酷地{sfx/Shing.ogg}{f}{s 10 10}谋杀了述之审判长，{n}对一切心知肚明！"
+[译文] "罪幸走到墓地，{n}冷酷地{sfx/Shing.ogg}{f}{s 10 10}谋杀了述之审判长，{n}对一切心知肚明！"
 
 [scene89erlenmeyertestimony1.script.txt:241] <对话>
 [原文] "He is being {s 8 8}deliberately vague{n}because he cannot come up with{n}any explanation for himself!"
@@ -332,7 +332,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:249] <对话>
 [原文] "{c099}(The real killer must have taken{n}advantage of Erlenmeyer's mental{n}state to frame him for the crime...)"
-[译文] "{c099}（真正的凶手一定是利用了{n}绍平的精神状态{n}来陷害他……）"
+[译文] "{c099}（真正的凶手一定是利用了{n}罪幸的精神状态{n}来陷害他……）"
 
 [scene89erlenmeyertestimony1.script.txt:250] <对话>
 [原文] "{c099}(But I have no idea who{n}did it, or how...)"
@@ -352,7 +352,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:266] <对话>
 [原文] "Erlenmeyer's testimony makes{n}no sense..."
-[译文] "绍平的证词{n}根本站不住脚……"
+[译文] "罪幸的证词{n}根本站不住脚……"
 
 [scene89erlenmeyertestimony1.script.txt:269] <对话>
 [原文] "{helper}{sfx /Smack.ogg}{s}Just bear with it, Polly!"
@@ -368,7 +368,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:273] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony1.script.txt:274] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"

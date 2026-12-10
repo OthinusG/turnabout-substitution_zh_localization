@@ -232,7 +232,7 @@
 
 [scene24ematestimony1.script.txt:190] <对话>
 [原文] "{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene24ematestimony1.script.txt:192] <对话>
 [原文] "But he's the Chief Justice, meaning{n}it would help Chambers to{n}frame Strings, not the opposite..."

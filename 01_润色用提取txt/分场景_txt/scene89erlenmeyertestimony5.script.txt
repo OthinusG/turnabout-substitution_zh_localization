@@ -512,7 +512,7 @@
 
 [scene89erlenmeyertestimony5.script.txt:374] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony5.script.txt:375] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -524,7 +524,7 @@
 
 [scene89erlenmeyertestimony5.script.txt:380] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony5.script.txt:383] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."

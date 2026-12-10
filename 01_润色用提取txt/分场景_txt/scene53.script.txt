@@ -4,7 +4,7 @@
 
 [scene53.script.txt:7] <对话>
 [原文] "{c090}{center}{type}December 27, 4:17 PM{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
-[译文] "{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番 政实的办公室"
+[译文] "{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番政实的办公室"
 
 [scene53.script.txt:12] <对话>
 [原文] "Well, that was easier than I thought,{n}Apollo."
@@ -48,7 +48,7 @@
 
 [scene53.script.txt:30] <对话>
 [原文] "{c099}(Great, it's Deadpoole. But wait,{n}what could she have to talk to me{n}about?)
-[译文] "{c099}(不错，是直秤 秀。{n}不过等等，她能有什么要跟我谈的)
+[译文] "{c099}(不错，是直秤秀。{n}不过等等，她能有什么要跟我谈的)
 
 [scene53.script.txt:32] <对话>
 [原文] "{c090}Please meet me at the courthouse, in{n}the lobby. We can speak there."

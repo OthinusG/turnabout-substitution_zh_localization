@@ -528,7 +528,7 @@
 
 [credits.script.txt:305] <对话>
 [原文] "{sound}{center}Paul Strings - Ex officio{n}is{p60}{next}"
-[译文] "{sound}{center}高旋草 宗先 - 依职权{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}高旋草宗先 - 依职权{n}主题曲：{p60}{next}"
 
 [credits.script.txt:306] <对话>
 [原文] "{sound}{center}Concerto for 2 Harpsichords{n}in C  Minor{n}by Johann Sebastian Bach{p60}{next}"
@@ -536,7 +536,7 @@
 
 [credits.script.txt:307] <对话>
 [原文] "{sound}{center}Rhea Wits - Under Six Feet{n}is{p60}{next}"
-[译文] "{sound}{center}安挞番 政实 - 六尺之下{n}主题曲为{p60}{next}"
+[译文] "{sound}{center}安挞番政实 - 六尺之下{n}主题曲为{p60}{next}"
 
 [credits.script.txt:308] <对话>
 [原文] "{sound}{center}Daphnis et Chlo� - Part one{n}2. Mod�r�{n}by Maurice Ravel{p60}{next}"
@@ -560,7 +560,7 @@
 
 [credits.script.txt:313] <对话>
 [原文] "{sound}{center}Robert Erlenmeyer - Some{n}Remain So{n}is{p60}{next}"
-[译文] "{sound}{center}罪幸 绍平 - 本性难移{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}罪幸绍平 - 本性难移{n}主题曲：{p60}{next}"
 
 [credits.script.txt:314] <对话>
 [原文] "{sound}{center}Deux Danses A Agni Yavishta{n}Ja 77-78 N�1{n}by Jehan Alain{p60}{next}"
@@ -568,7 +568,7 @@
 
 [credits.script.txt:315] <对话>
 [原文] "{sound}{center}Jessica Poole - To the{n}Bitter End{n}is{p60}{next}"
-[译文] "{sound}{center}直秤 秀 - 至死方休{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}直秤秀 - 至死方休{n}主题曲：{p60}{next}"
 
 [credits.script.txt:316] <对话>
 [原文] "{sound}{center}String Quartet - II. Assez{n}vif. Tr�s rythm�{n}by Maurice Ravel{p60}{next}"
@@ -964,7 +964,7 @@
 
 [scene3.script.txt:33] <对话>
 [原文] "...By the way, my name is{n}Judge Chambers. But you{n}can call me Judge."
-[译文] "……顺便说一下，我的名字是{n}述之  审判长。不过你叫我{n}审判长就好。"
+[译文] "……顺便说一下，我的名字是{n}述之审判长。不过你叫我{n}审判长就好。"
 
 [scene3.script.txt:35] <对话>
 [原文] "Ok... Judge... Let's start{n}with a few questions then."
@@ -1212,11 +1212,11 @@
 
 [scene3judge.talk.txt:107] <对话>
 [原文] "{c900}Robert Erlenmeyer{c} was the name{n}of the victim."
-[译文] "{c900}被害人名叫{n}罪幸 绍平。"
+[译文] "{c900}被害人名叫{n}罪幸绍平。"
 
 [scene3judge.talk.txt:109] <对话>
 [原文] "{c900}Robert Erlenmeyer{c}...{n}What kind of man was he?"
-[译文] "{c900}罪幸 绍平{c}……{n}他是个什么样的人？"
+[译文] "{c900}罪幸绍平{c}……{n}他是个什么样的人？"
 
 [scene3judge.talk.txt:111] <对话>
 [原文] "{sfx/Ding.ogg}You don't know him?"
@@ -1272,7 +1272,7 @@
 
 [scene3judge.talk.txt:132] <对话>
 [原文] "He confessed everything. And his{n}name was...{sfx/Key.ogg}{c900}Robert Erlenmeyer{c}."
-[译文] "他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸 绍平{c}。"
+[译文] "他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸绍平{c}。"
 
 [scene3judge.talk.txt:134] <对话>
 [原文] "What happened to him?"
@@ -1360,7 +1360,7 @@
 
 [scene3judge.talk.txt:176] <对话>
 [原文] "I'm his lawyer. My name is{n}{sfx/Smack.ogg}Apollo Justice, and I'm {sfx/Smack.ogg}fine!"
-[译文] "我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜 法介，而且我{sfx/Smack.ogg}没有问题！"
+[译文] "我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜法介，而且我{sfx/Smack.ogg}没有问题！"
 
 [scene3judge.talk.txt:178] <对话>
 [原文] "{sfx/oops.wav}{c099}(Darn, why did I say that?)"
@@ -1500,7 +1500,7 @@
 
 [scene5.script.txt:13] <对话>
 [原文] "I'm Rhea Wits.{n}But you can call me Rhea."
-[译文] "我叫安挞番  政实。{n}叫我安挞番就行。"
+[译文] "我叫安挞番政实。{n}叫我安挞番就行。"
 
 [scene5.script.txt:15] <对话>
 [原文] "Er, {s 5 5}{sfx/Smack.ogg}hi!{n}{c099}(When exactly did I{n}become a star?)"
@@ -1592,7 +1592,7 @@
 
 [scene5.script.txt:63] <对话>
 [原文] "Robert Erlenmeyer...{n}he killed my{sfx/Dunnn.ogg}{c900} brother{c}."
-[译文] "罪幸  绍平……{n}我的{sfx/Dunnn.ogg}{c900}哥哥{c}就是死在他手里的。"
+[译文] "罪幸绍平……{n}我的{sfx/Dunnn.ogg}{c900}哥哥{c}就是死在他手里的。"
 
 [scene5.script.txt:66] <对话>
 [原文] "I am terribly sorr{p5}{next}"
@@ -1980,7 +1980,7 @@
 
 [scene7ema.examine.txt:15] <对话>
 [原文] "Looks like Erlenmeyer{n}was shot in the head..."
-[译文] "看来绍平是{n}头部中弹的……"
+[译文] "看来罪幸是{n}头部中弹的……"
 
 [scene7ema.examine.txt:17] <对话>
 [原文] "{sfx/Ding.ogg}Clear. Simple. Precise.{n}That's how crime scenes should be."
@@ -2132,7 +2132,7 @@
 
 [scene7ema.present.txt:57] <对话>
 [原文] "{sfx/Ding.ogg}Absolutely. One bullet{n}missed - the other is still{n}in Erlenmeyer's body."
-[译文] "{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在绍平体内。"
+[译文] "{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在罪幸体内。"
 
 [scene7ema.present.txt:59] <对话>
 [原文] "How could he miss at{n}such close range?"
@@ -2824,7 +2824,7 @@
 
 [scene10meekins.talk.txt:114] <对话>
 [原文] "{sfx/Ding.ogg}If Mike Meekins takes the{n}witness stand tomorrow..."
-[译文] "{sfx/Ding.ogg}要是原灰 进明天{n}站上证人席……"
+[译文] "{sfx/Ding.ogg}要是原灰进明天{n}站上证人席……"
 
 [scene10meekins.talk.txt:115] <对话>
 [原文] "...then the prosecution will{n}be able to prove the{n}murder was {sfx/Key.ogg}{c900}premeditated{c}."
@@ -3216,7 +3216,7 @@
 
 [scene12judge.talk.txt:17] <对话>
 [原文] "His name is Paul Strings.{n}He's the new {sfx/Key.ogg}{c900}Chief Justice{c}."
-[译文] "他叫高旋草 宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
+[译文] "他叫高旋草宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
 
 [scene12judge.talk.txt:19] <对话>
 [原文] "A very powerful man..."
@@ -3308,7 +3308,7 @@
 
 [scene12judge.talk.txt:74] <对话>
 [原文] "Arthur Chambers - Judge's{n}{sfx/Ding.ogg}{c900}younger brother{c}."
-[译文] "述之 卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
+[译文] "述之卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
 
 [scene12judge.talk.txt:76] <对话>
 [原文] "{sfx/Smack.ogg}Wait... y-you dont mean...{n}h-he wasn't... was he?"
@@ -3320,7 +3320,7 @@
 
 [scene12judge.talk.txt:82] <对话>
 [原文] "Yes. Arthur Chambers was one{n}of Erlenmeyer's {sfx/Dunnn.ogg}{c900}victims{c}."
-[译文] "是的。述之 卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
+[译文] "是的。述之卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
 
 [scene12judge.talk.txt:85] <对话>
 [原文] "{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
@@ -3436,7 +3436,7 @@
 
 [scene12judge.talk.txt:152] <对话>
 [原文] "First, you were told{n}to meet Robert Erlenmeyer{n}armed with a {c900}gun{c}."
-[译文] "首先，有人让您带着那把{c900}枪{c}{n}去见罪幸 绍平。"
+[译文] "首先，有人让您带着那把{c900}枪{c}{n}去见罪幸绍平。"
 
 [scene12judge.talk.txt:153] <对话>
 [原文] "Then, once in his cell,{n}you suddenly {c900}lost consciousness{c}."
@@ -3460,7 +3460,7 @@
 
 [scene12judge.talk.txt:162] <对话>
 [原文] "{sfx/Shing.ogg}Aaaaaaaaaaah!!!{n}{sfx/Dunnn.ogg}{c900}Robert Erlenmeyer{c}!"
-[译文] "{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸 绍平{c}！"
+[译文] "{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸绍平{c}！"
 
 [scene12judge.talk.txt:164] <对话>
 [原文] "No. Unless it was an elaborate{n}suicide, Erlenmeyer is the only{n}one who couldn't have done it."
@@ -4004,7 +4004,7 @@
 
 [scene13.script.txt:36] <对话>
 [原文] "{c099}(Please grow up, Rhea.)"
-[译文] "{c099}（政实，拜托你快点长大吧。）"
+[译文] "{c099}（安挞番，拜托你快点长大吧。）"
 
 [scene13.script.txt:37] <对话>
 [原文] "{c099}(...Well, I guess there's no{n}harm in looking around a bit...)
@@ -4084,7 +4084,7 @@
 
 [scene14.script.txt:38] <对话>
 [原文] "{c099}({s 8 8}Rhea! What the?!)"
-[译文] "{c099}（{s 8 8}政实！你搞什么鬼？！）"
+[译文] "{c099}（{s 8 8}安挞番！你搞什么鬼？！）"
 
 [scene14.script.txt:40] <对话>
 [原文] "Easy women, huh?{n}They're all the same."
@@ -4100,7 +4100,7 @@
 
 [scene14.script.txt:44] <对话>
 [原文] "Name's Shawn O. Fisher,{n}by the way."
-[译文] "顺便说一句，{n}我叫茗柏寺 栽户人。"
+[译文] "顺便说一句，{n}我叫茗柏寺栽户人。"
 
 [scene14.script.txt:46] <对话>
 [原文] "I'm a prison guard, so{n}all I can give you's three{n}minutes and thirty-four seconds."
@@ -4260,7 +4260,7 @@
 
 [scene14fisher.talk.txt:6] <选项·无result同步原标签>
 [原文] li Shawn O. Fisher
-[译文] li 茗柏寺 栽户人
+[译文] li 茗柏寺栽户人
 
 [scene14fisher.talk.txt:7] <选项·无result同步原标签>
 [原文] li What you witnessed
@@ -4440,7 +4440,7 @@
 
 [scene15.script.txt:5] <对话>
 [原文] "{c090}{center}{type}December 26{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
-[译文] "{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番 政实的办公室"
+[译文] "{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番政实的办公室"
 
 [scene15.script.txt:8] <对话>
 [原文] "{sfx/Ding.ogg}Tadaaa! Behold - my office!"
@@ -4472,7 +4472,7 @@
 
 [scene15.script.txt:26] <对话>
 [原文] "That's... a picture of{n}Robert Erlenmeyer, isn't it?"
-[译文] "这是……罪幸 绍平的照片，对吧？"
+[译文] "这是……罪幸绍平的照片，对吧？"
 
 [scene15.script.txt:27] <对话>
 [原文] "Talk about a creepy{n}looking sociopath."
@@ -4640,11 +4640,11 @@
 
 [scene15rhea.talk.txt:6] <选项·无result同步原标签>
 [原文] li Rhea Wits, Funeral Director
-[译文] li 安挞番 政实，葬礼负责人
+[译文] li 安挞番政实，葬礼负责人
 
 [scene15rhea.talk.txt:12] <选项·无result同步原标签>
 [原文] li Nathan Wits
-[译文] li 安挞番 宾飞
+[译文] li 安挞番宾飞
 
 [scene15rhea.talk.txt:18] <对话>
 [原文] "So... your being a funeral director{n}and all... is it a vocation or{n}just a job? I'm curious."
@@ -4688,7 +4688,7 @@
 
 [scene15rhea.talk.txt:37] <对话>
 [原文] "...{sfx/Ding.ogg}Want some chocolate?{n}Oh, {sfx/Smack.ogg}yes please Rhea!"
-[译文] "……{sfx/Ding.ogg}来块巧克力吗？{n}哦，{sfx/Smack.ogg}好啊，政实！"
+[译文] "……{sfx/Ding.ogg}来块巧克力吗？{n}哦，{sfx/Smack.ogg}好啊，安挞番！"
 
 [scene15rhea.talk.txt:39] <对话>
 [原文] "If you say so.{n}{c099}(Mmmmmmm. Chocolate.)"
@@ -4736,7 +4736,7 @@
 
 [scene15rhea.talk.txt:65] <对话>
 [原文] "{sfx/evidence.wav}{c099}Photo of Rhea and Nathan{n}added to the Court Record."
-[译文] "{sfx/evidence.wav}{c099}“政实与宾飞的照片”{n}已加入法庭档案。"
+[译文] "{sfx/evidence.wav}{c099}“安挞番与宾飞的照片”{n}已加入法庭档案。"
 
 [scene15rhea.talk.txt:68] <对话>
 [原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
@@ -4868,7 +4868,7 @@
 
 [scene16.script.txt:18] <对话>
 [原文] "{sfx/Ding.ogg}{f}Ah! I'm Rhea Wits.{n}Very pleased to meet you, sir."
-[译文] "{sfx/Ding.ogg}{f}啊！我是安挞番 政实。{n}非常荣幸见到您，先生。"
+[译文] "{sfx/Ding.ogg}{f}啊！我是安挞番政实。{n}非常荣幸见到您，先生。"
 
 [scene16.script.txt:20] <对话>
 [原文] "...I summoned you here today{n}to urge you not to defend{n}Mr. Chambers in court tomorrow."
@@ -5144,7 +5144,7 @@
 
 [scene16strings.talk.txt:40] <对话>
 [原文] "Your opponent in tomorrow's{n}trial will be Jessica Poole.{n}...Prosecuting legend."
-[译文] "明天庭审上你的对手{n}将是直秤 秀。{n}……检察界的传奇人物。"
+[译文] "明天庭审上你的对手{n}将是直秤秀。{n}……检察界的传奇人物。"
 
 [scene16strings.talk.txt:41] <对话>
 [原文] "At 67, she has the universal wisdom{n}of a bicentennial oak, and the{n}passionate heart of an erupting"
@@ -5240,7 +5240,7 @@
 
 [scene17.script.txt:25] <对话>
 [原文] "Rhea, you're kind of{n}overdoing this..."
-[译文] "政实，你这也太夸张了……"
+[译文] "安挞番，你这也太夸张了……"
 
 [scene17.script.txt:27] <对话>
 [原文] "And the real, evil, {sfx/Smack.ogg}{s 15 15}wicked{n}murderer will go free!"
@@ -5276,7 +5276,7 @@
 
 [scene17.script.txt:43] <对话>
 [原文] "Mr. Strings said it was Jessica Poole,{n}but that was the first time{n}I had heard of her."
-[译文] "高旋草先生说是直秤 秀，{n}不过我也是头一回听说她。"
+[译文] "高旋草先生说是直秤秀，{n}不过我也是头一回听说她。"
 
 [scene17.script.txt:45] <对话>
 [原文] "I remember her from the{n}Erlenmeyer trial, but I don't{n}know anything about her."
@@ -5500,7 +5500,7 @@
 
 [scene17.script.txt:138] <对话>
 [原文] "No. His son, {sfx/Key.ogg}{f}{c900}Gerald Strings{c}."
-[译文] "不。是他的儿子，{sfx/Key.ogg}{f}{c900}高旋草 青晶{c}。"
+[译文] "不。是他的儿子，{sfx/Key.ogg}{f}{c900}高旋草青晶{c}。"
 
 [scene17.script.txt:140] <对话>
 [原文] "Is he --{next}"
@@ -5772,7 +5772,7 @@
 
 [scene21.script.txt:83] <对话>
 [原文] "Four months ago, Robert Erlenmeyer{n}was convicted as the serial killer{n}behind the Mysterious Bust Killings."
-[译文] "四个月前，罪幸 绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
+[译文] "四个月前，罪幸绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
 
 [scene21.script.txt:85] <对话>
 [原文] "Although some might view{n}this as a righteous deed,{n}I certainly do not."
@@ -6068,7 +6068,7 @@
 
 [scene24ematestimony1.script.txt:190] <对话>
 [原文] "{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene24ematestimony1.script.txt:192] <对话>
 [原文] "But he's the Chief Justice, meaning{n}it would help Chambers to{n}frame Strings, not the opposite..."
@@ -6764,7 +6764,7 @@
 
 [scene25ematestimony1.script.txt:169] <对话>
 [原文] "{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene25ematestimony1.script.txt:171] <对话>
 [原文] "But he's the Chief Justice, meaning{n}it would help Chambers to{n}frame Strings, not the opposite..."
@@ -7036,7 +7036,7 @@
 
 [scene25ematestimony1.script.txt:383] <对话>
 [原文] "Robert Erlenmeyer is undoubtedly {n}dead and the defendant is{n}the primary suspect because"
-[译文] "罪幸 绍平无疑已经{n}死亡，而被告是{n}头号嫌疑人，因为"
+[译文] "罪幸绍平无疑已经{n}死亡，而被告是{n}头号嫌疑人，因为"
 
 [scene25ematestimony1.script.txt:384] <对话>
 [原文] "A, he was found on{n}the crime scene,"
@@ -7304,7 +7304,7 @@
 
 [scene27ematestimony2.script.txt:98] <对话>
 [原文] "The defendant's brother was{n}Arthur Chambers, correct?"
-[译文] "被告的弟弟就是{n}卓佳·述之，对吧？"
+[译文] "被告的弟弟就是{n}述之卓佳，对吧？"
 
 [scene27ematestimony2.script.txt:101] <对话>
 [原文] "Yes."
@@ -7740,11 +7740,11 @@
 
 [scene30.script.txt:23] <对话>
 [原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, sir!"
-[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，长官！"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是原灰进，长官！"
 
 [scene30.script.txt:25] <对话>
 [原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, sir!"
-[译文] "本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰 进，长官！"
+[译文] "本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰进，长官！"
 
 [scene30.script.txt:27] <对话>
 [原文] "..."
@@ -7772,7 +7772,7 @@
 
 [scene30.script.txt:39] <对话>
 [原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, ma'am!"
-[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，女士！"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是原灰进，女士！"
 
 [scene30.script.txt:41] <对话>
 [原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, ma'am!"
@@ -8480,7 +8480,7 @@
 
 [scene32.script.txt:66] <对话>
 [原文] "Anyway, the prosecution calls{n}Shawn O. Fisher to the stand!"
-[译文] "那么，检方传唤{n}茗柏寺 栽户人出庭作证！"
+[译文] "那么，检方传唤{n}茗柏寺栽户人出庭作证！"
 
 ================================================================================
 # 文件：scene33.script.txt（中英对照，共 6 条）
@@ -8492,7 +8492,7 @@
 
 [scene33.script.txt:16] <对话>
 [原文] "Shawn O.Fisher. I'm a guard at{n}Clooney Prison's Asylum."
-[译文] "茗柏寺 栽户人。我是{n}剑域凤芝监狱疯人院的狱警。"
+[译文] "茗柏寺栽户人。我是{n}剑域凤芝监狱疯人院的狱警。"
 
 [scene33.script.txt:18] <对话>
 [原文] "I understand that you{n}witnessed the murder...?"
@@ -8632,7 +8632,7 @@
 
 [scene34fishertestimony1.script.txt:118] <对话>
 [原文] "Plus it's Mike {sfx/Smack.ogg}{s 5 5}freakin' Meekins's{n}job to determine if people{n}are authorized to enter or not!"
-[译文] "再加上，判断来人{n}有没有权进入，可是{n}特么的{sfx/Smack.ogg}{s 5 5}原灰  进的活儿！"
+[译文] "再加上，判断来人{n}有没有权进入，可是{n}特么的{sfx/Smack.ogg}{s 5 5}原灰进的活儿！"
 
 [scene34fishertestimony1.script.txt:120] <对话>
 [原文] "I just guard the cell,{n}so I wasn't in a position{n}to protest, y'see."
@@ -8644,7 +8644,7 @@
 
 [scene34fishertestimony1.script.txt:125] <对话>
 [原文] "Yep. All 'cause of Mike{n}{sfx/Smack.ogg}{s 10 10}freakin' Meekins!"
-[译文] "没错。全怪特么的{n}{sfx/Smack.ogg}{s 10 10}原灰  进！"
+[译文] "没错。全怪特么的{n}{sfx/Smack.ogg}{s 10 10}原灰进！"
 
 [scene34fishertestimony1.script.txt:135] <对话>
 [原文] "How can someone miss{n}at such close range?"
@@ -8776,7 +8776,7 @@
 
 [scene34fishertestimony1.script.txt:227] <对话>
 [原文] "Motive: Arthur Chambers."
-[译文] "动机：述之 卓佳。"
+[译文] "动机：述之卓佳。"
 
 [scene34fishertestimony1.script.txt:228] <对话>
 [原文] "Opportunity: Mr. Meekins allowing{n}him into the prison."
@@ -11704,7 +11704,7 @@
 
 [scene48.script.txt:89] <对话>
 [原文] "{delay10}{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{delay10}{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{delay10}{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene48.script.txt:94] <对话>
 [原文] "{sfx/Slash.ogg}{f}{s 35 35}WHAAAAAA{sfx/Owned.ogg}{f}{s 35 35}AAAAAAT?!"
@@ -12172,7 +12172,7 @@
 
 [scene52.script.txt:34] <对话>
 [原文] "I've known Paul for so long...{n}Why would he frame me for murder?"
-[译文] "我认识高旋草这么多年了……{n}他为什么要诬陷我杀人？"
+[译文] "我认识宗先这么多年了……{n}他为什么要诬陷我杀人？"
 
 [scene52.script.txt:36] <对话>
 [原文] "...Actually, I think I might know."
@@ -12248,7 +12248,7 @@
 
 [scene53.script.txt:7] <对话>
 [原文] "{c090}{center}{type}December 27, 4:17 PM{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
-[译文] "{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番 政实的办公室"
+[译文] "{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番政实的办公室"
 
 [scene53.script.txt:12] <对话>
 [原文] "Well, that was easier than I thought,{n}Apollo."
@@ -12292,7 +12292,7 @@
 
 [scene53.script.txt:30] <对话>
 [原文] "{c099}(Great, it's Deadpoole. But wait,{n}what could she have to talk to me{n}about?)
-[译文] "{c099}(不错，是直秤 秀。{n}不过等等，她能有什么要跟我谈的)
+[译文] "{c099}(不错，是直秤秀。{n}不过等等，她能有什么要跟我谈的)
 
 [scene53.script.txt:32] <对话>
 [原文] "{c090}Please meet me at the courthouse, in{n}the lobby. We can speak there."
@@ -12504,7 +12504,7 @@
 
 [scene54.script.txt:12] <对话>
 [原文] "Paul Strings! You are under arrest{n}for the crime of aiding the escape{n}of a convicted felon!"
-[译文] "高旋草 宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
+[译文] "高旋草宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
 
 [scene54.script.txt:14] <对话>
 [原文] "One has not only a legal, but a{n}moral responsibility to obey just{n}laws."
@@ -12520,7 +12520,7 @@
 
 [scene54.script.txt:19] <对话>
 [原文] "I acknowledge my guilt for aiding in{n}the unlawful escape of Robert{n}Erlenmeyer."
-[译文] "我承认，我{n}协助罪幸 绍平非法越狱。"
+[译文] "我承认，我{n}协助罪幸绍平非法越狱。"
 
 [scene54.script.txt:20] <对话>
 [原文] "{ethinking}However, my actions, I believe,{n}served a greater purpose."
@@ -13504,7 +13504,7 @@
 
 [scene54Ema.talk.txt:15] <对话>
 [原文] "By the time we got here, though,{n}Paul Strings and Robert Erlenmeyer{n}were both gone."
-[译文] "可等我们赶到的时候，{n}高旋草 宗先和罪幸 绍平{n}都不见了。"
+[译文] "可等我们赶到的时候，{n}高旋草宗先和罪幸绍平{n}都不见了。"
 
 [scene54Ema.talk.txt:16] <对话>
 [原文] "We searched everywhere and{n}couldn't find a trace of Erlenmeyer.{n}So we made ourselves scarce and,"
@@ -14236,7 +14236,7 @@
 
 [scene56Strings.talk.txt:24] <选项·无result同步原标签>
 [原文] li Erlenmeyer, innocent?
-[译文] li 绍平，是无辜的？
+[译文] li 罪幸，是无辜的？
 
 [scene56Strings.talk.txt:32] <对话>
 [原文] "Justice Strings, why did you go{n}through the trouble of arranging{n} Erlenmeyer's prison break,"
@@ -14972,7 +14972,7 @@
 
 [scene57.talk.txt:18] <对话>
 [原文] "We obviously need to find info that{n}might help arrest Erlenmeyer. Paul{n}Strings may know something..."
-[译文] "我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草 宗先可能知道些什么……"
+[译文] "我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草宗先可能知道些什么……"
 
 [scene57.talk.txt:20] <对话>
 [原文] "And Poole wanted to talk to me{n}as well...{p40} Probably something about{n}the case."
@@ -16444,7 +16444,7 @@
 
 [scene60a.script.txt:15] <对话>
 [原文] "Court is now in session for the{n}trial of Robert Erlenmeyer. Honorable{n}Judge Chambers presiding."
-[译文] "现在开庭审理{n}罪幸 绍平一案。{n}由述之审判长主持。"
+[译文] "现在开庭审理{n}罪幸绍平一案。{n}由述之审判长主持。"
 
 [scene60a.script.txt:19] <对话>
 [原文] "The prosecution is ready, Your{n}Honor."
@@ -16508,7 +16508,7 @@
 
 [scene60a.script.txt:74] <对话>
 [原文] "Name...{p20} Robert, that's my name. I'm{n}a biology teacher...{p20} oh, and the{n}{c900}Mysterious Bust Killer{sfx/jury.ogg}."
-[译文] "名字……{p20}罪幸，我叫罪幸。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
+[译文] "名字……{p20}绍平，我叫绍平。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
 
 [scene60a.script.txt:75] <对话>
 [原文] "I think that counts...{p20} not sure..."
@@ -16528,7 +16528,7 @@
 
 [scene60a.script.txt:92] <对话>
 [原文] "My name is Vivian Snow, Mr.{n}Erlenmeyer. I don't know{n}any Charles."
-[译文] "我叫未实 雪见，罪幸先生。{n}我不认识什么查尔斯。"
+[译文] "我叫雪见未实，罪幸先生。{n}我不认识什么查尔斯。"
 
 [scene60a.script.txt:96] <对话>
 [原文] "No, not...{p20} person...{p20} tack...{p20} rrrrrr..."
@@ -16656,7 +16656,7 @@
 
 [scene60a.script.txt:186] <对话>
 [原文] "The prosecution calls Rhea Wits, the{n}sister of Erlenmeyer's last victim,{n}to the stand."
-[译文] "控方传唤罪幸最后一位受害者的妹妹，{n}安挞番 政实，{n}出庭作证。"
+[译文] "控方传唤罪幸最后一位受害者的妹妹，{n}安挞番政实，{n}出庭作证。"
 
 [scene60a.script.txt:196] <对话>
 [原文] "..."
@@ -16668,7 +16668,7 @@
 
 [scene60a.script.txt:204] <对话>
 [原文] "My name is Rhea Wits. I work at the{n}funeral home."
-[译文] "我叫安挞番 政实。在{n}殡仪馆工作。"
+[译文] "我叫安挞番政实。在{n}殡仪馆工作。"
 
 [scene60a.script.txt:208] <对话>
 [原文] "I understand that these{n}last few days have{n}been hard for you..."
@@ -16756,7 +16756,7 @@
 
 [scene60a.script.txt:269] <对话>
 [原文] "was the killer himself, who would{n}be none other than Robert{n}{sfx/sfx general/sfx-shouting.wav}Erlenmeyer!"
-[译文] "就是凶手本人——{n}除了绍平  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
+[译文] "就是凶手本人——{n}除了罪幸  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
 
 [scene60a.script.txt:270] <对话>
 [原文] "The victim would have to be shirtless{n}for the killer to take the photos, and{n}yet the photos do not show his back."
@@ -16832,7 +16832,7 @@
 
 [scene61.script.txt:27] <对话>
 [原文] "Yes, Your Honor. My client, Robert{n}Erlenmeyer, has been examined by{n}various well-respected psychiatrists"
-[译文] "好的，审判长。我的委托人绍平罪幸，{n}被捕后接受了多位各自领域内"
+[译文] "好的，审判长。我的委托人罪幸绍平，{n}被捕后接受了多位各自领域内"
 
 [scene61.script.txt:28] <对话>
 [原文] "in their respective fields{n}since his arrest."
@@ -17448,7 +17448,7 @@
 
 [scene64.script.txt:72] <对话>
 [原文] "The man they arrested.{n}One {f}{c900}Robert Erlenmeyer{c}."
-[译文] "他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸 绍平{c}的人。"
+[译文] "他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸绍平{c}的人。"
 
 [scene64.script.txt:74] <对话>
 [原文] "{sfx\Slash.ogg}{s 20 20}ERLENMEYER?!"
@@ -17648,7 +17648,7 @@
 
 [scene65erlenmeyer.present.txt:12] <对话>
 [原文] "My magic hat... and my magic{n}mask. With both I am Robert{n}Erlenmeyer... with neither"
-[译文] "我的魔术帽……还有我的{n}魔术面具。两样都戴上，{n}我就是绍平罪幸……两样都没有，"
+[译文] "我的魔术帽……还有我的{n}魔术面具。两样都戴上，{n}我就是罪幸绍平……两样都没有，"
 
 [scene65erlenmeyer.present.txt:13] <对话>
 [原文] "I am Shawn Fisher.{n}With one, I am nobody."
@@ -17800,7 +17800,7 @@
 
 [scene65erlenmeyer.script.txt:16] <对话>
 [原文] "{c099}(This is it, the infamous serial killer{n}Robert Erlenmeyer...)"
-[译文] "{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸 绍平……）"
+[译文] "{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸绍平……）"
 
 [scene65erlenmeyer.script.txt:18] <对话>
 [原文] "{center}..."
@@ -18100,7 +18100,7 @@
 
 [scene65erlenmeyer.talk.txt:169] <对话>
 [原文] "Robby!"
-[译文] "绍平！"
+[译文] "罪幸！"
 
 [scene65erlenmeyer.talk.txt:172] <对话>
 [原文] "M-Mr. Fisher?!"
@@ -18108,7 +18108,7 @@
 
 [scene65erlenmeyer.talk.txt:174] <对话>
 [原文] "Just Bob Erlenmeyer, from now on.{n}Hey, Robby! Are you okay? I never{n}thought I'd get to speak with you!"
-[译文] "从现在起，叫我罪幸笼徒。{n}嘿，绍平！你还好吗？真{n}没想到还能跟你说上话！"
+[译文] "从现在起，叫我罪幸笼徒。{n}嘿，罪幸！你还好吗？真{n}没想到还能跟你说上话！"
 
 [scene65erlenmeyer.talk.txt:177] <对话>
 [原文] "I'm... fine... Thanks... for visiting."
@@ -18116,7 +18116,7 @@
 
 [scene65erlenmeyer.talk.txt:180] <对话>
 [原文] "Good to hear. {eboastful}Now listen up, Rookie!{n}You'd better defend Robby, or I'm{n}gonna get ya!"
-[译文] "听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给绍平辩护，不然{n}我跟你没完！"
+[译文] "听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给罪幸辩护，不然{n}我跟你没完！"
 
 [scene65erlenmeyer.talk.txt:181] <对话>
 [原文] "He didn't do nothin'!{n}He never did nothin'!"
@@ -18148,11 +18148,11 @@
 
 [scene65erlenmeyer.talk.txt:192] <对话>
 [原文] "{enormal}I'm sure you didn't come here{n}actually intending to defend{n}Robby..."
-[译文] "{enormal}我相信你来这儿，并不是真的{n}想给绍平辩护……"
+[译文] "{enormal}我相信你来这儿，并不是真的{n}想给罪幸辩护……"
 
 [scene65erlenmeyer.talk.txt:193] <对话>
 [原文] "But you're the only attorney who's{n}even come to reject Robby{n}to his face."
-[译文] "可你是唯一一个当面拒绝过绍平的律师。"
+[译文] "可你是唯一一个当面拒绝过罪幸的律师。"
 
 [scene65erlenmeyer.talk.txt:194] <对话>
 [原文] "'Cause of the simple fact that{n}you just came... you're the only{n}one who'd go all the way to"
@@ -18164,7 +18164,7 @@
 
 [scene65erlenmeyer.talk.txt:196] <对话>
 [原文] "{s}{sfx\Smack.ogg}Please, don't turn{n}your back on Robby!" #MC: Bob and Rob are the same name, y'know.
-[译文] "{s}{sfx\Smack.ogg}拜托，不要对绍平置之不理!" #MC: Bob and Rob are the same name, y'know.
+[译文] "{s}{sfx\Smack.ogg}拜托，不要对罪幸置之不理!" #MC: Bob and Rob are the same name, y'know.
 
 [scene65erlenmeyer.talk.txt:198] <对话>
 [原文] "{c099}(I... What do I do?)"
@@ -18444,7 +18444,7 @@
 
 [scene67.examine.txt:20] <对话>
 [原文] "Nathan Wits...{n}To me, he's only one victim."
-[译文] "安挞番 宾飞……对我来说，他只是一个受害者。"
+[译文] "安挞番宾飞……对我来说，他只是一个受害者。"
 
 [scene67.examine.txt:21] <对话>
 [原文] "To Rhea, he's the only{n}victim that mattered."
@@ -18476,7 +18476,7 @@
 
 [scene67.script.txt:5] <对话>
 [原文] "{c090}{center}{type}December 28{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
-[译文] "{c090}{center}{type}12月28日{n}迪凯丧葬服务公司{n}安挞番 政实办公室"
+[译文] "{c090}{center}{type}12月28日{n}迪凯丧葬服务公司{n}安挞番政实办公室"
 
 [scene67.script.txt:7] <对话>
 [原文] "Darn... I guess Rhea didn't{n}come back here. I should{n}probably just leave..."
@@ -18704,7 +18704,7 @@
 
 [scene68ema.script.txt:14] <对话>
 [原文] "Hey, Ema. How are you doing?"
-[译文] "嘿，茜小姐。你还好吗？"
+[译文] "嘿，宝月小姐。你还好吗？"
 
 [scene68ema.script.txt:16] <对话>
 [原文] "{sfx\Smack.ogg}{s}I was woken up early in the{n}morning to investigate the second{n}gruesome murder in a week!"
@@ -18740,7 +18740,7 @@
 
 [scene68ema.script.txt:33] <对话>
 [原文] "Thank you, Ema."
-[译文] "谢、谢谢，茜小姐。"
+[译文] "谢、谢谢，宝月小姐。"
 
 [scene68ema.script.txt:35] <对话>
 [原文] "Don't thank me yet. You're{n}defending a well-known serial{n}killer, and this case is more"
@@ -18916,7 +18916,7 @@
 
 [scene68ema.talk.txt:103] <对话>
 [原文] "Thanks, Ema."
-[译文] "谢了，茜小姐。"
+[译文] "谢了，宝月小姐。"
 
 [scene68ema.talk.txt:105] <对话>
 [原文] "...Well, our initial investigation has{n}been pretty much wrapped up.{n}{ehair}I'm going back to the precinct."
@@ -18928,7 +18928,7 @@
 
 [scene68ema.talk.txt:108] <对话>
 [原文] "Will do. Thanks for the info, Ema."
-[译文] "好。谢谢你的情报，茜小姐。"
+[译文] "好。谢谢你的情报，宝月小姐。"
 
 ================================================================================
 # 文件：scene69.examine.txt（中英对照，共 61 条）
@@ -19096,7 +19096,7 @@
 
 [scene69.examine.txt:168] <对话>
 [原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
-[译文] "“达斯汀·杜温长眠于此，{n}因为这里没地儿给他坐着了。”"
+[译文] "“达斯汀·德温长眠于此，{n}因为这里没地儿给他坐着了。”"
 
 [scene69.examine.txt:169] <对话>
 [原文] "...Well, I guess it's true."
@@ -19140,7 +19140,7 @@
 
 [scene69.examine.txt:198] <对话>
 [原文] "'Here lies... {c900}{f}{sfx\Slash.ogg}Arthur Chambers{c}.'"
-[译文] "“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之·卓佳{c}。”"
+[译文] "“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之卓佳{c}。”"
 
 [scene69.examine.txt:199] <对话>
 [原文] "{sfx\Shock.ogg}{s}Aaaaah!! This must be why Judge{n}came to the cemetery!"
@@ -20496,7 +20496,7 @@
 
 [scene74rhea.examine.txt:30] <对话>
 [原文] "{c099}(Nathan Wits...{n}To me, he's only one victim."
-[译文] "{c099}（安挞番·宾飞……{n}对我来说，他只是其中一个受害者。"
+[译文] "{c099}（安挞番宾飞……{n}对我来说，他只是其中一个受害者。"
 
 [scene74rhea.examine.txt:31] <对话>
 [原文] "{c099}To Rhea, he's the{n}only victim that mattered.)"
@@ -20640,7 +20640,7 @@
 
 [scene74rhea.talk.txt:24] <选项·无result同步原标签>
 [原文] li Why Poole?
-[译文] li 为什么是直秤 秀？
+[译文] li 为什么是直秤秀？
 
 [scene74rhea.talk.txt:32] <对话>
 [原文] "This case keeps on getting more{n}and more complex... That second{n}crime scene in the classroom"
@@ -20880,7 +20880,7 @@
 
 [scene75.examine.txt:42] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""述  复雷...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75.examine.txt:43] <对话>
 [原文] "of a better life.'"
@@ -20896,7 +20896,7 @@
 
 [scene75.examine.txt:51] <对话>
 [原文] "{c099}(Let's see what pun is on this{n}grave... 'Here lies...{n}{sfx/Key.ogg}{c900}Arthur Chambers{c}.'"
-[译文] "{c099}（让我看看这个墓碑的双关语……'此处长眠……{n}{sfx/Key.ogg}{c900}述之 卓佳{c}.'"
+[译文] "{c099}（让我看看这个墓碑的双关语……'此处长眠……{n}{sfx/Key.ogg}{c900}述之卓佳{c}.'"
 
 [scene75.examine.txt:52] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
@@ -20948,7 +20948,7 @@
 
 [scene75poole.examine.txt:24] <对话>
 [原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
-[译文] "「此处长眠达斯汀·杜威恩，{n}只因座位不够。」"
+[译文] "「此处长眠达斯汀·德温，{n}只因座位不够。」"
 
 [scene75poole.examine.txt:26] <对话>
 [原文] "...Well it's true."
@@ -20980,7 +20980,7 @@
 
 [scene75poole.examine.txt:45] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""述  复雷...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75poole.examine.txt:46] <对话>
 [原文] "of a better life.'"
@@ -20996,7 +20996,7 @@
 
 [scene75poole.examine.txt:54] <对话>
 [原文] "{c099}(Let's see what pun is on this{n}grave... 'Here lies...{n}{sfx/Key.ogg}{c900}Arthur Chambers{c}.'"
-[译文] "{c099}（让我看看这块墓碑上的双关语……{n}『此处长眠……{sfx/Key.ogg}{c900}述之 卓佳{c}。』"
+[译文] "{c099}（让我看看这块墓碑上的双关语……{n}『此处长眠……{sfx/Key.ogg}{c900}述之卓佳{c}。』"
 
 [scene75poole.examine.txt:55] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
@@ -21160,7 +21160,7 @@
 
 [scene75poole.talk.txt:7] <选项·无result同步原标签>
 [原文] li Erlenmeyer's Trial
-[译文] li 绍平案的庭审
+[译文] li 罪幸案的庭审
 
 [scene75poole.talk.txt:8] <选项·无result同步原标签>
 [原文] li A Suggestion
@@ -21168,7 +21168,7 @@
 
 [scene75poole.talk.txt:17] <对话>
 [原文] "I don't get it... Yesterday you{n}said that you were going to{n}resign because of your actions"
-[译文] "我不明白……昨天你还说{n}因为自己在绍平庭审中的所作所为要辞职，"
+[译文] "我不明白……昨天你还说{n}因为自己在罪幸庭审中的所作所为要辞职，"
 
 [scene75poole.talk.txt:18] <对话>
 [原文] "during Erlenmeyer's trial, and{n}now you're prosecuting him again?!"
@@ -21216,15 +21216,15 @@
 
 [scene75poole.talk.txt:41] <对话>
 [原文] "...So you're still convinced that{n}Erlenmeyer is the Mysterious Bust{n}killer?"
-[译文] "……所以你还是认定绍平{n}就是那个神秘半身像连环杀手？"
+[译文] "……所以你还是认定罪幸{n}就是那个神秘半身像连环杀手？"
 
 [scene75poole.talk.txt:44] <对话>
 [原文] "You're having doubts, Ms. Wits?{n}I must give you credit, Antennas:{n}I never thought you'd convince"
-[译文] "你有疑虑吗，政实小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
+[译文] "你有疑虑吗，安挞番小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
 
 [scene75poole.talk.txt:45] <对话>
 [原文] "anyone that Erlenmeyer wasn't{n}guilty, least of all..."
-[译文] "任何人相信绍平是无辜的，{n}更别说是……"
+[译文] "任何人相信罪幸是无辜的，{n}更别说是……"
 
 [scene75poole.talk.txt:50] <对话>
 [原文] "{sfx/Ding.ogg}her.{p30}"
@@ -21232,7 +21232,7 @@
 
 [scene75poole.talk.txt:53] <对话>
 [原文] "like Erlenmeyer."
-[译文] "你得像可怜的高旋草 宗先那样疯了才行……{n}你会为一个像绍平那样的{n}精神病患者辩护，我倒不意外。"
+[译文] "你得像可怜的高旋草宗先那样疯了才行……{n}你会为一个像罪幸那样的{n}精神病患者辩护，我倒不意外。"
 
 [scene75poole.talk.txt:54] <对话>
 [原文] "You like lost causes, even when{n}the truth is right there{n}in front of you!"
@@ -21540,7 +21540,7 @@
 
 [scene76.examine.txt:175] <对话>
 [原文] "It's a lamp. ...Rhea,{n}what are you doing?"
-[译文] "是盏台灯。……政实，你干嘛呢？"
+[译文] "是盏台灯。……安挞番，你干嘛呢？"
 
 [scene76.examine.txt:178] <对话>
 [原文] "Rubbing it to see if a genie{n}will come out!"
@@ -21624,7 +21624,7 @@
 
 [scene76.examine.txt:243] <对话>
 [原文] "{sfx/Ding.ogg}{c099}Tranquilizer given to Rhea."
-[译文] "{sfx/Ding.ogg}{c099}把镇静剂交给了政实。"
+[译文] "{sfx/Ding.ogg}{c099}把镇静剂交给了安挞番。"
 
 [scene76.examine.txt:250] <对话>
 [原文] "Anyway, this green one is{n}apparently a soporific."
@@ -21796,7 +21796,7 @@
 
 [scene76end.script.txt:136] <对话>
 [原文] "...Rhea, do you get what{n}this means?"
-[译文] "……政实，你明白{n}这意味着什么吗？"
+[译文] "……安挞番，你明白{n}这意味着什么吗？"
 
 [scene76end.script.txt:139] <对话>
 [原文] "Yeah... Judge's presence in the{n}cemetery was an {sfx/Key.ogg}{c900}accident{c}."
@@ -21852,7 +21852,7 @@
 
 [scene76end.script.txt:175] <对话>
 [原文] "Thanks, Ema. I'll be right over!"
-[译文] "谢了，茜小姐。我马上过去！"
+[译文] "谢了，宝月小姐。我马上过去！"
 
 [scene76end.script.txt:179] <对话>
 [原文] "{c090}beep{p30}"
@@ -21864,7 +21864,7 @@
 
 [scene76end.script.txt:185] <对话>
 [原文] "Ema. She found something out{n}about those mice in the{n}biology classroom."
-[译文] "茜小姐。她说生物教室那些{n}小白鼠有点问题。"
+[译文] "宝月小姐。她说生物教室那些{n}小白鼠有点问题。"
 
 [scene76end.script.txt:188] <对话>
 [原文] "Really? Then what are we standing{n}around here for? Let's go!"
@@ -22064,7 +22064,7 @@
 
 [scene77ema.present.txt:62] <对话>
 [原文] "Hey, Ema, I found these pieces of{n}gum while investigating the scene."
-[译文] "嘿，茜，我在现场调查时发现了这些{n}口香糖碎块。"
+[译文] "嘿，宝月，我在现场调查时发现了这些{n}口香糖碎块。"
 
 [scene77ema.present.txt:64] <对话>
 [原文] "Really? I didn't see them."
@@ -22180,7 +22180,7 @@
 
 [scene77ema.present.txt:114] <对话>
 [原文] "This looks pretty bad for{n}Erlenmeyer... but there still isn't any{n}evidence proving he wasn't framed.)"
-[译文] "这对绍平来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
+[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
 
 [scene77ema.present.txt:120] <对话>
 [原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
@@ -22212,7 +22212,7 @@
 
 [scene77ema.script.txt:14] <对话>
 [原文] "{c099}(Ema's waiting for us, just like{n}she's promised. Maybe we'll start{n}to get to the bottom of"
-[译文] "{c099}（茜小姐正等着我们，就像她说的那样。{n}也许我们终于要……"
+[译文] "{c099}（宝月小姐正等着我们，就像她说的那样。{n}也许我们终于要……"
 
 [scene77ema.script.txt:15] <对话>
 [原文] "{c099}this mystery...)"
@@ -22568,7 +22568,7 @@
 
 [scene79clooney.talk.txt:15] <对话>
 [原文] "Director Clooney, could you please{n}tell us where the psychological{n}profiles of your patients are"
-[译文] "剑域凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
+[译文] "凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
 
 [scene79clooney.talk.txt:16] <对话>
 [原文] "kept? We are conducting a murder{n}investigation, and believe it is{n}essential. We need the profile of"
@@ -22652,7 +22652,7 @@
 
 [scene79clooney.talk.txt:67] <对话>
 [原文] "{c099}(Rhea is getting kind of harsh...{n}Not that this guy doesn't{n}deserve it.)"
-[译文] "{c099}（政实还真够狠的……{n}不过这家伙确实活该。）"
+[译文] "{c099}（安挞番还真够狠的……{n}不过这家伙确实活该。）"
 
 [scene79clooney.talk.txt:70] <对话>
 [原文] "Oooh... When you're angry...{n}you're sexy."
@@ -22884,7 +22884,7 @@
 
 [scene80erlenmeyer.present.txt:77] <对话>
 [原文] "M-Mr. Erlenmeyer!{n}...What's going on?!{n}...{s}{sfx/Bwaaah.ogg}R-ROBERT!!!"
-[译文] "罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、绍平！！！”
+[译文] "罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、罪幸！！！”
 
 [scene80erlenmeyer.present.txt:80] <对话>
 [原文] "..."
@@ -23228,7 +23228,7 @@
 
 [scene84jaketestimony1.script.txt:100] <对话>
 [原文] "Yeah, I have that feeling too.{n}I hope Ema's okay."
-[译文] "嗯，我也有同感。{n}希望茜没事。"
+[译文] "嗯，我也有同感。{n}希望宝月没事。"
 
 [scene84jaketestimony1.script.txt:101] <对话>
 [原文] "...{p30} But for now, we need to{n}concentrate on this guy."
@@ -24452,7 +24452,7 @@
 
 [scene86-witnesscall.script.txt:320] <对话>
 [原文] "Of course, all I'll talk{n}about is {sfX/Key.ogg}{f}how Erlenmeyer is{n}guilty!"
-[译文] "当然，我只谈{sfX/Key.ogg}{f}绍平{n}有罪的部分！"
+[译文] "当然，我只谈{sfX/Key.ogg}{f}罪幸{n}有罪的部分！"
 
 [scene86-witnesscall.script.txt:323] <对话>
 [原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly.{n}What were you thinking?"
@@ -24596,7 +24596,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:20] <对话>
 [原文] "{judge}{eshocked}Uh... Thank you very much for{n}your gibb--{p90}{sfx /Ding.ogg}{f}{n}testimony, Mr. Erlenmeyer."
-[译文] "{eshocked}呃……非常感谢你{n}的胡言乱——{p90}{sfx /Ding.ogg}{f}{n}证词，绍平先生。"
+[译文] "{eshocked}呃……非常感谢你{n}的胡言乱——{p90}{sfx /Ding.ogg}{f}{n}证词，罪幸先生。"
 
 [scene89erlenmeyertestimony1.script.txt:21] <对话>
 [原文] "{enormal}You may begin your{n}cross-examination,{n}Mr. Justice."
@@ -24628,7 +24628,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:66] <对话>
 [原文] "{helper}Don't forget that Erlenmeyer is your{n}client, Polly. "
-[译文] "法介，别忘了绍平是你的当事人。"
+[译文] "法介，别忘了罪幸是你的当事人。"
 
 [scene89erlenmeyertestimony1.script.txt:67] <对话>
 [原文] "If you find a contradiction, think it{n}through and first make sure it{n}doesn't hurt your case!"
@@ -24664,7 +24664,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:91] <对话>
 [原文] "{ehandsondesk-nobrac}Please, Mr. Erlenmeyer!"
-[译文] "{ehandsondesk-nobrac}求你了，绍平先生！"
+[译文] "{ehandsondesk-nobrac}求你了，罪幸先生！"
 
 [scene89erlenmeyertestimony1.script.txt:92] <对话>
 [原文] "This isn't helping your case...{p40}{n}Yesterday you said that you're{n}innocent, and always have been."
@@ -24884,7 +24884,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:240] <对话>
 [原文] "Erlenmeyer walked to the cemetery{n}and {sfx/Shing.ogg}{f}{s 10 10}murdered Judge Chambers in cold{n}blood, fully aware of everything!"
-[译文] "绍平走到墓地，{n}冷酷地{sfx/Shing.ogg}{f}{s 10 10}谋杀了述之审判长，{n}对一切心知肚明！"
+[译文] "罪幸走到墓地，{n}冷酷地{sfx/Shing.ogg}{f}{s 10 10}谋杀了述之审判长，{n}对一切心知肚明！"
 
 [scene89erlenmeyertestimony1.script.txt:241] <对话>
 [原文] "He is being {s 8 8}deliberately vague{n}because he cannot come up with{n}any explanation for himself!"
@@ -24904,7 +24904,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:249] <对话>
 [原文] "{c099}(The real killer must have taken{n}advantage of Erlenmeyer's mental{n}state to frame him for the crime...)"
-[译文] "{c099}（真正的凶手一定是利用了{n}绍平的精神状态{n}来陷害他……）"
+[译文] "{c099}（真正的凶手一定是利用了{n}罪幸的精神状态{n}来陷害他……）"
 
 [scene89erlenmeyertestimony1.script.txt:250] <对话>
 [原文] "{c099}(But I have no idea who{n}did it, or how...)"
@@ -24924,7 +24924,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:266] <对话>
 [原文] "Erlenmeyer's testimony makes{n}no sense..."
-[译文] "绍平的证词{n}根本站不住脚……"
+[译文] "罪幸的证词{n}根本站不住脚……"
 
 [scene89erlenmeyertestimony1.script.txt:269] <对话>
 [原文] "{helper}{sfx /Smack.ogg}{s}Just bear with it, Polly!"
@@ -24940,7 +24940,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:273] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony1.script.txt:274] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -25492,7 +25492,7 @@
 
 [scene89erlenmeyertestimony2.script.txt:318] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony2.script.txt:319] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -25504,7 +25504,7 @@
 
 [scene89erlenmeyertestimony2.script.txt:324] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony2.script.txt:327] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -26012,7 +26012,7 @@
 
 [scene89erlenmeyertestimony3.script.txt:307] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony3.script.txt:308] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -26024,7 +26024,7 @@
 
 [scene89erlenmeyertestimony3.script.txt:313] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony3.script.txt:316] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -26524,7 +26524,7 @@
 
 [scene89erlenmeyertestimony4.script.txt:302] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony4.script.txt:303] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -26536,7 +26536,7 @@
 
 [scene89erlenmeyertestimony4.script.txt:308] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony4.script.txt:311] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -27148,7 +27148,7 @@
 
 [scene89erlenmeyertestimony5.script.txt:374] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony5.script.txt:375] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -27160,7 +27160,7 @@
 
 [scene89erlenmeyertestimony5.script.txt:380] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony5.script.txt:383] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -27764,7 +27764,7 @@
 
 [scene89erlenmeyertestimony6.script.txt:370] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony6.script.txt:371] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -27776,7 +27776,7 @@
 
 [scene89erlenmeyertestimony6.script.txt:376] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony6.script.txt:379] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -28348,7 +28348,7 @@
 
 [scene89erlenmeyertestimony7.script.txt:358] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony7.script.txt:359] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -28360,7 +28360,7 @@
 
 [scene89erlenmeyertestimony7.script.txt:364] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony7.script.txt:367] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -29036,7 +29036,7 @@
 
 [scene89erlenmeyertestimony9.script.txt:424] <对话>
 [原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
-[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+[译文] "{sfx /Key.ogg}{f}安挞番那件衬衫到底怎么回事？"
 
 [scene89erlenmeyertestimony9.script.txt:425] <对话>
 [原文] "Why can't she just have regular{n}sleeves?"
@@ -29048,7 +29048,7 @@
 
 [scene89erlenmeyertestimony9.script.txt:430] <对话>
 [原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
-[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+[译文] "{sfx /Ding.ogg}{f}而且我敢打赌，要是高旋草先生{n}长得更像罪门的话，{n}他会更有威信……"
 
 [scene89erlenmeyertestimony9.script.txt:433] <对话>
 [原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
@@ -30708,7 +30708,7 @@
 
 [scene99.script.txt:109] <对话>
 [原文] "'Rhea Wits...{p30} {f}Funeral Director.'"
-[译文] "“安挞番·政实……{p30} {f}葬礼负责人。”"
+[译文] "“安挞番政实……{p30} {f}葬礼负责人。”"
 
 [scene99.script.txt:114] <对话>
 [原文] "That's right: funeral director.{p30}{n}I dropped the gum on one of my{n}many {f}visits to that cemetery."
@@ -30856,7 +30856,7 @@
 
 [scene99.script.txt:216] <对话>
 [原文] "murder...{n}Ms. Wits, please come up to the{n}witness stand!"
-[译文] "政实女士，{n}请上证人席！"
+[译文] "安挞番女士，{n}请上证人席！"
 
 [scene99.script.txt:225] <对话>
 [原文] "Come on, Apollo.{p20} All that proves{n}is that you have no idea what{n}you're talking about."
@@ -30888,7 +30888,7 @@
 
 [scene100rheatestimony1.script.txt:16] <对话>
 [原文] "As Apollo just mentioned, it says{n}'Rhea Wits, Funeral Director'{n}on my business card."
-[译文] "正如法介先生刚才提到的，{n}我的名片上写着‘安挞番·政实，{n}入殓师’。"
+[译文] "正如法介先生刚才提到的，{n}我的名片上写着‘安挞番政实，{n}入殓师’。"
 
 [scene100rheatestimony1.script.txt:18] <对话>
 [原文] "And on that night the defendant{n}tried to kill you, and then you{n}saw him murder the victim?"
@@ -31092,7 +31092,7 @@
 
 [scene100rheatestimony1.script.txt:185] <对话>
 [原文] "You may continue your testimony,{n}Ms. Wits."
-[译文] "你可以继续作证了，{n}政实女士。"
+[译文] "你可以继续作证了，{n}安挞番女士。"
 
 [scene100rheatestimony1.script.txt:193] <对话>
 [原文] "Did you see this attacker's face?"
@@ -31192,7 +31192,7 @@
 
 [scene100rheatestimony1.script.txt:273] <对话>
 [原文] "Yes...{p30} Please go on, Ms. Wits."
-[译文] "确实……{p30} 请继续，政实女士。"
+[译文] "确实……{p30} 请继续，安挞番女士。"
 
 [scene100rheatestimony1.script.txt:283] <对话>
 [原文] "{p20}{enormal-nobrac}You said Erlenmeyer carried you in{n}the {f}trunk of his car, but that{n}{sfx/Shing.ogg}{f}{s 10 10}doesn't make sense!"
@@ -31264,7 +31264,7 @@
 
 [scene100rheatestimony1.script.txt:322] <对话>
 [原文] "Besides, I believe what Ms. Wits{n}actually witnessed is a bit more{n}important than how she thinks"
-[译文] "此外，我认为比起他是如何去墓地的，政实女士实际{n}目睹的事情更为关键。"
+[译文] "此外，我认为比起他是如何去墓地的，安挞番女士实际{n}目睹的事情更为关键。"
 
 [scene100rheatestimony1.script.txt:323] <对话>
 [原文] "she got to the cemetery."
@@ -31748,7 +31748,7 @@
 
 [scene100rheatestimony1.script.txt:652] <对话>
 [原文] "Please continue, Ms. Wits."
-[译文] "请继续作证，政实女士。"
+[译文] "请继续作证，安挞番女士。"
 
 [scene100rheatestimony1.script.txt:664] <对话>
 [原文] "{sfx/Smack.ogg}{s 10 10}C'mon, Apollo.{p20} That's no{n}reason for Erlenmeyer not{n}to be wearing gloves."
@@ -31760,7 +31760,7 @@
 
 [scene100rheatestimony1.script.txt:673] <对话>
 [原文] "What happened next, Ms. Wits?"
-[译文] "后来发生了什么，政实女士？"
+[译文] "后来发生了什么，安挞番女士？"
 
 [scene100rheatestimony1.script.txt:682] <对话>
 [原文] "I {f}{s 8 8}don't buy that Erlenmeyer{n}just took off gloves in the{n}middle of this!"
@@ -31868,7 +31868,7 @@
 
 [scene100rheatestimony1.script.txt:767] <对话>
 [原文] "enough to cast {f}doubt on Ms. Wits?"
-[译文] "难道还不足以让人对政实女士{n}心生{f}怀疑吗？"
+[译文] "难道还不足以让人对安挞番女士{n}心生{f}怀疑吗？"
 
 [scene100rheatestimony1.script.txt:770] <对话>
 [原文] "Perhaps...{p30}{n}But, {sfx/Ding.ogg}{f}what should we do about it?"
@@ -31888,7 +31888,7 @@
 
 [scene100rheatestimony1.script.txt:779] <对话>
 [原文] "And a second testimony will help{n}her credibility.{p30} Ms. Wits, you{n}have heard the defense's request:"
-[译文] "那么第二份证词也将有助于{n}确立她的可信度。{p30}政实女士，辩方的请求你也{n}听到了："
+[译文] "那么第二份证词也将有助于{n}确立她的可信度。{p30}安挞番女士，辩方请求你也{n}听到了："
 
 [scene100rheatestimony1.script.txt:780] <对话>
 [原文] "please testify about the moment{n}in which the defendant ran over{n}the victim!"
@@ -31916,7 +31916,7 @@
 
 [scene100rheatestimony1.script.txt:808] <对话>
 [原文] "What happened next, Ms. Wits?"
-[译文] "后来发生了什么，政实女士？"
+[译文] "后来发生了什么，安挞番女士？"
 
 ================================================================================
 # 文件：scene101rheatestimony2.script.txt（中英对照，共 182 条）
@@ -32872,7 +32872,7 @@
 
 [scene103.script.txt:19] <对话>
 [原文] "Court is back in session for{n}the trial of Robert{n}Erlenmeyer!"
-[译文] "现在继续开庭，{n}审理绍平{n}罪幸一案！"
+[译文] "现在继续开庭，{n}审理罪幸{n}罪幸一案！"
 
 [scene103.script.txt:20] <对话>
 [原文] "{eserious}Are you ready, Mr. Justice?"
@@ -33340,7 +33340,7 @@
 
 [scene104.script.txt:37] <对话>
 [原文] "You went there to murder not{n}Judge Chambers, but {f}{s 10 10}Robert{n}Erlenmeyer!"
-[译文] "你去那儿，不是为了杀{n}述之审判长，而是为了{f}{s 10 10}罪幸{n}绍平！"
+[译文] "你去那儿，不是为了杀{n}述之审判长，而是为了{f}{s 10 10}罪幸{n}罪幸！"
 
 [scene104.script.txt:39] <对话>
 [原文] "{esmiling1}{sfx /Smack.ogg}{s}Ha!"
@@ -33376,11 +33376,11 @@
 
 [scene104.script.txt:53] <选项·无result同步原标签>
 [原文] li Erlenmeyer's First Trial (Day 1)
-[译文] li 绍平第一次庭审（第一天）
+[译文] li 罪幸第一次庭审（第一天）
 
 [scene104.script.txt:54] <选项·无result同步原标签>
 [原文] li Erlenmeyer's First Trial (Day 2)
-[译文] li 绍平第一次庭审（第二天）
+[译文] li 罪幸第一次庭审（第二天）
 
 [scene104.script.txt:60] <对话>
 [原文] "{emad}{sfx /Ding.ogg}{f}And what exactly happened{n}that day that would cause{n}me to know?"
@@ -33932,7 +33932,7 @@
 
 [scene107.script.txt:116] <对话>
 [原文] "After all, you had a {f}very{n}good reason to kill{n}Nathan Wits..."
-[译文] "毕竟，你有一个{f}非常{n}充分的理由杀死{n}安挞番 宾飞……"
+[译文] "毕竟，你有一个{f}非常{n}充分的理由杀死{n}安挞番宾飞……"
 
 [scene107.script.txt:129] <对话>
 [原文] "{emad}Are you just going to {sfx/Smack.ogg}{s 10 10}wave that{n}around every time you're{n}in a corner?"
@@ -33964,7 +33964,7 @@
 
 [scene107.script.txt:148] <对话>
 [原文] "{c099}(But I'm talking about {f}{c900}Rhea{c}!)"
-[译文] "{c099}（可我说的是{f}{c900}政实{c}啊！）"
+[译文] "{c099}（可我说的是{f}{c900}安挞番{c}啊！）"
 
 [scene107.script.txt:149] <对话>
 [原文] "{c099}(Anyway, let's{n}try that again..)"
@@ -34308,7 +34308,7 @@
 
 [scene110rheatestimony3.script.txt:86] <对话>
 [原文] (原版无对应行)
-[译文] "{c099}（但现在我必须{s 5 5}全力以赴，{n}找出绍平{s 5 5}认罪的原因！）"
+[译文] "{c099}（但现在我必须{s 5 5}全力以赴，{n}找出罪幸{s 5 5}认罪的原因！）"
 
 [scene110rheatestimony3.script.txt:87] <对话>
 [原文] "{c099}(Because once I do...{p30}{n}it's {s 8 8}all over for Rhea!)"
@@ -34316,7 +34316,7 @@
 
 [scene110rheatestimony3.script.txt:88] <对话>
 [原文] (原版无对应行)
-[译文] "{c099}(我得想办法{n}翻出那份关于绍平的档案{n}{f}把真相查清楚！)"
+[译文] "{c099}(我得想办法{n}翻出那份关于罪幸的档案{n}{f}把真相查清楚！)"
 
 [scene110rheatestimony3.script.txt:100] <对话>
 [原文] "Under what exact condi-{p20}{next}"
@@ -34512,11 +34512,11 @@
 
 [scene111.script.txt:74] <对话>
 [原文] "And {sfx/Shing.ogg}{f}{s 12 12}that, ladies and gentlemen{n}of the jury, is how{n}{f}Rhea Wits,"
-[译文] "以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番 政实，"
+[译文] "以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番政实，"
 
 [scene111.script.txt:75] <对话>
 [原文] "the woman you see now,{n}{s 10 10}murdered a dozen people,{n}{s 10 10}tricked Robert Erlenmeyer"
-[译文] "也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸 绍平，"
+[译文] "也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸绍平，"
 
 [scene111.script.txt:76] <对话>
 [原文] "into believing he was the{n}Mysterious Bust killer, and{n}then"
@@ -34652,7 +34652,7 @@
 
 [scene112.script.txt:15] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 10 10}Your Honor!{p30} I have {c900}decisive evidence{c}{n}against Rhea Wits!"
-[译文] "{sfx/Ding.ogg}{f}{s 10 10}审判长！{n}{p30}我有指控安挞番 政实的{c900}决定性证据{c}！"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}审判长！{n}{p30}我有指控安挞番政实的{c900}决定性证据{c}！"
 
 [scene112.script.txt:19] <对话>
 [原文] "WH-{p20}{sfx/Shock.ogg}{f}{s 15 15}WHAT?!{p30} S-{p20}{f}{s 10 10}Stop it, Apollo...{p25}{n}We all know you're {f}{s 10 10}bluffing..."
@@ -34796,7 +34796,7 @@
 
 [scene112.script.txt:167] <对话>
 [原文] "This court finds the defendant,{n}Robert Erlenmeyer...{p60}{next}"
-[译文] "本法庭宣判被告人，{n}罪幸 绍平……{p60}{next}"
+[译文] "本法庭宣判被告人，{n}罪幸绍平……{p60}{next}"
 
 [scene112.script.txt:176] <对话>
 [原文] "{sfx/Awe.ogg}{f}{s 15 15}...!"
@@ -34816,7 +34816,7 @@
 
 [scene112.script.txt:207] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 10 10}Ema!!{p20} {f}{s 10 10}Where have you been?"
-[译文] "{sfx/Ding.ogg}{f}{s 10 10}茜！！{p20} {f}{s 10 10}你上哪儿去了？"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}宝月！！{p20} {f}{s 10 10}你上哪儿去了？"
 
 [scene112.script.txt:211] <对话>
 [原文] "Investigating Ms. Wits.{p30} I've had{n}a {f}bad feeling about her this{n}entire time."
@@ -34848,7 +34848,7 @@
 
 [scene112.script.txt:257] <对话>
 [原文] "{sfx/Ding.ogg}{f}Actually, Ms. Wits, I have a{n}search warrant right here,{n}signed by one {sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Ding.ogg}{f}事实上，安挞番女士，我这里有{n}一张搜查令，{n}签发人是{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Ding.ogg}{f}事实上，安挞番女士，我这里有{n}一张搜查令，{n}签发人是{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene112.script.txt:261] <对话>
 [原文] "{sfx/Dunnn.ogg}{s}What?!"
@@ -35800,7 +35800,7 @@
 
 [scene116.script.txt:176] <对话>
 [原文] "By unanimous decision,{p15} the jury{n}has found the defendant,{n}Robert Erlenmeyer...{p20}{next}"
-[译文] "经陪审团一致裁定，{p15}认定{n}被告人，{n}罪幸 绍平……{p20}{next}"
+[译文] "经陪审团一致裁定，{p15}认定{n}被告人，{n}罪幸绍平……{p20}{next}"
 
 [scene116.script.txt:181] <对话>
 [原文] "Court is adjourned!"
@@ -36440,7 +36440,7 @@
 
 [specialendgameover.txt:16] <对话>
 [原文] "...{p30}I'm sorry, but I still see no{n}connection between the case, what{n}Ms. Wits just said..."
-[译文] "……{p30}抱歉，但我还是看不出{n}这个案子跟政实女士刚才说的话……"
+[译文] "……{p30}抱歉，但我还是看不出{n}这个案子跟安挞番女士刚才说的话……"
 
 [specialendgameover.txt:17] <对话>
 [原文] "...and {f}{s 5 5}that evidence."
@@ -36464,7 +36464,7 @@
 
 [specialendgameover.txt:27] <对话>
 [原文] "This court finds the defendant,{n}Robert Erlenmeyer...{p20}{next}"
-[译文] "本庭认定被告，{n}罪幸 绍平……{p20}{next}"
+[译文] "本庭认定被告，{n}罪幸绍平……{p20}{next}"
 
 [specialendgameover.txt:29] <对话>
 [原文] "The defendant will surrender{n}himself to the court's care..."

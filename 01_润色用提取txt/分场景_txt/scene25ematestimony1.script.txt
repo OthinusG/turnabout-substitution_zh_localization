@@ -192,7 +192,7 @@
 
 [scene25ematestimony1.script.txt:169] <对话>
 [原文] "{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene25ematestimony1.script.txt:171] <对话>
 [原文] "But he's the Chief Justice, meaning{n}it would help Chambers to{n}frame Strings, not the opposite..."
@@ -464,7 +464,7 @@
 
 [scene25ematestimony1.script.txt:383] <对话>
 [原文] "Robert Erlenmeyer is undoubtedly {n}dead and the defendant is{n}the primary suspect because"
-[译文] "罪幸 绍平无疑已经{n}死亡，而被告是{n}头号嫌疑人，因为"
+[译文] "罪幸绍平无疑已经{n}死亡，而被告是{n}头号嫌疑人，因为"
 
 [scene25ematestimony1.script.txt:384] <对话>
 [原文] "A, he was found on{n}the crime scene,"

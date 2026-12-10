@@ -16,7 +16,7 @@
 
 [scene74rhea.talk.txt:24] <选项·无result同步原标签>
 [原文] li Why Poole?
-[译文] li 为什么是直秤 秀？
+[译文] li 为什么是直秤秀？
 
 [scene74rhea.talk.txt:32] <对话>
 [原文] "This case keeps on getting more{n}and more complex... That second{n}crime scene in the classroom"

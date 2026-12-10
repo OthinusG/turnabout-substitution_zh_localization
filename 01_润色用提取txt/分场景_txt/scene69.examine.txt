@@ -164,7 +164,7 @@
 
 [scene69.examine.txt:168] <对话>
 [原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
-[译文] "“达斯汀·杜温长眠于此，{n}因为这里没地儿给他坐着了。”"
+[译文] "“达斯汀·德温长眠于此，{n}因为这里没地儿给他坐着了。”"
 
 [scene69.examine.txt:169] <对话>
 [原文] "...Well, I guess it's true."
@@ -208,7 +208,7 @@
 
 [scene69.examine.txt:198] <对话>
 [原文] "'Here lies... {c900}{f}{sfx\Slash.ogg}Arthur Chambers{c}.'"
-[译文] "“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之·卓佳{c}。”"
+[译文] "“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之卓佳{c}。”"
 
 [scene69.examine.txt:199] <对话>
 [原文] "{sfx\Shock.ogg}{s}Aaaaah!! This must be why Judge{n}came to the cemetery!"

@@ -88,7 +88,7 @@
 
 [scene27ematestimony2.script.txt:98] <对话>
 [原文] "The defendant's brother was{n}Arthur Chambers, correct?"
-[译文] "被告的弟弟就是{n}卓佳·述之，对吧？"
+[译文] "被告的弟弟就是{n}述之卓佳，对吧？"
 
 [scene27ematestimony2.script.txt:101] <对话>
 [原文] "Yes."

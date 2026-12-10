@@ -12,7 +12,7 @@
 
 [scene56Strings.talk.txt:24] <选项·无result同步原标签>
 [原文] li Erlenmeyer, innocent?
-[译文] li 绍平，是无辜的？
+[译文] li 罪幸，是无辜的？
 
 [scene56Strings.talk.txt:32] <对话>
 [原文] "Justice Strings, why did you go{n}through the trouble of arranging{n} Erlenmeyer's prison break,"

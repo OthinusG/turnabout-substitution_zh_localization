@@ -32,7 +32,7 @@
 
 [scene61.script.txt:27] <对话>
 [原文] "Yes, Your Honor. My client, Robert{n}Erlenmeyer, has been examined by{n}various well-respected psychiatrists"
-[译文] "好的，审判长。我的委托人绍平罪幸，{n}被捕后接受了多位各自领域内"
+[译文] "好的，审判长。我的委托人罪幸绍平，{n}被捕后接受了多位各自领域内"
 
 [scene61.script.txt:28] <对话>
 [原文] "in their respective fields{n}since his arrest."

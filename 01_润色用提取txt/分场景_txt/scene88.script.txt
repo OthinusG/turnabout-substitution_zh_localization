@@ -6,7 +6,7 @@
 [译文] "请报上你的姓名{n}和职业。"
 
 [scene88.script.txt:18] <对话>
-[译文] "{enormal-witness}{p50}……{sfx /Key.ogg}{f}王泥喜 法介。{n}我是辩护律师。"
+[译文] "{enormal-witness}{p50}……{sfx /Key.ogg}{f}王泥喜法介。{n}我是辩护律师。"
 
 [scene88.script.txt:21] <对话>
 [译文] "……{p30}这纯粹是浪费时间。"
@@ -15,7 +15,7 @@
 [译文] "{esweats-nobrac}{sfx /Smack.ogg}{s}“你”指的是你自己，不是我！"
 
 [scene88.script.txt:27] <对话>
-[译文] "{enormal-witness}{p30}……罪幸 绍平，{sfx /Key.ogg}{f}{esad-witness}{c900}杀人犯{c}。"
+[译文] "{enormal-witness}{p30}……罪幸绍平，{sfx /Key.ogg}{f}{esad-witness}{c900}杀人犯{c}。"
 
 [scene88.script.txt:30] <对话>
 [译文] "{esweats-nobrac}什{p30}-{sfx /Smack.ogg}{s 25}什么？！"
@@ -78,7 +78,7 @@
 [译文] "{esweats-nobrac(blink)}{sfx /Shock.ogg}{f}{c099}（这要是装出来的，那他{n}绝对是我见过最好的演员……）"
 
 [scene88.script.txt:84] <对话>
-[译文] "{enormal-nobrac}绍平先生，请就{n}案发当晚的情况作证。"
+[译文] "{enormal-nobrac}罪幸先生，请就{n}案发当晚的情况作证。"
 
 [scene88.script.txt:92] <对话>
 [译文] "{n}{c900}{center}——为什么是水果沙拉？——"

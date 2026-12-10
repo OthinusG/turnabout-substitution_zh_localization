@@ -180,11 +180,11 @@
 
 [scene3judge.talk.txt:107] <对话>
 [原文] "{c900}Robert Erlenmeyer{c} was the name{n}of the victim."
-[译文] "{c900}被害人名叫{n}罪幸 绍平。"
+[译文] "{c900}被害人名叫{n}罪幸绍平。"
 
 [scene3judge.talk.txt:109] <对话>
 [原文] "{c900}Robert Erlenmeyer{c}...{n}What kind of man was he?"
-[译文] "{c900}罪幸 绍平{c}……{n}他是个什么样的人？"
+[译文] "{c900}罪幸绍平{c}……{n}他是个什么样的人？"
 
 [scene3judge.talk.txt:111] <对话>
 [原文] "{sfx/Ding.ogg}You don't know him?"
@@ -240,7 +240,7 @@
 
 [scene3judge.talk.txt:132] <对话>
 [原文] "He confessed everything. And his{n}name was...{sfx/Key.ogg}{c900}Robert Erlenmeyer{c}."
-[译文] "他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸 绍平{c}。"
+[译文] "他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸绍平{c}。"
 
 [scene3judge.talk.txt:134] <对话>
 [原文] "What happened to him?"
@@ -328,7 +328,7 @@
 
 [scene3judge.talk.txt:176] <对话>
 [原文] "I'm his lawyer. My name is{n}{sfx/Smack.ogg}Apollo Justice, and I'm {sfx/Smack.ogg}fine!"
-[译文] "我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜 法介，而且我{sfx/Smack.ogg}没有问题！"
+[译文] "我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜法介，而且我{sfx/Smack.ogg}没有问题！"
 
 [scene3judge.talk.txt:178] <对话>
 [原文] "{sfx/oops.wav}{c099}(Darn, why did I say that?)"

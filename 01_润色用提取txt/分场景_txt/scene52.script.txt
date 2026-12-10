@@ -64,7 +64,7 @@
 
 [scene52.script.txt:34] <对话>
 [原文] "I've known Paul for so long...{n}Why would he frame me for murder?"
-[译文] "我认识高旋草这么多年了……{n}他为什么要诬陷我杀人？"
+[译文] "我认识宗先这么多年了……{n}他为什么要诬陷我杀人？"
 
 [scene52.script.txt:36] <对话>
 [原文] "...Actually, I think I might know."

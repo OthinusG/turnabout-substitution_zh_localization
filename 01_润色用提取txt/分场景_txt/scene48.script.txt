@@ -108,7 +108,7 @@
 
 [scene48.script.txt:89] <对话>
 [原文] "{delay10}{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{delay10}{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{delay10}{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene48.script.txt:94] <对话>
 [原文] "{sfx/Slash.ogg}{f}{s 35 35}WHAAAAAA{sfx/Owned.ogg}{f}{s 35 35}AAAAAAT?!"

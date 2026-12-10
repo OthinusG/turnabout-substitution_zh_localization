@@ -508,7 +508,7 @@
 
 [credits.script.txt:305] <对话>
 [原文] "{sound}{center}Paul Strings - Ex officio{n}is{p60}{next}"
-[译文] "{sound}{center}高旋草 宗先 - 依职权{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}高旋草宗先 - 依职权{n}主题曲：{p60}{next}"
 
 [credits.script.txt:306] <对话>
 [原文] "{sound}{center}Concerto for 2 Harpsichords{n}in C  Minor{n}by Johann Sebastian Bach{p60}{next}"
@@ -516,7 +516,7 @@
 
 [credits.script.txt:307] <对话>
 [原文] "{sound}{center}Rhea Wits - Under Six Feet{n}is{p60}{next}"
-[译文] "{sound}{center}安挞番 政实 - 六尺之下{n}主题曲为{p60}{next}"
+[译文] "{sound}{center}安挞番政实 - 六尺之下{n}主题曲为{p60}{next}"
 
 [credits.script.txt:308] <对话>
 [原文] "{sound}{center}Daphnis et Chlo� - Part one{n}2. Mod�r�{n}by Maurice Ravel{p60}{next}"
@@ -540,7 +540,7 @@
 
 [credits.script.txt:313] <对话>
 [原文] "{sound}{center}Robert Erlenmeyer - Some{n}Remain So{n}is{p60}{next}"
-[译文] "{sound}{center}罪幸 绍平 - 本性难移{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}罪幸绍平 - 本性难移{n}主题曲：{p60}{next}"
 
 [credits.script.txt:314] <对话>
 [原文] "{sound}{center}Deux Danses A Agni Yavishta{n}Ja 77-78 N�1{n}by Jehan Alain{p60}{next}"
@@ -548,7 +548,7 @@
 
 [credits.script.txt:315] <对话>
 [原文] "{sound}{center}Jessica Poole - To the{n}Bitter End{n}is{p60}{next}"
-[译文] "{sound}{center}直秤 秀 - 至死方休{n}主题曲：{p60}{next}"
+[译文] "{sound}{center}直秤秀 - 至死方休{n}主题曲：{p60}{next}"
 
 [credits.script.txt:316] <对话>
 [原文] "{sound}{center}String Quartet - II. Assez{n}vif. Tr�s rythm�{n}by Maurice Ravel{p60}{next}"

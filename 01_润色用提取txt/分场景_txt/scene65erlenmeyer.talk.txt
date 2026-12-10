@@ -244,7 +244,7 @@
 
 [scene65erlenmeyer.talk.txt:169] <对话>
 [原文] "Robby!"
-[译文] "绍平！"
+[译文] "罪幸！"
 
 [scene65erlenmeyer.talk.txt:172] <对话>
 [原文] "M-Mr. Fisher?!"
@@ -252,7 +252,7 @@
 
 [scene65erlenmeyer.talk.txt:174] <对话>
 [原文] "Just Bob Erlenmeyer, from now on.{n}Hey, Robby! Are you okay? I never{n}thought I'd get to speak with you!"
-[译文] "从现在起，叫我罪幸笼徒。{n}嘿，绍平！你还好吗？真{n}没想到还能跟你说上话！"
+[译文] "从现在起，叫我罪幸笼徒。{n}嘿，罪幸！你还好吗？真{n}没想到还能跟你说上话！"
 
 [scene65erlenmeyer.talk.txt:177] <对话>
 [原文] "I'm... fine... Thanks... for visiting."
@@ -260,7 +260,7 @@
 
 [scene65erlenmeyer.talk.txt:180] <对话>
 [原文] "Good to hear. {eboastful}Now listen up, Rookie!{n}You'd better defend Robby, or I'm{n}gonna get ya!"
-[译文] "听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给绍平辩护，不然{n}我跟你没完！"
+[译文] "听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给罪幸辩护，不然{n}我跟你没完！"
 
 [scene65erlenmeyer.talk.txt:181] <对话>
 [原文] "He didn't do nothin'!{n}He never did nothin'!"
@@ -292,11 +292,11 @@
 
 [scene65erlenmeyer.talk.txt:192] <对话>
 [原文] "{enormal}I'm sure you didn't come here{n}actually intending to defend{n}Robby..."
-[译文] "{enormal}我相信你来这儿，并不是真的{n}想给绍平辩护……"
+[译文] "{enormal}我相信你来这儿，并不是真的{n}想给罪幸辩护……"
 
 [scene65erlenmeyer.talk.txt:193] <对话>
 [原文] "But you're the only attorney who's{n}even come to reject Robby{n}to his face."
-[译文] "可你是唯一一个当面拒绝过绍平的律师。"
+[译文] "可你是唯一一个当面拒绝过罪幸的律师。"
 
 [scene65erlenmeyer.talk.txt:194] <对话>
 [原文] "'Cause of the simple fact that{n}you just came... you're the only{n}one who'd go all the way to"
@@ -308,7 +308,7 @@
 
 [scene65erlenmeyer.talk.txt:196] <对话>
 [原文] "{s}{sfx\Smack.ogg}Please, don't turn{n}your back on Robby!" #MC: Bob and Rob are the same name, y'know.
-[译文] "{s}{sfx\Smack.ogg}拜托，不要对绍平置之不理!" #MC: Bob and Rob are the same name, y'know.
+[译文] "{s}{sfx\Smack.ogg}拜托，不要对罪幸置之不理!" #MC: Bob and Rob are the same name, y'know.
 
 [scene65erlenmeyer.talk.txt:198] <对话>
 [原文] "{c099}(I... What do I do?)"

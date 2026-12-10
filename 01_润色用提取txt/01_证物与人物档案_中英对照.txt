@@ -20,7 +20,7 @@
 
 [evidence.txt:9] <证物/人物说明: bracelet_desc>
 [原文] Inherited from the Gramarye family. Lets me see people's nervous habits.
-[译文] 继承自或真敷一族，{n}能看穿人们紧张时的小动作。
+[译文] 继承自布英该一族，{n}能看穿人们紧张时的小动作。
 
 [evidence.txt:11] <证物/人物名: chambersrequest_name>
 [原文] Chambers's Request
@@ -100,7 +100,7 @@
 
 [evidence.txt:49] <证物/人物说明: goldenplate_desc>
 [原文] Was found at Strings's office. The inscription says, "480 is real putsch! Hes a culprits!". According to Rhea, it's an anagram for Pleistarchus, King Leonidas's son.
-[译文] 在高旋草先生的办公室里发现。{n}上面的铭文提到了“480”。{n}按政实的说法，这是一个谜题，{n}谜底是列奥尼达的儿子。
+[译文] 在高旋草先生的办公室里发现。{n}上面的铭文提到了“480”。{n}按安挞番的说法，这是一个谜题，{n}谜底是列奥尼达的儿子。
 
 [evidence.txt:51] <证物/人物名: bust_name>
 [原文] Bust
@@ -116,15 +116,15 @@
 
 [evidence.txt:57] <证物/人物说明: wigupdated_desc>
 [原文] Belonged to Robert Erlenmeyer. The victim dropped it near the crime scene.
-[译文] 属于罪幸 绍平。{n}是被害人在案发现场附近遗落的。
+[译文] 属于罪幸绍平。{n}是被害人在案发现场附近遗落的。
 
 [evidence.txt:59] <证物/人物名: photograph_name>
 [原文] Photo of Rhea and Nathan
-[译文] 政实与宾飞的照片
+[译文] 安挞番与宾飞的照片
 
 [evidence.txt:61] <证物/人物说明: photograph_desc>
 [原文] Was found at Rhea's office. Actually a fake.
-[译文] 在政实的办公室里发现。{n}实际上是一张合成的伪造照片。
+[译文] 在安挞番的办公室里发现。{n}实际上是一张合成的伪造照片。
 
 [evidence.txt:63] <证物/人物名: phone_name>
 [原文] Phone
@@ -148,7 +148,7 @@
 
 [evidence.txt:74] <证物/人物说明: letterupdated_desc>
 [原文] Proves Chambers was following instructions from Paul Strings.
-[译文] 能证明述之审判长{n}在听从高旋草 宗先的指示。
+[译文] 能证明述之审判长{n}在听从高旋草宗先的指示。
 
 [evidence.txt:76] <证物/人物名: bustupdated_name>
 [原文] Bust
@@ -164,7 +164,7 @@
 
 [evidence.txt:82] <证物/人物说明: ht5files_desc>
 [原文] The case files for the trial of Robert Erlenmeyer.
-[译文] 罪幸 绍平案的审判卷宗。
+[译文] 罪幸绍平案的审判卷宗。
 
 [evidence.txt:85] <证物/人物名: ht5files2_name>
 [原文] HT5 Files
@@ -172,7 +172,7 @@
 
 [evidence.txt:87] <证物/人物说明: ht5files2_desc>
 [原文] The case files for the trial of Robert Erlenmeyer.
-[译文] 罪幸 绍平案的审判卷宗。
+[译文] 罪幸绍平案的审判卷宗。
 
 [evidence.txt:90] <证物/人物名: awfulrequest_name>
 [原文] Strange Defense Request
@@ -308,7 +308,7 @@
 
 [evidence.txt:157] <证物/人物说明: psychprofile_desc>
 [原文] The psychological report of Robert Erlenmeyer.
-[译文] 罪幸 绍平的心理评估报告。
+[译文] 罪幸绍平的心理评估报告。
 
 [evidence.txt:160] <证物/人物名: drug_name>
 [原文] Sleeping Drug
@@ -324,7 +324,7 @@
 
 [evidence.txt:166] <证物/人物说明: computerfile_desc>
 [原文] A computer file with information on Arthur Chambers. Found in Rhea's office.
-[译文] 记录了述之 卓佳信息的电脑文件。{n}在安挞番的办公室里发现。
+[译文] 记录了述之卓佳信息的电脑文件。{n}在安挞番的办公室里发现。
 
 [evidence.txt:169] <证物/人物名: rippedphoto_name>
 [原文] Ripped Photo

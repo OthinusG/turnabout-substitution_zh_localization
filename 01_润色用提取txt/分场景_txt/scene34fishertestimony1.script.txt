@@ -120,7 +120,7 @@
 
 [scene34fishertestimony1.script.txt:118] <对话>
 [原文] "Plus it's Mike {sfx/Smack.ogg}{s 5 5}freakin' Meekins's{n}job to determine if people{n}are authorized to enter or not!"
-[译文] "再加上，判断来人{n}有没有权进入，可是{n}特么的{sfx/Smack.ogg}{s 5 5}原灰  进的活儿！"
+[译文] "再加上，判断来人{n}有没有权进入，可是{n}特么的{sfx/Smack.ogg}{s 5 5}原灰进的活儿！"
 
 [scene34fishertestimony1.script.txt:120] <对话>
 [原文] "I just guard the cell,{n}so I wasn't in a position{n}to protest, y'see."
@@ -132,7 +132,7 @@
 
 [scene34fishertestimony1.script.txt:125] <对话>
 [原文] "Yep. All 'cause of Mike{n}{sfx/Smack.ogg}{s 10 10}freakin' Meekins!"
-[译文] "没错。全怪特么的{n}{sfx/Smack.ogg}{s 10 10}原灰  进！"
+[译文] "没错。全怪特么的{n}{sfx/Smack.ogg}{s 10 10}原灰进！"
 
 [scene34fishertestimony1.script.txt:135] <对话>
 [原文] "How can someone miss{n}at such close range?"
@@ -264,7 +264,7 @@
 
 [scene34fishertestimony1.script.txt:227] <对话>
 [原文] "Motive: Arthur Chambers."
-[译文] "动机：述之 卓佳。"
+[译文] "动机：述之卓佳。"
 
 [scene34fishertestimony1.script.txt:228] <对话>
 [原文] "Opportunity: Mr. Meekins allowing{n}him into the prison."

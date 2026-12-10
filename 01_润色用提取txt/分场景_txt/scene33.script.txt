@@ -8,7 +8,7 @@
 
 [scene33.script.txt:16] <对话>
 [原文] "Shawn O.Fisher. I'm a guard at{n}Clooney Prison's Asylum."
-[译文] "茗柏寺 栽户人。我是{n}剑域凤芝监狱疯人院的狱警。"
+[译文] "茗柏寺栽户人。我是{n}剑域凤芝监狱疯人院的狱警。"
 
 [scene33.script.txt:18] <对话>
 [原文] "I understand that you{n}witnessed the murder...?"

@@ -312,7 +312,7 @@
 
 [scene116.script.txt:176] <对话>
 [原文] "By unanimous decision,{p15} the jury{n}has found the defendant,{n}Robert Erlenmeyer...{p20}{next}"
-[译文] "经陪审团一致裁定，{p15}认定{n}被告人，{n}罪幸 绍平……{p20}{next}"
+[译文] "经陪审团一致裁定，{p15}认定{n}被告人，{n}罪幸绍平……{p20}{next}"
 
 [scene116.script.txt:181] <对话>
 [原文] "Court is adjourned!"

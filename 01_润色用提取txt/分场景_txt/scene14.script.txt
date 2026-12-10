@@ -72,7 +72,7 @@
 
 [scene14.script.txt:38] <对话>
 [原文] "{c099}({s 8 8}Rhea! What the?!)"
-[译文] "{c099}（{s 8 8}政实！你搞什么鬼？！）"
+[译文] "{c099}（{s 8 8}安挞番！你搞什么鬼？！）"
 
 [scene14.script.txt:40] <对话>
 [原文] "Easy women, huh?{n}They're all the same."
@@ -88,7 +88,7 @@
 
 [scene14.script.txt:44] <对话>
 [原文] "Name's Shawn O. Fisher,{n}by the way."
-[译文] "顺便说一句，{n}我叫茗柏寺 栽户人。"
+[译文] "顺便说一句，{n}我叫茗柏寺栽户人。"
 
 [scene14.script.txt:46] <对话>
 [原文] "I'm a prison guard, so{n}all I can give you's three{n}minutes and thirty-four seconds."

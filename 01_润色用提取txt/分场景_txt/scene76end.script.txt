@@ -140,7 +140,7 @@
 
 [scene76end.script.txt:136] <对话>
 [原文] "...Rhea, do you get what{n}this means?"
-[译文] "……政实，你明白{n}这意味着什么吗？"
+[译文] "……安挞番，你明白{n}这意味着什么吗？"
 
 [scene76end.script.txt:139] <对话>
 [原文] "Yeah... Judge's presence in the{n}cemetery was an {sfx/Key.ogg}{c900}accident{c}."
@@ -196,7 +196,7 @@
 
 [scene76end.script.txt:175] <对话>
 [原文] "Thanks, Ema. I'll be right over!"
-[译文] "谢了，茜小姐。我马上过去！"
+[译文] "谢了，宝月小姐。我马上过去！"
 
 [scene76end.script.txt:179] <对话>
 [原文] "{c090}beep{p30}"
@@ -208,7 +208,7 @@
 
 [scene76end.script.txt:185] <对话>
 [原文] "Ema. She found something out{n}about those mice in the{n}biology classroom."
-[译文] "茜小姐。她说生物教室那些{n}小白鼠有点问题。"
+[译文] "宝月小姐。她说生物教室那些{n}小白鼠有点问题。"
 
 [scene76end.script.txt:188] <对话>
 [原文] "Really? Then what are we standing{n}around here for? Let's go!"

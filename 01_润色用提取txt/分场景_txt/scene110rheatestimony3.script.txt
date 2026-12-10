@@ -72,7 +72,7 @@
 
 [scene110rheatestimony3.script.txt:86] <对话>
 [原文] (原版无对应行)
-[译文] "{c099}（但现在我必须{s 5 5}全力以赴，{n}找出绍平{s 5 5}认罪的原因！）"
+[译文] "{c099}（但现在我必须{s 5 5}全力以赴，{n}找出罪幸{s 5 5}认罪的原因！）"
 
 [scene110rheatestimony3.script.txt:87] <对话>
 [原文] "{c099}(Because once I do...{p30}{n}it's {s 8 8}all over for Rhea!)"
@@ -80,7 +80,7 @@
 
 [scene110rheatestimony3.script.txt:88] <对话>
 [原文] (原版无对应行)
-[译文] "{c099}(我得想办法{n}翻出那份关于绍平的档案{n}{f}把真相查清楚！)"
+[译文] "{c099}(我得想办法{n}翻出那份关于罪幸的档案{n}{f}把真相查清楚！)"
 
 [scene110rheatestimony3.script.txt:100] <对话>
 [原文] "Under what exact condi-{p20}{next}"

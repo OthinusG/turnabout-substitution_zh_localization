@@ -4,11 +4,11 @@
 
 [scene15rhea.talk.txt:6] <选项·无result同步原标签>
 [原文] li Rhea Wits, Funeral Director
-[译文] li 安挞番 政实，葬礼负责人
+[译文] li 安挞番政实，葬礼负责人
 
 [scene15rhea.talk.txt:12] <选项·无result同步原标签>
 [原文] li Nathan Wits
-[译文] li 安挞番 宾飞
+[译文] li 安挞番宾飞
 
 [scene15rhea.talk.txt:18] <对话>
 [原文] "So... your being a funeral director{n}and all... is it a vocation or{n}just a job? I'm curious."
@@ -52,7 +52,7 @@
 
 [scene15rhea.talk.txt:37] <对话>
 [原文] "...{sfx/Ding.ogg}Want some chocolate?{n}Oh, {sfx/Smack.ogg}yes please Rhea!"
-[译文] "……{sfx/Ding.ogg}来块巧克力吗？{n}哦，{sfx/Smack.ogg}好啊，政实！"
+[译文] "……{sfx/Ding.ogg}来块巧克力吗？{n}哦，{sfx/Smack.ogg}好啊，安挞番！"
 
 [scene15rhea.talk.txt:39] <对话>
 [原文] "If you say so.{n}{c099}(Mmmmmmm. Chocolate.)"
@@ -100,7 +100,7 @@
 
 [scene15rhea.talk.txt:65] <对话>
 [原文] "{sfx/evidence.wav}{c099}Photo of Rhea and Nathan{n}added to the Court Record."
-[译文] "{sfx/evidence.wav}{c099}“政实与宾飞的照片”{n}已加入法庭档案。"
+[译文] "{sfx/evidence.wav}{c099}“安挞番与宾飞的照片”{n}已加入法庭档案。"
 
 [scene15rhea.talk.txt:68] <对话>
 [原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"

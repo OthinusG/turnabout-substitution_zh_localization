@@ -12,7 +12,7 @@
 
 [scene5.script.txt:13] <对话>
 [原文] "I'm Rhea Wits.{n}But you can call me Rhea."
-[译文] "我叫安挞番  政实。{n}叫我安挞番就行。"
+[译文] "我叫安挞番政实。{n}叫我安挞番就行。"
 
 [scene5.script.txt:15] <对话>
 [原文] "Er, {s 5 5}{sfx/Smack.ogg}hi!{n}{c099}(When exactly did I{n}become a star?)"
@@ -104,7 +104,7 @@
 
 [scene5.script.txt:63] <对话>
 [原文] "Robert Erlenmeyer...{n}he killed my{sfx/Dunnn.ogg}{c900} brother{c}."
-[译文] "罪幸  绍平……{n}我的{sfx/Dunnn.ogg}{c900}哥哥{c}就是死在他手里的。"
+[译文] "罪幸绍平……{n}我的{sfx/Dunnn.ogg}{c900}哥哥{c}就是死在他手里的。"
 
 [scene5.script.txt:66] <对话>
 [原文] "I am terribly sorr{p5}{next}"

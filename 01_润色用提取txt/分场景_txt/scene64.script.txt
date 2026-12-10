@@ -136,7 +136,7 @@
 
 [scene64.script.txt:72] <对话>
 [原文] "The man they arrested.{n}One {f}{c900}Robert Erlenmeyer{c}."
-[译文] "他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸 绍平{c}的人。"
+[译文] "他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸绍平{c}的人。"
 
 [scene64.script.txt:74] <对话>
 [原文] "{sfx\Slash.ogg}{s 20 20}ERLENMEYER?!"

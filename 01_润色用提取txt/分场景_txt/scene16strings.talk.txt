@@ -56,7 +56,7 @@
 
 [scene16strings.talk.txt:40] <对话>
 [原文] "Your opponent in tomorrow's{n}trial will be Jessica Poole.{n}...Prosecuting legend."
-[译文] "明天庭审上你的对手{n}将是直秤 秀。{n}……检察界的传奇人物。"
+[译文] "明天庭审上你的对手{n}将是直秤秀。{n}……检察界的传奇人物。"
 
 [scene16strings.talk.txt:41] <对话>
 [原文] "At 67, she has the universal wisdom{n}of a bicentennial oak, and the{n}passionate heart of an erupting"

@@ -4,7 +4,7 @@
 
 [specialendgameover.txt:16] <对话>
 [原文] "...{p30}I'm sorry, but I still see no{n}connection between the case, what{n}Ms. Wits just said..."
-[译文] "……{p30}抱歉，但我还是看不出{n}这个案子跟政实女士刚才说的话……"
+[译文] "……{p30}抱歉，但我还是看不出{n}这个案子跟安挞番女士刚才说的话……"
 
 [specialendgameover.txt:17] <对话>
 [原文] "...and {f}{s 5 5}that evidence."
@@ -28,7 +28,7 @@
 
 [specialendgameover.txt:27] <对话>
 [原文] "This court finds the defendant,{n}Robert Erlenmeyer...{p20}{next}"
-[译文] "本庭认定被告，{n}罪幸 绍平……{p20}{next}"
+[译文] "本庭认定被告，{n}罪幸绍平……{p20}{next}"
 
 [specialendgameover.txt:29] <对话>
 [原文] "The defendant will surrender{n}himself to the court's care..."

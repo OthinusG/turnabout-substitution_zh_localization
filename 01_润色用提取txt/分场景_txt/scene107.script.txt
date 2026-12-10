@@ -288,7 +288,7 @@
 
 [scene107.script.txt:116] <对话>
 [原文] "After all, you had a {f}very{n}good reason to kill{n}Nathan Wits..."
-[译文] "毕竟，你有一个{f}非常{n}充分的理由杀死{n}安挞番 宾飞……"
+[译文] "毕竟，你有一个{f}非常{n}充分的理由杀死{n}安挞番宾飞……"
 
 [scene107.script.txt:129] <对话>
 [原文] "{emad}Are you just going to {sfx/Smack.ogg}{s 10 10}wave that{n}around every time you're{n}in a corner?"
@@ -320,7 +320,7 @@
 
 [scene107.script.txt:148] <对话>
 [原文] "{c099}(But I'm talking about {f}{c900}Rhea{c}!)"
-[译文] "{c099}（可我说的是{f}{c900}政实{c}啊！）"
+[译文] "{c099}（可我说的是{f}{c900}安挞番{c}啊！）"
 
 [scene107.script.txt:149] <对话>
 [原文] "{c099}(Anyway, let's{n}try that again..)"

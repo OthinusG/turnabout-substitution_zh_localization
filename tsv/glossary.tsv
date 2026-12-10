@@ -1,25 +1,28 @@
 term_en	term_zh	category	status	evidence	notes
-Apollo Justice	王泥喜法介	人名	confirmed	scene98.script.txt:54「王泥喜法介」；04 界面名「王泥喜」	通称「王泥喜」
+Apollo Justice	王泥喜法介	人名	confirmed	scene98.script.txt:54；04 界面名「王泥喜」	通称「王泥喜」；英语用名语境保留「法介」
 Phoenix Wright	成步堂龙一	人名	confirmed	evidence.txt:65 通讯录「龙一」；04 界面名「成步堂」	通称「成步堂」
-Trucy Wright	美贯	人名	confirmed	04 界面名「美贯」；evidence.txt:65	全名「成步堂美贯」，正文多用「美贯」
-Ema Skye	宝月（茜）	人名	pending	04 界面名「宝月」；正文「宝月」41 处	全名「宝月茜」待正文语境确认
+Trucy Wright	美贯	人名	confirmed	04 界面名「美贯」；evidence.txt:65	全名「成步堂美贯」
+Ema Skye	宝月茜	人名	confirmed	scene21.script.txt:97「宝月茜」；04 界面名「宝月」	通称「宝月」；「茜」仅英语用名语境
 The Judge	裁判长	人名	confirmed	04 界面名「裁判长」	x2 与审判长座席相关
-Paul Strings	高旋草宗先	人名	confirmed	evidence.txt:74「高旋草 宗先」；04 界面名「高旋草」	去空格；通称「高旋草先生」
-Robert Erlenmeyer	罪幸绍平	人名	confirmed	evidence.txt:119「罪幸 绍平」；04 界面名「罪幸」	去空格；通称「罪幸先生」
-Rhea Wits	安挞番政实	人名	confirmed	credits.script.txt:307「安挞番 政实」；scene5.script.txt:13「叫我安挞番就行」	通称「安挞番」；界面名「政实」
-Arthur Chambers	述之卓佳	人名	confirmed	scene12judge.talk.txt:74「述之 卓佳」；evidence.txt:11	通称「述之审判长」；昵称 Artie＝「卓佳」
-Jessica Poole	直秤秀	人名	confirmed	scene16strings.talk.txt:40「直秤 秀」；04 界面名「直秤」	通称「直秤女士」「直秤检察官」
-Fisher	茗柏寺	人名	pending	04 界面名「茗柏寺」；evidence.txt:139	全名待确认
-Meekins	原灰	人名	confirmed	04 界面名「原灰」；evidence.txt:41「原灰警官」	通称「原灰警官」
-Thalassa Gramarye	优海	人名	confirmed	04 界面名「优海」；evidence.txt:65	或真敷优海
-Klavier Gavin	牙琉（响也）	人名	pending	04 界面名「牙琉」；正文仅 1 处	全名用法待确认
-Nathan	宾飞	人名	pending	evidence.txt:59「政实与宾飞」	与 04「大庵」是否同一人待确认
-Dustin	达斯汀·德温	人名	pending	scene75.examine.txt:24	音译名用间隔号；全名待确认
-大庵	大庵	人名	pending	04 界面名	无英文对照，身份待确认
-凤芝	凤芝	人名	pending	04 界面名	无英文对照，身份待确认
-雪见	雪见	人名	pending	04 界面名	无英文对照，身份待确认
-罪门	罪门	人名	pending	04 界面名	无英文对照，身份待确认
-局长	局长	人名	pending	04 界面名	身份待确认
+Paul Strings	高旋草宗先	人名	confirmed	credits.script.txt:305；04 界面名「高旋草」	通称「高旋草先生」；「宗先」仅自称与其事务所语境
+Gerald Strings	高旋草青晶	人名	confirmed	scene17.script.txt:138	Paul 之子
+Robert Erlenmeyer	罪幸绍平	人名	confirmed	credits.script.txt:313；04 界面名「罪幸」	通称「罪幸先生」；「绍平」仅英语用名 Robert/Bobby 语境
+Rhea Wits	安挞番政实	人名	confirmed	credits.script.txt:307；04 界面名「安挞番」	通称「安挞番」；自称「叫我安挞番就行」
+Nathan Wits	安挞番宾飞	人名	confirmed	scene15rhea.talk.txt:12；scene107.script.txt:116	英语用名 Nathan＝「宾飞」
+Arthur Chambers	述之卓佳	人名	confirmed	evidence.txt:166；scene114file.script.txt:38	通称「述之审判长」；昵称 Artie＝「卓佳」
+Jessica Poole	直秤秀	人名	confirmed	credits.script.txt:315；04 界面名「直秤」	通称「直秤女士」「直秤检察官」
+Shawn O. Fisher	茗柏寺栽户人	人名	confirmed	scene14.script.txt:44；04 界面名「茗柏寺」	通称「茗柏寺」
+Meekins	原灰进	人名	confirmed	scene10.script.txt:12；04 界面名「原灰」	通称「原灰警官」；Mike＝「进」
+Thalassa Gramarye	优海	人名	confirmed	04 界面名「优海」	全名按族名作「布英该优海」，正文未出现全名
+Klavier Gavin	牙琉响也	人名	confirmed	scene60.talk.txt:20；04 界面名「牙琉」	通称「牙琉」
+Daryan	大庵	人名	confirmed	scene63.script.txt:17；04 界面名「大庵」	无全名
+Vivian Snow	雪见未实	人名	confirmed	scene60a.script.txt:92	通称「雪见」；「未实」仅英语用名 Vivian 语境
+Clooney	凤芝	人名	confirmed	scene105.script.txt:38；04 界面名「凤芝」	职务名「凤芝院长」；「剑域凤芝」为监狱/精神病院地名
+罪门	罪门恭介	人名	confirmed	scene62.script.txt；04 界面名「罪门」	无英文对照；通称「罪门」
+局长	局长	人名	confirmed	04 界面名「局长」	职务称谓，无英文对照
+Gramarye	布英该	术语	confirmed	evidence.txt:9；scene103.script.txt:86	一族名；旧译「或真敷」已废弃
+Sue Flay	苏·弗莱	人名	confirmed	scene69.examine.txt:190；scene75.examine.txt:42	墓碑玩笑名；音译保留间隔号
+Dustin Dewinn	达斯汀·德温	人名	confirmed	scene69.examine.txt:168；scene75poole.examine.txt:24	墓碑玩笑名；音译保留间隔号
 MLJ5 virus	五号病毒	术语	confirmed	evidence.txt:291、303	证物名
 Attorney's Badge	律师徽章	术语	confirmed	evidence.txt:10	
 Court Record	法庭纪录	术语	confirmed	04 game.c	

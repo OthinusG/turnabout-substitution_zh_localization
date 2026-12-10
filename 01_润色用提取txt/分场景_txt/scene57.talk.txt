@@ -16,7 +16,7 @@
 
 [scene57.talk.txt:18] <对话>
 [原文] "We obviously need to find info that{n}might help arrest Erlenmeyer. Paul{n}Strings may know something..."
-[译文] "我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草 宗先可能知道些什么……"
+[译文] "我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草宗先可能知道些什么……"
 
 [scene57.talk.txt:20] <对话>
 [原文] "And Poole wanted to talk to me{n}as well...{p40} Probably something about{n}the case."

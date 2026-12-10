@@ -4,7 +4,7 @@
 
 [scene112.script.txt:15] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 10 10}Your Honor!{p30} I have {c900}decisive evidence{c}{n}against Rhea Wits!"
-[译文] "{sfx/Ding.ogg}{f}{s 10 10}审判长！{n}{p30}我有指控安挞番 政实的{c900}决定性证据{c}！"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}审判长！{n}{p30}我有指控安挞番政实的{c900}决定性证据{c}！"
 
 [scene112.script.txt:19] <对话>
 [原文] "WH-{p20}{sfx/Shock.ogg}{f}{s 15 15}WHAT?!{p30} S-{p20}{f}{s 10 10}Stop it, Apollo...{p25}{n}We all know you're {f}{s 10 10}bluffing..."
@@ -148,7 +148,7 @@
 
 [scene112.script.txt:167] <对话>
 [原文] "This court finds the defendant,{n}Robert Erlenmeyer...{p60}{next}"
-[译文] "本法庭宣判被告人，{n}罪幸 绍平……{p60}{next}"
+[译文] "本法庭宣判被告人，{n}罪幸绍平……{p60}{next}"
 
 [scene112.script.txt:176] <对话>
 [原文] "{sfx/Awe.ogg}{f}{s 15 15}...!"
@@ -168,7 +168,7 @@
 
 [scene112.script.txt:207] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 10 10}Ema!!{p20} {f}{s 10 10}Where have you been?"
-[译文] "{sfx/Ding.ogg}{f}{s 10 10}茜！！{p20} {f}{s 10 10}你上哪儿去了？"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}宝月！！{p20} {f}{s 10 10}你上哪儿去了？"
 
 [scene112.script.txt:211] <对话>
 [原文] "Investigating Ms. Wits.{p30} I've had{n}a {f}bad feeling about her this{n}entire time."
@@ -200,7 +200,7 @@
 
 [scene112.script.txt:257] <对话>
 [原文] "{sfx/Ding.ogg}{f}Actually, Ms. Wits, I have a{n}search warrant right here,{n}signed by one {sfx/Key.ogg}{f}{c900}Paul Strings{c}."
-[译文] "{sfx/Ding.ogg}{f}事实上，安挞番女士，我这里有{n}一张搜查令，{n}签发人是{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+[译文] "{sfx/Ding.ogg}{f}事实上，安挞番女士，我这里有{n}一张搜查令，{n}签发人是{sfx/Key.ogg}{f}{c900}高旋草宗先{c}。"
 
 [scene112.script.txt:261] <对话>
 [原文] "{sfx/Dunnn.ogg}{s}What?!"

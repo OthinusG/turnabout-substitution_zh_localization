@@ -20,7 +20,7 @@
 
 [scene68ema.script.txt:14] <对话>
 [原文] "Hey, Ema. How are you doing?"
-[译文] "嘿，茜小姐。你还好吗？"
+[译文] "嘿，宝月小姐。你还好吗？"
 
 [scene68ema.script.txt:16] <对话>
 [原文] "{sfx\Smack.ogg}{s}I was woken up early in the{n}morning to investigate the second{n}gruesome murder in a week!"
@@ -56,7 +56,7 @@
 
 [scene68ema.script.txt:33] <对话>
 [原文] "Thank you, Ema."
-[译文] "谢、谢谢，茜小姐。"
+[译文] "谢、谢谢，宝月小姐。"
 
 [scene68ema.script.txt:35] <对话>
 [原文] "Don't thank me yet. You're{n}defending a well-known serial{n}killer, and this case is more"

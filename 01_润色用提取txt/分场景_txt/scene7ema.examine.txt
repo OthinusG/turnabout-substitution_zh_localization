@@ -8,7 +8,7 @@
 
 [scene7ema.examine.txt:15] <对话>
 [原文] "Looks like Erlenmeyer{n}was shot in the head..."
-[译文] "看来绍平是{n}头部中弹的……"
+[译文] "看来罪幸是{n}头部中弹的……"
 
 [scene7ema.examine.txt:17] <对话>
 [原文] "{sfx/Ding.ogg}Clear. Simple. Precise.{n}That's how crime scenes should be."

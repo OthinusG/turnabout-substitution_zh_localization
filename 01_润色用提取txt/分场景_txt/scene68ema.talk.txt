@@ -128,7 +128,7 @@
 
 [scene68ema.talk.txt:103] <对话>
 [原文] "Thanks, Ema."
-[译文] "谢了，茜小姐。"
+[译文] "谢了，宝月小姐。"
 
 [scene68ema.talk.txt:105] <对话>
 [原文] "...Well, our initial investigation has{n}been pretty much wrapped up.{n}{ehair}I'm going back to the precinct."
@@ -140,4 +140,4 @@
 
 [scene68ema.talk.txt:108] <对话>
 [原文] "Will do. Thanks for the info, Ema."
-[译文] "好。谢谢你的情报，茜小姐。"
+[译文] "好。谢谢你的情报，宝月小姐。"

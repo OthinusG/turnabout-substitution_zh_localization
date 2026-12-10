@@ -16,7 +16,7 @@
 
 [scene104.script.txt:37] <对话>
 [原文] "You went there to murder not{n}Judge Chambers, but {f}{s 10 10}Robert{n}Erlenmeyer!"
-[译文] "你去那儿，不是为了杀{n}述之审判长，而是为了{f}{s 10 10}罪幸{n}绍平！"
+[译文] "你去那儿，不是为了杀{n}述之审判长，而是为了{f}{s 10 10}罪幸{n}罪幸！"
 
 [scene104.script.txt:39] <对话>
 [原文] "{esmiling1}{sfx /Smack.ogg}{s}Ha!"
@@ -52,11 +52,11 @@
 
 [scene104.script.txt:53] <选项·无result同步原标签>
 [原文] li Erlenmeyer's First Trial (Day 1)
-[译文] li 绍平第一次庭审（第一天）
+[译文] li 罪幸第一次庭审（第一天）
 
 [scene104.script.txt:54] <选项·无result同步原标签>
 [原文] li Erlenmeyer's First Trial (Day 2)
-[译文] li 绍平第一次庭审（第二天）
+[译文] li 罪幸第一次庭审（第二天）
 
 [scene104.script.txt:60] <对话>
 [原文] "{emad}{sfx /Ding.ogg}{f}And what exactly happened{n}that day that would cause{n}me to know?"

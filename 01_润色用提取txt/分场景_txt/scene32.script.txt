@@ -100,4 +100,4 @@
 
 [scene32.script.txt:66] <对话>
 [原文] "Anyway, the prosecution calls{n}Shawn O. Fisher to the stand!"
-[译文] "那么，检方传唤{n}茗柏寺 栽户人出庭作证！"
+[译文] "那么，检方传唤{n}茗柏寺栽户人出庭作证！"
