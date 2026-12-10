@@ -1,0 +1,31 @@
+================================================================================
+# 文件：scene10meekins.present.txt（中英对照，共 7 条）
+================================================================================
+
+[scene10meekins.present.txt:9] <对话>
+[原文] "It...{n}It's an {sfx/Bwaaah.ogg}honor, sir!"
+[译文] "这……{n}这是本官的{sfx/Bwaaah.ogg}荣幸！"
+
+[scene10meekins.present.txt:10] <对话>
+[原文] "I've shown things to people{n}many, many times!"
+[译文] "本官给别人出示过{n}很多很多次东西！"
+
+[scene10meekins.present.txt:11] <对话>
+[原文] "Sometimes the wrong things{n}to the wrong people!"
+[译文] "有时候还会把错误的东西{n}交给错误的人！"
+
+[scene10meekins.present.txt:13] <对话>
+[原文] "{sfx/megaphone.wav}But this is the first time{n}anyone's ever shown something to{n}meeeeeeeeeeeeee!"
+[译文] "{sfx/megaphone.wav}但这是第一次{n}有人向本官出示{n}东——西——！"
+
+[scene10meekins.present.txt:15] <对话>
+[原文] "So, what's your{n}opinion about it?"
+[译文] "那么，你对它{n}有什么看法？"
+
+[scene10meekins.present.txt:17] <对话>
+[原文] "...I know {sfx/Key.ogg}nothing about this, sir!"
+[译文] "……本官对此{sfx/Key.ogg}一无所知！"
+
+[scene10meekins.present.txt:19] <对话>
+[原文] "{c099}(Apparently, he's not the only{n}one who likes to show the wrong{n}things to the wrong people.)"
+[译文] "{c099}（看来，喜欢把错误的东西{n}出示给错误的人的，不止{n}他一个。）"

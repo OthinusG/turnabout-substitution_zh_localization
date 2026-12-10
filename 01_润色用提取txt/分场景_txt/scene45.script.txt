@@ -1,0 +1,155 @@
+================================================================================
+# 文件：scene45.script.txt（中英对照，共 38 条）
+================================================================================
+
+[scene45.script.txt:15] <对话>
+[原文] "He rarely talks, and when he does{n}it's just nonsense in a {sfx/Key.ogg}{f}{c900}boring,{n}slow, monotonous voice{c}."
+[译文] "他很少说话，就算开口，也只是{n}用那种{sfx/Key.ogg}{f}{c900}无聊、缓慢又单调的声音{c}{n}胡说八道。"
+
+[scene45.script.txt:16] <对话>
+[原文] "The hardest part is{n}{sfx/Ding.ogg}{f}{s 5 5}not falling asleep!"
+[译文] "最难的就是{n}{sfx/Ding.ogg}{f}{s 5 5}别让自己睡着！"
+
+[scene45.script.txt:27] <对话>
+[原文] "If we combine the fact that{n}Erlenmeyer had that kind of voice..."
+[译文] "如果结合罪幸拥有{n}那种声音的事实……"
+
+[scene45.script.txt:29] <对话>
+[原文] "...Mr. Chambers's vulnerable{n}and gullible personality..."
+[译文] "……述之先生脆弱{n}又轻信他人的性格……"
+
+[scene45.script.txt:32] <对话>
+[原文] "...The fact that he must have been{n}tired from the stress of breaking{n}into the prison,"
+[译文] "……他潜入监狱的压力{n}肯定让他累得够呛，"
+
+[scene45.script.txt:33] <对话>
+[原文] "and since it was late at night..."
+[译文] "再加上当时已经是深夜……"
+
+[scene45.script.txt:38] <对话>
+[原文] "I believe {epointing} Erlenmeyer could have{n}{sfx/Shing.ogg}{f}{s 25 25}{c900}hypnotized{c} Chambers!"
+[译文] "我认为{epointing}罪幸有可能{n}{sfx/Shing.ogg}{f}{s 25 25}{c900}催眠{c}了述之！"
+
+[scene45.script.txt:42] <对话>
+[原文] "That's an extremely farfetched{n}theory. There's {sfx/Bwaaah.ogg}{s 20 20}no way{n}that happened!"
+[译文] "这个推论太牵强了。{n}那是{sfx/Bwaaah.ogg}{s 20 20}绝对不可能{n}发生的！"
+
+[scene45.script.txt:47] <对话>
+[原文] "I admit it's a long shot, but it's{n}a {sfx/Shing.ogg}{f}{s 15 15}possibility!"
+[译文] "我承认这有点扯，但这确实是{n}一种{sfx/Shing.ogg}{f}{s 15 15}可能性！"
+
+[scene45.script.txt:49] <对话>
+[原文] "But the {epointing}important part is that{n}it {sfx/Dunnn.ogg}{f}{s 20 20}clears up the contradictions{n}in my explanation!"
+[译文] "但{epointing}重要的是，{n}这{sfx/Dunnn.ogg}{f}{s 20 20}消除了我之前解释中的{n}矛盾！"
+
+[scene45.script.txt:51] <对话>
+[原文] "{sfx/Slash.ogg}{s 25 25}!"
+[译文] "{sfx/Slash.ogg}{s 25 25}！"
+
+[scene45.script.txt:55] <对话>
+[原文] "I must agree with the defense.{n}It's an improbability,{n}but also a possibility."
+[译文] "我同意辩方的看法。{n}这虽然不太可能，{n}但依然是一种可能。"
+
+[scene45.script.txt:57] <对话>
+[原文] "Continuing what happened{n}that night..."
+[译文] "继续讲那晚发生的事……"
+
+[scene45.script.txt:59] <对话>
+[原文] "After Chambers was hypnotized and{n}fell asleep, Erlenmeyer cut himself."
+[译文] "述之被催眠睡着后，{n}罪幸割伤了自己。"
+
+[scene45.script.txt:60] <对话>
+[原文] "He and Fisher then planted the blood{n}to make it appear as if{n}a crime had taken place."
+[译文] "接着，他和茗柏寺一起伪造了血迹，{n}把现场布置成命案的样子。"
+
+[scene45.script.txt:61] <对话>
+[原文] "Erlenmeyer put on Chambers's{n}uniform to stop the bleeding,{n}removed his wig and mustache,"
+[译文] "罪幸穿上述之的制服{n}来沾血，并摘下了他的假发{n}和假胡子，"
+
+[scene45.script.txt:62] <对话>
+[原文] "and then met Meekins{n}on his way out."
+[译文] "离开时，{n}撞上了原灰。"
+
+[scene45.script.txt:65] <对话>
+[原文] "Hmph. You've forgotten one{n}important thing in your{n}theory... this "murder weapon"."
+[译文] "哼。你在推论中漏掉了{n}一件重要的事……{n}就是这把“凶器”。"
+
+[scene45.script.txt:66] <对话>
+[原文] "If there was no murder that night...{n}{sfx/Key.ogg}{f}{c900}who fired the gun{c}?"
+[译文] "如果那晚没有发生谋杀……{n}{sfx/Key.ogg}{f}{c900}那是谁开的枪{c}？"
+
+[scene45.script.txt:78] <对话>
+[原文] "It had to be Robert Erlenmeyer, as{n}there were no fingerprints other than{n}Chambers's on the murder weapon,"
+[译文] "只可能是罪幸绍平——{n}因为凶器上除了述之的指纹，{n}再没别人的了。"
+
+[scene45.script.txt:79] <对话>
+[原文] "and his brother didn't have{n}any gloves on when{n}the police found him."
+[译文] "而警方找到他哥哥时，{n}他手上可没戴手套。"
+
+[scene45.script.txt:80] <对话>
+[原文] "Erlenmeyer was trying to frame{n}Chambers and make it{n}look like a murder,"
+[译文] "罪幸想嫁祸给述之，{n}把一切伪装成谋杀，"
+
+[scene45.script.txt:81] <对话>
+[原文] "so he purposely shot the wall{n}near the bed at head-level."
+[译文] "于是他故意朝床边{n}与头部齐高的墙面开了一枪。"
+
+[scene45.script.txt:87] <对话>
+[原文] "That person wasn't even at the{n}crime scene. How could that{n}one be the culprit?"
+[译文] "那人根本不在案发现场。{n}怎么可能是凶手？"
+
+[scene45.script.txt:90] <对话>
+[原文] "Uh..."
+[译文] "呃……"
+
+[scene45.script.txt:92] <对话>
+[原文] "Just give him the penalty{n}and let him try again."
+[译文] "直接给他惩罚，{n}让他重来一次吧。"
+
+[scene45.script.txt:94] <对话>
+[原文] "Agreed."
+[译文] "同意。"
+
+[scene45.script.txt:107] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene45.script.txt:108] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene45.script.txt:109] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene45.script.txt:113] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene45.script.txt:116] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene45.script.txt:120] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene45.script.txt:123] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene45.script.txt:124] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene45.script.txt:126] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene45.script.txt:127] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene45.script.txt:128] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

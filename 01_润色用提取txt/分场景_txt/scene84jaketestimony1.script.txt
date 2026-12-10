@@ -1,0 +1,567 @@
+================================================================================
+# 文件：scene84jaketestimony1.script.txt（中英对照，共 141 条）
+================================================================================
+
+[scene84jaketestimony1.script.txt:11] <对话>
+[原文] "{witness}{enormal}Judge Chambers was trampled by his{n}own steed in Forest Bones Cemetery{n}at around 1 AM."
+[译文] "{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+
+[scene84jaketestimony1.script.txt:13] <对话>
+[原文] "{witness}{eserious}The victim's trusty steed called the{n}sheriffs, and at the same time the old{n}dog's flame was blown out."
+[译文] "{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+
+[scene84jaketestimony1.script.txt:15] <对话>
+[原文] "{witness}{enoeyes}The only hombres at the{n}boneyard were the victim{n}and the defendant."
+[译文] "{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+
+[scene84jaketestimony1.script.txt:17] <对话>
+[原文] "{witness}{enormal}Erlenmeyer left a trail as{n}clear as day all over the keys and{n}steering wheel..."
+[译文] "{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+
+[scene84jaketestimony1.script.txt:18] <对话>
+[原文] "And that trail led to {n}Erlenmeyer himself, dozin' in{n}the victim's blood.
+[译文] "而这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+
+[scene84jaketestimony1.script.txt:20] <对话>
+[原文] "{witness}{emad}So that desperado is guilty...{n}or I'm not from Texas!"
+[译文] "{emad}所以那个亡命之徒有罪……{n}不然我就不是得克萨斯人！"
+
+[scene84jaketestimony1.script.txt:24] <对话>
+[原文] "{defense}{enormal-nobrac}...{p30}So you admit it, then?"
+[译文] "{enormal-nobrac}……{p30}这么说，您是认了？"
+
+[scene84jaketestimony1.script.txt:28] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}{f}What'd you...?!{p30}{n}{enormal}They'd shoot you for that in Texas!"
+[译文] "{emad}{sfx/gunshot2.wav}{f}你说什么……？！{p30}{n}{enormal}在得克萨斯，光凭这个就能毙了你！"
+
+[scene84jaketestimony1.script.txt:31] <对话>
+[原文] "Or maybe {sfx/Key.ogg}{f}massacre you with{n}a chainsaw."
+[译文] "或者用{sfx/Key.ogg}{f}电锯把你{n}大卸八块。"
+
+[scene84jaketestimony1.script.txt:34] <对话>
+[原文] "{prosecutor}We're here to determine that the{n}defendant is guilty, not that{n}'Detective' Marshall is a poser."
+[译文] "我们是来裁定被告有罪的，{n}不是来证明“刑警”罪门是个{n}冒牌货的。"
+
+[scene84jaketestimony1.script.txt:37] <对话>
+[原文] "{witness}{enormal}Just be careful, Jessie. "
+[译文] "{enormal}当心点，老姐。"
+
+[scene84jaketestimony1.script.txt:38] <对话>
+[原文] "A bull not part of the herd{n}won't always play by the rules."
+[译文] "不在牛群里的公牛{n}可不一定守规矩。"
+
+[scene84jaketestimony1.script.txt:41] <对话>
+[原文] "{prosecutor}Hmph.{p30}{n}I wouldn't be surprised if you haven't{n}heard, but this is my last trial..."
+[译文] "哼。{p30}{n}你没听说过也不奇怪，{n}不过这是我最后一场审判了……"
+
+[scene84jaketestimony1.script.txt:42] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 10 10}I have free reins to be{n}as rough as I want with you!
+[译文] "{sfx /Smack.ogg}{f}{s 10 10}我可以对你为所欲为，{n}毫无顾忌！"
+
+[scene84jaketestimony1.script.txt:45] <对话>
+[原文] "Hey, Polly, as long as the police and{n}prosecutor are at each other's throats,{n}they won't be at Erlenmeyer's!"
+[译文] "嘿，法介，只要警方和{n}检察官互相掐起来，{n}他们就没空对付罪幸绍平了！"
+
+[scene84jaketestimony1.script.txt:47] <对话>
+[原文] "{c099}(We can only hope...)"
+[译文] "{c099}（但愿如此吧……）"
+
+[scene84jaketestimony1.script.txt:50] <对话>
+[原文] "{witness}{enormal}Seems like this'll be a wild ride.{n}Never a dull moment here."
+[译文] "{enormal}看来这会是一场狂野之旅。{n}这里从来不会无聊。"
+
+[scene84jaketestimony1.script.txt:53] <对话>
+[原文] "{judge}I think it's about time this{n}rodeo got started, then!"
+[译文] "那么，这场{n}牛仔竞技该开场了！"
+
+[scene84jaketestimony1.script.txt:62] <对话>
+[原文] "{n}{c900}{center}--It Had to be Him, Pardner--"
+[译文] "{n}{c900}{center}——绝对是他，老兄。"
+
+[scene84jaketestimony1.script.txt:71] <对话>
+[原文] "{witness}{enormal}Judge Chambers was trampled by his{n}own steed in Forest Bones Cemetery{n}at around 1 AM."
+[译文] "{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+
+[scene84jaketestimony1.script.txt:76] <对话>
+[原文] "{witness}{eserious}The victim's trusty steed called the{n}sheriffs, and at the same time the old{n}dog's flame was blown out."
+[译文] "{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+
+[scene84jaketestimony1.script.txt:81] <对话>
+[原文] "{witness}{enoeyes}The only hombres at the{n}boneyard were the victim and{n}the defendant."
+[译文] "{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+
+[scene84jaketestimony1.script.txt:86] <对话>
+[原文] "{witness}{enormal}Erlenmeyer left a trail as{n}clear as day all over the keys and{n}steering wheel..."
+[译文] "{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+
+[scene84jaketestimony1.script.txt:91] <对话>
+[原文] "{witness}{enormal}And that trail led to {n}Erlenmeyer himself, dozin' in{n}the victim's blood.
+[译文] "{enormal}这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+
+[scene84jaketestimony1.script.txt:98] <对话>
+[原文] "{sfx/Key.ogg}{f]Don't you find it strange that{n}the scientist-wannabe isn't{n}here?{p30} Something's off..."
+[译文] "{sfx/Key.ogg}{f}你不觉得奇怪吗？那个想当科学搜查官的家伙{n}居然没来。{p30}有点不对劲……"
+
+[scene84jaketestimony1.script.txt:100] <对话>
+[原文] "Yeah, I have that feeling too.{n}I hope Ema's okay."
+[译文] "嗯，我也有同感。{n}希望茜没事。"
+
+[scene84jaketestimony1.script.txt:101] <对话>
+[原文] "...{p30} But for now, we need to{n}concentrate on this guy."
+[译文] "……{p30}但现在，我们得{n}集中精力对付这家伙。"
+
+[scene84jaketestimony1.script.txt:102] <对话>
+[原文] "For a placeholder detective that{n}was just reinstated, he sure knows{n}his stuff..."
+[译文] "之前听成步堂先生提起过他，{n}一个刚复职的临时刑警，{n}对案子居然这么了解……"
+
+[scene84jaketestimony1.script.txt:105] <对话>
+[原文] "{sfx /Ding.ogg}{f}He was the Chief of Police,{n}y'know."
+[译文] "{sfx /Ding.ogg}{f}他可是前警察局长。"
+
+[scene84jaketestimony1.script.txt:107] <对话>
+[原文] "It's going to be tricky to{n}find a contradiction in his{n}testimony."
+[译文] "想从他的证词里{n}找出矛盾，恐怕不容易。"
+
+[scene84jaketestimony1.script.txt:108] <对话>
+[原文] "{c099}(But if Erlenmeyer is innocent,{n}there has to be one!)"
+[译文] "{c099}（可要是罪幸绍平真是无辜的，{n}就一定能找到！）"
+
+[scene84jaketestimony1.script.txt:117] <对话>
+[原文] "{defense}{enormal-nobrac}By his{sfx /Ding.ogg} "steed"{p30}{ethinking-nobrac} you mean{n}his car, right?"
+[译文] "{enormal-nobrac}您说的{sfx /Ding.ogg}“座驾”{p30}{ethinking-nobrac}是指他的车，对吧？"
+
+[scene84jaketestimony1.script.txt:120] <对话>
+[原文] "{witness}{enormal}Seems like our little{n}jackalope hasn't done his{n}research."
+[译文] "{enormal}看来咱们这只小长耳兔{n}功课还没做足啊。"
+
+[scene84jaketestimony1.script.txt:123] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}I-I have! I'm just...{p40}{n}not used to your...{p40}{n}manner of speech."
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}我、我做足了！只是……{p40}{n}还不太习惯您那种……{p40}{n}说话方式。"
+
+[scene84jaketestimony1.script.txt:126] <对话>
+[原文] "{witness}{enormal}You'd get caught in a snare{n}with your first step in Texas,{n}pardner."
+[译文] "{enormal}你踏上得克萨斯的第一步，就会踩进陷阱，{n}老兄。"
+
+[scene84jaketestimony1.script.txt:129] <对话>
+[原文] "{judge}Please answer the question,{n}Detective."
+[译文] "请回答问题，{n}刑警。"
+
+[scene84jaketestimony1.script.txt:132] <对话>
+[原文] "{witness}{enormal}Yes, it was the victim's{n}car."
+[译文] "{enormal}没错，就是受害人的车。"
+
+[scene84jaketestimony1.script.txt:135] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Key.ogg}{f}But isn't that strange?"
+[译文] "{ethinking-nobrac}{sfx /Key.ogg}{f}可这不奇怪吗？"
+
+[scene84jaketestimony1.script.txt:136] <对话>
+[原文] "{enormal-nobrac}After all, this isn't{n}consistent with Erlenmeyer's usual{n}modus operandi!"
+[译文] "{enormal-nobrac}毕竟，这跟罪幸绍平{n}一贯的作案手法对不上啊！"
+
+[scene84jaketestimony1.script.txt:137] <对话>
+[原文] "I would say this proves the{n}murder wasn't premeditated."
+[译文] "所以这恰恰说明，这起谋杀{n}并非预谋。"
+
+[scene84jaketestimony1.script.txt:140] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}{f}Don't hop too far too{n}fast, Jack."
+[译文] "{emad}{sfx/gunshot2.wav}{f}别急着下结论，{n}小鬼。"
+
+[scene84jaketestimony1.script.txt:142] <对话>
+[原文] "{witness}{enormal}Our little theory goes{n}a bit like this..."
+[译文] "{enormal}我们的小推论{n}大概就是这么回事……"
+
+[scene84jaketestimony1.script.txt:143] <对话>
+[原文] "The victim was knocked unconscious{n}by being banged against the car,"
+[译文] "受害人被撞到车上{n}，当场失去意识，"
+
+[scene84jaketestimony1.script.txt:144] <对话>
+[原文] "which activated the alarm."
+[译文] "这一撞触发了汽车警报。"
+
+[scene84jaketestimony1.script.txt:145] <对话>
+[原文] "Erlenmeyer had to rush, which is{n}why he used the car instead{n}of his usual method."
+[译文] "罪幸绍平必须抓紧时间，{n}所以才改用汽车，{n}没使他一贯的手法。"
+
+[scene84jaketestimony1.script.txt:146] <对话>
+[原文] "Just 'cause he didn't intend to kill{n}him with the car, doesn't mean he{n}didn't intend to kill him at all!"
+[译文] "就算他没打算用车杀他，{n}也不代表他没打算杀他！"
+
+[scene84jaketestimony1.script.txt:149] <对话>
+[原文] "{prosecutor}I have to say, you're doing{n}better than I expected,{n}Detective."
+[译文] "我得说，你干得比{n}我预想的要好，{n}刑警。"
+
+[scene84jaketestimony1.script.txt:152] <对话>
+[原文] "{witness}{enormal}It's what I do, Jessie."
+[译文] "{enormal}这是我的本职工作，老姐。"
+
+[scene84jaketestimony1.script.txt:155] <对话>
+[原文] "{sfx /Ding.ogg}Hey, if Poole is Jessie and{n}you're Jack, I wonder{n}what I'll be!"
+[译文] "{sfx /Ding.ogg}嘿，要是直秤算老姐，{n}你算小鬼，那我{n}算什么呀！"
+
+[scene84jaketestimony1.script.txt:157] <对话>
+[原文] "Don't catch his attention,{n}and you hopefully won't find{n}out."
+[译文] "别引起他注意，{n}你就有希望不用知道了。"
+
+[scene84jaketestimony1.script.txt:160] <对话>
+[原文] "{sfx /Smack.ogg}{f}Some girls like rugged,{n}Western looks y'know."
+[译文] "{sfx /Smack.ogg}{f}要知道，有些女孩子{n}就喜欢粗犷的西部长相呢。"
+
+[scene84jaketestimony1.script.txt:162] <对话>
+[原文] "{c099}(And some girls like guys{n}grounded in reality.)"
+[译文] "{c099}（而有些女孩子就喜欢{n}脚踏实地的男人。）"
+
+[scene84jaketestimony1.script.txt:165] <对话>
+[原文] "{prosecutor}So how did you know the{n}time of death?"
+[译文] "那你是怎么知道{n}死亡时间的？"
+
+[scene84jaketestimony1.script.txt:175] <对话>
+[原文] "{defense}{ethinking-nobrac}Just to clarify, you mean..."
+[译文] "{ethinking-nobrac}澄清一下，您的意思是……"
+
+[scene84jaketestimony1.script.txt:176] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}'Chambers' car alarm alerted the{n}police, which is how we know the{n}time of death."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}“述之的车警报通知了{n}警方，我们因此知道了{n}死亡时间”。"
+
+[scene84jaketestimony1.script.txt:179] <对话>
+[原文] "{witness}{enormal}You got good antlers on yer{n}head, Jack."
+[译文] "{enormal}你脑袋上那对角长得不错啊，{n}小鬼。"
+
+[scene84jaketestimony1.script.txt:182] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Ding.ogg}{f}But how did Erlenmeyer know{n}that the car alarm contacted the{n}police?"
+[译文] "{ethinking-nobrac}{sfx /Ding.ogg}{f}但罪幸绍平怎么知道{n}汽车警报会通知警方？"
+
+[scene84jaketestimony1.script.txt:183] <对话>
+[原文] "{enormal-nobrac}Not many cars have that feature."
+[译文] "{enormal-nobrac}有这种功能的车可不多。"
+
+[scene84jaketestimony1.script.txt:186] <对话>
+[原文] "{witness}{enormal}{sfx /Ding.ogg}{f}Maybe when the police answered?"
+[译文] "{enormal}{sfx /Ding.ogg}{f}也许是警方接电话的时候？"
+
+[scene84jaketestimony1.script.txt:187] <对话>
+[原文] "If I were an outlaw, "police"{n}wouldn't exactly be my favorite{n}word."
+[译文] "如果我是个不法之徒，{n}“警察”可不是我喜欢的词。"
+
+[scene84jaketestimony1.script.txt:190] <对话>
+[原文] "{defense}{enormal-nobrac}I see...{p90}{ethinking-nobrac}{sfx /Ding.ogg}{f} interesting."
+[译文] "{enormal-nobrac}我明白了……{p90}{ethinking-nobrac}{sfx /Ding.ogg}{f}有意思。"
+
+[scene84jaketestimony1.script.txt:193] <对话>
+[原文] "{prosecutor}...I must compliment you,{n}Antennas."
+[译文] "……我得夸你一句，{n}天线头。"
+
+[scene84jaketestimony1.script.txt:194] <对话>
+[原文] "That was the most convincing make-{n}{sfx /Smack.ogg}{f}myself-{sfx /Smack.ogg}{f}look-{sfx /Smack.ogg}{f}incompetent-{n}to-{p30}{next}"
+[译文] "那真是最令人信服的{sfx /Smack.ogg}{f}装-{sfx /Smack.ogg}{f}傻-{sfx /Smack.ogg}{f}"
+
+[scene84jaketestimony1.script.txt:195] <对话>
+[原文] "-get-{sfx /Smack.ogg}{f}the-prosecutor-{sfx /Smack.ogg}{f}to-{n}underestimate-{sfx /Smack.ogg}{f}me ploy..."
+[译文] "-让-{p30}-检-{sfx /Smack.ogg}{f}方-{n}{sfx /Smack.ogg}{f}轻-敌-{sfx /Smack.ogg}{f}的计谋了……"
+
+[scene84jaketestimony1.script.txt:196] <对话>
+[原文] "{sfx /Smack.ogg}{s}But I won't fall for it!"
+[译文] "{sfx /Smack.ogg}{s}但我不会上当！"
+
+[scene84jaketestimony1.script.txt:200] <对话>
+[原文] "{defense}{esweats-nobrac}{c099}(Should I be quiet and keep the{n}false respect, or speak up and take a{n}little real respect?)"
+[译文] "{esweats-nobrac}{c099}（我是该闭嘴，保住这份虚假的尊重，{n}还是开口争取一点真正的尊重？）"
+
+[scene84jaketestimony1.script.txt:203] <对话>
+[原文] "{prosecutor}Please continue.{n}Is there anyone else who could{n}have possibly committed this crime?"
+[译文] "请继续。{n}还有别人可能{n}犯下这桩罪行吗？"
+
+[scene84jaketestimony1.script.txt:213] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Ding.ogg}{f}How can you know that?"
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}你凭什么这么肯定？"
+
+[scene84jaketestimony1.script.txt:216] <对话>
+[原文] "{witness}{emad}Do you see many people at{n}a graveyard at 1 AM?"
+[译文] "{emad}你觉得凌晨1点的墓地{n}能看见几个人？"
+
+[scene84jaketestimony1.script.txt:218] <对话>
+[原文] "{witness}{enormal}I certainly don't."
+[译文] "{enormal}反正我一个都没见过。"
+
+[scene84jaketestimony1.script.txt:221] <对话>
+[原文] "{judge}I don't either."
+[译文] "我也是。"
+
+[scene84jaketestimony1.script.txt:222] <对话>
+[原文] "Of course, that could be because I{n}don't wander around graveyards{n}at one in the morning..."
+[译文] "当然，也可能是因为我{n}从来不会凌晨一点{n}跑去墓地闲逛……"
+
+[scene84jaketestimony1.script.txt:225] <对话>
+[原文] "{prosecutor}Although there is a slim{n}possibility someone else was there..."
+[译文] "就算真有别人{n}在那儿，可能性也微乎其微……"
+
+[scene84jaketestimony1.script.txt:226] <对话>
+[原文] "{sfx /Ding.ogg}{f}There were no traces of anyone{n}else there!"
+[译文] "{sfx /Ding.ogg}{f}可现场根本没有第三个人的痕迹！"
+
+[scene84jaketestimony1.script.txt:227] <对话>
+[原文] "No fingerprints, no blood, nothing..."
+[译文] "没有指纹，没有血迹，什么都没有……"
+
+[scene84jaketestimony1.script.txt:228] <对话>
+[原文] "It is the defense's job to back{n}up their claim of a third{n}person,"
+[译文] "要证明存在第三个人，{n}是辩方的责任，"
+
+[scene84jaketestimony1.script.txt:229] <对话>
+[原文] "but of course they {f}don't{n}have the evidence to do that."
+[译文] "可他们当然{f}拿不出{n}证据。"
+
+[scene84jaketestimony1.script.txt:230] <对话>
+[原文] "Detective, continue your testimony!"
+[译文] "刑警，继续作证！"
+
+[scene84jaketestimony1.script.txt:234] <对话>
+[原文] "{defense}{esweats-nobrac}{c099}{sfx /Shock.ogg}(She didn't even let me{n}respond! {p90}...She's completely right,{n}but still...)"
+[译文] "{esweats-nobrac}{c099}{sfx /Shock.ogg}（她连让我{n}反驳的机会都不给！{p90}……她说得一点没错，{n}可是……）"
+
+[scene84jaketestimony1.script.txt:244] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Key.ogg}{f}What sort of "trail" did{n}Erlenmeyer leave?"
+[译文] "{enormal-nobrac}{sfx /Key.ogg}{f}罪幸绍平到底留下了什么样的{n}“痕迹”？"
+
+[scene84jaketestimony1.script.txt:247] <对话>
+[原文] "{witness}{enormal}{c900}Fingerprints.{p20}{c} They were crystal clear,{n}so there's no doubt that they{n}were Erlenmeyer's."
+[译文] "{enormal}{c900}指纹。{p20}{c}清清楚楚，{n}毫无疑问就是罪幸绍平的。"
+
+[scene84jaketestimony1.script.txt:250] <对话>
+[原文] "{defense}{enormal-nobrac}But they could've been planted there!"
+[译文] "{enormal-nobrac}可这些指纹也可能是栽赃的！"
+
+[scene84jaketestimony1.script.txt:255] <对话>
+[原文] "{prosecutor}{sfx /Key.ogg}{f}By whom?{p30} Only the victim{n}and defendant were at the scene!"
+[译文] "{sfx /Key.ogg}{f}谁栽的？{p30}现场只有{n}被害人和被告！"
+
+[scene84jaketestimony1.script.txt:258] <对话>
+[原文] "{defense}{enormal-nobrac}I'm not--{p30}{next}"
+[译文] "{enormal-nobrac}我不是——{p30}{next}"
+
+[scene84jaketestimony1.script.txt:261] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s 5 5}{f}Besides, it's not that{n}easy to just go and plant{n}fingerprints."
+[译文] "{sfx /Smack.ogg}{s 5 5}{f}再说，栽赃指纹{n}可没那么容易。"
+
+[scene84jaketestimony1.script.txt:264] <对话>
+[原文] "{defense}{enormal-nobrac}It may--{p30}{next}"
+[译文] "{enormal-nobrac}这也许——{p30}{next}"
+
+[scene84jaketestimony1.script.txt:267] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s 8 8}{f}The only people who could{n}have done that is the forensics{n}team."
+[译文] "{sfx /Smack.ogg}{s 8 8}{f}况且，要栽赃指纹{n}可不是那么容易的事。"
+
+[scene84jaketestimony1.script.txt:270] <对话>
+[原文] "{defense}{esweats-nobrac}Can I--{p30}{next}"
+[译文] "我能——{esweats-nobrac}{p30}{next}"
+
+[scene84jaketestimony1.script.txt:273] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s 10 10}{f}Can you accuse these innocent,{n}hardworking police officers{n}of tampering with evidence?"
+[译文] "{sfx /Smack.ogg}{s 10 10}{f}你难道要指控这些无辜、{n}辛勤工作的警察{n}篡改证据吗？"
+
+[scene84jaketestimony1.script.txt:274] <对话>
+[原文] "Of course not!{p40} {sfx/Bwaaah.ogg}{s 10 10}I won't let you!"
+[译文] "当然不能！{p40} {sfx/Bwaaah.ogg}{s 10 10}我绝不允许你这么做！"
+
+[scene84jaketestimony1.script.txt:277] <对话>
+[原文] "{judge}{sfx /Smack.ogg{f}Mr. Justice, please don't go{n}about making crazy accusations,{n}especially against the police!"
+[译文] "{sfx /Smack.ogg}{f}正义小弟，别乱扣帽子，{n}{n}尤其别冲着警方来！"
+
+[scene84jaketestimony1.script.txt:280] <对话>
+[原文] "{defense}{enormal-nobrac}Hey!{p30}{n}Poole is the one who made{n}all the wild conjectures."
+[译文] "{enormal-nobrac}嘿！{p30}{n}那些疯狂的推测可都是直秤秀提出的。"
+
+[scene84jaketestimony1.script.txt:283] <对话>
+[原文] "{prosecutor}I denied all the wild{n}conjectures you were about to{n}make."
+[译文] "你接下来要说的那些疯狂推测，{n}我全都否定了。"
+
+[scene84jaketestimony1.script.txt:286] <对话>
+[原文] "{defense}{enormal-nobrac}How can you know what--{p30}{next}"
+[译文] "{enormal-nobrac}你怎么知道我要说——{p30}{next}"
+
+[scene84jaketestimony1.script.txt:289] <对话>
+[原文] "{judge}{sfx /Bwaaah.ogg}{s 10 10}{f}Settle down, you two!{p30}"
+[译文] "{sfx /Bwaaah.ogg}{s 10 10}{f}都给我安静，你们两个！{p30}"
+
+[scene84jaketestimony1.script.txt:290] <对话>
+[原文] ""Erlenmeyer left those fingerprints" is{n}a much simpler explanation than{n}someone planting them..."
+[译文] "“指纹是罪幸绍平留下的”{n}总比“有人栽赃”来得简单……"
+
+[scene84jaketestimony1.script.txt:291] <对话>
+[原文] "And by Ockham's Razor,{n}that is what is easiest to{n}accept."
+[译文] "按被告心理档案里的{n}麦卡尼 斯坦伯格 测试报告，{n}这个说法最容易让人接受。"
+
+[scene84jaketestimony1.script.txt:292] <对话>
+[原文] "So unless either if you has any {n}evidence refuting this theory, that{n}is the court's opinion at this time."
+[译文] "所以，除非你们哪一方能拿出证据{n}推翻这个说法，{n}否则本庭目前就采信它。"
+
+[scene84jaketestimony1.script.txt:295] <对话>
+[原文] "{prosecutor}Your Honor, the prosecution only{n}has evidence supporting that theory."
+[译文] "法官大人，检方手上的证据{n}全都支持这个说法。"
+
+[scene84jaketestimony1.script.txt:298] <对话>
+[原文] "{defense}{enormal-nobrac}The defense...{p30}{esweats-nobrac}will {f}keep{n}you posted, Your Honor."
+[译文] "{enormal-nobrac}辩方……{p30}{esweats-nobrac}会{f}随时{n}向您汇报进展，法官大人。"
+
+[scene84jaketestimony1.script.txt:301] <对话>
+[原文] "{prosecutor}Detective, where did you find the{n}victim?"
+[译文] "刑警，你们是在哪儿{n}发现被害人的？"
+
+[scene84jaketestimony1.script.txt:304] <对话>
+[原文] "{witness}{enormal}{sfx /Key.ogg}Heh..."
+[译文] "{enormal}{sfx /Key.ogg}呵呵……"
+
+[scene84jaketestimony1.script.txt:307] <对话>
+[原文] "{prosecutor}...{sfx /Ding.ogg}{f}What?"
+[译文] "……{sfx /Ding.ogg}{f}什么意思？"
+
+[scene84jaketestimony1.script.txt:310] <对话>
+[原文] "{witness}{enormal}I didn't expect a little jackalope{n}to hop circles around you{n}like that, Jessie."
+[译文] "{enormal}真没想到，一只小长耳兔{n}就能把你耍得团团转，{n}老姐。"
+
+[scene84jaketestimony1.script.txt:313] <对话>
+[原文] "{prosecutor}{p60}...Just answer the question."
+[译文] "{p60}……回答我的问题。"
+
+[scene84jaketestimony1.script.txt:323] <对话>
+[原文] "{defense}{enormal-nobrac}So Erlenmeyer was found{n}{sfx /Key.ogg}{f}{c900}unconscious?"
+[译文] "{enormal-nobrac}也就是说，罪幸绍平被发现的时候{n}{sfx /Key.ogg}{f}{c900}是昏迷的？"
+
+[scene84jaketestimony1.script.txt:326] <对话>
+[原文] "{witness}{enormal}That's what I said."
+[译文] "{enormal}我就是这么说的。"
+
+[scene84jaketestimony1.script.txt:329] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Key.ogg}{f}So why was he unconscious?"
+[译文] "{ethinking-nobrac}{sfx /Key.ogg}{f}那他怎么会昏迷？"
+
+[scene84jaketestimony1.script.txt:332] <对话>
+[原文] "{witness}{enormal}I reckon from the shock of{n}killin' the old dog."
+[译文] "{enormal}大概是杀了{n}那老家伙，冲击太大吧。"
+
+[scene84jaketestimony1.script.txt:335] <对话>
+[原文] "{defense}{ehandsondesk-nobrac(blink)}{c099}(This is starting to sound like{n}two days ago...)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（这话听着，怎么有点像{n}两天前那件事……）"
+
+[scene84jaketestimony1.script.txt:336] <对话>
+[原文] "{edocument-nobrac}But that doesn't make sense."
+[译文] "{edocument-nobrac}可这说不通啊。"
+
+[scene84jaketestimony1.script.txt:337] <对话>
+[原文] "If he is a sadistic serial killer,{n}and Mr. Chambers was his{n}thirteenth victim,"
+[译文] "如果他真是个以虐杀为乐的连环杀手，{n}而述之先生是他的{n}第十三个目标——"
+
+[scene84jaketestimony1.script.txt:338] <对话>
+[原文] "{econfident-nobrac}{sfx /Key.ogg}{f}why would he have a reaction{n}like that?"
+[译文] "{econfident-nobrac}{sfx /Key.ogg}{f}那他为什么会有{n}那种反应？"
+
+[scene84jaketestimony1.script.txt:341] <对话>
+[原文] "{prosecutor}You're thinking about this the{n}wrong way."
+[译文] "你的思路方向错了。"
+
+[scene84jaketestimony1.script.txt:342] <对话>
+[原文] "He wasn't shocked because he{n}couldn't believe what he{n}had done."
+[译文] "你的思路跑偏了。他那么震惊，不是因为他{n}不敢相信自己干了什么。"
+
+[scene84jaketestimony1.script.txt:343] <对话>
+[原文] "He was shocked because {sfx /Key.ogg}{f}{c900}he{n}realized he would get caught{c}."
+[译文] "他震惊，是因为{sfx /Key.ogg}{f}{c900}他意识到自己跑不掉了{c}。"
+
+[scene84jaketestimony1.script.txt:344] <对话>
+[原文] "The reason Erlenmeyer was able to{n}escape punishment before was{n}because he hid his victims' bodies,"
+[译文] "罪幸绍平以前能一次次逃脱制裁，{n}靠的就是藏匿受害者尸体、"
+
+[scene84jaketestimony1.script.txt:345] <对话>
+[原文] "destroying a lot of evidence. "
+[译文] "销毁大量证据。"
+
+[scene84jaketestimony1.script.txt:346] <对话>
+[原文] "But with the police on his way, he{n}realized he didn't have time{n}to cover up his crime."
+[译文] "可警察赶到时，他{n}才发现自己根本没时间{n}善后了。"
+
+[scene84jaketestimony1.script.txt:347] <对话>
+[原文] "He was used to everything going{n}according to plan,"
+[译文] "他这人，凡事都得{n}按计划走才行，"
+
+[scene84jaketestimony1.script.txt:348] <对话>
+[原文] "and couldn't handle the stress of{n}that unexpected factor."
+[译文] "一冒出意外因素，{n}他就扛不住那份压力。"
+
+[scene84jaketestimony1.script.txt:351] <对话>
+[原文] "{judge}That sounds plausible enough{n}to me."
+[译文] "这么一说，{n}我觉得挺有道理。"
+
+[scene84jaketestimony1.script.txt:364] <对话>
+[原文] "{defense}{epointing-nobrac}This evidence clearly--{p30}{next}"
+[译文] "{epointing-nobrac}这份证据明摆着——{p30}{next}"
+
+[scene84jaketestimony1.script.txt:367] <对话>
+[原文] "{witness}{emad}{sfx /Ding.ogg}{f}Whoa there, Jack.{n}You callin' me a liar?"
+[译文] "{emad}{sfx /Ding.ogg}{f}等等，小子。{n}你是在说我撒谎？"
+
+[scene84jaketestimony1.script.txt:370] <对话>
+[原文] "{defense}{enormal-nobrac}Well, not a liar per se,{n}but--{p30}{next}"
+[译文] "{enormal-nobrac}呃，倒不算撒谎，{n}只是——{p30}{next}"
+
+[scene84jaketestimony1.script.txt:373] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}{f}'Cause they'd shoot you for that{n}in Texas!"
+[译文] "{emad}{sfx/gunshot2.wav}{f}要搁得克萨斯，{n}光凭这个就能把你毙了！"
+
+[scene84jaketestimony1.script.txt:376] <对话>
+[原文] "{judge}Now, now, let's hear Mr. Justice out{n}before we condemn him.{n}So what's your evidence?"
+[译文] "行了行了，先别急着定罪，{n}听听正义小弟怎么说。{n}你的证据呢？"
+
+[scene84jaketestimony1.script.txt:379] <对话>
+[原文] "{defense}{esweats-nobrac}It's...{p50} this, Your Honor."
+[译文] "{esweats-nobrac}是……{p50}就是这个，法官大人。"
+
+[scene84jaketestimony1.script.txt:382] <对话>
+[原文] "{judge}{enormal(blink){p40}...{f}BANG!"
+[译文] "{enormal(blink)}{p40}……{f}砰！"
+
+[scene84jaketestimony1.script.txt:388] <对话>
+[原文] "{helper}I think this detective might be having{n}too much of an influence."
+[译文] "这位刑警的{n}影响力，未免也太大了点。"
+
+[scene84jaketestimony1.script.txt:398] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene84jaketestimony1.script.txt:399] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene84jaketestimony1.script.txt:400] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene84jaketestimony1.script.txt:404] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene84jaketestimony1.script.txt:407] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene84jaketestimony1.script.txt:411] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene84jaketestimony1.script.txt:414] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene84jaketestimony1.script.txt:415] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene84jaketestimony1.script.txt:417] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene84jaketestimony1.script.txt:418] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene84jaketestimony1.script.txt:419] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

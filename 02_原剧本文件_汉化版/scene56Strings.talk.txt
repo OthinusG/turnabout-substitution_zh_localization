@@ -1,0 +1,187 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+set _show_back_button true
+set _show_back_button true
+list scene56Stringstalk
+li 你为什么要这么做？
+
+flag whydidyoudoit whydidyoudoit
+label scene56stringstalk2
+
+flag justice justice
+label scene56stringstalk3
+
+showlist
+menu scene56Strings
+
+label whydidyoudoit
+li 正义?
+goto scene56stringstalk2
+
+label justice
+li 绍平，是无辜的？
+goto scene56stringstalk3
+#end menu
+
+label 你为什么要这么做?
+fg detentionfg loops=0 nowait
+char Strings fade e=normal
+char apollo hide
+"高旋草法官，你为什么要大费周章地{n}安排罪幸越狱，"
+"然后又为了伪造他的死而嫁祸给述之？"
+char Strings e=normal
+"有两个原因。第一，{n}是为了我儿子。他有时候{n}是有点不开窍，"
+"可论法律，他是真正的天才。{n}我看得出来，他完全有资格{n}审理那些大案要案，"
+"但别人总是告诉他，{n}和述之比起来，{n}述之经验更丰富。"
+"没人为我的职业生涯铺路，{n}可我的儿子{n}毕竟还是个孩子。"
+"他心里有一种软弱，{n}让他无法相信自己……"
+"他只需要有人推一把，{n}就能把那惊人的潜力发挥到极致。"
+"也许我想的是，如果我在这方面拉他一把，{n}就能让他避免重蹈我的覆辙……"
+char apollo hide
+"你到现在还能装出{n}一副大公无私的样子？"
+"你差点毁了一个善良无辜的人的生活。{n}这种事你怎么洗都洗不白！"
+char Strings e=normal
+"你说他是个好人?{n}但你对这个人到底了解多少呢?
+"那个一直审理你所有案子的法官，{n}你又了解多少？"
+char Rhea hide
+"我很了解他。他对我来说{n}就像慈爱的祖父——{n}他连只苍蝇都不会伤害！"
+char Strings e=normal
+"唉，恐怕还有很多事{n}你根本不知道。作为普通人的述之，{n}和作为法官的述之，"
+"完全是两个人。恐怕，{n}后者过去干过一些{n}不可原谅的事。"
+char apollo hide
+"我……{p40}我不信{sfx/Shock.ogg}{s}会有这种事！"
+char Strings e=normal
+"当然。我从没说过{n}这容易接受，但我告诉你的{n}就是真相。"
+"述之只有在对自己毫无风险的时候，{n}才会做出正确的决定。"
+"为了保全自己，{n}他甚至不惜牺牲别人……{p60}{n}说实话，真让人恶心。"
+char apollo hide
+"你是在暗示他眼睁睁看着{n}无辜的人被定罪？"
+char Strings e=normal
+"我只想说，{n}这个人根本不配得到你对他{n}那份崇高的敬意。"
+"审理重案的法官{n}该不该终身任职，一直有争议，{n}因为心智会跟身体一起衰老"
+"亚里士多德就说过这样的话。{n}这座城市需要一位新法官，{n}一位履历清白的新法官。"
+"我不过是做了该做的事，{n}让这一切成真。"
+char Rhea hide
+"你真是个卑鄙小人。"
+char Strings e=normal
+"先别急着下结论。{n}我话还没说完呢。"
+"我这么做还有另一个原因，{n}一个远远超出{n}个人利益的原因。"
+"我做的这一切……{p40}都是为了{c900}正义。"
+setflag whydidyoudoit
+char nothing
+goto top
+
+label 正义?
+fg detentionfg loops=0 nowait
+char Strings fade
+char apollo hide
+"为了正义？你做的这些？"
+char Strings e=thinking
+"不，我不是为了你，{n}王泥喜律师。我指的是一个理念，{n}一种信念。"
+"古代文明对正义的重视程度，{n}远不是当今时代能比的。"
+char Strings e=normal
+"很明显，真相重于政治分歧{n}或是其他类似的无关紧要之事"
+"在那个年代。"
+"但如今的世道恰恰相反：{n}有罪或无罪只能屈居次要地位，"
+"可如今恰恰相反：{n}有罪还是无罪反倒成了次要的，"
+"一个无辜的人，常常会因为{n}法律或政治环境的摆布{n}而被判有罪。"
+"太多人早就忘了{n}正义到底是什么，"
+"任由自己被外界的影响一点点腐蚀。"
+"像述之这样的法官，{n}关心的只有自己，哪管{n}受审的人死活。"
+"我们记下了先祖的言辞，{n}却把他们的理想忘得一干二净。"
+"宁可错放罪犯，{n}也绝不能错判无辜，{n}伏尔泰早就这么说过。"
+char apollo hide
+"说得倒好听，可{n}你是什么货色，早就一清二楚了！"
+"你说得倒好听，可{n}你是什么货色，早就一清二楚了！"
+"你嘴上挂着正义之类的价值观，可{n}到头来，还不是全为了你自己的利益。"
+char Strings e=normal
+"只要能往上爬，你就在别人背后捅刀子，{n}就像你对述之做的那样！"
+"你以为我{n}不了解自己吗？"
+"所以我下定决心，{n}不管付出什么代价，都要证明{n}我的信念是真的。"
+"所以我现在才会{n}坐在看守所里，接受你们的质问。"
+"我不再空谈行善，{n}而是付诸行动。可我换来的，{n}却全是蔑视。"
+"不过这也在意料之中。说到底，{n}你们俩都轮不到{n}来审判我的命运。"
+char Rhea hide
+"放走一个杀人犯，{n}你凭什么觉得自己是在行善？"
+char Strings e=thinking
+"{sfx/sfx general/sfx-realization.wav}杀人犯？所谓杀人犯，{n}是杀了人的人。"
+char Strings e=normal
+"罪幸绝对没干过这种事，"
+"我甚至怀疑他{n}根本没那个能力。"
+char apollo hide
+"你怎么能这么肯定{n}罪幸是无辜的？"
+setflag justice
+char nothing
+goto top
+
+label 绍平，是无辜的?
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+fg detentionfg loops=0 nowait
+char Strings fade e=normal
+"但凡神智正常的人，{n}都不会觉得那个人有罪。"
+char apollo hide
+"可罪幸已经认罪了啊！"
+char Rhea hide
+"别忘了，还有{n}一堆著名心理学家诊断他是反社会人格。"
+char Strings e=normal
+"换句话说，你也可以认为，{n}他是因为认了罪才被诊断成反社会人格的。"
+"很明显，他至少{n}精神不太稳定。"
+"可他的证词里，{n}压根没有半点能证明他自己犯罪的证据。"
+"你知道那起案子是{n}怎么查的吗？"
+"那是对正义最骇人听闻的亵渎。"
+"警方急着要线索，{n}政府那边又压得他们喘不过气。"
+"那几起诡异的半身像连环杀人案，谁也说不清是怎么回事。"
+"可怕就可怕在，{n}它看起来毫无意义，{n}几乎是随机的。"
+"不管是线索还是挑受害者，{n}都毫无道理可言，就像散落的拼图碎片"
+"压根就不是同一盒里的。"
+"一切都显得……{p40}太随意了。{n}所以，当一个可怜、{n}精神不稳定的男人跑到"
+"警察局认罪时，{n}警方迫不及待就把他抓了。"
+"这样解释案件中的蹊跷之处，{n}总比去琢磨凶手到底想传达什么"
+"要省事得多。"
+char Rhea hide
+"可它并不像你说的那么随机。{n}毕竟，他是个科学老师，"
+"而且那些信息上写着{n}{c900}查尔斯·达尔文。"
+"这么一想，很难让人相信{n}这之间没有联系。"
+char apollo hide
+"是啊，这个解释听起来可比你的阴谋论{n}合理多了。"
+char Strings e=normal
+"但我相信还有另一种可能，{n}而它在当年的调查中被彻底忽视了。"
+"王泥喜律师，难道就没有这种可能吗——{n}这一连串罪案背后的凶手，{n}根本就没有疯？"
+"如果这个人只是……{p40}{n}{sfx/sfx general/sfx-realization.wav}{f}纯粹而明目张胆的邪恶呢？"
+char apollo hide
+"只是……{p40}{sfx/sfx general/sfx-realization.wav}邪恶？别开玩笑了，{n}{s}{sfx/sfx general/sfx-stab.wav}事情从来没这么简单。"
+char Strings e=normal
+"我儿子说过一句很贴切的话，{n}不过我不确定{n}这是哪位著名哲学家的原话。"
+"大意是：{n}有些人图的并不是金钱这种合乎逻辑的东西。"
+"他们收买不了，吓不倒，{n}说服不了，也没法跟他们谈条件。"
+"有些人，就是想看着世界燃烧。"
+char apollo hide
+"那么，真凶到底是谁？"
+char Rhea hide
+"哪个神智正常的人会到处杀人，{n}就为了图个乐子？"
+char Strings e=thinking
+"老实说，我不知道。{n}我没法证明，但我敢肯定："
+"这个案件的深处，{n}藏着一个黑暗的真相。"
+"我看不清它，但我知道它就在那里。"
+char apollo hide
+"可光凭直觉是不够的。{n}所有证据仍然指向罪幸。"
+"难道你不觉得，{n}真正不敢面对真相的人，其实是你自己吗？"
+char Strings e=normal
+"我早就知道，你会{n}犹豫要不要相信我。"
+"不过，只要你愿意放下对{n}这些案子的成见，"
+"另外，考虑一下我说的话，{n}我建议你去警察局{n}查阅一下HT5案件的档案。"
+"我想你会发现，关于那桩神秘的{n}半身像连环杀人案，{n}还有很多你不知道的事。"
+mus
+char apollo hide
+"好吧，也许我会去的。不管怎样，{n}感谢您抽时间{n}和我们谈话，高旋草法官。"
+char Strings e=normal
+"我想这次谈话{n}对咱们俩都有好处，{n}王泥喜律师。"
+"“长时间地观察事物，{n}会让你变得成熟，{n}让你有更深的理解。”"
+"梵高曾经这么说过。"
+mus 124 - Apollo Justice - Police Cell.ogg
+setflag erlenmeyer,innocent
+char nothing
+goto top

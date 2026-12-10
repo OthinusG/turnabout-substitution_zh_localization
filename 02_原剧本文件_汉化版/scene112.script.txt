@@ -1,0 +1,404 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+
+flag chosenodecisiveevidence tothedeusexmachina
+
+label faildecisiveevidence
+emo objects-nobrac name=dc
+defense
+"{sfx/Ding.ogg}{f}{s 10 10}审判长！{n}{p30}我有指控安挞番 政实的{c900}决定性证据{c}！"
+
+emo sweating name=wc
+scrollwitness
+"什—{p20}{sfx/Shock.ogg}{f}{s 15 15}什么？！{p30} 别—{p20}{f}{s 10 10}别装了，法介……{p25}{n}我们都知道你是在{f}{s 10 10}虚张声势……"
+
+emo confident-nobrac name=dc
+scrolldefense
+sfx /Key.ogg
+"{f}是吗？"
+
+emo serious name=jc
+judge
+"我不知道。{p30}出示你的{n}证据，我们就知道了。"
+
+emo handsondesk-nobrac name=dc
+defense
+"好的……{p30} {c099}(成败在此{s 10 10}一举！){c}"
+
+"{c090}我的{f}决定性证据就是……！"
+present fail=falsepresent
+
+label falsepresent
+emo smiling2 name=wc
+witness
+"……{p30}{sfx/Ding.ogg}{f}看吧？{p20}我就知道你在虚张声势。{ewink}{p60}{esmiling2}"
+
+emo serious name=jc
+judge
+"是的，那份证据什么也证明不了。"
+"我认为，是时候将本案{s 10 10}交由{n}陪审团裁决了！"
+script gameover
+
+label tothedeusexmachina
+mus
+emo handsondesk-nobrac name=dc
+defense
+"{s 10 10}{c099}(不——不要……{p20}她说得对……{p20}{n}我没有决定性的证据……)"
+
+emo smiling2 name=wc
+witness
+"你{sfx/Ding.ogg}{f}输了，法介。{p20}我想，真正的正义{n}就在这——{p30}{next}"
+
+char poole hide nametag=???
+"{sfx/Shing.ogg}{f}{s 15 15}没那么容易，安挞番！！"
+
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo surprised name=wc
+witness
+"{sfx/Ding.ogg}{f}{s 10 10}！！"
+
+mus 145 - Turnabout Substitution - Jessica Poole - To the Bitter End.ogg
+set _music_loop 145 - Turnabout Substitution - Jessica Poole - To the Bitter Endloop.ogg
+emo sarcastic name=pc
+prosecutor
+"……{p40}哼。你的{f}{s 10 10}导师要是看到你这样，{n}会失望的，{n}小弟！"
+
+emo thinking-nobrac name=dc
+scrolldefense
+set _speaking dc
+"{sfx/Key.ogg}{f}{c099}（嗯？{p20}成步堂先生？）"
+
+emo sarcastic name=pc
+scrollprosecutor
+"难道你真忘了{n}{sfx/Smack.ogg}{s 10 10}他干过些什么吗？"
+
+emo handsondesk-nobrac name=dc
+scrolldefense
+"……{p60} {sfx/Ding.ogg}{f}当然！{p30} 安挞番，你或许{n}够小心，{n}能让自己{f}安然无恙"
+"罪幸第一次受审那会儿，{n}确实如此，{f}可今时不同往日了。"
+
+emo sweating name=wc
+witness
+"{s 10 10}你在说什么？"
+
+emo handsondesk-nobrac name=dc
+defense
+"{c900}当然是{sfx/Key.ogg}{f}陪审团制度{c}了。"
+"我不一定需要{n}旁证或是决定性{n}证据……{p60}"
+"{sfx/Dunnn.ogg}{s 12 12}{f}只要能动摇{n}陪审员就够了！"
+
+emo surprised name=wc
+scrollwitness
+"{sfx/Ding.ogg}{f}{s 10 10}！{p60} ……{p30}没、{p20}{s 8 8}没关系。{p30} 我相信{n}像他们那么{f}聪明的人{n}，绝不会被你的谎言{s 8 8}骗到！"
+
+emo handsondesk-nobrac name=dc
+defense
+"我也相信他们不会被{s 10 10}你那些{n}{f}谎言骗到！"
+
+mus
+emo serious name=jc
+judge
+"{sfx/Smack.ogg}{s 10 10}别吵了，这种争吵毫无意义！"
+"既然检方和{n}辩方都已陈述完毕，{n}"
+"我认为现在该{n}{f}把本案交给{n}陪审团裁决了。"
+
+clear
+
+pause 200
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+"……{p50}{sfx/Ding.ogg}{f}陪审团评议结束！"
+
+emo handsondesk-nobrac name=dc
+defense
+"……{p30} {c099}（{s 10 10}就是现在，决定{n}真相的时刻。）"
+
+judge
+"投{n}{c900}“有罪”{c}票的陪审员人数是……{p80} {sfx/Key.ogg}{f}{c900}三{c}人。"
+
+emo thinking-nobrac name=dc
+defense
+"……{p25} {s 5 5}等等……{p25} 既然有{s 8 8}三名陪审员{n}投了{f}“有罪”票，那就说明有{s 10 10}三名陪审员{n}投了{f}“无罪”票！"
+
+prosecutor
+"3比3……{p30} {f}有意思。"
+
+emo handsondesk-nobrac name=dc
+defense
+"{f}{s 10 10}平局！{ethinking-nobrac}{p60}……平局的话{n}会怎么判？"
+
+emo serious name=jc
+judge
+"3比3平局的结果是……{p80}{n} {sfx/Owned.ogg}{f}{c900}有罪{c}判决。"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+
+emo ohshit-nobrac name=dc
+defense
+"{sfx/Dunnn.ogg}{s 20 20}什——么——？！{p30}{next}"
+
+emo serious name=jc
+judge
+"陪审团已经做出决定了。"
+"本法庭宣判被告人，{n}罪幸 绍平……{p60}{next}"
+
+mus
+fg HoldItAnim
+pause 60 script
+
+emo handsondesk name=dc
+defense
+set _speaking dc
+"{sfx/Awe.ogg}{f}{s 15 15}……！"
+
+emo sweating name=wc
+witness
+set _speaking wc
+"{sfx/Awe.ogg}{f}{s 15 15}……！"
+
+emo normal name=pc
+prosecutor
+set _speaking pc
+"{sfx/Awe.ogg}{f}{s 15 15}……！"
+
+# Clear Court for Ema
+
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Ema
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo mu name=wc
+witness
+"审判长，{sfx/Shing.ogg}{f}{s 20 20}现在还不能下判决！"
+
+emo sweats-nobrac name=dc
+defense
+"{sfx/Ding.ogg}{f}{s 10 10}茜！！{p20} {f}{s 10 10}你上哪儿去了？"
+
+emo normal name=wc
+witness
+"去调查安挞番女士了。{p30} 我{n}一直觉得{f}她这人不对劲。"
+"我搜了她的办公室，{n}找到了{sfx/Key.ogg}{f}三件证物。"
+
+# Clear Court for Rhea
+
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+emo mad name=wc
+witness
+"{sfx/Smack.ogg}{s 10 10}没那么容易！{p30} 陪审团{n}已经做出决定了！"
+
+emo thinking name=jc
+judge
+"……{p30}{sfx/Ding.ogg}{f}严格来说，只要判决{n}还没正式下达，{n}又出示了新证据，"
+"他们就可以更改{n}投票结果。"
+
+emo mad name=wc
+witness
+"{sfx/Bwaaah.ogg}{s 10 10}还有一个问题！{p30} 那些{n}证据是{s 10 10}非法取得的，所以{n}不该"
+"{s 10 10}给陪审员重新投票的{n}机会！"
+
+# Clear Court for Ema
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Ema
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo mu name=wc
+witness
+"{sfx/Ding.ogg}{f}事实上，安挞番女士，我这里有{n}一张搜查令，{n}签发人是{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+
+emo shocked name=jc
+judge
+"{sfx/Dunnn.ogg}{s}什么？！"
+
+emo normal name=wc
+witness
+"严格来说，他现在依然是{n}首席法官。"
+
+mus
+emo thinking name=jc
+judge
+"……{p20} ……{p20} …… {p20}……{p100}{eserious}{n}好吧。{p20} 那就看看这些{n}证据。"
+
+# Clear Court for Rhea
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo surprised name=wc
+witness
+"{sfx/Ding.ogg}{f}{s 10 10}！"
+
+# Clear Court for Ema
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Ema
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+mus 138 - Apollo Justice - Investigation Core.ogg
+set _music_loop 138 - Apollo Justice - Investigation Coreloop.ogg
+emo normal name=wc
+witness
+"好的！{p20} 第一件{n}证物是……{p30} 这个{sfx/Key.ogg}{f}{c900}手镯{c}。"
+
+sfx /evidenceshoop.wav
+ev bracelet name=bracelet x=185
+pause 60 script
+set _speaking wc
+nt
+addev bracelet
+"{sfx/evidence.wav}{c099}手镯已加入{n}法庭档案。"
+pause 30 script
+sfx /evidenceshoop.wav
+delete name=bracelet
+
+emo sweats-nobrac name=dc
+defense
+"{sfx/Ding.ogg}{f}！{p30} {c099}（原来{f}是她{n}偷走的！）"
+
+emo normal name=wc
+witness
+"第二件证物{n}是{sfx/Key.ogg}{f}{c900}强效安眠药{c}。"
+
+sfx /evidenceshoop.wav
+ev drug name=drug x=185
+pause 60 script
+set _speaking wc
+nt
+addev drug
+"{sfx/evidence.wav}{c099}安眠药已加入{n}法庭档案。"
+pause 30 script
+sfx /evidenceshoop.wav
+delete name=drug
+
+emo normal name=wc
+witness
+"最后，我这里有一份电脑{n}文件，里面是关于{n}{sfx/Key.ogg}{f}{c900}术之专家{c}的资料。"
+
+sfx /evidenceshoop.wav
+ev computerfile name=computerfile x=185
+pause 60 script
+set _speaking wc
+nt
+addev computerfile
+"{sfx/evidence.wav}{c099}电脑文件已加入{n}法庭档案。"
+pause 30 script
+sfx /evidenceshoop.wav
+delete name=computerfile
+
+mus
+emo serious name=pc
+prosecutor
+"我得说，这些证据确实{n}让你的{f}嫌疑很大啊，小姐。"
+
+# Clear Court for Rhea
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo sweating name=wc
+witness
+"{f}……"
+
+emo serious name=jc
+judge
+"没错，但这些都不是决定性{n}证据，也无法直接证明安达番女士{n}与本案有关。"
+pause 60 script
+"……{p40}{sfx/Ding.ogg}{f}没有陪审员{n}选择更改自己的{n}投票。"
+"我现在将继续——{p20}{next}"
+
+fg ObjectionAnimApollo
+pause 10 script
+
+emo objects-nobrac name=dc
+defense
+"虽然{s 10 10}这些看起来{n}都不算是决定性证据……{p30}"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+"但我相信，{sfx/Shing.ogg}{f}{s 12 12}用这些证据{n}是可以证明安达番小姐就是凶手！"
+
+emo smiling2 name=wc
+scrollwitness
+"{s 10 10}哼。{p20}你{f}倒是试试看。"
+
+emo serious name=jc
+judge
+"……{p30}好吧。{p20}这将是{n}你{sfx/Ding.ogg}{f}最后的机会。"
+
+emo handsondesk-nobrac name=dc
+defense
+set _speaking dc
+"{c099}({s 8 8}好了，我得仔细看看{n}{s 8 8}该出示哪个证据，"
+"{c099}以及{s 8 8}它和案件的{n}关联！）"
+"{c099}（我只要说服{n}{f}一名陪审员，{n}就能赢下这场审判！）"
+
+script scene113

@@ -1,0 +1,374 @@
+#-version-1
+set _list_back_button false
+set wrongevidence 1
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+witness
+"本官离开被害人牢房时，{n}在场的只有罪幸、述之和{n}茗柏寺，长官！"
+"述之和茗柏寺之间，{n}凶手肯定是前者！"
+"不光凶器上的指纹{n}和长袍上的血迹{n}都指向他……"
+emo punch name=wc
+"本官还有证据能证明{n}茗柏寺不是凶手！"
+emo normal name=wc
+"首先，那发打偏的子弹{n}说明凶手是个{n}没开过枪的新手！"
+emo thoughtful name=wc
+"但更重要的是，茗柏寺{n}为什么不用自己的枪，{n}偏要用述之的枪呢？"
+emo punch name=wc
+"所以毫无疑问，述之{n}就是这起案件的真凶，{n}长官！"
+mus
+judge
+emo thinking name=jc
+"嗯……这更像是推论，{n}而不是目击者的陈述。"
+"没关系，你可以开始{n}询问了。"
+witness
+fg Cross-ExaminationAnim fade
+nt
+"{n}{c900}{center}——一定是他干的，长官！——"
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+label start
+startcourt
+cross meekinstestimony2
+
+statement meekins2A
+witness
+emo normal name=wc
+"本官离开被害人牢房时，{n}在场的只有罪幸、述之和{n}茗柏寺，长官！"
+
+statement meekins2B
+witness
+"述之和茗柏寺之间，{n}凶手肯定是前者！"
+
+statement meekins2C
+witness
+"不光凶器上的指纹{n}和长袍上的血迹{n}都指向他……"
+
+statement meekins2D
+witness
+emo punch name=wc
+"本官还有证据能证明{n}茗柏寺不是凶手！"
+
+
+statement meekins2E
+witness
+emo normal name=wc
+"首先，那发打偏的子弹{n}说明凶手是个{n}没开过枪的新手！"
+
+
+statement meekins2F
+witness
+emo thoughtful name=wc
+"但更重要的是，茗柏寺{n}为什么不用自己的枪，{n}偏要用述之的枪呢？"
+
+statement meekins2G
+witness
+emo punch name=wc
+"所以毫无疑问，述之{n}就是这起案件的真凶，{n}长官！"
+endcross
+
+label comments
+helper
+emo aide name=hc
+set _speaking dc
+"这份证词不过是把之前{n}说过的东西又重复了一遍。"
+helper
+emo aide name=hc
+"而且我们依然{n}没法反驳……"
+set _speaking dc
+"全是些老掉牙的间接证据，{n}对直秤的案子{n}根本毫无帮助。"
+helper
+emo aide name=hc
+"但要是能榨出些{n}新情报，{sfx/Ding.ogg}{f}说不定能借此{n}推进我们的调查呢？"
+goto start
+
+label press meekins2A
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+"因为找不到罪幸的遗体，{n}所以我们无法确认{n}死亡时间。"
+emo pointing name=dc
+"所以，你离开牢房之后过了多久{n}案子才发生，{n}我们根本无从得知！"
+scrollwitness
+"哎——{sfx/Ding.ogg}{f}{s 5 5}哎？但、但是……呃……"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"从茗柏寺的证词可知，{n}这位证人离开后不久，{n}便响起了第一声枪响。"
+"可以推断，第二声枪响{n}——也就是谋杀发生的时候——{n}就紧接在第一声枪响之后。"
+"由此可知，谋杀就发生在{n}这位证人离开后不久。"
+emo sarcastic name=pc
+"原灰警官，请告诉{n}王泥喜律师，这意味着什么……"
+resume
+
+label press meekins2B
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"但茗柏寺在证词里撒了谎。{n}这听起来相当可疑，{n}难道不是吗？"
+scrollwitness
+"这个嘛……"
+scrollprosecutor
+"他是想让审判顺利进行下去，{n}可不是为了明哲保身。"
+"再说了，证据依然指向被告。{n}请继续作证。"
+resume
+
+label press meekins2C
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"可指纹是他拿着那把枪的时候，{n}也就是谋杀发生之前{n}沾上凶器的！"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"没错，他的指纹确实是{n}在谋杀发生之前{n}印在凶器上的。"
+"但这并不代表他{n}没开过枪！"
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo confident name=dc
+"{sfx/Ding.ogg}{f}{s 5 5}没错！指纹证明不了{n}他开过枪，所以他{n}可能压根没开枪！"
+scrollprosecutor
+emo serious name=pc
+"你只是在重复自己的话。你只是{n}无法面对这段证词中的{n}新信息而已。请继续。"
+defense
+emo handsondesk name=dc
+set _speaking dc
+"{c099}（哪来的新信息？你才是{n}那个复读机吧……）"
+resume
+
+label press meekins2D
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo thinking name=dc
+"你说的“我”，其实是指{n}“直秤女士”吧？"
+scrollwitness
+"要说本官有证据{n}还是她有证据，{n}那本官只能回答{sfx/Ding.ogg}{f}{s 5 5}是后者，长官！"
+scrolldefense
+emo handsondesk name=dc
+"那好，干脆{n}让她上证人席！"
+scrollprosecutor
+"这不过是证人自己的推论！"
+emo sarcastic name=pc
+"……{p30}就算我确实稍微{n}{sfx/Key.ogg}{f}引导了他一下。"
+emo normal name=pc
+"继续{n}作证吧。"
+resume
+
+label press meekins2E
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo thinking name=dc
+"你怎么知道茗柏寺比{n}述之有经验得多？"
+scrollwitness
+"这个嘛，他以前当过警察，所以{n}对枪支很熟悉。"
+emo punch name=wc
+"{sfx/Smack.ogg}{s 5 5}再说，狱警配枪前都要接受{n}使用训练的，长官！"
+scrollprosecutor
+"而且被告也承认了，{n}在谋杀发生之前，{n}他从没碰过枪。"
+scrolldefense
+"那么，你怎么知道{n}第一枪是走火？"
+emo confident name=dc
+"也许是茗柏寺{sfx/Key.ogg}{f}{c900}故意打偏的{c}，{n}好让嫌疑不落到自己头上。"
+scrollprosecutor
+emo sarcastic name=pc
+"得了吧。你难道想把一个{n}连证词都说不连贯的{n}高中辍学生"
+"当成犯罪主谋吗？{n}他{sfx/Dunnn.ogg}{s 7 7}连动机{n}和作案机会都没有！"
+defense
+emo sheepish name=dc
+"呃……"
+prosecutor
+"呃……"
+resume
+
+label press meekins2F
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo handsondesk name=dc
+"理由很简单：为了{sfx/Dunnn.ogg}{f}{s 7 7}{c900}栽赃{c}述之！"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"别再绕回去了。如果{n}茗柏寺用了述之的枪，{n}那述之当时肯定是不省人事了。"
+"{sfx/Shing.ogg}{f}{s 10 10}可我们在他体内{n}没查出任何药物成分！"
+"再说，去拿述之的枪{n}也太费时间了——{n}罪幸本来有充足的时间"
+"袭击茗柏寺。"
+judge
+"没错，茗柏寺用了{n}被告的枪，这听起来{n}相当不合逻辑。"
+"反对有效——请继续，{n}原灰先生。"
+resume
+
+label press meekins2G
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"直秤女士，你说这番证词{n}能“消除所有疑点”，可这{n}充其量不过是{sfx/Dunnn.ogg}{s 10 10}推测罢了！"
+scrollprosecutor
+"这不是推测。{n}这是逻辑。"
+scrolldefense
+emo handsondesk name=dc
+"可这不是证据。{econfident}一直跟我们{n}强调证据有多重要的，{n}难道不是你吗？"
+prosecutor
+emo serious name=pc
+"我承认，这算不上{n}决定性的目击证词……"
+"……但{sfx/Shing.ogg}{f}{s 10 10}每一件证据{n}都指向了被告！"
+scrollwitness
+mus
+emo thoughtful name=wc
+"呃……实际上……本官还有{sfx/Key.ogg}{f}{c900}另一个{n}理由{c}，要说它{n}算不算决定性的话……"
+emo punch name=wc
+"……{sfx/Smack.ogg}{s 10 10}本官只能{n}说是前者了！"
+scrollprosecutor
+"{sfx/Bwaaah.ogg}{s 12 12}什么？！那你为什么{n}不告诉我？"
+scrollwitness
+emo sad name=wc
+"是你说那两个理由{n}就够了的……"
+scrolldefense
+emo handsondesk name=dc
+"{sfx/Dunnn.ogg}{s 12 12}赶紧把理由说出来！"
+set _speaking dc
+"{c099}（当然，我可能会{n}后悔说出那句话的……）"
+scrollwitness
+"那、{sfx/Ding.ogg}{f}你确定吗？{n}你不会喜欢这个的……"
+judge
+emo serious name=jc
+"{sfx/Gavel.ogg}{s 5 5}快说！立刻把它{n}加进你的证词里！"
+witness
+emo normal name=wc
+"好、好吧……"
+script scene39meekinstestimony3
+
+label none
+is wrongevidence 1 wrongevidence1
+is wrongevidence 2 wrongevidence2
+is wrongevidence 3 wrongevidence3
+
+label wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo objects name=dc
+"{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+judge
+emo shocked name=jc
+"……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+"……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+"像这种事……在本法庭上{n}简直前所未闻！"
+"你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+defense
+emo confident name=dc
+"对吧？对吧？"
+judge
+emo sarcastic name=jc
+"……{sfx/oops.wav}当然不是。"
+"在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我的自尊心……好痛……）"
+is penalty 0 gameover
+set wrongevidence 2
+clear
+goto start
+
+label wrongevidence2
+fg ObjectionAnimApollo
+pause 5 script
+judge
+emo serious name=jc
+"{sfx/Dunnn.ogg}{s}惩罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo objects name=dc
+"{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+judge
+"但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+defense
+set _speaking dc
+"{c099}（实际上……还真被他说中了……）"
+judge
+emo sarcastic name=jc
+"所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+"你该感谢我才对。"
+defense
+emo sheepish name=dc
+"谢谢您，审判长。"
+set _speaking dc
+"{c099}（虽然我现在就已经够尴尬的了……）"
+is penalty 0 gameover
+set wrongevidence 3
+clear
+goto start
+
+label wrongevidence3
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+"……"
+emo sheepish name=dc
+"{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+judge
+"……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+is penalty 0 gameover
+set wrongevidence 1
+clear
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

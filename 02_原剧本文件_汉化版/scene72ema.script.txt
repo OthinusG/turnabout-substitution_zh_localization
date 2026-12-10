@@ -1,0 +1,39 @@
+#-version-1
+label top
+mus
+bg ts/biologyclassroom fade
+
+flag scene73repeat RheaMenu
+
+flag scene72repeat skipintro
+setflag scene72repeat
+nt
+nt
+"{c090}{center}{type}12月28日{n}矢张政志高校{n}生物教室"
+char Ema e=hiya fade
+
+char apollo hide
+"{c099}（就是这里，著名的{c900}神秘半身像{n}案发现场之一{c}。"
+"{c099}我早就听说过很多次了……可亲眼看到{n}的感觉还是完全不同。"
+"{c099}这里很凄凉，但也许……{n}还有点诗意？）"
+
+char Ema e=mu
+"别做白日梦了，{sfx/Smack.ogg}{s}赶紧{n}找线索吧，法介！{n}我们通常只能找到这个"
+"没有受害者尸体的犯罪现场，{n}所以这是个重要的机会！"
+"{eprofile}我在想，罪幸逃跑之后，{n}会不会又出现另一个{n}这样的现场……"
+"{enormal}记住，我们要回答的{n}主要问题是："
+"这里真的是述之被杀的{sfx/Key.ogg}{c900}案发现场{c}吗？"
+
+char apollo hide
+"我……不这么认为。{n}有些地方……不太对劲。"
+
+char Ema
+"嗯，只有靠{eadjusts}科学调查{enormal}才能{n}真正查个水落石出！"
+"开始搜查吧！"
+menu scene72ema
+
+label RheaMenu
+menu scene73rhea
+
+label skipintro
+menu scene72ema

@@ -1,0 +1,279 @@
+================================================================================
+# 文件：scene48.script.txt（中英对照，共 69 条）
+================================================================================
+
+[scene48.script.txt:16] <对话>
+[原文] "All right, Mr. Fisher.{n}Mr. Justice's theory{n}has been explained to you."
+[译文] "好了，茗柏寺先生。{n}王泥喜律师的推论{n}已经向你说明了。"
+
+[scene48.script.txt:18] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene48.script.txt:20] <对话>
+[原文] "Is it true?{n}Or is it false?"
+[译文] "是真的吗？{n}还是假的？"
+
+[scene48.script.txt:24] <对话>
+[原文] "{c099}(Go ahead!{n}Say it's false!{n}Try to prove me wrong!)"
+[译文] "{c099}（来啊！{n}你倒是说是假的啊！{n}有本事证明我错了啊！）"
+
+[scene48.script.txt:26] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene48.script.txt:27] <对话>
+[原文] "...It's {sfx/Key.ogg}{f}true."
+[译文] "……是{sfx/Key.ogg}{f}真的。"
+
+[scene48.script.txt:33] <对话>
+[原文] "{c099}(...Of course, it's much{n}easier this way.)"
+[译文] "{c099}（……当然，这样一来{n}就轻松多了。）"
+
+[scene48.script.txt:35] <对话>
+[原文] "{sfx/Shock.ogg}{s 15 15}What?!"
+[译文] "{sfx/Shock.ogg}{s 15 15}什么？！"
+
+[scene48.script.txt:37] <对话>
+[原文] "{sfx/Slash.ogg}{s 20 20}No way!!"
+[译文] "{sfx/Slash.ogg}{s 20 20}不可能！！"
+
+[scene48.script.txt:39] <对话>
+[原文] "...I {sfx/Ding.ogg}{f}didn't come up{n}with the plan, though."
+[译文] "……不过，这个计划{sfx/Ding.ogg}{f}并不是{n}我想出来的。"
+
+[scene48.script.txt:45] <对话>
+[原文] "But Erlenmeyer is your twin brother!{n}You have the perfect motive for it!"
+[译文] "但罪幸是你的双胞胎兄弟！{n}你有着完美的动机！"
+
+[scene48.script.txt:47] <对话>
+[原文] "That's why I went{n}along with the plan."
+[译文] "所以我才{n}同意了这个计划。"
+
+[scene48.script.txt:48] <对话>
+[原文] "You gotta believe me, son, I{n}could never have come up with a{n}clever plan like that on my own."
+[译文] "你得相信我，小伙子，我{n}自己绝对想不出{n}这么聪明的计划。"
+
+[scene48.script.txt:49] <对话>
+[原文] "Nah, I was paid by {sfx/Key.ogg}{f}{c900}someone{n}extremely powerful{c}{n}to pull it off."
+[译文] "不，是{sfx/Key.ogg}{f}{c900}某个大有来头的人{c}{n}雇我去做的。"
+
+[scene48.script.txt:52] <对话>
+[原文] "Who was it?"
+[译文] "是谁？"
+
+[scene48.script.txt:55] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene48.script.txt:56] <对话>
+[原文] "...Mrs. {sfx/Key.ogg}{f}Prosecutor."
+[译文] "……{sfx/Key.ogg}{f}检察官女士。"
+
+[scene48.script.txt:58] <对话>
+[原文] "Yes?"
+[译文] "什么事？"
+
+[scene48.script.txt:60] <对话>
+[原文] "I'll make a deal with ya."
+[译文] "我跟你做笔交易吧。"
+
+[scene48.script.txt:61] <对话>
+[原文] "I tell you the mastermind, and you{n}don't go after the grunt."
+[译文] "我告诉你们幕后黑手是谁，{n}你们就别追究小喽啰了。"
+
+[scene48.script.txt:64] <对话>
+[原文] "{sfx/Ding.ogg}{f}I'm sorry, but you did break a{n}serial killer out of jail."
+[译文] "{sfx/Ding.ogg}{f}很抱歉，但你确实把一个{n}连环杀手从监狱里救出来了。"
+
+[scene48.script.txt:65] <对话>
+[原文] "However, your punishment will be{n}greatly reduced if you tell{n}the court right now."
+[译文] "不过，你要是现在向法庭坦白，{n}刑罚会大大减轻。"
+
+[scene48.script.txt:66] <对话>
+[原文] "I will personally see to that."
+[译文] "这件事，我亲自去办。"
+
+[scene48.script.txt:68] <对话>
+[原文] "...{p30}{f}Alright."
+[译文] "……{p30}{f}好吧。"
+
+[scene48.script.txt:71] <对话>
+[原文] "{c099}(There's so much tension{n}in the air...)"
+[译文] "{c099}（气氛好紧张……）"
+
+[scene48.script.txt:73] <对话>
+[原文] "{delay8}The mastermind is..."
+[译文] "{delay8}幕后黑手是……"
+
+[scene48.script.txt:89] <对话>
+[原文] "{delay10}{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
+[译文] "{delay10}{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+
+[scene48.script.txt:94] <对话>
+[原文] "{sfx/Slash.ogg}{f}{s 35 35}WHAAAAAA{sfx/Owned.ogg}{f}{s 35 35}AAAAAAT?!"
+[译文] "{sfx/Slash.ogg}{f}{s 35 35}什、什什什{sfx/Owned.ogg}{f}{s 35 35}什么？！"
+
+[scene48.script.txt:96] <对话>
+[原文] "Rob's in Strings's office right{n}now, safe and sound."
+[译文] "罪幸现在就在高旋草的办公室里，{n}安然无恙。"
+
+[scene48.script.txt:99] <对话>
+[原文] "{sfx/Shock.ogg}{s 30 30}Impossible! My father would{n}{sfx/Smack.ogg}{s 25 25}never do such a thing!"
+[译文] "{sfx/Shock.ogg}{s 30 30}不可能！我父亲{n}{sfx/Smack.ogg}{s 25 25}绝对不会做这种事！"
+
+[scene48.script.txt:101] <对话>
+[原文] "Well he did."
+[译文] "哎，他就是做了。"
+
+[scene48.script.txt:104] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 30 40}NO!!! I don't believe you!!{n}You're getting a {sfx/Owned.ogg}{s 20 30}{n}life sentence for this!!"
+[译文] "{sfx/Bwaaah.ogg}{s 30 40}不！！！我不相信你！！{n}你会为此被判{sfx/Owned.ogg}{s 20 30}{n}无期徒刑的！！"
+
+[scene48.script.txt:106] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Shut up, kid."
+[译文] "{sfx/Smack.ogg}{s 10 10}闭嘴吧，小鬼。"
+
+[scene48.script.txt:109] <对话>
+[原文] "{c099}(Of all the people to be freaking{n}out, and of all the people to{n}be playing it cool...)"
+[译文] "{c099}（该抓狂的人那么冷静，{n}该冷静的人却在抓狂……）"
+
+[scene48.script.txt:112] <对话>
+[原文] "I got evidence it was your father.{n}Isn't that the be-all-end-all{n}with you legal folks?"
+[译文] "我有证据证明是你父亲干的。{n}对你们这些法律界的人来说，{n}这不就是最重要的吗？"
+
+[scene48.script.txt:115] <对话>
+[原文] "Grrr..."
+[译文] "呜呃……"
+
+[scene48.script.txt:117] <对话>
+[原文] "Y'see, I called your{n}pops by phone."
+[译文] "你看，我给你老爹{n}打过电话。"
+
+[scene48.script.txt:118] <对话>
+[原文] "Take a look at the{n}last number I called."
+[译文] "看看我{n}最后拨打的号码吧。"
+
+[scene48.script.txt:120] <对话>
+[原文] "...The last number dialed was...{sfx/Key.ogg}{f}{c900}480{c}."
+[译文] "……最后拨出的号码是……{sfx/Key.ogg}{f}{c900}480{c}。"
+
+[scene48.script.txt:123] <对话>
+[原文] "{sfx/Ding.ogg}{f}480? I know my father's phone{n}number, and it's not 480."
+[译文] "{sfx/Ding.ogg}{f}480？我知道我父亲的{n}电话号码，绝对不是480。"
+
+[scene48.script.txt:124] <对话>
+[原文] "In fact, it's not even{n}a phone number at all!"
+[译文] "事实上，这根本{n}连电话号码都不是！"
+
+[scene48.script.txt:127] <对话>
+[原文] "{c099}(Fisher called Paul Strings!)"
+[译文] "{c099}（茗柏寺给高旋草宗先打了电话！）"
+
+[scene48.script.txt:128] <对话>
+[原文] "Actually, I have an idea. I know{n}which phone it could have been..."
+[译文] "其实，我有头绪了。{n}我知道那是哪部手机……"
+
+[scene48.script.txt:131] <对话>
+[原文] "You had better not be bluffing{n}this time, Mr. Justice."
+[译文] "王泥喜律师，希望你这次{n}不是在虚张声势。"
+
+[scene48.script.txt:132] <对话>
+[原文] "If I find out you are, you will receive{n}not one, but {sfx/Bwaaah.ogg}{s 20 20}{c900}two{c} penalties!"
+[译文] "要是被我发现你果然在虚张声势，{n}等着你的可不是一次，{n}而是{sfx/Bwaaah.ogg}{s 20 20}{c900}两次{c}惩罚！"
+
+[scene48.script.txt:136] <对话>
+[原文] "This is your father's{n}phone, isn't it...!"
+[译文] "这是你父亲的{n}手机，没错吧……！"
+
+[scene48.script.txt:148] <对话>
+[原文] "Paul Strings has this bust of{n}Spartan King Leonidas{n}in his office."
+[译文] "高旋草宗先的办公室里{n}摆着这座斯巴达国王{n}列奥尼达的半身像。"
+
+[scene48.script.txt:150] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 15 15}However, {epointing}this bust is also a phone!"
+[译文] "{sfx/Shing.ogg}{f}{s 15 15}可这座半身像，{epointing}同时也是一部电话！"
+
+[scene48.script.txt:153] <对话>
+[原文] "May I ask you how you came to{n}know of this information?"
+[译文] "我问一句，{n}你是怎么知道这件事的？"
+
+[scene48.script.txt:156] <对话>
+[原文] "{sfx/Key.ogg}{f}{s 5 5}Uh... I {s 5 5}happened to be looking inside{n}his office, when the phone rang..."
+[译文] "{sfx/Key.ogg}{f}{s 5 5}呃……我{s 5 5}碰巧在查看他的{n}办公室，正好那时电话响了……"
+
+[scene48.script.txt:159] <对话>
+[原文] "So you discovered this...{n}during an {sfx/Key.ogg}{f}{s 5 5}{c900}illegal search{c}."
+[译文] "也就是说，你发现这个……{n}是在进行{sfx/Key.ogg}{f}{s 5 5}{c900}非法搜查{c}的时候。"
+
+[scene48.script.txt:163] <对话>
+[原文] "{c099}(Uh oh...)"
+[译文] "{c099}（这下糟了……）"
+
+[scene48.script.txt:166] <对话>
+[原文] "Not only will I {f}need to take {s 10 10}legal{n}action against you... but that {f}phone{n}number {s 15 15}isn't necessarily 480!"
+[译文] "我不但要{f}对你采取{s 10 10}法律{n}手段……而且那个{f}电话{n}号码{s 15 15}也未必就是480！"
+
+[scene48.script.txt:173] <对话>
+[原文] "That's not a phone, Mr. Justice."
+[译文] "那不是手机，王泥喜律师。"
+
+[scene48.script.txt:174] <对话>
+[原文] "And {sfx/Slash.ogg}{s 25 25}don't try to prove my{n}father is a criminal!"
+[译文] "还有，{sfx/Slash.ogg}{s 25 25}别想证明我{n}父亲是罪犯！"
+
+[scene48.script.txt:180] <对话>
+[原文] "He told you to show{n}him a phone, Apollo."
+[译文] "他叫你给他看{n}一部手机，法介。"
+
+[scene48.script.txt:182] <对话>
+[原文] "I heard him."
+[译文] "我听见了。"
+
+[scene48.script.txt:185] <对话>
+[原文] "So {sfx/Ding.ogg}{f}show him a phone!"
+[译文] "那就{sfx/Ding.ogg}{f}把手机拿给他看啊！"
+
+[scene48.script.txt:195] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene48.script.txt:196] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene48.script.txt:197] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene48.script.txt:201] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene48.script.txt:204] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene48.script.txt:208] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene48.script.txt:211] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene48.script.txt:212] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene48.script.txt:214] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene48.script.txt:215] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene48.script.txt:216] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

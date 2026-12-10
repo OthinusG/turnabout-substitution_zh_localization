@@ -1,0 +1,179 @@
+================================================================================
+# 文件：scene14fisher.talk.txt（中英对照，共 44 条）
+================================================================================
+
+[scene14fisher.talk.txt:6] <选项·无result同步原标签>
+[原文] li Shawn O. Fisher
+[译文] li 茗柏寺 栽户人
+
+[scene14fisher.talk.txt:7] <选项·无result同步原标签>
+[原文] li What you witnessed
+[译文] li 你亲眼目睹的事情
+
+[scene14fisher.talk.txt:13] <对话>
+[原文] "Me? I'm the underdog."
+[译文] "我？我就是个小人物。"
+
+[scene14fisher.talk.txt:14] <对话>
+[原文] "You know when you was a kid,{n}there was this job{n}you really wanted to do?"
+[译文] "你知道吧，小时候，{n}总有那么一份工作{n}是你梦寐以求的？"
+
+[scene14fisher.talk.txt:16] <对话>
+[原文] "{c099}(That would be: lawyer,{n}{c900}like Phoenix Wright{c}!)"
+[译文] "{c099}（那就是：律师，{n}{c900}像成步堂龙一那样的{c}！）"
+
+[scene14fisher.talk.txt:18] <对话>
+[原文] "But there's also this job you already{n}knew you wouldn't do{n}even for a trillion dollars."
+[译文] "但也总有那么一份工作，你早就知道{n}就算给你一万亿美元{n}你也不会去做。"
+
+[scene14fisher.talk.txt:19] <对话>
+[原文] "Well, I'm the guy who does that job."
+[译文] "嗯，我就是干那种活儿的人。"
+
+[scene14fisher.talk.txt:20] <对话>
+[原文] "I've been through it{n}all - dustman, roadsweeper,{n}toilet cleaner, you name it."
+[译文] "我什么活儿都干过——{n}收垃圾的、扫大街的、{n}刷厕所的，你能想到的都有。"
+
+[scene14fisher.talk.txt:21] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}I'm the Horatio Caine of junk-jobs!"
+[译文] "{sfx/Dunnn.ogg}{s}我就是烂活儿界的扛把子！"
+
+[scene14fisher.talk.txt:22] <对话>
+[原文] "But just cause your{n}job {sfx/Smack.ogg}stinks don't mean{n}you gotta {sfx/Smack.ogg}stink at it too!"
+[译文] "可活儿{sfx/Smack.ogg}烂，不代表你也得{sfx/Smack.ogg}干得烂！"
+
+[scene14fisher.talk.txt:23] <对话>
+[原文] "You gotta work {sfx/Smack.ogg}hard so you{n}can be {sfx/Smack.ogg}proud of yourself!"
+[译文] "你得{sfx/Smack.ogg}卖力干，才能{n}对得起自己，{sfx/Smack.ogg}挺得起腰杆！"
+
+[scene14fisher.talk.txt:24] <对话>
+[原文] "Never complain. That's what{n}I always tell youngsters."
+[译文] "别抱怨。我总这么跟年轻人说。"
+
+[scene14fisher.talk.txt:26] <对话>
+[原文] "...Though you gotta admit{n}that job's even worse than{n}all the others combined."
+[译文] "……不过话说回来，{n}这活儿比别的所有活儿{n}加一块儿还糟。"
+
+[scene14fisher.talk.txt:27] <对话>
+[原文] "'Course I'm a pro, but that{n}career's all about {sfx/Dunnn.ogg}{f}cons!"
+[译文] "我干这行当然专业，可这职业{n}净是些{sfx/Dunnn.ogg}{f}糟心事！"
+
+[scene14fisher.talk.txt:28] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s}There's the salary!{n}{sfx/Bwaaah.ogg}{s}And there's the conditions!{n}{sfx/Bwaaah.ogg}{s}And then there's Meekins!"
+[译文] "{sfx/Bwaaah.ogg}{s}工资是个问题！{n}{sfx/Bwaaah.ogg}{s}环境也是个问题！{n}{sfx/Bwaaah.ogg}{s}还有原灰！"
+
+[scene14fisher.talk.txt:29] <对话>
+[原文] "{sfx/Owned.ogg}{s}I'm not complaining!"
+[译文] "{sfx/Owned.ogg}{s}我可没在抱怨！"
+
+[scene14fisher.talk.txt:31] <对话>
+[原文] "{c099}(I'm not in denial!)"
+[译文] "{c099}（我才没有在逃避现实！）"
+
+[scene14fisher.talk.txt:33] <对话>
+[原文] "It's just...{n}ever since my {sfx/Key.ogg}wife left me...{n}things have been... tough."
+[译文] "只是……{n}自从我{sfx/Key.ogg}老婆走了以后……{n}日子就……不好过。"
+
+[scene14fisher.talk.txt:35] <对话>
+[原文] "{c099}(Oh boy.{n}Better change the subject.)"
+[译文] "{c099}（哦，天哪。{n}最好还是换个话题吧。）"
+
+[scene14fisher.talk.txt:43] <对话>
+[原文] "I was on duty last night.{n}I was in charge of keeping{n}an eye on Erlenmeyer, see."
+[译文] "我昨晚值班。{n}负责看守{n}罪幸，你懂吧。"
+
+[scene14fisher.talk.txt:45] <对话>
+[原文] "'Course I know he's a serial{n}killer and all, but looking{n}after his cell's a piece of cake."
+[译文] "我当然知道他是个连环{n}杀手什么的，可守{n}他那间牢房简直是小菜一碟。"
+
+[scene14fisher.talk.txt:46] <对话>
+[原文] "He hardly ever moves, that's why.{n}He's always standing there{n}staring at the damn ceiling."
+[译文] "因为他几乎一动不动。{n}老是杵在那儿{n}盯着那该死的天花板。"
+
+[scene14fisher.talk.txt:47] <对话>
+[原文] "So I was taking it easy,{n}drinking a beer, that{n}sort of thing..."
+[译文] "所以我挺放松的，{n}喝喝啤酒，{n}干点儿这种事……"
+
+[scene14fisher.talk.txt:49] <对话>
+[原文] "...And there came Meekins.{n}Mike freaking Meekins.{n}I'm {sfx/Smack.ogg}telling you, that kid's trouble!"
+[译文] "……然后原灰就来了。{n}那个该死的原灰。{n}我{sfx/Smack.ogg}跟你说，那小子就是个麻烦！"
+
+[scene14fisher.talk.txt:50] <对话>
+[原文] "Behind him was Chambers,{n}dressed in a prison guard{n}uniform, obviously."
+[译文] "他身后就是述之，{n}穿着狱警制服，一眼就能看出来。"
+
+[scene14fisher.talk.txt:51] <对话>
+[原文] "Meekins, that {sfx/Bwaaah.ogg}{s}fool, told me that our{n}boss, another {sfx/Bwaaah.ogg}{s}fool, had ordered{n}Chambers, yet another {sfx/Bwaaah.ogg}{s}fool,"
+[译文] "原灰那个{sfx/Bwaaah.ogg}{s}蠢货告诉我，我们的上司，{n}另一个{sfx/Bwaaah.ogg}{s}蠢货，{n}命令述之，又一个{sfx/Bwaaah.ogg}{s}蠢货，亲自来检查牢房，"
+
+[scene14fisher.talk.txt:52] <对话>
+[原文] "to check the cell in person, so I had{n}to let him in, swallow my pride,{n}blah blah blah, you get the picture."
+[译文] "所以我只好放他进去，{n}忍气吞声听他叽里呱啦，你懂的。"
+
+[scene14fisher.talk.txt:54] <对话>
+[原文] "{sfx/Ding.ogg}Did you notice anything{n}suspicious about the defendant?"
+[译文] "{sfx/Ding.ogg}你有没有注意到被告{n}有什么可疑的地方？"
+
+[scene14fisher.talk.txt:56] <对话>
+[原文] "'Course I had my doubts, but{n}who would've thought that old{n}wreck was gonna pull the trigger?"
+[译文] "我当然也起过疑心，{n}但谁能想到那老家伙会开枪呢？"
+
+[scene14fisher.talk.txt:57] <对话>
+[原文] "It's not my fault the creep{n}died, I know that much."
+[译文] "那怪胎死了可不关我的事，{n}这点我清楚得很。"
+
+[scene14fisher.talk.txt:58] <对话>
+[原文] "{sfx/Shing.ogg}{f}All of a sudden, Chambers pointed{n}the weapon at Erlenmeyer and{n}shot him in the forehead! {sfx/gunshot.wav}{s}BANG!"
+[译文] "{sfx/Shing.ogg}{f}突然之间，述之拿武器指着罪幸，{n}然后一枪打中了他的额头！{n}{sfx/gunshot.wav}{s}砰！"
+
+[scene14fisher.talk.txt:59] <对话>
+[原文] "{sfx/Shing.ogg}{f}Then, before I could say{n}"Please don't hit me over{n}the head with your gun","
+[译文] "{sfx/Shing.ogg}{f}然后我还没来得及喊{n}“别拿枪砸我头”，"
+
+[scene14fisher.talk.txt:60] <对话>
+[原文] "he hit me over the{n}head with his gun! {sfx/Slash.ogg}{s}BAM!"
+[译文] "他就用枪砸了我的头！{n}{sfx/Slash.ogg}{s}砰！"
+
+[scene14fisher.talk.txt:61] <对话>
+[原文] "As for what happened next,{n}well, you're gonna have{n}to ask unconscious me."
+[译文] "至于后面发生了什么，{n}你只能去问昏迷的我了。"
+
+[scene14fisher.talk.txt:62] <对话>
+[原文] "The morning guard called the{n}cops, and the rest is history."
+[译文] "早班警卫报的警，{n}后面的事你们都知道了。"
+
+[scene14fisher.talk.txt:64] <对话>
+[原文] "So... is that all?"
+[译文] "所以……就这些了？"
+
+[scene14fisher.talk.txt:66] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s}'Course that's not all!{n}I'm with the prosecution,{n}what did you expect?"
+[译文] "{sfx/Bwaaah.ogg}{s}当然不止这些！{n}我可是检方的人，你以为呢？"
+
+[scene14fisher.talk.txt:71] <对话>
+[原文] "{c099}(Why do I always get{n}punished for asking questions?)"
+[译文] "{c099}（为什么我每次提问都要被教训啊？）"
+
+[scene14fisher.talk.txt:83] <对话>
+[原文] "{c099}(...I guess this is about all{n}we're going to get out of him.)"
+[译文] "{c099}（……我看从他嘴里也问不出更多东西了。）"
+
+[scene14fisher.talk.txt:86] <对话>
+[原文] "{sfx/Shing.ogg}{f}Aaaaaaaaaaaaaaaaaaaaaaah!!!"
+[译文] "{sfx/Shing.ogg}{f}啊啊啊啊啊啊啊啊啊啊啊啊啊难道！！！"
+
+[scene14fisher.talk.txt:89] <对话>
+[原文] "Er... {sfx/Ding.ogg}come again?"
+[译文] "呃……{sfx/Ding.ogg}你再说一遍？"
+
+[scene14fisher.talk.txt:91] <对话>
+[原文] "{sfx/Shing.ogg}{f}Apollo! Remember that wig we{n}found on the floor at the asylum?"
+[译文] "{sfx/Shing.ogg}{f}法介！还记得我们在疯人院{n}地板上找到的那顶假发吗？"
+
+[scene14fisher.talk.txt:92] <对话>
+[原文] "I... I think {c900}I {sfx/Dunnn.ogg}{f}know where{n}I've seen it before{c}!"
+[译文] "我……我想我{sfx/Dunnn.ogg}{f}知道{c900}我在哪儿见过它了{c}！"
+
+[scene14fisher.talk.txt:93] <对话>
+[原文] "...{p30}Come with me."
+[译文] "……{p30}跟我来。"

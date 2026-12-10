@@ -1,0 +1,247 @@
+================================================================================
+# 文件：scene69.examine.txt（中英对照，共 61 条）
+================================================================================
+
+[scene69.examine.txt:20] <对话>
+[原文] "So this is Judge's car...{n}technically, the murder weapon."
+[译文] "所以这就是审判长的车……{n}严格来说，也是凶器。"
+
+[scene69.examine.txt:21] <对话>
+[原文] "From the position of the car and{n}the body, it seems that the murderer{n}had to run over Judge backwards."
+[译文] "从车和尸体的位置来看，{n}凶手应该是倒车{n}碾过审判长的。"
+
+[scene69.examine.txt:22] <对话>
+[原文] "Makes sense so far..."
+[译文] "目前看来，说得通……"
+
+[scene69.examine.txt:28] <对话>
+[原文] "{c099}{sfx\evidence.wav}Chambers' Car added to Court{n}Record."
+[译文] "{c099}{sfx\evidence.wav}"述之的车"{n}已加入法庭档案。"
+
+[scene69.examine.txt:31] <对话>
+[原文] "I wonder why the car was parked{n}here, between the graves, in{n}the first place."
+[译文] "我一直在想，这辆车一开始{n}怎么会停在这种地方，{n}停在墓碑中间。"
+
+[scene69.examine.txt:32] <对话>
+[原文] "It's not like it's an{n}authorized parking spot..."
+[译文] "这儿怎么看也不像{n}正经停车位……"
+
+[scene69.examine.txt:33] <对话>
+[原文] "Maybe it was dark,{n}and Judge couldn't tell?"
+[译文] "也许是天太黑，{n}审判长没看清？"
+
+[scene69.examine.txt:34] <对话>
+[原文] "Hmm... H-Hey!{sfx\Ding.ogg} The {sfx/Key.ogg}{f}{c900}rear-view mirror{c}{n}is broken!"
+[译文] "嗯……等、等等！{n}{sfx\Ding.ogg}这辆车的{sfx/Key.ogg}{f}{c900}后视镜{c}{n}碎了！"
+
+[scene69.examine.txt:35] <对话>
+[原文] "It must have been difficult to back{n}up... Yeah, I can see that{n}from the tracks."
+[译文] "这样倒车肯定很费劲……{n}嗯，看地上的车辙{n}也能看出来。"
+
+[scene69.examine.txt:36] <对话>
+[原文] "Anyway, there might be more to this{n}car than meets the eye. Where{n}should I check?"
+[译文] "不过，这辆车恐怕{n}没表面看起来那么简单。{n}先查哪儿好呢？"
+
+[scene69.examine.txt:45] <对话>
+[原文] "Judge's car... The rear-view mirror{n}is broken. What should I{n}check out?"
+[译文] "法官的车……后视镜{n}坏了。接下来该{n}查哪里？"
+
+[scene69.examine.txt:55] <选项·无result同步原标签>
+[原文] li The Back
+[译文] li 车后
+
+[scene69.examine.txt:56] <选项·无result同步原标签>
+[原文] li The Trunk
+[译文] li 后备箱
+
+[scene69.examine.txt:57] <选项·无result同步原标签>
+[原文] li The Front
+[译文] li 车前
+
+[scene69.examine.txt:64] <对话>
+[原文] "Hm... Some snacks, a few loose{n}pieces of paper... Nothing out of{n}the ordinary or important."
+[译文] "嗯……几包零食，几张散落的纸……{n}没什么异常，{n}也不重要。"
+
+[scene69.examine.txt:70] <对话>
+[原文] "Let's look inside the trunk...{n}{c900}{s}{sfx\Shock.ogg}Flowers{c}?"
+[译文] "看看后备箱里……{n}{c900}{s}{sfx\Shock.ogg}花{c}？"
+
+[scene69.examine.txt:71] <对话>
+[原文] "...If there was anything really{n}interesting, the police probably{n}already took it."
+[译文] "……要真有啥关键物证，{n}警方八成早就拿走了。"
+
+[scene69.examine.txt:77] <对话>
+[原文] "Let's get a good look at the{n}front of the car..."
+[译文] "仔细看看车头吧……"
+
+[scene69.examine.txt:96] <对话>
+[原文] "The controls for the GPS are here...{n}I can't use it without the keys,{n}which I'm sure the police took."
+[译文] "卫星导航的控制器在这儿……{n}没钥匙用不了，{n}那肯定已经被警方拿走了。"
+
+[scene69.examine.txt:102] <对话>
+[原文] "Let's see, the odometer says...{n}about 41300 miles."
+[译文] "我看看，里程表上显示……{n}差不多41300公里。"
+
+[scene69.examine.txt:103] <对话>
+[原文] "And the speedometer...{n}0 mph. Amazing."
+[译文] "而速度表……{n}每小时0公里。{n}真惊人。"
+
+[scene69.examine.txt:109] <对话>
+[原文] "...Maybe it's just me, but the sky{n}looks even more depressing{n}from in here."
+[译文] "……可能是我多想了，{n}但从这里望出去，{n}天空看着更让人压抑。"
+
+[scene69.examine.txt:115] <对话>
+[原文] "The steering wheel... {sfx\Ding.ogg}{f}Wait!"
+[译文] "方向盘……{sfx\Ding.ogg}{f}等等！"
+
+[scene69.examine.txt:116] <对话>
+[原文] "If the killer used the car to run{n}over Judge, then his fingerprints{n}must be on the steering wheel!"
+[译文] "如果凶手用车撞了审判长，{n}那么方向盘上一定会有他的指纹！"
+
+[scene69.examine.txt:117] <对话>
+[原文] "It's the equivalent of having{n}his fingerprints on the{n}murder weapon!"
+[译文] "这就相当于他的指纹留在了凶器上！"
+
+[scene69.examine.txt:118] <对话>
+[原文] "I'd better remember to{n}ask Ema about this..."
+[译文] "我最好记得告诉宝月这件事……"
+
+[scene69.examine.txt:124] <对话>
+[原文] "{c099}{sfx\evidence.wav}Mental note of Steering Wheel made."
+[译文] "{c099}{sfx\evidence.wav}已记下了方向盘的重要信息。"
+
+[scene69.examine.txt:131] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"
+
+[scene69.examine.txt:139] <对话>
+[原文] "These tracks in the snow run{n}all the way to the body..."
+[译文] "雪地上的这些车辙一直延伸到尸体那里……"
+
+[scene69.examine.txt:140] <对话>
+[原文] "I guess there's no doubt that's{n}how he died. But there's{n}so many tracks..."
+[译文] "我想那就是他的死因，没错了。{n}但是车辙也太多了……"
+
+[scene69.examine.txt:141] <对话>
+[原文] "Did he run over Chambers a bunch{n}of times? ...He had{n}to be a reasonably skilled driver."
+[译文] "他来回碾了述之好多遍？{n}……那他的车技应该还算可以。"
+
+[scene69.examine.txt:142] <对话>
+[原文] "He had to turn a bit while{n}reversing, since the body wasn't{n}in line with the car..."
+[译文] "倒车的时候还得稍微打点方向，{n}因为尸体和车不在一条线上……"
+
+[scene69.examine.txt:143] <对话>
+[原文] "Why didn't he just{n}move the body?"
+[译文] "那他干嘛不直接把尸体搬开？"
+
+[scene69.examine.txt:144] <对话>
+[原文] "I guess he was in a{n}hurry from the alarm..."
+[译文] "大概是警报响了他急着跑吧……"
+
+[scene69.examine.txt:150] <对话>
+[原文] "Hey, I wonder what's under here...{sfx\Hush.ogg}"
+[译文] "嘿，我想看看这下面是什么……{sfx\Hush.ogg}"
+
+[scene69.examine.txt:151] <对话>
+[原文] "Chewing gum? One is lemon,{n}one is strawberry..."
+[译文] "口香糖？{n}一颗是柠檬味的，{n}一颗是草莓味的……"
+
+[scene69.examine.txt:152] <对话>
+[原文] "Someone must have dropped{n}these when they visited{n}the cemetery."
+[译文] "准是有人来扫墓的时候掉在这儿的。"
+
+[scene69.examine.txt:153] <对话>
+[原文] "{sfx\Ding.ogg}{f}Weird... I've never seen{n}a box of gum with both{n}strawberry and lemon flavors."
+[译文] "{sfx\Ding.ogg}{f}奇怪……{n}我从没见过一盒里{n}同时装着草莓和柠檬两种口味的口香糖。"
+
+[scene69.examine.txt:154] <对话>
+[原文] "I guess there's no harm{n}in keeping these."
+[译文] "留着应该也没啥坏处。"
+
+[scene69.examine.txt:160] <对话>
+[原文] "{c099}{sfx\evidence.wav}Pieces of Gum added to Court{n}Record."
+[译文] "{c099}{sfx\evidence.wav}口香糖已添加到法庭记录。"
+
+[scene69.examine.txt:168] <对话>
+[原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
+[译文] "“达斯汀·杜温长眠于此，{n}因为这里没地儿给他坐着了。”"
+
+[scene69.examine.txt:169] <对话>
+[原文] "...Well, I guess it's true."
+[译文] "……好吧，我想还真是这么回事。"
+
+[scene69.examine.txt:175] <对话>
+[原文] "Oh, this one has a poem..." #SILENT OR BEAUTIFUL MUSIC
+[译文] "哦，这上面有首诗..." #SILENT OR BEAUTIFUL MUSIC
+
+[scene69.examine.txt:177] <对话>
+[原文] "{c090}Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"
+[译文] "{c090}解放你的身体与灵魂，{n}展开你有力的翅膀，{n}攀登最高的山峰，"
+
+[scene69.examine.txt:178] <对话>
+[原文] "{c090}Kick your feet up in the air.{n}You may now live forever,{n}Or return to this earth,"
+[译文] "{c090}将你的双脚踢向空中。{n}你现在可以永生，{n}或者回到这片大地，"
+
+[scene69.examine.txt:179] <对话>
+[原文] "{c090}Unless you feel good where you are!"
+[译文] "{c090}除非你安于现状！"
+
+[scene69.examine.txt:181] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene69.examine.txt:183] <对话>
+[原文] "...I was expecting something{n}stupid or funny."
+[译文] "……我本来以为会是些愚蠢或搞笑的东西。"
+
+[scene69.examine.txt:190] <对话>
+[原文] "'Sue Flay... She lived with her{n}husband fifty years, and died in the{n}confident hope of a better life.'"
+[译文] "“苏·弗莱……{n}她和丈夫一起生活了五十年，{n}死后怀着对来世更美好生活的坚定希望。”"
+
+[scene69.examine.txt:191] <对话>
+[原文] "{c099}(...Note to self: Ensure cemetery in{n}which I am buried is not{n}joke-based.)"
+[译文] "{c099}（……务必确保我将来安葬的墓园{n}不是这种笑话风格的。）"
+
+[scene69.examine.txt:197] <对话>
+[原文] "Let's see what pun is{n}on this grave..."
+[译文] "来看看这块墓碑上刻着什么字……"
+
+[scene69.examine.txt:198] <对话>
+[原文] "'Here lies... {c900}{f}{sfx\Slash.ogg}Arthur Chambers{c}.'"
+[译文] "“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之·卓佳{c}。”"
+
+[scene69.examine.txt:199] <对话>
+[原文] "{sfx\Shock.ogg}{s}Aaaaah!! This must be why Judge{n}came to the cemetery!"
+[译文] "{sfx\Shock.ogg}{s}啊啊啊！！{n}审判长来墓园一定就是为了这个！"
+
+[scene69.examine.txt:200] <对话>
+[原文] "...Could this be the 'urgent{n}matter' he mentioned after{n}the trial?"
+[译文] "……难道这就是他庭审后所说的{n}“要紧事”？"
+
+[scene69.examine.txt:201] <对话>
+[原文] "And if it was, why{n}did he come in the{n}middle of the night?"
+[译文] "可要真是这样，{n}他干嘛非得半夜三更跑这儿来？"
+
+[scene69.examine.txt:202] <对话>
+[原文] "Curiouser and curiouser..."
+[译文] "真是越来越蹊跷了……"
+
+[scene69.examine.txt:208] <对话>
+[原文] "Judge's outline, in chalk."
+[译文] "审判长的人形轮廓，{n}是用粉笔画出来的。"
+
+[scene69.examine.txt:209] <对话>
+[原文] "I know the police need to preserve{n}the crime scene and they can't just{n}keep the body here, but still..."
+[译文] "我知道警方得保护现场，{n}尸体不能一直搁在这儿，{n}可是……"
+
+[scene69.examine.txt:210] <对话>
+[原文] "I don't like it.{n}It's a constant reminder{n}of his death..."
+[译文] "我实在受不了。{n}每看一眼，都在提醒我他死了……"
+
+[scene69.examine.txt:211] <对话>
+[原文] "like he's been killed{n}once more."
+[译文] "简直就像他{n}又死了一回。"
+
+[scene69.examine.txt:217] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

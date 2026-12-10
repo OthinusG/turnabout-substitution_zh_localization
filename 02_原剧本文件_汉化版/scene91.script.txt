@@ -1,0 +1,86 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+defense
+char apollo
+"{ehandsondesk-nobrac}我们打从一开始{sfx/Ding.ogg}{f}就搞错了前提！"
+"{enormal-nobrac}而这一切错误的根源……{p40}{sfx /Key.ogg}{f}{c900}就是这些照片{c}。"
+"昨天，矢张育才高中一名{n}清洁工报告说，"
+"生物教室一夜之间被人破坏，"
+"现场到处散落着案发照片，还有一页{n}署名查尔斯·达尔文的乐谱。"
+"换句话说，他偶然撞见了{n}一起{sfx /Ding.ogg}{f}{c900}神秘半身像杀人案{c}的案发现场。"
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}说重点。"
+defense
+char apollo
+"{ehandsondesk-nobrac}调查过程中，我们{n}很快推断这是模仿犯所为，"
+"因为教室的状况与某份{n}证据对不上……"
+label contradicatthescene
+set _cr_back_button false
+present
+
+label ht5files2
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+script scene92
+
+label none
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+judge
+char G.Strings
+"{sfx /Ding.ogg}{f}我可没看出有什么矛盾，{n}正义小弟。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Key.ogg}{f}咦？{p40} 可我以为——{p10}{next}"
+prosecutor
+char poole
+"{sfx /Key.ogg}错。{n}你想错了，天线头。"
+judge
+char G.Strings
+"{enormal}正义小弟，我想您{n}不是这个意思，{n}但事实就是如此。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那么现在，让我们看看您{n}真正想出示的证据吧。"
+goto contradicatthescene
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

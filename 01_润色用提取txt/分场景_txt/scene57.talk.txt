@@ -1,0 +1,127 @@
+================================================================================
+# 文件：scene57.talk.txt（中英对照，共 31 条）
+================================================================================
+
+[scene57.talk.txt:8] <选项·无result同步原标签>
+[原文] li What to do?
+[译文] li 接下来该做什么？
+
+[scene57.talk.txt:9] <选项·无result同步原标签>
+[原文] li Any ideas?
+[译文] li 有什么想法吗？
+
+[scene57.talk.txt:16] <对话>
+[原文] "Well, what should we do now?"
+[译文] "好吧，那我们现在该做什么？"
+
+[scene57.talk.txt:18] <对话>
+[原文] "We obviously need to find info that{n}might help arrest Erlenmeyer. Paul{n}Strings may know something..."
+[译文] "我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草 宗先可能知道些什么……"
+
+[scene57.talk.txt:20] <对话>
+[原文] "And Poole wanted to talk to me{n}as well...{p40} Probably something about{n}the case."
+[译文] "而且直秤也想跟我{n}谈谈……{p40}说不定也是{n}案子的事。"
+
+[scene57.talk.txt:22] <对话>
+[原文] "And of course, don't forget{n}our {c900}date!"
+[译文] "当然，别忘了{n}我们的{c900}约会！"
+
+[scene57.talk.txt:24] <对话>
+[原文] "{c099}(Right, the date.)
+[译文] "{c099}(对了，还有约会。)
+
+[scene57.talk.txt:25] <对话>
+[原文] "{c099}(I guess I'm still so{n}caught up in this case,{n}I've been forgetting to relax.)"
+[译文] "{c099}（看来我还是太{n}钻这个案子了，{n}连放松一下都忘了。）"
+
+[scene57.talk.txt:26] <对话>
+[原文] "{c099}(After all, aren't I{n}supposed to be on holiday?)"
+[译文] "{c099}（说到底，我不是{n}在休假吗？）"
+
+[scene57.talk.txt:33] <对话>
+[原文] "Does anything come to mind that{n}could lead to Erlenmeyer?"
+[译文] "你能想到什么可能{n}找到罪幸的线索吗？"
+
+[scene57.talk.txt:35] <对话>
+[原文] "I'm not sure. It's pretty clear{n}that he's awfully good at hiding."
+[译文] "不好说。明摆着，{n}他藏身很有一套。"
+
+[scene57.talk.txt:36] <对话>
+[原文] "Personally, I've always thought{n}that he was faking his madness."
+[译文] "就我个人而言，我一直觉得{n}他那副疯样是装出来的。"
+
+[scene57.talk.txt:37] <对话>
+[原文] "To kill so many people without{n}getting caught or even being{n}suspected..."
+[译文] "杀了这么多人，却一直{n}没被抓，连被怀疑{n}都没有过……"
+
+[scene57.talk.txt:38] <对话>
+[原文] "No way his mind{n}wasn't fully functional."
+[译文] "他的脑子绝对{n}不可能正常。"
+
+[scene57.talk.txt:40] <对话>
+[原文] "Well, it would seem that the world's{n}best psychologists disagree with{n}you in that regard."
+[译文] "嗯，这个问题上，世界上{n}最顶尖的心理学家们似乎不这么想。"
+
+[scene57.talk.txt:41] <对话>
+[原文] "But I guess you have a point."
+[译文] "不过我觉得你说得也有道理。"
+
+[scene57.talk.txt:43] <对话>
+[原文] "Well, at any rate, we have{n}to assume that he is completely{n}aware of his actions."
+[译文] "不管怎样，我们必须{n}假设他完全清楚{n}自己在做什么。"
+
+[scene57.talk.txt:44] <对话>
+[原文] "If I were the killer, I wouldn't{n}stay in the area. I would run as far{n}away as I could,"
+[译文] "换作我是凶手，我才不会{n}留在这儿。我早跑得越远{n}越好了，"
+
+[scene57.talk.txt:45] <对话>
+[原文] "and I would be constantly{n}changing appearances and staying{n}on the move."
+[译文] "而且我会不停{n}换装改扮，一刻不停地{n}转移地方。"
+
+[scene57.talk.txt:46] <对话>
+[原文] "So we probably won't be able{n}to find him on our own. Our{n}best chance to get him now, I think,"
+[译文] "所以光靠我们自己，大概是{n}找不到他的。我觉得眼下抓他{n}最好的机会，"
+
+[scene57.talk.txt:47] <对话>
+[原文] "would be to have a well-informed{n}public on the lookout for him."
+[译文] "就是让知情的公众{n}帮忙留意他的下落。"
+
+[scene57.talk.txt:48] <对话>
+[原文] "If you ask me, we ought to{n}stop worrying about things that{n}we can't control."
+[译文] "依我看，我们不该再为{n}控制不了的事操心了。"
+
+[scene57.talk.txt:49] <对话>
+[原文] "After all, there's nothing{n}we can do about the things we{n}have to live without..."
+[译文] "毕竟，对于那些注定要{n}失去的东西，我们也无能为力……"
+
+[scene57.talk.txt:51] <对话>
+[原文] "Isn't that a song?"
+[译文] "这不是一句歌词吗？"
+
+[scene57.talk.txt:53] <对话>
+[原文] "What? No, I don't think so.{n}Apollo, you say some of the most{n}ridiculous things."
+[译文] "什么？不，我觉得不是。{n}法介，你总是说些{n}莫名其妙的话。"
+
+[scene57.talk.txt:55] <对话>
+[原文] "But I could swear that's a{n}line from a song."
+[译文] "但我敢发誓，那绝对是{n}某首歌里的词。"
+
+[scene57.talk.txt:57] <对话>
+[原文] "Whatever. Anyway, as for me, I've{n}had enough of these murders."
+[译文] "随便啦。总之对我来说，{n}这些谋杀案我已经受够了。"
+
+[scene57.talk.txt:58] <对话>
+[原文] "Let's stop fussing about things{n}we can't control, and have{n}some fun while we still can."
+[译文] "控制不了的事就别{n}瞎操心了，趁现在还能玩，{n}找点乐子吧。"
+
+[scene57.talk.txt:60] <对话>
+[原文] "{c099}(What does she mean by {c900}things{n}we can't control?"
+[译文] "{c099}（她说的{c900}控制不了的事{n}{c099}是什么意思？"
+
+[scene57.talk.txt:61] <对话>
+[原文] "{c099}(And I don't care what{n}she says: that's definitely a{n}line from a song!)"
+[译文] "{c099}（而且不管她怎么说，{n}那绝对是一句歌词！）"
+
+[scene57.talk.txt:62] <对话>
+[原文] "{c099}(Damn, what was the title?)"
+[译文] "{c099}（可恶，歌名是什么来着？）"

@@ -1,0 +1,72 @@
+#-version-1
+mus
+clear
+nt
+"{c090}{center}{type}12月27日，上午10:00{n}地方法院{n}第3法庭"
+fg ani-judge-gavel.png
+pause 30 script
+clear
+label court
+clearcourt
+set _defense nothing
+set _prosecutor nothing
+set _witness nothing
+set _judge G.Strings
+set _helper nothing
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+"现在开庭，{n}审理述之审判长一案。"
+addev gstrings$
+"辩方与{n}检方准备好了吗？"
+defense
+pause 120
+char G.Strings hide
+"……"
+scrollprosecutor
+pause 120
+char G.Strings hide
+"……"
+pause 120
+"{sfx/Ding.ogg}{f}{c900}控方已准备就绪，{n}法官阁下!
+scrolldefense
+char G.Strings hide
+"{c099}辩方准备就绪，{n}审判长。"
+judge
+emo shocked name=jc
+"很好，不过……{n}你们为什么是隐形的？"
+prosecutor
+char G.Strings hide
+"{c900}也许我们本来就是可见的，只是{n}您把我们感知成了隐形。"
+fg ObjectionAnimnone
+pause 5 script
+scrolldefense
+char G.Strings hide
+"{sfx/Dunnn.ogg}{s}{c099}审判长的视力{n}没有任何问题！"
+"{c099}只有我们真的是隐形的，{n}他才会把我们{n}感知成隐形。"
+scrollprosecutor
+char G.Strings hide
+"{c900}那你{n}又怎么解释？"
+defense
+char G.Strings hide
+"{c099}{f}{sfx/Key.ogg}呃……"
+judge
+"行了行了，我看{n}这事没那么要紧。"
+prosecutor
+char G.Strings hide
+"{sfx/Dunnn.ogg}{s}{c900}你给我闭嘴！"
+judge
+"{sfx/Shing.ogg}{f}咪！"
+prosecutor
+char G.Strings hide
+"{c900}这已经是私人恩怨了！"
+scrolldefense
+char G.Strings hide
+"{c099}也许是冒出了个黑洞，{n}把光全吸走了——{p10}{next}"
+fg ObjectionAnimnone
+pause 5 script
+scrollprosecutor
+char G.Strings hide
+"{c900}呵呵。你对天体物理学{n}一窍不通吧？是这样的……{p30}{next}"
+script scene19

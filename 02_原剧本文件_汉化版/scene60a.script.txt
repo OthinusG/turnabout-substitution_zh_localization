@@ -1,0 +1,302 @@
+#-version-1
+clear
+nt
+char poole hide 
+"那起案子，我是{n}主控检察官。而如你所知，{n}述之是法官。"
+"辩护律师是雪见未实，{n}一个冷酷又野心勃勃的女人。"
+pause 120
+nt
+clear
+"{c090}{center}{type}9月12日 上午10:00{n}地方法院{n}第6法庭"
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"现在开庭审理{n}罪幸 绍平一案。{n}由述之审判长主持。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"检方准备就绪，{n}审判长。"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"辩方早就准备好了，{n}审判长。"
+addev vivian$
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"很好。那么，考虑到现在的状况，{n}我必须问一句：{n}{ewarning}辩方目前是什么立场？"
+bg aj/defenseseat
+fg dbench
+char Snow e=objection-pointing
+"不好意思，审判长。{n}您刚才那句话，{n}是想开某种下流的玩笑吗？"
+bg aj/judgeseat
+char Udgey e=surprised nametag=Judge
+"{sfx/sfx general/sfx-shock2.wav}{s}什么？哦不，雪见律师，{n}您恐怕完全误会我的意思了！"
+"我只是想问，{n}您打算做{c900}有罪{c}还是{n}{c900}无罪{c}辩护！"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"我明白了。所以审判长阁下您，{n}是带着典型的男性视角，{n}期待着一个年轻的"
+"像我这样天真无邪的女人{n}发出某种恳求？"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"请直接回答问题，雪见小姐。"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"很好。辩方主张……{p30}无罪。{sfx/Jury.ogg}"
+bg aj/judgeseat
+char Udgey e=warning nametag=Judge
+"{sfx/Gavel.ogg}{s}肃静！肃静！{esurprised}雪见小姐，您{n}完全确定吗？{ewarning}您的委托人{n}已经向警方认罪了！"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"审判长阁下，我的委托人神志{n}并不清醒。他那混乱的男性大脑，可能纯粹{n}出于幻想，"
+"凭空捏造出了自己是{n}神秘半身像杀手的{n}弥天大谎。"
+"为了向法庭证明这一点，{n}我在此传唤他上台作证。"
+mus
+bg black
+pause 25
+bg aj/witnessstand
+fg wbench
+char erlenmeyer fade e=normal-witness
+pause 25
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"请向法庭陈述你的姓名和职业。"
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"名字……{p20}罪幸，我叫罪幸。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
+"我想这算吧……{p20}不太确定……"
+fg ani-judge-gavel.png
+pause 60 script
+bg aj/judgeseat
+char Udgey e=warning nametag=Judge
+"肃静！肃静！"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"你能拿出证据，证明你犯了{n}那些罪行吗，罪幸先生？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"不知道……{p20}你在说{n}什么……{p20}{c900}查尔斯……"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"我叫未实 雪见，罪幸先生。{n}我不认识什么查尔斯。"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"不，不是……{p20}人……{n}{p20}滴答……{p20}呼呼呼……"
+bg aj/judgeseat
+char Udgey e=warning nametag=Judge
+"雪见小姐，证人为什么{n}一直在发出怪声？"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"请忽略这个，审判长阁下。{n}罪幸先生，你是如何杀害被害人的？{n}你使用了什么凶器？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"我不知道……{p20}好多问题……{p20}{n}一定忘记了……{p25}呼呼呼……"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"你是怎么处理被害人尸体的？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"等等……{p20}不能告诉你……{n}{p25}滴……"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"那留在犯罪现场的{n}半身像呢？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=sad-witness
+"什么？查尔斯……{n}{p20}我会乖乖的……{n}{p20}半身像的事我什么都没干……"
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"哼。"
+"审判长阁下，如果罪幸先生{n}真是他说的凶手，{n}那他应该清楚"
+"罪行是怎么犯下的。"
+"他描述不出罪行，{n}这恰恰证明他不是凶手，"
+"只是一个情绪不稳、渴望关注的{n}病态说谎者。"
+fg ObjectionAnimPoole
+pause 5 script
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"审判长阁下，控方有证据表明{n}那个连环杀手只可能是罪幸。{n}"
+"他知道警方调查期间{n}秘而不宣的具体细节。"
+"罪幸先生，现场留下了{n}几张照片？"
+"乐谱上有多少条五线谱？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=squinting
+"每个……{p20}有十三张……{n}{p20}七条……"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"每个犯罪现场留下十三张照片。{n}每张乐谱上有七条五线谱。"
+"您明白我的意思了吧，{n}审判长阁下？"
+bg aj/judgeseat
+char Udgey e=nodding nametag=Judge
+"嗯，这确实可以采信。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"那么，说说你最后一位受害者，{n}宾飞。关于他，你能告诉我们什么，{n}罪幸先生？"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=normal-witness
+"在后面……{p20}一只犰狳，藏着……{n}{p20}{esad-witness}查尔斯不在那儿……"
+bg aj/judgeseat
+char Udgey e=warning nametag=Judge
+"又在胡言乱语了。抱歉，我{n}实在看不出这和……本案有什么关系。"
+mus
+fg ObjectionAnimPoole
+pause 5 script
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"审判长阁下，我这就向您说明{n}那只犰狳与本案的关联。"
+"感谢你的配合，{n}罪幸先生。"
+char poole e=normal
+"现在控方要传唤一名证人，{n}她将扫清本案的{n}所有疑点。"
+bg aj/witnessstand
+fg wbench
+char erlenmeyer e=sad-witness
+"对不起……{p20}我是坏孩子……{p20}{n}可别把我送走……{p20}{n}我会自己惩罚自己的……{p25}我发誓，"
+"我会把一切还清的……{p20}等我{n}出去以后……{p20}"
+"小白鼠……{p20}它们能当你的朋友……{p20}{n}也能当你的敌人……"
+"你们不该担心我……{p20}你们{n}该担心的是它们……关在笼子里，它们会{n}寂寞的……{p25}你们懂吗？"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"控方传唤罪幸最后一位受害者的妹妹，{n}安挞番 政实，{n}出庭作证。"
+
+bg black
+pause 25
+bg aj/witnessstand
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+fg wbench
+char Rhea fade e=normal
+pause 25
+"……"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"请向法庭陈述你的姓名和职业。"
+bg aj/witnessstand
+fg wbench
+char Rhea e=normal
+"我叫安挞番 政实。在{n}殡仪馆工作。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"我知道这几天{n}对你来说很难熬……"
+"但我需要你把案子的情况告诉我们，{n}这样我们才能让杀害你哥哥的凶手{n}受到应有的惩罚。"
+fg ObjectionAnimSnow
+pause 5 script
+bg aj/defenseseat
+fg dbench
+char Snow e=objection
+"审判长，{c900}“他”{c}这个字暗示{n}凶手是男性，这是基于{n}性别歧视的刻板印象，认为"
+"只有男人才会杀人。"
+"所以，这等于间接{n}暗示我的当事人就是{n}凶手。"
+"我要求把这句话{n}从记录中删除。"
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"反对无效。辩方不过是在{n}咬文嚼字罢了。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"谢谢审判长。{eserious}那么，安挞番，{n}请告诉我们你对这起案件{n}了解多少。"
+mus
+bg aj/witnessstand
+fg wbench
+char Rhea e=sad
+"这对我来说真的很难——{n}他已经不在了，{n}可我却总忍不住想起宾飞。"
+"但我会尽力的。希望{n}正义能得到伸张。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"那么，安挞番，你哥哥{n}身上有没有什么好认的印记，{n}或者别的特征……"
+"需要的话，{n}能用来确认他的遗体？"
+bg aj/witnessstand
+fg wbench
+char Rhea e=normal
+"这个嘛……{p30}我知道他背上有个{n}{sfx/sfx general/sfx-realization.wav}{c900}犰狳的纹身{c}。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"那有多少人知道{n}他有这个纹身？"
+bg aj/witnessstand
+fg wbench
+char Rhea e=normal
+"呃，没几个。只有我，{n}可能还有我父母知道……"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"完全正确。"
+"审判长，被害人背上有犰狳纹身这件事，{n}只有他最亲近的亲友才知道。{n}"
+"可就在几分钟前，{n}罪幸向我们描述了什么呢？"
+"不正是{c900}他背上的犰狳吗？"
+bg aj/defenseseat
+fg dbench
+char Snow e=damage
+sfx /Shock.ogg
+pause 60 script
+char Snow
+"{s}什么！？"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"除了宾飞的亲友，{n}唯一可能知道这个纹身的人……"
+"就是凶手本人——{n}除了绍平  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
+"凶手拍照时，被害人肯定是光着膀子的，{n}可照片上并没有拍到他的背部。"
+"因为罪幸和宾飞之间，{n}根本没有任何交集。"
+"所以唯一合理的结论就是——{n}他一定就是凶手！"
+bg aj/judgeseat
+char Udgey e=surprised nametag=Judge
+"那可真是……{p40}相当确凿了。事已至此，{n}我想我可以放心地{n}下达判决了。"
+"{enormal}本庭在此宣判，{n}被告人罪幸绍平先生……{p25}{next}"
+mus
+fg ObjectionAnimSnow
+pause 5 script
+bg aj/defenseseat
+fg dbench
+char Snow e=objection
+"审判长！辩方请求{n}将诉讼主张从{c900}无罪{c}{n}更改为{c900}精神失常{c}。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"这本来就该是辩方{n}一开始的主张吧。"
+bg aj/defenseseat
+fg dbench
+char Snow e=objection
+"审判长，辩方需要{n}一整天的时间来准备{n}基于这一主张的辩护。"
+bg aj/judgeseat
+char Udgey e=nodding nametag=Judge
+pause 10
+"{enormal}很好。既然如此，本庭给辩方{n}二十四小时的时间，{n}准备精神失常的辩护。"
+char Udgey e=normal nametag=Judge
+"就到这里。本庭{n}闭庭！"
+fg ani-judge-gavel.png
+pause 60 script
+bg black
+
+script scene61

@@ -1,0 +1,335 @@
+================================================================================
+# 文件：scene12judge.talk.txt（中英对照，共 83 条）
+================================================================================
+
+[scene12judge.talk.txt:6] <选项·无result同步原标签>
+[原文] li Mysterious visitor
+[译文] li 神秘的访客
+
+[scene12judge.talk.txt:7] <选项·无result同步原标签>
+[原文] li Motive
+[译文] li 你的动机
+
+[scene12judge.talk.txt:8] <选项·无result同步原标签>
+[原文] li Conspiracy?
+[译文] li 阴谋?
+
+[scene12judge.talk.txt:15] <对话>
+[原文] "The man you were talking{n}to a moment ago..."
+[译文] "刚才和你说话的{n}那个男人……"
+
+[scene12judge.talk.txt:17] <对话>
+[原文] "His name is Paul Strings.{n}He's the new {sfx/Key.ogg}{c900}Chief Justice{c}."
+[译文] "他叫高旋草 宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
+
+[scene12judge.talk.txt:19] <对话>
+[原文] "A very powerful man..."
+[译文] "这人权势大得很……"
+
+[scene12judge.talk.txt:21] <对话>
+[原文] "What does the constitution{n}say about his power level?"
+[译文] "宪法上有没有写{n}他的战斗力是多少？"
+
+[scene12judge.talk.txt:23] <对话>
+[原文] "It doesn't say much,{n}I'm afraid."
+[译文] "恐怕宪法上没怎么提。"
+
+[scene12judge.talk.txt:25] <对话>
+[原文] "{sfx/Shock.ogg}What, nine thousand ?!"
+[译文] "{sfx/Shock.ogg}什么，九千？！"
+
+[scene12judge.talk.txt:26] <对话>
+[原文] "...Wait, I thought you'd{n}say...{p40} You see...{p40} Er, {sfx/oops.wav}{n}never mind."
+[译文] "……等等，我还以为您会说……{n}你看……{p40}呃，{p40}{sfx/oops.wav}{n}当我没说。"
+
+[scene12judge.talk.txt:27] <对话>
+[原文] "Anyway... How is he{n}related to you?"
+[译文] "总之……他跟您{n}是什么关系？"
+
+[scene12judge.talk.txt:29] <对话>
+[原文] "Well, we're not exactly{n}friends, but we have a strong...{n}professional relationship."
+[译文] "嗯，算不上是{n}朋友，不过我们之间有很深的……{n}工作关系。"
+
+[scene12judge.talk.txt:30] <对话>
+[原文] "The Borginian scandal highlighted{n}the need for sound and{n}transparent jurisdictions..."
+[译文] "波鲁吉尼亚的丑闻凸显了{n}建立健全、透明的司法体系的{n}必要性……"
+
+[scene12judge.talk.txt:31] <对话>
+[原文] "Chief Strings represents a new{n}generation of jurists, more{n}concerned with ethics than politics."
+[译文] "高旋草首席法官代表了新一代的{n}法学家，他们更关心伦理{n}而非政治。"
+
+[scene12judge.talk.txt:32] <对话>
+[原文] "He's competent, trustworthy,{n}and yes, I guess you could say{n}that I respect his work."
+[译文] "他很有能力，值得信赖，{n}而且，是的，我想你可以说{n}我很尊重他的工作。"
+
+[scene12judge.talk.txt:34] <对话>
+[原文] "I see...{n}So, what were you{n}two talking about?"
+[译文] "我明白了……{n}那么，你们两个{n}刚才在聊什么？"
+
+[scene12judge.talk.txt:36] <对话>
+[原文] (原版无对应行)
+[译文] "{sfx/Ding.ogg}!{p10}{next}"
+
+[scene12judge.talk.txt:38] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:41] <对话>
+[原文] "{sfx/Ding.ogg}He also has a son - he has a bright{n}future ahead of him, I heard{p10}{next}"
+[译文] "{sfx/Ding.ogg}他还有个儿子——听说他儿子{n}前途无量呢{p10}{next}"
+
+[scene12judge.talk.txt:44] <对话>
+[原文] "{sfx/Key.ogg}You didn't answer my question."
+[译文] "{sfx/Key.ogg}您还没回答我的问题。"
+
+[scene12judge.talk.txt:49] <对话>
+[原文] "{c099}(!!)"
+[译文] "{c099}(！！)"
+
+[scene12judge.talk.txt:52] <对话>
+[原文] "{c099}(My {c900}bracelet{c}... it's reacting!)"
+[译文] "{c099}(我的{c900}手镯{c}……有反应了！)"
+
+[scene12judge.talk.txt:58] <对话>
+[原文] "{sfx/Ding.ogg}Anyway, that reminds me.{n}He said he wants a word{n}with you in his office."
+[译文] "{sfx/Ding.ogg}(我的{n}手镯{n}……有反应了！)"
+
+[scene12judge.talk.txt:60] <对话>
+[原文] "{c099}(The Chief Justice's office, huh?{n}Could this be related to our case?)"
+[译文] "{c099}(首席法官的办公室，吗？{n}难道和我们的案子有关？)"
+
+[scene12judge.talk.txt:68] <对话>
+[原文] "Before we were interrupted,{n}I believe I was asking you why you{n}had to visit Erlenmeyer yesterday."
+[译文] "{n}(首席法官的办公室，吗？{n}难道和我们的案子有关？)"
+
+[scene12judge.talk.txt:70] <对话>
+[原文] "...{sfx/Key.ogg}This is all about Artie, isn't it?"
+[译文] "……{sfx/Key.ogg}这都是为了卓佳，对吧？"
+
+[scene12judge.talk.txt:72] <对话>
+[原文] "Artie?"
+[译文] "卓佳？"
+
+[scene12judge.talk.txt:74] <对话>
+[原文] "Arthur Chambers - Judge's{n}{sfx/Ding.ogg}{c900}younger brother{c}."
+[译文] "述之 卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
+
+[scene12judge.talk.txt:76] <对话>
+[原文] "{sfx/Smack.ogg}Wait... y-you dont mean...{n}h-he wasn't... was he?"
+[译文] "{sfx/Smack.ogg}等等……你、你是说……{n}他、他该不会……是吧？"
+
+[scene12judge.talk.txt:79] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:82] <对话>
+[原文] "Yes. Arthur Chambers was one{n}of Erlenmeyer's {sfx/Dunnn.ogg}{c900}victims{c}."
+[译文] "是的。述之 卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
+
+[scene12judge.talk.txt:85] <对话>
+[原文] "{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
+[译文] "{sfx/Shock.ogg}什——————么？！！！！{p10}{next}"
+
+[scene12judge.talk.txt:87] <对话>
+[原文] "This may not be the best{n}place to talk about it."
+[译文] "这里恐怕不是{n}谈这件事的地方。"
+
+[scene12judge.talk.txt:89] <对话>
+[原文] "I-I'm sorry... I didn't know..."
+[译文] "对、对不起……我不知道……"
+
+[scene12judge.talk.txt:91] <对话>
+[原文] "That's all right. You are{n}investigating a murder, after all.{n}You have a right to know."
+[译文] "不必道歉。你毕竟是在{n}调查一桩谋杀案。{n}你有权知道。"
+
+[scene12judge.talk.txt:93] <对话>
+[原文] "It was Christmas Eve...{n}I received a letter from Erlenmeyer."
+[译文] "那是圣诞夜……{n}我收到了罪幸寄来的一封信。"
+
+[scene12judge.talk.txt:94] <对话>
+[原文] "He promised he would explain{n}everything to me if{n}I came to visit him."
+[译文] "他在信里说，只要我去见他，{n}就把一切{n}都解释清楚。"
+
+[scene12judge.talk.txt:95] <对话>
+[原文] "How my brother had died... why,{n}why on Earth he committed{n}such a monstrous crime..."
+[译文] "我弟弟到底是怎么死的……还有，{n}他究竟为什么要犯下{n}这种滔天大罪……"
+
+[scene12judge.talk.txt:96] <对话>
+[原文] "I really wanted to know...{n}even if it meant breaking the law."
+[译文] "我实在太想知道了……{n}哪怕要为此违法。"
+
+[scene12judge.talk.txt:98] <对话>
+[原文] "{c099}(So his brother too was{n}killed by Erlenmeyer...)"
+[译文] "{c099}（所以他的弟弟也{n}是被罪幸杀害的……）"
+
+[scene12judge.talk.txt:99] <对话>
+[原文] "{c099}(Now I can see why he{n}would sympathize with Rhea.)"
+[译文] "{c099}（现在我明白他为什么会{n}同情安挞番了。）"
+
+[scene12judge.talk.txt:101] <对话>
+[原文] "{c099}{sfx/Ding.ogg}(Wait a minute. This means...)"
+[译文] "{c099}{sfx/Ding.ogg}（等等。这意味着……）"
+
+[scene12judge.talk.txt:103] <对话>
+[原文] "This means he has a clear motive.{n}The prosecution isn't going to let{n}such an opportunity pass by."
+[译文] "这就说明他动机明确。{n}检方绝不会放过{n}这么好的机会。"
+
+[scene12judge.talk.txt:105] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:107] <对话>
+[原文] "Then we probably shouldn't mention{n}the letter at the trial tomorrow."
+[译文] "那明天在庭上，{n}那封信的事最好还是别提。"
+
+[scene12judge.talk.txt:116] <对话>
+[原文] "When investigating the crime scene,{n}we found plenty of evidence{n}incriminating you."
+[译文] "调查案发现场时，{n}我们找到了大量{n}对您不利的证据。"
+
+[scene12judge.talk.txt:119] <对话>
+[原文] "Not only did you bring{n}the murder weapon with you..."
+[译文] "您身上不仅带着{n}凶器……"
+
+[scene12judge.talk.txt:122] <对话>
+[原文] "...but you also went as{n}far as to disguise yourself{n}to fool the prison guards!"
+[译文] "……甚至还乔装打扮，{n}想骗过{n}监狱的看守！"
+
+[scene12judge.talk.txt:127] <对话>
+[原文] "So let me put it straight."
+[译文] "那我就直说了。"
+
+[scene12judge.talk.txt:130] <对话>
+[原文] "{sfx/Key.ogg}You didn't do it, did you?"
+[译文] "{sfx/Key.ogg}不是您干的，对吧？"
+
+[scene12judge.talk.txt:132] <对话>
+[原文] "{sfx/Ding.ogg}!"
+[译文] "{sfx/Ding.ogg}！"
+
+[scene12judge.talk.txt:134] <对话>
+[原文] "I mean, there must be an{n}explanation for all this, right?{n}{sfx/Smack.ogg}Right?"
+[译文] "我是说，这一切肯定{n}都是有原因的吧？{n}{sfx/Smack.ogg}对吧？"
+
+[scene12judge.talk.txt:137] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:139] <对话>
+[原文] "The gun... the uniform...{n}they were not my idea."
+[译文] "那把枪……那身制服……{n}都不是我的主意。"
+
+[scene12judge.talk.txt:140] <对话>
+[原文] "I received them in a package{n}along with the letter. They were part{n}of Erlenmeyer's conditions."
+[译文] "我是在一个包裹里收到它们的，{n}和信放在一起。这些都是{n}罪幸提出的条件。"
+
+[scene12judge.talk.txt:142] <对话>
+[原文] "Then the person who sent them{n}to you was none other than...{n}{sfx/Dunnn.ogg}the victim himself!"
+[译文] "那么把这些东西寄给您的{n}人，不是别人……{n}{sfx/Dunnn.ogg}正是受害者本人！"
+
+[scene12judge.talk.txt:144] <对话>
+[原文] "It appears so."
+[译文] "看来是这样。"
+
+[scene12judge.talk.txt:146] <对话>
+[原文] "{c099}(Hmmm...)"
+[译文] "{c099}（嗯……）"
+
+[scene12judge.talk.txt:147] <对话>
+[原文] "{sfx/Ding.ogg}Let's review what we know."
+[译文] "{sfx/Ding.ogg}我们来梳理一下已知的信息。"
+
+[scene12judge.talk.txt:152] <对话>
+[原文] "First, you were told{n}to meet Robert Erlenmeyer{n}armed with a {c900}gun{c}."
+[译文] "首先，有人让您带着那把{c900}枪{c}{n}去见罪幸 绍平。"
+
+[scene12judge.talk.txt:153] <对话>
+[原文] "Then, once in his cell,{n}you suddenly {c900}lost consciousness{c}."
+[译文] "然后您一进牢房，{n}就突然{c900}失去了意识{c}。"
+
+[scene12judge.talk.txt:154] <对话>
+[原文] "When you finally came to,{n}you were being arrested{n}on charges of {c900}murder{c}."
+[译文] "等您醒过来，人已经{n}因为{c900}谋杀{c}的罪名{n}被抓了。"
+
+[scene12judge.talk.txt:155] <对话>
+[原文] "Now, if you are telling the truth,{n}there is only one conclusion{n}to be drawn from all this:"
+[译文] "那么，如果您说的都是实话，{n}这一切就只能得出一个{n}结论："
+
+[scene12judge.talk.txt:157] <对话>
+[原文] "Mr.Chambers, you were {sfx/Dunnn.ogg}{c900}framed{c}."
+[译文] "述之审判长，您是被人{sfx/Dunnn.ogg}{c900}陷害{c}了。"
+
+[scene12judge.talk.txt:160] <对话>
+[原文] "And the one who framed you{n}is the one {sfx/Key.ogg}{c900}who wrote the letter{c}."
+[译文] "而陷害您的人，{n}就是那个{sfx/Key.ogg}{c900}写信的人{c}。"
+
+[scene12judge.talk.txt:162] <对话>
+[原文] "{sfx/Shing.ogg}Aaaaaaaaaaah!!!{n}{sfx/Dunnn.ogg}{c900}Robert Erlenmeyer{c}!"
+[译文] "{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸 绍平{c}！"
+
+[scene12judge.talk.txt:164] <对话>
+[原文] "No. Unless it was an elaborate{n}suicide, Erlenmeyer is the only{n}one who couldn't have done it."
+[译文] "不对。除非这是一场精心策划的{n}自杀，否则罪幸恰恰是唯一{n}不可能做到这件事的人。"
+
+[scene12judge.talk.txt:165] <对话>
+[原文] "{sfx/Smack.ogg}But! If we check the handwriting{p10}{next}"
+[译文] "{sfx/Smack.ogg}但是！只要核对笔迹{p10}{next}"
+
+[scene12judge.talk.txt:167] <对话>
+[原文] "{s 5 5}{sfx/Shock.ogg}Apollo! Are you out of your mind?"
+[译文] "{s 5 5}{sfx/Shock.ogg}法介！你疯了吗？"
+
+[scene12judge.talk.txt:168] <对话>
+[原文] "If we present this letter,{n}Judge might be found innocent{n}on charges of murder..."
+[译文] "这封信一拿出来，{n}审判长或许能洗清{n}谋杀的罪名……"
+
+[scene12judge.talk.txt:169] <对话>
+[原文] "...but he will then be forced to admit{n}that he purposely {sfx/Dunnn.ogg}broke the law ! "
+[译文] "……可他就得亲口承认{n}自己故意{sfx/Dunnn.ogg}触犯了法律！"
+
+[scene12judge.talk.txt:170] <对话>
+[原文] "We can't have that happen, Apollo!"
+[译文] "这种事，我们绝不能让它发生，法介！"
+
+[scene12judge.talk.txt:172] <对话>
+[原文] "{sfx/Smack.ogg}But it's the only evidence we ha{p10}{next}"
+[译文] "{sfx/Smack.ogg}可这是我们唯一的证{p10}{next}"
+
+[scene12judge.talk.txt:174] <对话>
+[原文] "You're {sfx/Ding.ogg}not going to submit{n}this evidence to the court."
+[译文] "你{sfx/Ding.ogg}不会把这份证据{n}提交给法庭的。"
+
+[scene12judge.talk.txt:176] <对话>
+[原文] "{sfx/Smack.ogg}But why?"
+[译文] "{sfx/Smack.ogg}为什么？"
+
+[scene12judge.talk.txt:178] <对话>
+[原文] "Because it {sfx/Key.ogg}doesn't exist anymore.{n}I was told to burn the letter{n}as soon as I had read it."
+[译文] "因为它{sfx/Key.ogg}已经不存在了。{n}有人告诉我，信一读完{n}就得烧掉。"
+
+[scene12judge.talk.txt:180] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:182] <对话>
+[原文] "Oh. That's... too bad."
+[译文] "哦。那……太可惜了。"
+
+[scene12judge.talk.txt:183] <对话>
+[原文] "{c099}(Of course they told him to burn it.{n}Really, Apollo, anyone with half a{n}brain could have figured that out.)"
+[译文] "{c099}（他们当然会叫他烧掉信了。{n}真是的，法介，但凡有点脑子的人{n}都能想到这一点吧。）"
+
+[scene12judge.talk.txt:187] <对话>
+[原文] "{sfx/evidence.wav}{c099}Letter added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}信件已加入法庭档案。"
+
+[scene12judge.talk.txt:189] <对话>
+[原文] "Thank you, Judge.{n}Thank you... for telling the truth."
+[译文] "谢谢您，审判长。{n}谢谢您……愿意说出真相。"
+
+[scene12judge.talk.txt:191] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12judge.talk.txt:193] <对话>
+[原文] "Well, um... see you at{n}tomorrow's trial, then."
+[译文] "那个，嗯……那{n}明天庭审上见吧。"

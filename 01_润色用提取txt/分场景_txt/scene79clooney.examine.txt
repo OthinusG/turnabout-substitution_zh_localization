@@ -1,0 +1,23 @@
+================================================================================
+# 文件：scene79clooney.examine.txt（中英对照，共 5 条）
+================================================================================
+
+[scene79clooney.examine.txt:11] <对话>
+[原文] "Look, a ladder."
+[译文] "看，一个梯子。"
+
+[scene79clooney.examine.txt:15] <对话>
+[原文] "...Actually, it's technically{n}a {sfx/Key.ogg}{c900}ladder{c}."
+[译文] "……其实，严格来说，{n}这算是个{sfx/Key.ogg}{c900}梯子{c}。"
+
+[scene79clooney.examine.txt:17] <对话>
+[原文] "...I know. I just said it."
+[译文] "……我知道。我刚说过了。"
+
+[scene79clooney.examine.txt:19] <对话>
+[原文] "...{sfx/Ding.ogg}Oh. You're right. My bad."
+[译文] "……{sfx/Ding.ogg}哦。你说得对。是我搞错了。"
+
+[scene79clooney.examine.txt:25] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

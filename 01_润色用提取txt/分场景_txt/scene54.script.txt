@@ -1,0 +1,163 @@
+================================================================================
+# 文件：scene54.script.txt（中英对照，共 40 条）
+================================================================================
+
+[scene54.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 27{n}Supreme Court Building{n}Chief Justice's Office"
+[译文] "{c090}{center}{type}12月27日{n}最高法院大楼{n}首席法官办公室"
+
+[scene54.script.txt:10] <对话>
+[原文] "{c099}(Phew. The police have this building{n}surrounded. Looks like Ema is about{n}to make the arrest.)"
+[译文] "{c099}（呼。警察已经包围了{n}这栋建筑。看来宝月{n}准备要实施逮捕了。）"
+
+[scene54.script.txt:12] <对话>
+[原文] "Paul Strings! You are under arrest{n}for the crime of aiding the escape{n}of a convicted felon!"
+[译文] "高旋草 宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
+
+[scene54.script.txt:14] <对话>
+[原文] "One has not only a legal, but a{n}moral responsibility to obey just{n}laws."
+[译文] "人不仅要负法律责任，{n}也有道德义务去遵守{n}公正的法律。"
+
+[scene54.script.txt:15] <对话>
+[原文] "Conversely, one has a moral{n}responsibility to disobey unjust laws,{n}Martin Luther King once said."
+[译文] "反过来，{n}人也有道德义务去抵制不公正的法律。{n}马丁·路德·金就是这么说的。"
+
+[scene54.script.txt:17] <对话>
+[原文] "Um... What?"
+[译文] "呃……啥？"
+
+[scene54.script.txt:19] <对话>
+[原文] "I acknowledge my guilt for aiding in{n}the unlawful escape of Robert{n}Erlenmeyer."
+[译文] "我承认，我{n}协助罪幸 绍平非法越狱。"
+
+[scene54.script.txt:20] <对话>
+[原文] "{ethinking}However, my actions, I believe,{n}served a greater purpose."
+[译文] "{ethinking}但我相信，我这么做{n}是为了更伟大的目的。"
+
+[scene54.script.txt:21] <对话>
+[原文] "If a small sacrifice on my{n}part is necessary for{n}justice to be served,"
+[译文] "如果伸张正义{n}需要我做出一点{n}小小的牺牲，"
+
+[scene54.script.txt:22] <对话>
+[原文] "then I will accept{n}those consequences."
+[译文] "那么，我愿意承担{n}这些后果。"
+
+[scene54.script.txt:24] <对话>
+[原文] "Huh? Justice? Enough of this, we're{n}running out of time. Where is Robert{n}Erlenmeyer?"
+[译文] "哈？正义？{n}够了，我们没时间了。{n}罪幸绍平在哪里？"
+
+[scene54.script.txt:26] <对话>
+[原文] "He isn't here."
+[译文] "他不在这里。"
+
+[scene54.script.txt:29] <对话>
+[原文] "I know that! Where has he gone?"
+[译文] "我知道！他到底去哪了？"
+
+[scene54.script.txt:31] <对话>
+[原文] "I cannot give you that information.{n}You may subject me to interrogation{n}ad infinitum."
+[译文] "我不能告诉你们。{n}你们尽管对我{n}无休止地审问好了。"
+
+[scene54.script.txt:32] <对话>
+[原文] "I will not be persuaded to divulge{n}his location."
+[译文] "但你们休想说服我{n}泄露他的位置。"
+
+[scene54.script.txt:34] <对话>
+[原文] "Dammit! You, take him into custody.{n}Figure out where he's hiding{n}Erlenmeyer."
+[译文] "该死！你，把他收押。{n}问出他把罪幸藏在哪了。"
+
+[scene54.script.txt:36] <对话>
+[原文] "Yes ma'am. Come with me, sir."
+[译文] "是，长官。先生，请跟我来。"
+
+[scene54.script.txt:38] <对话>
+[原文] "Very well."
+[译文] "很好。"
+
+[scene54.script.txt:45] <对话>
+[原文] "Gah! Now what? We don't have{n}any leads. Erlenmeyer could be{n}anywhere!"
+[译文] "呃啊！现在怎么办？我们一点{n}线索都没有。罪幸可能藏在{n}任何地方！"
+
+[scene54.script.txt:47] <对话>
+[原文] "{c099}(At least now I'll have a chance to{n}ask Ema about the situation.){c}{p70}{n}Uh, Ema?"
+[译文] "{c099}（至少现在我有机会{n}向宝月询问情况了。）{c}{p70}{n}呃，宝月？"
+
+[scene54.script.txt:49] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:50] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:53] <对话>
+[原文] "Detective Skye!"
+[译文] "宝月刑警！"
+
+[scene54.script.txt:55] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:56] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:59] <对话>
+[原文] "{c099}(Not this again.)"
+[译文] "{c099}（又来这套。）"
+
+[scene54.script.txt:61] <对话>
+[原文] "Why isn't she responding?"
+[译文] "她怎么不理人啊？"
+
+[scene54.script.txt:63] <对话>
+[原文] "Whenever Ema is upset, she eats{n}those snacks and completely{n}ignores everyone."
+[译文] "宝月一烦起来就狂吃{n}江米条，然后{n}谁都不理。"
+
+[scene54.script.txt:65] <对话>
+[原文] "Oh. That's easy to fix."
+[译文] "哦，那好办。"
+
+[scene54.script.txt:67] <对话>
+[原文] "{c099}[Takes snackoos.]"
+[译文] "{c099}[拿走江米条。]"
+
+[scene54.script.txt:70] <对话>
+[原文] "Hey! Apollo, tell your girlfriend to{n}give back my snackoos at once, or{n}suffer the consequences!"
+[译文] "喂！法介，赶紧叫你女朋友{n}把江米条还我，不然{n}有你好看的！"
+
+[scene54.script.txt:72] <对话>
+[原文] "She's not my...{p60}{n}{c099}(Er, never mind.)"
+[译文] "她不是我的……{p60}{n}{c099}（呃，算了。）"
+
+[scene54.script.txt:74] <对话>
+[原文] "Only if you tell us what we need to{n}know."
+[译文] "你先告诉我们{n}想知道的事再说。"
+
+[scene54.script.txt:76] <对话>
+[原文] "Blackmail, is it? How fiendish!{n}But very well, you leave me no{n}choice."
+[译文] "绑架是吧？太恶毒了！{n}不过好吧，是你逼我的。"
+
+[scene54.script.txt:78] <对话>
+[原文] "In that case, you can have them{n}back.
+[译文] "既然如此，你可以把它们拿回去了。
+
+[scene54.script.txt:80] <对话>
+[原文] "{c099}[Returns snackoos.]"
+[译文] "{c099}[归还江米条。]"
+
+[scene54.script.txt:82] <对话>
+[原文] "Oh, my tasty little sweets, thank{n}science you're all right. Did she{n}hurt you?"
+[译文] "噢，我的小甜心，谢天谢地{n}你们没事。她没{n}弄疼你们吧？"
+
+[scene54.script.txt:84] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:85] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene54.script.txt:87] <对话>
+[原文] "{c099}(It's almost scary how attached{n}she is to those.)"
+[译文] "{c099}（她对江米条的执念{n}简直有点吓人。）"

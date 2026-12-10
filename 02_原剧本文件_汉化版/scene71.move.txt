@@ -1,0 +1,20 @@
+#-version-1
+label top
+bg ts/larrybutzhighschool
+
+list scene71move
+li 成步堂万能事务所
+li 生物教室
+showlist
+menu scene71
+
+label 成步堂万能事务所
+script scene66menu
+
+label 生物教室
+flag EmaGone scene73
+script scene72ema
+
+label scene73
+bg ts/biologyclassroom fade
+menu scene73rhea

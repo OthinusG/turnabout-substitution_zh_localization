@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice fade
+
+list scene54amove
+li 成步堂万能事务所
+showlist
+menu scene57
+
+label 成步堂万能事务所
+script scene55menu

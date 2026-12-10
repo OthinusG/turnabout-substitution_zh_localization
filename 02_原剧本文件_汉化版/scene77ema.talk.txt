@@ -1,0 +1,67 @@
+#-version-1
+label top
+bg policehq
+
+list scene77ematalk
+li 化验结果
+showlist
+menu scene77ema
+
+label 化验结果
+char Ema e=mu
+"……我的直觉果然没错。那些{n}小白鼠感染了一种病毒……{n}而且这种病毒会传染给人类，"
+"它叫{c900}五号病毒{c}。"
+
+char Rhea e=surprised
+"{sfx/Smack.ogg}病、病毒？！{p15}{n}是不是像2010年那种{n}夺走{c900}数十万{c}人命的"
+"H1N1病毒的可怕变异体？！"
+
+char Ema e=whoa
+"不，完全不是，别担心。{n}{enormal}首先，它跟流感毫无关系。{n}这种病毒会与"
+"小鼠皮肤和毛发的色素发生反应，{n}让肌肉麻痹，{n}但对人类的影响要轻微得多。"
+"它也不是空气传播疾病，{n}也就是说，得接触受感染的动物才会染病。"
+"不过真的不用太担心……"
+"不过保险起见，你最好{n}还是去看看医生。"
+addev virus
+ev virus name=MLJ5 x=185
+char game hide
+nt
+"{sfx/evidence.wav}{c099}法庭记录已更新{n}病毒信息。{p60}"
+delete name=MLJ5
+
+char apollo hide
+"好吧……但这跟案子{n}有什么关系？"
+
+char Ema
+"嗯，其实小鼠要感染这种{n}病毒也挺难的。{n}它们必须是"
+"是被人{sfx/Key.ogg}{c900}直接注射进去的{c}。可以断定{n}就是案发当晚干的，"
+"因为要是之前就感染了，{n}肯定会有人发现。"
+
+flag openScene78 endScene77
+delev mice
+addev miceupdated
+ev miceupdated name=micegraphic
+char game hide
+nt
+"{sfx/evidence.wav}{c099}法庭记录已更新{n}小白鼠信息。{p60}"
+delete name=micegraphic
+goto endScene77
+
+label endScene77
+char apollo hide
+"如果给小白鼠注射病毒的人{n}案发当晚就在教室里……那他"
+"很可能就是放乐谱和照片的人，{n}也就是凶手！"
+"……可他为什么要给小白鼠{n}注射病毒呢？"
+
+char Ema e=glasses
+"从科学角度来说{eadjusts}……{euninterested}我完全不知道。"
+
+char Rhea
+"嘘！法介！说不定罪幸绍平{n}会有头绪！毕竟那间教室{n}以前是他的。"
+
+char apollo hide
+"嗯，好主意。"
+"{c099}（该再去会会那个{n}站在事件中心的人了……）"
+
+setflag openScene78
+menu scene77ema

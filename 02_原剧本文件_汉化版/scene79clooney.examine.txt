@@ -1,0 +1,26 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrancewithoutwig
+
+examine
+region 155 110 10 45 stepladder
+menu scene79clooney
+
+label stepladder
+char apollo hide
+"看，一个梯子。"
+char rhea
+pause 60
+char rhea
+"……其实，严格来说，{n}这算是个{sfx/Key.ogg}{c900}梯子{c}。"
+char apollo hide
+"……我知道。我刚说过了。"
+char Rhea
+"……{sfx/Ding.ogg}哦。你说得对。是我搞错了。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

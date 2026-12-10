@@ -1,0 +1,33 @@
+================================================================================
+# 文件：scene78erlenmeyer.talk.txt（无英文原版，仅汉化文本，共 10 条）
+================================================================================
+
+[scene78erlenmeyer.talk.txt:6] <选项·无result同步原标签>
+[译文] li 到底发生了什么？
+
+[scene78erlenmeyer.talk.txt:7] <选项·无result同步原标签>
+[译文] li 关于你自己
+
+[scene78erlenmeyer.talk.txt:17] <对话>
+[译文] "关于当时发生的事，您还记得什么吗？"
+
+[scene78erlenmeyer.talk.txt:20] <对话>
+[译文] "……茄子被杀了。"
+
+[scene78erlenmeyer.talk.txt:23] <对话>
+[译文] "{sfx/Smack.ogg}{s}被、被杀了？！谁干的？！"
+
+[scene78erlenmeyer.talk.txt:26] <对话>
+[译文] "当然是草莓。{esad}抱歉，查尔斯……"
+
+[scene78erlenmeyer.talk.txt:29] <对话>
+[译文] "……唉"
+
+[scene78erlenmeyer.talk.txt:38] <对话>
+[译文] "那么，呃……关于您自己，{n}有什么想让我了解的吗？"
+
+[scene78erlenmeyer.talk.txt:41] <对话>
+[译文] "我的头可不是柠檬。"
+
+[scene78erlenmeyer.talk.txt:44] <对话>
+[译文] "……好吧。"

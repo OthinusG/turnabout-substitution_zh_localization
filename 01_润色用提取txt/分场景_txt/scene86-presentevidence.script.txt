@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene86-presentevidence.script.txt（中英对照，共 17 条）
+================================================================================
+
+[scene86-presentevidence.script.txt:9] <对话>
+[原文] "{ehandsondesk-nobrac}I'd like to present evidence,{n}Your Honor...{p30}{next}"
+[译文] "{ehandsondesk-nobrac}我想出示证据，{n}法官阁下……{p30}{next}"
+
+[scene86-presentevidence.script.txt:20] <对话>
+[原文] "{ehandsondesk-nobrac}{f}{s 5 5}This is my evidence, Your Honor!"
+[译文] "{ehandsondesk-nobrac}{f}{s 5 5}法官阁下，这就是我要出示的证据！"
+
+[scene86-presentevidence.script.txt:22] <对话>
+[原文] "{eserious}{p40}...I suppose there really wasn't{n}more to this case."
+[译文] "{eserious}{p40}……看来这个案子{n}已经没什么好审的了。"
+
+[scene86-presentevidence.script.txt:25] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-presentevidence.script.txt:27] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-presentevidence.script.txt:28] <对话>
+[原文] "But couldn't you have at least{n}presented something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个像样点的{n}东西出来吧？"
+
+[scene86-presentevidence.script.txt:30] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-presentevidence.script.txt:31] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-presentevidence.script.txt:32] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-presentevidence.script.txt:36] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-presentevidence.script.txt:39] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-presentevidence.script.txt:43] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-presentevidence.script.txt:46] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-presentevidence.script.txt:47] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-presentevidence.script.txt:49] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-presentevidence.script.txt:50] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-presentevidence.script.txt:51] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

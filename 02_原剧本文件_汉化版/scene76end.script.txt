@@ -1,0 +1,191 @@
+#-version-1
+label top
+bg ts/judgesbedroom
+mus
+char Rhea
+"直秤说，我们在这里找到的东西{n}会改变整件事的意义，{n}可我什么都没看出来……"
+
+char apollo hide
+"嗯，最奇怪的证物{n}就是那张便利贴了，"
+"上面写着案发的日期{n}和地点。"
+
+char Rhea
+"嗯……有什么证据{n}能说明他为什么写{n}那张便利贴吗？"
+Present1
+
+macro Present1
+set _cr_back_button false
+label wrongoPolly
+present
+
+label ht5files2
+goto rightoPolly
+
+label none
+char apollo hide
+"{c099}（不对，不是这个……{n}一定是别的什么！）"
+goto wrongoPolly
+
+label rightoPolly
+#turn it back on
+set _cr_back_button true
+endmacro
+
+fg TakeThatAnimApollo
+pause 5 script
+char Rhea
+char apollo hide
+"对，就是这份档案。翻到{n}被害人那一页……{n}卓佳是在{sfx/Key.ogg}{c900}去年12月27日{c}遇害的！"
+
+char Rhea
+"他被葬在{sfx/Key.ogg}{c900}{n}森骨墓园{c}！"
+"他是趁弟弟忌日那天{n}去扫墓的！"
+
+char apollo hide
+"还有两点也能佐证：他的车{n}就停在卓佳的坟附近，{n}后备箱里还放着花。"
+"我本来就猜到他为什么去，{n}这下证实了。这肯定就是{n}他审判后"
+"提到的那件“要事”。"
+
+char Rhea
+"可是……有一点{c900}说不通{c}。{n}审判下午就结束了，{n}他干嘛非要等到半夜"
+"才去墓地呢？"
+"总不至于在墓地{n}待了8个小时吧。"
+
+char apollo hide
+"总不至于在墓地{n}待了8个小时吧。"
+
+char Rhea e=smiling2
+"说来听听，法介。"
+
+char apollo hide
+"审判长半夜去墓地的{n}原因就是……！"
+Present2
+
+macro Present2
+  set _cr_back_button false
+  label wrongoPolly
+    present
+
+  label soporific
+    goto rightoPolly
+
+  label none
+    char Rhea
+    "审判长半夜去墓地的{n}原因就是……！"
+
+    char apollo hide
+    "……我没听懂，{n}法介。抱歉……"
+    "真正的原因是……！"
+    goto wrongoPolly
+
+  label rightoPolly
+endmacro
+
+fg TakeThatAnimApollo
+pause 5 script
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+char Rhea
+char apollo hide
+"他肯定是吃了这些安眠药睡过去了！{n}假设药效能撑9个小时，{n}正好够睡一整晚。"
+"他一定是吃了这些安眠药睡着了！{n}假设药效能持续9个小时，{n}正好够睡一整晚。"
+"那么他到达墓地的时间{sfx/Key.ogg}{c900}{n}就是凌晨1点{c}，
+"也就是案发时间！"
+
+char Rhea
+"啊……！{p30}{n}……等等。"
+"就算时间对得上……{n}{c900}他到底为什么要吃安眠药{c}{n}呢？"
+
+char apollo hide
+"很简单。他吃安眠药{n}就是因为这个……！"
+Present3
+
+macro Present3
+  set _cr_back_button false
+  label wrongoPolly
+    present
+
+  label tranquilizer
+    goto rightoPolly
+
+  label none
+    char Rhea
+    "……我说，你要是不知道，{n}直说也没关系的。"
+
+    char apollo hide
+    "可、可我就是知道！他吃{n}安眠药，是因为这个……！"
+    goto wrongoPolly
+
+  label rightoPolly
+endmacro
+fg TakeThatAnimApollo
+pause 5 script
+set _cr_back_button true
+char Rhea
+char apollo hide
+"他{c900}压根儿就没打算{c}吃安眠药！"
+"他本来要吃的是{n}镇静剂，只是{c900}一时手滑{c}{s}{sfx/Bwaaah.ogg}拿成了{c}安眠药！"
+
+char Rhea
+"我明白了！一定是审判的压力让他{n}撑不住了，人在那种状态下{n}犯这种错太正常了，"
+"把药搞混。{n}等他醒来后匆匆赶到墓地
+"结果却把命丢在了那儿……"
+
+mus
+char apollo hide
+"……政实，你明白{n}这意味着什么吗？"
+
+char Rhea
+"嗯……审判长出现在墓地{n}确实是个{sfx/Key.ogg}{c900}意外{c}。"
+
+char apollo hide
+"可凶手怎么会知道{n}审判长会去那儿？"
+
+char Rhea
+"这个嘛……也许凶手以为审判长{n}那天会去给卓佳扫墓，{n}就在那儿蹲了好几个小时？"
+"毕竟，真正让人意外的不是他去墓地，{n}而是他半夜去墓地这件事本身。"
+
+char apollo hide
+"也许吧……但不管原因是什么，{n}想打赢这场官司，{n}咱们都得查个水落石出。"
+
+char Rhea
+"我觉得直秤说得没错——"
+
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}"
+
+char apollo hide
+"喂？"
+
+char Ema hide
+"王泥喜！小白鼠的{n}化验结果出来了。"
+
+char apollo hide
+"怎么样？"
+
+char Ema hide
+"结果嘛……{sfx/Key.ogg}{c900}挺有意思的{c}，{n}怎么说呢。还是当面告诉你吧……"
+"我在警察局等你。"
+
+char apollo hide
+"谢了，茜小姐。我马上过去！"
+
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}"
+
+char Rhea
+"谁打来的？"
+
+char apollo hide
+"茜小姐。她说生物教室那些{n}小白鼠有点问题。"
+
+char Rhea
+"真的？那还杵在这儿{n}干嘛？快走！"
+
+setflag openScene77
+menu scene76

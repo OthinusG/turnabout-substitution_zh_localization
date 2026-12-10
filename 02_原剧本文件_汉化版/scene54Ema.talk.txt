@@ -1,0 +1,74 @@
+#-version-1
+label top
+bg ts/1stringsoffice
+
+list scene54Ematalk
+li 出什么事了？
+li 现在怎么办？
+showlist
+menu scene54Ema
+
+label 出什么事了?
+char Ema fade e=normal
+"那个，一发现高旋草就是逃脱案的{n}幕后黑手，我就带着一大帮人{n}赶去了"
+"最高法院大楼。"
+"可等我们赶到的时候，{n}高旋草 宗先和罪幸 绍平{n}都不见了。"
+"我们找遍了所有地方，{n}也没发现罪幸的踪迹。{n}于是我们躲了起来，"
+"果然，高旋草回来了。"
+"他一走进来，我们就调{n}额外警力包围了{n}大楼，他成了瓮中之鳖。"
+"他毫无防备，我们就{n}轻而易举地把他抓捕了。"
+char Rhea fade e=normal
+"也许高旋草早料到会这样，{n}故意在你们到达之前{n}放走了罪幸。"
+char Ema fade e=mu
+"那他明知道会被捕，{n}为什么还要回来呢？{sfx/sfx general/sfx-stab.wav}呃！"
+"要是我们能再快一点，{n}就能逮捕罪幸，这场{n}噩梦也就结束了。"
+char apollo hide
+"别太难过了，宝月刑警。{n}这么短的时间，罪幸跑不远的。"
+char Ema e=mu
+"不。罪幸虽然看着不像，{n}但他跑得很快。"
+"大楼周围的整个区域{n}已经被警方封锁{n}有一阵子了，"
+"如果他还在附近，{n}现在早就被发现了。"
+char apollo hide
+"怎么会发生{n}这种事？罪幸不可能{n}只是碰巧离开——"
+"他一定是{n}收到了某人的警告。"
+"是茗柏寺背叛了我们吗？那个混蛋！{n}{p40}{c099}（等等，那也就意味着……{n}糟了，连环杀手逃跑{sfx/Key.ogg}{f}是我的责任！）"
+char Rhea fade e=normal
+"不全是你的错，法介。我们{n}必须要保持冷静才能抓住这个杀手，{n}{c900}在他抓住我们之前。"
+char apollo hide
+"{c099}（说这种话怎么{n}能让我保持冷静啊！？）"
+setflag whathappened
+flag whathappened AND whatnow finishema
+char nothing
+goto top
+
+label 现在怎么办?
+char Ema fade e=normal
+"那个，如果你们发现了{n}任何能带我们找到罪幸的线索，"
+"直接来找我，明白吗？"
+char apollo hide
+"呃，抱歉，可我们现在{n}真的一点头绪都没有。"
+char Rhea fade e=normal
+"我这边也没有。"
+char apollo hide
+"看来只能去问问高旋草{n}首席法官了。毕竟他最有可能{n}知道罪幸的下落。"
+"实在不行，也许我能{n}用手镯让他开口。"
+char Rhea e=normal
+"我还以为你那玩意儿只能{n}在法庭上用呢。"
+char apollo hide
+"啥？你怎么会{n}这么想？"
+char Rhea e=normal
+"只是……{p40}算了。我觉得{n}这主意还不错。"
+char apollo hide
+"总之，祝你调查{n}顺利，宝月刑警。"
+char Ema fade e=hiya
+"从科学上讲，{n}这世上根本不存在运气这种东西。"
+char Ema e=mu
+"就算有，想抓一个在逃的{n}连环杀手，光靠运气{n}可不够。"
+"你要是发现一丁点儿{n}罪幸藏身处的线索，{n}一定来找我。"
+setflag whatnow
+flag whathappened AND whatnow finishema
+char nothing
+goto top
+
+label finishema
+script scene54amenu

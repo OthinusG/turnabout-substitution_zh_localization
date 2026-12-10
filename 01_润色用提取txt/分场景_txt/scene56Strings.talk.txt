@@ -1,0 +1,415 @@
+================================================================================
+# 文件：scene56Strings.talk.txt（中英对照，共 103 条）
+================================================================================
+
+[scene56Strings.talk.txt:8] <选项·无result同步原标签>
+[原文] li Why did you do it?
+[译文] li 你为什么要这么做？
+
+[scene56Strings.talk.txt:20] <选项·无result同步原标签>
+[原文] li Justice?
+[译文] li 正义?
+
+[scene56Strings.talk.txt:24] <选项·无result同步原标签>
+[原文] li Erlenmeyer, innocent?
+[译文] li 绍平，是无辜的？
+
+[scene56Strings.talk.txt:32] <对话>
+[原文] "Justice Strings, why did you go{n}through the trouble of arranging{n} Erlenmeyer's prison break,"
+[译文] "高旋草法官，你为什么要大费周章地{n}安排罪幸越狱，"
+
+[scene56Strings.talk.txt:33] <对话>
+[原文] "and then framing Chambers{n}for his fake death?"
+[译文] "然后又为了伪造他的死而嫁祸给述之？"
+
+[scene56Strings.talk.txt:35] <对话>
+[原文] "I had two reasons. The first{n}was my son. Though he may be a{n}bit air-headed on occasion,"
+[译文] "有两个原因。第一，{n}是为了我儿子。他有时候{n}是有点不开窍，"
+
+[scene56Strings.talk.txt:36] <对话>
+[原文] "he is a true genius when it comes{n}to law. I could tell that he deserved{n}to judge high-profile cases,"
+[译文] "可论法律，他是真正的天才。{n}我看得出来，他完全有资格{n}审理那些大案要案，"
+
+[scene56Strings.talk.txt:37] <对话>
+[原文] "but too often he was told that{n}Chambers was the more experienced{n}of the two."
+[译文] "但别人总是告诉他，{n}和述之比起来，{n}述之经验更丰富。"
+
+[scene56Strings.talk.txt:38] <对话>
+[原文] "There was no one to set up my{n}career for me, but my son is{n}still just a boy."
+[译文] "没人为我的职业生涯铺路，{n}可我的儿子{n}毕竟还是个孩子。"
+
+[scene56Strings.talk.txt:39] <对话>
+[原文] "There is a weakness in his heart{n}that prevents him from{n}believing in himself..."
+[译文] "他心里有一种软弱，{n}让他无法相信自己……"
+
+[scene56Strings.talk.txt:40] <对话>
+[原文] "He needs assistance to maximize{n}his considerable potential."
+[译文] "他只需要有人推一把，{n}就能把那惊人的潜力发挥到极致。"
+
+[scene56Strings.talk.txt:41] <对话>
+[原文] "Perhaps I thought that if I helped{n}him in that regard, it would keep him{n}from making the same mistakes I did..."
+[译文] "也许我想的是，如果我在这方面拉他一把，{n}就能让他避免重蹈我的覆辙……"
+
+[scene56Strings.talk.txt:43] <对话>
+[原文] "How can you act like{n}you've been altruistic?"
+[译文] "你到现在还能装出{n}一副大公无私的样子？"
+
+[scene56Strings.talk.txt:44] <对话>
+[原文] "You came close to destroying the{n}life of a good, innocent man.{n}You can't possibly justify that!"
+[译文] "你差点毁了一个善良无辜的人的生活。{n}这种事你怎么洗都洗不白！"
+
+[scene56Strings.talk.txt:46] <对话>
+[原文] "A good man, you say? But{n}how well do you really know this{n}man?
+[译文] "你说他是个好人?{n}但你对这个人到底了解多少呢?
+
+[scene56Strings.talk.txt:47] <对话>
+[原文] "What do you know about the judge{n}that has presided over all of{n}your cases until now?"
+[译文] "那个一直审理你所有案子的法官，{n}你又了解多少？"
+
+[scene56Strings.talk.txt:49] <对话>
+[原文] "I know plenty about him. He's{n}been like a loving grandfather to me-{n}he wouldn't hurt a fly!"
+[译文] "我很了解他。他对我来说{n}就像慈爱的祖父——{n}他连只苍蝇都不会伤害！"
+
+[scene56Strings.talk.txt:51] <对话>
+[原文] "Well, I'm afraid that there are many{n}things you do not know. Chambers,{n}the man, and Chambers, the judge,"
+[译文] "唉，恐怕还有很多事{n}你根本不知道。作为普通人的述之，{n}和作为法官的述之，"
+
+[scene56Strings.talk.txt:52] <对话>
+[原文] "are two very different people. The{n}latter, I'm afraid, has done some{n}inexcusable things in the past."
+[译文] "完全是两个人。恐怕，{n}后者过去干过一些{n}不可原谅的事。"
+
+[scene56Strings.talk.txt:54] <对话>
+[原文] "I...{p40} I don't believe{sfx/Shock.ogg}{s} that!"
+[译文] "我……{p40}我不信{sfx/Shock.ogg}{s}会有这种事！"
+
+[scene56Strings.talk.txt:56] <对话>
+[原文] "Of course not. I never said it{n}would be easy, but what I tell{n}you is the truth."
+[译文] "当然。我从没说过{n}这容易接受，但我告诉你的{n}就是真相。"
+
+[scene56Strings.talk.txt:57] <对话>
+[原文] "Chambers would not make the{n}right decision until it did not pose{n}any risk to himself."
+[译文] "述之只有在对自己毫无风险的时候，{n}才会做出正确的决定。"
+
+[scene56Strings.talk.txt:58] <对话>
+[原文] "And the sacrifices he made of{n}theirs to protect his own security...{p60}{n}Frankly, it's rather disgusting."
+[译文] "为了保全自己，{n}他甚至不惜牺牲别人……{p60}{n}说实话，真让人恶心。"
+
+[scene56Strings.talk.txt:60] <对话>
+[原文] "Are you implying that he allowed{n}innocent men to be convicted?"
+[译文] "你是在暗示他眼睁睁看着{n}无辜的人被定罪？"
+
+[scene56Strings.talk.txt:62] <对话>
+[原文] "All that I'm trying to communicate is{n}that this man does not deserve all of{n}the respect that you have for him."
+[译文] "我只想说，{n}这个人根本不配得到你对他{n}那份崇高的敬意。"
+
+[scene56Strings.talk.txt:63] <对话>
+[原文] "That judges of important causes{n}should hold office for life is a{n}disputable thing, for the mind grows"
+[译文] "审理重案的法官{n}该不该终身任职，一直有争议，{n}因为心智会跟身体一起衰老"
+
+[scene56Strings.talk.txt:64] <对话>
+[原文] "old as well as the body, Aristotle{n}once said. This city needs a new{n}judge, one with a clean record."
+[译文] "亚里士多德就说过这样的话。{n}这座城市需要一位新法官，{n}一位履历清白的新法官。"
+
+[scene56Strings.talk.txt:65] <对话>
+[原文] "I did what was necessary to{n}make that a reality."
+[译文] "我不过是做了该做的事，{n}让这一切成真。"
+
+[scene56Strings.talk.txt:67] <对话>
+[原文] "You're a despicable man."
+[译文] "你真是个卑鄙小人。"
+
+[scene56Strings.talk.txt:69] <对话>
+[原文] "Now, hold your judgement. I{n}am not yet finished."
+[译文] "先别急着下结论。{n}我话还没说完呢。"
+
+[scene56Strings.talk.txt:70] <对话>
+[原文] "Another reason guided my actions,{n}and it was one far beyond the scope{n}of a mere individual."
+[译文] "我这么做还有另一个原因，{n}一个远远超出{n}个人利益的原因。"
+
+[scene56Strings.talk.txt:71] <对话>
+[原文] "I did all of this...{p40} for {c900}justice."
+[译文] "我做的这一切……{p40}都是为了{c900}正义。"
+
+[scene56Strings.talk.txt:80] <对话>
+[原文] "You did this for justice?"
+[译文] "为了正义？你做的这些？"
+
+[scene56Strings.talk.txt:82] <对话>
+[原文] "No, I did not do this for your{n}sake, Mr. Justice. What I mean is an{n}idea, a notion."
+[译文] "不，我不是为了你，{n}王泥喜律师。我指的是一个理念，{n}一种信念。"
+
+[scene56Strings.talk.txt:83] <对话>
+[原文] "Justice is a concept that was held in{n}great regard by ancient civilizations{n}so much more than it is today."
+[译文] "古代文明对正义的重视程度，{n}远不是当今时代能比的。"
+
+[scene56Strings.talk.txt:85] <对话>
+[原文] "It was evident in those times{n}that the truth mattered more than{n}political differences or other such"
+[译文] "很明显，真相重于政治分歧{n}或是其他类似的无关紧要之事"
+
+[scene56Strings.talk.txt:86] <对话>
+[原文] "irrelevant things."
+[译文] "在那个年代。"
+
+[scene56Strings.talk.txt:87] <对话>
+[原文] "But now the expectation is just the{n}opposite: guilt or innocence is given{n}second consideration"
+[译文] "但如今的世道恰恰相反：{n}有罪或无罪只能屈居次要地位，"
+
+[scene56Strings.talk.txt:88] <对话>
+[原文] "to evidence and testimony, the{n}lot of which is forgery and perjury."
+[译文] "可如今恰恰相反：{n}有罪还是无罪反倒成了次要的，"
+
+[scene56Strings.talk.txt:89] <对话>
+[原文] "An innocent man too often is found{n}guilty because of legal or political{n}circumstances outside of his control."
+[译文] "一个无辜的人，常常会因为{n}法律或政治环境的摆布{n}而被判有罪。"
+
+[scene56Strings.talk.txt:90] <对话>
+[原文] "Too many have lost sight of{n}the meaning of justice,"
+[译文] "太多人早就忘了{n}正义到底是什么，"
+
+[scene56Strings.talk.txt:91] <对话>
+[原文] "allowing themselves to be{n}corrupted by outside influences."
+[译文] "任由自己被外界的影响一点点腐蚀。"
+
+[scene56Strings.talk.txt:92] <对话>
+[原文] "Judges like Chambers care more{n}about themselves than those that{n}they judge."
+[译文] "像述之这样的法官，{n}关心的只有自己，哪管{n}受审的人死活。"
+
+[scene56Strings.talk.txt:93] <对话>
+[原文] "We've kept records of the words{n}of our ancestors, but we've{n}completely forgotten their ideals."
+[译文] "我们记下了先祖的言辞，{n}却把他们的理想忘得一干二净。"
+
+[scene56Strings.talk.txt:94] <对话>
+[原文] "It is better to risk sparing{n}a guilty person than to condemn an{n}innocent one, Voltaire once said."
+[译文] "宁可错放罪犯，{n}也绝不能错判无辜，{n}伏尔泰早就这么说过。"
+
+[scene56Strings.talk.txt:96] <对话>
+[原文] "You say all of that, but it's{n}obvious what kind of person you are!"
+[译文] "说得倒好听，可{n}你是什么货色，早就一清二楚了！"
+
+[scene56Strings.talk.txt:97] <对话>
+[原文] "You talk about values like justice, but{n}in the end it's all about your own{n}interests."
+[译文] "你说得倒好听，可{n}你是什么货色，早就一清二楚了！"
+
+[scene56Strings.talk.txt:98] <对话>
+[原文] "You'd stab anyone you could in the{n}back if it helps get you to the top,{n}just like with Chambers!"
+[译文] "你嘴上挂着正义之类的价值观，可{n}到头来，还不是全为了你自己的利益。"
+
+[scene56Strings.talk.txt:100] <对话>
+[原文] "Do you think I don't{n}know that about myself?"
+[译文] "只要能往上爬，你就在别人背后捅刀子，{n}就像你对述之做的那样！"
+
+[scene56Strings.talk.txt:101] <对话>
+[原文] "That disturbing quality has caused{n}me great illness until now."
+[译文] "你以为我{n}不了解自己吗？"
+
+[scene56Strings.talk.txt:102] <对话>
+[原文] "That is why I have decided to{n}prove the truth of my values, no{n}matter what the cost."
+[译文] "所以我下定决心，{n}不管付出什么代价，都要证明{n}我的信念是真的。"
+
+[scene56Strings.talk.txt:103] <对话>
+[原文] "That is why I am sitting in this{n}detention center right now, being{n}questioned by you."
+[译文] "所以我现在才会{n}坐在看守所里，接受你们的质问。"
+
+[scene56Strings.talk.txt:104] <对话>
+[原文] "I stopped talking about doing{n}good, and actually did it. And yet, all{n}I have received in return is contempt."
+[译文] "我不再空谈行善，{n}而是付诸行动。可我换来的，{n}却全是蔑视。"
+
+[scene56Strings.talk.txt:105] <对话>
+[原文] "But that is to be expected. At{n}any rate, the two of you will not{n}be the ones to judge my fate."
+[译文] "不过这也在意料之中。说到底，{n}你们俩都轮不到{n}来审判我的命运。"
+
+[scene56Strings.talk.txt:107] <对话>
+[原文] "How can you figure that you've{n}been doing good by freeing a{n}murderer?"
+[译文] "放走一个杀人犯，{n}你凭什么觉得自己是在行善？"
+
+[scene56Strings.talk.txt:109] <对话>
+[原文] "{sfx/sfx general/sfx-realization.wav}Murderer? A murderer is a person{n}who kills people."
+[译文] "{sfx/sfx general/sfx-realization.wav}杀人犯？所谓杀人犯，{n}是杀了人的人。"
+
+[scene56Strings.talk.txt:111] <对话>
+[原文] "That is something that Erlenmeyer{n}has certainly never done,"
+[译文] "罪幸绝对没干过这种事，"
+
+[scene56Strings.talk.txt:112] <对话>
+[原文] "and I suspect that he is{n}not even capable of it."
+[译文] "我甚至怀疑他{n}根本没那个能力。"
+
+[scene56Strings.talk.txt:114] <对话>
+[原文] "How can you be so certain that{n}Erlenmeyer is innocent?"
+[译文] "你怎么能这么肯定{n}罪幸是无辜的？"
+
+[scene56Strings.talk.txt:124] <对话>
+[原文] "No person in their right mind{n}would think that man is guility."
+[译文] "但凡神智正常的人，{n}都不会觉得那个人有罪。"
+
+[scene56Strings.talk.txt:126] <对话>
+[原文] "But Erlenmeyer confessed!"
+[译文] "可罪幸已经认罪了啊！"
+
+[scene56Strings.talk.txt:128] <对话>
+[原文] "And let's not forget that he was{n}diagnosed as a sociopath by{n}numerous renowned psychologists."
+[译文] "别忘了，还有{n}一堆著名心理学家诊断他是反社会人格。"
+
+[scene56Strings.talk.txt:130] <对话>
+[原文] "Or rather, you might say that he{n}was diagnosed as a sociopath in light{n}of his confession."
+[译文] "换句话说，你也可以认为，{n}他是因为认了罪才被诊断成反社会人格的。"
+
+[scene56Strings.talk.txt:131] <对话>
+[原文] "It is clear that he is{n}mentally unstable, at least."
+[译文] "很明显，他至少{n}精神不太稳定。"
+
+[scene56Strings.talk.txt:132] <对话>
+[原文] "However, there is no evidence{n}in his testimony of{n}his own wrongdoing."
+[译文] "可他的证词里，{n}压根没有半点能证明他自己犯罪的证据。"
+
+[scene56Strings.talk.txt:133] <对话>
+[原文] "Do you know how the investigation{n}in that case was conducted?"
+[译文] "你知道那起案子是{n}怎么查的吗？"
+
+[scene56Strings.talk.txt:134] <对话>
+[原文] "It was the most horrible{n}affront to justice imaginable."
+[译文] "那是对正义最骇人听闻的亵渎。"
+
+[scene56Strings.talk.txt:135] <对话>
+[原文] "The police were desperate for clues,{n}and they were under considerable{n}pressure from the government."
+[译文] "警方急着要线索，{n}政府那边又压得他们喘不过气。"
+
+[scene56Strings.talk.txt:136] <对话>
+[原文] "No one had an explanation for{n}these Mysterious Bust Killings."
+[译文] "那几起诡异的半身像连环杀人案，谁也说不清是怎么回事。"
+
+[scene56Strings.talk.txt:137] <对话>
+[原文] "They were terrifying because{n}they seemed to be completely{n}meaningless, almost random."
+[译文] "可怕就可怕在，{n}它看起来毫无意义，{n}几乎是随机的。"
+
+[scene56Strings.talk.txt:138] <对话>
+[原文] "Neither the clues nor the choice of{n}victims made any sense, like puzzle{n}pieces that were all"
+[译文] "不管是线索还是挑受害者，{n}都毫无道理可言，就像散落的拼图碎片"
+
+[scene56Strings.talk.txt:139] <对话>
+[原文] "from separate boxes."
+[译文] "压根就不是同一盒里的。"
+
+[scene56Strings.talk.txt:140] <对话>
+[原文] "It all seemed...{p40} terribly arbitrary.{n}And that is why, when a poor,{n}unstable man arrived at"
+[译文] "一切都显得……{p40}太随意了。{n}所以，当一个可怜、{n}精神不稳定的男人跑到"
+
+[scene56Strings.talk.txt:141] <对话>
+[原文] "the police station confessing to{n}the crimes, the police were all too{n}eager to arrest him."
+[译文] "警察局认罪时，{n}警方迫不及待就把他抓了。"
+
+[scene56Strings.talk.txt:142] <对话>
+[原文] "It was much more convenient to{n}explain the strange details of{n}the case"
+[译文] "这样解释案件中的蹊跷之处，{n}总比去琢磨凶手到底想传达什么"
+
+[scene56Strings.talk.txt:143] <对话>
+[原文] "than to try to understand what{n}the killer was trying to communicate."
+[译文] "要省事得多。"
+
+[scene56Strings.talk.txt:145] <对话>
+[原文] "But it wasn't as random as you're{n}trying to make it look. He was a{n}science teacher, after all,"
+[译文] "可它并不像你说的那么随机。{n}毕竟，他是个科学老师，"
+
+[scene56Strings.talk.txt:146] <对话>
+[原文] "and those messages read{n}{c900}Charles Darwin."
+[译文] "而且那些信息上写着{n}{c900}查尔斯·达尔文。"
+
+[scene56Strings.talk.txt:147] <对话>
+[原文] "In that light, it's pretty hard{n}to think there isn't some connection."
+[译文] "这么一想，很难让人相信{n}这之间没有联系。"
+
+[scene56Strings.talk.txt:149] <对话>
+[原文] "Yeah, this explanation seems a lot{n}more plausible than your conspiracy{n}theories."
+[译文] "是啊，这个解释听起来可比你的阴谋论{n}合理多了。"
+
+[scene56Strings.talk.txt:151] <对话>
+[原文] "But I believe that there is another{n}possibility, which was completely{n}ignored in that investigation."
+[译文] "但我相信还有另一种可能，{n}而它在当年的调查中被彻底忽视了。"
+
+[scene56Strings.talk.txt:152] <对话>
+[原文] "Is it not possible, Mr. Justice,{n}that the serial killer in these crimes is{n}not really insane at all?"
+[译文] "王泥喜律师，难道就没有这种可能吗——{n}这一连串罪案背后的凶手，{n}根本就没有疯？"
+
+[scene56Strings.talk.txt:153] <对话>
+[原文] "What if this person were simply...{p40}{n}{sfx/sfx general/sfx-realization.wav}{f}purely and openly evil?"
+[译文] "如果这个人只是……{p40}{n}{sfx/sfx general/sfx-realization.wav}{f}纯粹而明目张胆的邪恶呢？"
+
+[scene56Strings.talk.txt:155] <对话>
+[原文] "Just...{p40}{sfx/sfx general/sfx-realization.wav} evil? Come on,{s}{sfx/sfx general/sfx-stab.wav} nothing's{n}ever that simple."
+[译文] "只是……{p40}{sfx/sfx general/sfx-realization.wav}邪恶？别开玩笑了，{n}{s}{sfx/sfx general/sfx-stab.wav}事情从来没这么简单。"
+
+[scene56Strings.talk.txt:157] <对话>
+[原文] "My son had a quote related to this,{n}though I'm not sure which famous{n}philosopher originally said it."
+[译文] "我儿子说过一句很贴切的话，{n}不过我不确定{n}这是哪位著名哲学家的原话。"
+
+[scene56Strings.talk.txt:158] <对话>
+[原文] "It was something along these lines:{n}Some men aren't looking for anything{n}logical like money."
+[译文] "大意是：{n}有些人图的并不是金钱这种合乎逻辑的东西。"
+
+[scene56Strings.talk.txt:159] <对话>
+[原文] "They can't be bought, bullied,{n}reasoned, or negotiated with."
+[译文] "他们收买不了，吓不倒，{n}说服不了，也没法跟他们谈条件。"
+
+[scene56Strings.talk.txt:160] <对话>
+[原文] "Some men just want to{n}watch the world burn."
+[译文] "有些人，就是想看着世界燃烧。"
+
+[scene56Strings.talk.txt:162] <对话>
+[原文] "Well, who could this{n}murderer be?"
+[译文] "那么，真凶到底是谁？"
+
+[scene56Strings.talk.txt:164] <对话>
+[原文] "What sane person would go around{n}killing so many people, just for{n}the heck of it?"
+[译文] "哪个神智正常的人会到处杀人，{n}就为了图个乐子？"
+
+[scene56Strings.talk.txt:166] <对话>
+[原文] "To be honest, I do not know.{n}I cannot prove it, but I'm{n}certain of it:"
+[译文] "老实说，我不知道。{n}我没法证明，但我敢肯定："
+
+[scene56Strings.talk.txt:167] <对话>
+[原文] "a dark truth hides at the{n}bottom of this case."
+[译文] "这个案件的深处，{n}藏着一个黑暗的真相。"
+
+[scene56Strings.talk.txt:168] <对话>
+[原文] "I can't see it clearly, but{n}I can tell that it's down there."
+[译文] "我看不清它，但我知道它就在那里。"
+
+[scene56Strings.talk.txt:170] <对话>
+[原文] "But just a hunch won't be enough.{n}Everything still points to Erlenmeyer."
+[译文] "可光凭直觉是不够的。{n}所有证据仍然指向罪幸。"
+
+[scene56Strings.talk.txt:171] <对话>
+[原文] "Don't you think it's possible{n}that you're the one who isn't facing{n}the truth here?"
+[译文] "难道你不觉得，{n}真正不敢面对真相的人，其实是你自己吗？"
+
+[scene56Strings.talk.txt:173] <对话>
+[原文] "I already knew that you would{n}be hesitant to believe me."
+[译文] "我早就知道，你会{n}犹豫要不要相信我。"
+
+[scene56Strings.talk.txt:174] <对话>
+[原文] "But if you should choose to put{n}aside your preconceptions about{n}these case,"
+[译文] "不过，只要你愿意放下对{n}这些案子的成见，"
+
+[scene56Strings.talk.txt:175] <对话>
+[原文] "and consider what I have said,{n}then I suggest looking into the HT5{n}case files in the police station."
+[译文] "另外，考虑一下我说的话，{n}我建议你去警察局{n}查阅一下HT5案件的档案。"
+
+[scene56Strings.talk.txt:176] <对话>
+[原文] "I think you will discover that{n}there is much that you do not know{n}about the Mysterious Bust Killings."
+[译文] "我想你会发现，关于那桩神秘的{n}半身像连环杀人案，{n}还有很多你不知道的事。"
+
+[scene56Strings.talk.txt:179] <对话>
+[原文] "Well, perhaps I will. At any rate,{n}thank you for taking the time to{n}speak with us, Justice Strings."
+[译文] "好吧，也许我会去的。不管怎样，{n}感谢您抽时间{n}和我们谈话，高旋草法官。"
+
+[scene56Strings.talk.txt:181] <对话>
+[原文] "I think that this conversation{n}may prove to benefit both of us,{n}Mr. Justice."
+[译文] "我想这次谈话{n}对咱们俩都有好处，{n}王泥喜律师。"
+
+[scene56Strings.talk.txt:182] <对话>
+[原文] "It is looking at things for a long time{n}that ripens you and gives{n}you a deeper understanding,"
+[译文] "“长时间地观察事物，{n}会让你变得成熟，{n}让你有更深的理解。”"
+
+[scene56Strings.talk.txt:183] <对话>
+[原文] "Van Gogh once said."
+[译文] "梵高曾经这么说过。"

@@ -1,0 +1,107 @@
+================================================================================
+# 文件：scene60.talk.txt（中英对照，共 26 条）
+================================================================================
+
+[scene60.talk.txt:6] <选项·无result同步原标签>
+[原文] li Today's trial
+[译文] li 关于今天的庭审
+
+[scene60.talk.txt:13] <选项·无result同步原标签>
+[原文] li The other reason
+[译文] li 另一个原因
+
+[scene60.talk.txt:19] <对话>
+[原文] "You put up a good fight today, Apollo.{n}Most rookies like you would break{n}under the pressure of"
+[译文] "你今天表现得很出色，法介。{n}大多数像你这样的新人，在面对"
+
+[scene60.talk.txt:20] <对话>
+[原文] "having to face a prosecutor more{n}experienced than Klavier Gavin, but{n}you didn't let that bother you."
+[译文] "哪怕是比牙琉响也更有经验的检察官，{n}到了这种局面都会顶不住压力，{n}可你却没受影响。"
+
+[scene60.talk.txt:21] <对话>
+[原文] "You just did whatever you had{n}to get Chambers found innocent."
+[译文] "你只是为了证明述之无罪，{n}竭尽了全力。"
+
+[scene60.talk.txt:23] <对话>
+[原文] "That's because the facts of the{n}case were on my side."
+[译文] "那是因为案件的真相{n}站在我这一边。"
+
+[scene60.talk.txt:24] <对话>
+[原文] "In the end,{n}it's all really about{n}convincing the right person."
+[译文] "说到底，{n}最关键的是{n}去说服该被说服的人。"
+
+[scene60.talk.txt:25] <对话>
+[原文] "The attorney's skills don't matter{n}so much...{p40} only the truth."
+[译文] "律师的技巧没那么重要……{p40}{n}真相才是最重要的。"
+
+[scene60.talk.txt:26] <对话>
+[原文] "Had Chambers been guilty, {n}I couldn't have changed anything."
+[译文] "如果述之真的有罪，{n}我做什么都改变不了。"
+
+[scene60.talk.txt:27] <对话>
+[原文] "even if I was the best {n}defense lawyer in the world."
+[译文] "哪怕我是全世界{n}最厉害的辩护律师。"
+
+[scene60.talk.txt:28] <对话>
+[原文] "I got him found innocent because{n}I believed he was innocent."
+[译文] "我能让他拿到无罪判决，{n}是因为我相信他是清白的。"
+
+[scene60.talk.txt:30] <对话>
+[原文] "It's good to see that some people{n}still believe in that, Apollo. Even{n}if it's just a fairy tale."
+[译文] "很高兴看到还有人{n}愿意相信这一点，法介。{n}哪怕那只是个童话。"
+
+[scene60.talk.txt:32] <对话>
+[原文] "What about you? Did you believe{n}that Chambers was guilty?"
+[译文] "那您呢？您相信{n}述之是有罪的吗？"
+
+[scene60.talk.txt:34] <对话>
+[原文] "I did, at least at the beginning."
+[译文] "至少一开始，我是相信的。"
+
+[scene60.talk.txt:35] <对话>
+[原文] "It had nothing to do with{n}the evidence, which I knew{n}was inconclusive."
+[译文] "这跟证据没关系，{n}我知道那些证据站不住脚。"
+
+[scene60.talk.txt:36] <对话>
+[原文] "No, there was {sfx/sfx general/sfx-realization.wav}{c900}another reason."
+[译文] "不，还有{sfx/sfx general/sfx-realization.wav}{c900}另一个原因。"
+
+[scene60.talk.txt:44] <对话>
+[原文] "What do you mean by another{n}reason?"
+[译文] "另一个原因{n}是什么意思？"
+
+[scene60.talk.txt:46] <对话>
+[原文] "Actually, that's what I've called you{n}here for. There's something that{n}I need to reveal."
+[译文] "其实，这就是我叫你来这里{n}的原因。有些事我{n}必须向你坦白。"
+
+[scene60.talk.txt:49] <对话>
+[原文] "I can't live with what I've done{n}anymore. I need to get this off{n}my chest."
+[译文] "我没法再背负着自己做过的事{n}继续活下去了。我必须把这些{n}一吐为快。"
+
+[scene60.talk.txt:50] <对话>
+[原文] "I want you in particular to know this{n}because I don't want you to make{n}the same mistakes that I did."
+[译文] "其实，这就是我叫你来这儿{n}的原因。有件事我{n}必须向你坦白。"
+
+[scene60.talk.txt:51] <对话>
+[原文] "Like me, you're someone who never{n}gives up."
+[译文] "你和我一样，都是{n}永不轻言放弃的人。"
+
+[scene60.talk.txt:52] <对话>
+[原文] "I know I shouldn't say this, but{n}actually, you remind me quite{n}a bit of my son."
+[译文] "我知道不该这么说，{n}但说实话，你让我{n}想起了我儿子。"
+
+[scene60.talk.txt:53] <对话>
+[原文] "I won't lie to you, Apollo:{n}perseverance is mostly a positive{n}trait, but...{p40}"
+[译文] "我不会对你说谎，法介：{n}执着通常是个优点，{n}但是……{p40}"
+
+[scene60.talk.txt:54] <对话>
+[原文] "it can make you go too far."
+[译文] "这种性格会把你逼上极端。"
+
+[scene60.talk.txt:55] <对话>
+[原文] "I'm ready to tell you everything,{n}but first, I need you to show me{n}something."
+[译文] "我准备好把一切都告诉你了，{n}但首先，你得向我{n}出示一样东西。"
+
+[scene60.talk.txt:56] <对话>
+[原文] "Show me that you understand what{n}I'm talking about. What this whole{n}case is about."
+[译文] "向我证明你明白{n}我在说什么。明白这整个案子{n}究竟是怎么回事。"

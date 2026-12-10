@@ -1,0 +1,131 @@
+================================================================================
+# 文件：scene63.script.txt（中英对照，共 32 条）
+================================================================================
+
+[scene63.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 27{n}Restaurant Chez Jean-Bonaparte"
+[译文] "{c090}{center}{type}12月27日{n}尚波拿巴餐厅"
+
+[scene63.script.txt:9] <对话>
+[原文] "{sfx/Shock.ogg}Really? And then{n}what happened?"
+[译文] "{sfx/Shock.ogg}真的吗？然后{n}呢？"
+
+[scene63.script.txt:11] <对话>
+[原文] "W-Well, I told him Machi{n}just had to testify..."
+[译文] "呃、嗯，我跟那个小男孩玛奇说，{n}无论如何都得作证……"
+
+[scene63.script.txt:13] <对话>
+[原文] "Yeah... If he was tried by our legal{n}system instead of Borginia's,{n}things would work out a lot better."
+[译文] "是啊……如果他是{n}受我们这边的法律体系审判，{n}而不是波鲁吉尼亚的，事情会好办得多。"
+
+[scene63.script.txt:15] <对话>
+[原文] "Exactly..."
+[译文] "没错……"
+
+[scene63.script.txt:17] <对话>
+[原文] "So how did Daryan react?"
+[译文] "那大庵什么反应？"
+
+[scene63.script.txt:19] <对话>
+[原文] "O-Oh... He went {f}crazy!!{n}You shoulda seen 'im."
+[译文] "噢……他简直{f}气疯了！！{n}你真该看看他那副样子。"
+
+[scene63.script.txt:21] <对话>
+[原文] "I wish I did. {sfx/Ding.ogg}Hey, waiter!{n}Another drink please!"
+[译文] "我也想看看啊。{sfx/Ding.ogg}嘿，服务员！{n}再来一杯！"
+
+[scene63.script.txt:23] <对话>
+[原文] "R-Really? You...{n}barely touched yours."
+[译文] "真、真的吗？你……{n}你那杯几乎没动过啊。"
+
+[scene63.script.txt:25] <对话>
+[原文] "It's for you, silly."
+[译文] "给你点的啦，傻瓜。"
+
+[scene63.script.txt:27] <对话>
+[原文] "I think I've had enough."
+[译文] "我想我喝够了。"
+
+[scene63.script.txt:29] <对话>
+[原文] "But you're like a hero, Polly!{n}You've earned it!"
+[译文] "可你就像个英雄一样，小王！{n}这是你应得的！"
+
+[scene63.script.txt:31] <对话>
+[原文] "It was... uh, half a year ago..."
+[译文] "那都是……呃，半年前的事了……"
+
+[scene63.script.txt:33] <对话>
+[原文] "I mean because of what{n}you did today.
+[译文] "我是说，{n}看在你今天做的这件事的份上.
+
+[scene63.script.txt:34] <对话>
+[原文] "{esmiling1}{sfx/Shing.ogg}{s}You proved a sweet{n}old man innocent,{next}"
+[译文] "{esmiling1}{sfx/Shing.ogg}{s}你替一位好心的{n}老爷爷洗清了冤屈，{next}"
+
+[scene63.script.txt:35] <对话>
+[原文] "{esurprised}{sfx/Shock.ogg}{s}discovered the escape{n}of a serial killer,{next}"
+[译文] "{esurprised}{sfx/Shock.ogg}{s}还揭穿了连环杀手的{n}越狱，{next}"
+
+[scene63.script.txt:36] <对话>
+[原文] "{emad}{sfx/Smack.ogg}{s}and put that corrupt {f}Justice Strings{n}behind {f}bars!"
+[译文] "{emad}{sfx/Smack.ogg}{s}还把那个腐败的{f}高旋草法官{n}送进了{f}监狱！"
+
+[scene63.script.txt:38] <对话>
+[原文] "Heh... Yeah...."
+[译文] "嘿……是啊……"
+
+[scene63.script.txt:40] <对话>
+[原文] "You're so... cool, Polly. {emad}Mr. Justice,{n}{f}fighting for great justice!"
+[译文] "你太……帅了，小王。{n}{emad}王泥喜律师，{n}{f}为伟大的正义而战！"
+
+[scene63.script.txt:42] <对话>
+[原文] "{c900}For great justice? {c}I think...{n}that's familiar."
+[译文] "{c900}为伟大的正义？{c}这话……{n}听着好耳熟啊。"
+
+[scene63.script.txt:44] <对话>
+[原文] "Ah... This is kind of embarrassing,{n}but I loved the Steel Samurai{n}franchise when I was a kid."
+[译文] "啊……说来有点不好意思，{n}我小时候超级迷{n}将军超人系列。"
+
+[scene63.script.txt:46] <对话>
+[原文] "Oh. Mr. Wright has... the entire set{n}on DVD or something."
+[译文] "噢。成步堂先生好像有……{n}全套影碟什么的。"
+
+[scene63.script.txt:48] <对话>
+[原文] "{sfx/Shock.ogg}Really?!"
+[译文] "{sfx/Shock.ogg}真的吗？！"
+
+[scene63.script.txt:50] <对话>
+[原文] "Y-Yeah... His friend loves them{n}or something, and he defended{n}Mr. Powers..."
+[译文] "是、是啊……他朋友可爱看了，{n}而且他还给{n}荷星先生辩护过……"
+
+[scene63.script.txt:51] <对话>
+[原文] "You wanna come an' watch 'em?" #MC: I THINK IT WOULD BE BETTER IF HE DOESN'T MENTION POWERS BY NAME
+[译文] "你想来看看吗
+
+[scene63.script.txt:53] <对话>
+[原文] "You'd really let me!?"
+[译文] "你真的愿意让我看！？"
+
+[scene63.script.txt:55] <对话>
+[原文] "Of course."
+[译文] "当然了。"
+
+[scene63.script.txt:57] <对话>
+[原文] "Thank you! I'd love that! ...{esmiling1}Although{n}I think I'm going to like it just{n}because I'm with you."
+[译文] "谢谢你！我很乐意！……{esmiling1}不过，{n}我想我会喜欢那儿的，{n}仅仅是因为能和你在一起。"
+
+[scene63.script.txt:59] <对话>
+[原文] "Oh... heh..."
+[译文] "噢……嘿嘿……"
+
+[scene63.script.txt:61] <对话>
+[原文] "But before we head to your place,{n}I've just got to stop by my{n}office for a sec. Okay?"
+[译文] "不过在去你家之前，{n}我得先回一趟我的办公室。{n}好吗？"
+
+[scene63.script.txt:63] <对话>
+[原文] "Y-Yeah, sure..."
+[译文] "没、没问题……"
+
+[scene63.script.txt:65] <对话>
+[原文] "Oh, your drink is here, Polly. {esmiling1}Enjoy!"
+[译文] "哦，你的饮料来了，小王。{esmiling1}请慢用！"

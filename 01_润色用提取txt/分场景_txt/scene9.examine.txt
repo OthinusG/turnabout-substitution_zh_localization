@@ -1,0 +1,59 @@
+================================================================================
+# 文件：scene9.examine.txt（中英对照，共 14 条）
+================================================================================
+
+[scene9.examine.txt:14] <对话>
+[原文] "A bullet hole."
+[译文] "一个弹孔。"
+
+[scene9.examine.txt:15] <对话>
+[原文] "Looks like Erlenmeyer{n}was shot in the head..."
+[译文] "看来罪幸绍平{n}当时头部中了枪……"
+
+[scene9.examine.txt:17] <对话>
+[原文] "{sfx/Ding.ogg}Clear. Simple. Precise.{n}That's how crime scenes should be."
+[译文] "{sfx/Ding.ogg}清晰。简洁。精准。{n}犯罪现场就该是这个样子。"
+
+[scene9.examine.txt:23] <对话>
+[原文] "Blood... on the wall...{n}and on the floor."
+[译文] "墙上……有血……{n}地上也是。"
+
+[scene9.examine.txt:24] <对话>
+[原文] "Just a red stain, right? ...Right?"
+[译文] "只是红色的污渍，对吧？……对吧？"
+
+[scene9.examine.txt:26] <对话>
+[原文] "Yep.{n}Still, there's something bothering{n}me about this one..."
+[译文] "嗯。{n}不过，这一处总让我{n}有点在意……"
+
+[scene9.examine.txt:32] <对话>
+[原文] "Blood... on the wall...{n}and on the floor."
+[译文] "墙上……有血……{n}地上也是。"
+
+[scene9.examine.txt:33] <对话>
+[原文] "Just a red stain, right? ...Right?"
+[译文] "只是红色的污渍，对吧？……对吧？"
+
+[scene9.examine.txt:35] <对话>
+[原文] "Yep.{n}Still, there's something bothering{n}me about this one..."
+[译文] "嗯。{n}不过，这一处总让我{n}有点在意……"
+
+[scene9.examine.txt:41] <对话>
+[原文] "A gun...{sfx/Shock.ogg}The murder weapon!"
+[译文] "一把枪……{sfx/Shock.ogg}凶器！"
+
+[scene9.examine.txt:43] <对话>
+[原文] "{sfx/Ding.ogg}Thank you, Captain Obvious.{n}Brilliant deduction as always."
+[译文] "{sfx/Ding.ogg}多谢您指点迷津。{n}真是英明神武的推理。"
+
+[scene9.examine.txt:45] <对话>
+[原文] "What else would you use{n}a gun for?{sfx/Smack.ogg} Mushroom hunting?"
+[译文] "枪还能拿来干嘛？{n}{sfx/Smack.ogg}打蘑菇吗？"
+
+[scene9.examine.txt:47] <对话>
+[原文] "Haha. Just teasing."
+[译文] "哈哈，逗你玩的。"
+
+[scene9.examine.txt:53] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

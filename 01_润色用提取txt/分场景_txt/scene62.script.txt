@@ -1,0 +1,235 @@
+================================================================================
+# 文件：scene62.script.txt（中英对照，共 58 条）
+================================================================================
+
+[scene62.script.txt:4] <对话>
+[原文] "What happened next?"
+[译文] "后来发生了什么？"
+
+[scene62.script.txt:7] <对话>
+[原文] "The police complaints committee{n}interrogated the psychiatrists and{n}found that they had been forced"
+[译文] "警察投诉委员会{n}对精神科医生进行了审问，{n}结果发现他们是"
+
+[scene62.script.txt:8] <对话>
+[原文] "to write up the report by the{n}police."
+[译文] "是被警方强迫{n}写下那份报告的。"
+
+[scene62.script.txt:9] <对话>
+[原文] "The tests upon which it was{n}supposedly based were, in fact,{n}never conducted."
+[译文] "据说那份报告所依据的测试，{n}压根就{n}没做过。"
+
+[scene62.script.txt:10] <对话>
+[原文] "The officers were acting{n}under orders from Chief{n}of Police Jake Marshall,"
+[译文] "警官们是奉了{n}警察署长罪门恭介的命令{n}才这么做的，"
+
+[scene62.script.txt:11] <对话>
+[原文] "a man known for his{n}extreme methods."
+[译文] "那男人一向以{n}行事极端著称。"
+
+[scene62.script.txt:13] <对话>
+[原文] "But...{p20}{sfx/Shock.ogg}{s} that's just horrible!"
+[译文] "可是……{p20}{sfx/Shock.ogg}{s}这也太可怕了！"
+
+[scene62.script.txt:15] <对话>
+[原文] "As a result of this, Erlenmeyer's{n}verdict was changed."
+[译文] "受此影响，{n}罪幸的判决被改判了。"
+
+[scene62.script.txt:16] <对话>
+[原文] "While the court held that Erlenmeyer{n}was certainly dangerous to{n}himself and others..."
+[译文] "尽管法庭认定罪幸{n}确实对自身和他人{n}构成危险……"
+
+[scene62.script.txt:17] <对话>
+[原文] "The validity of the insanity{n}plea became considerably{n}more believable."
+[译文] "但精神失常抗辩的{n}有效性反倒变得{n}相当可信。"
+
+[scene62.script.txt:18] <对话>
+[原文] "So he was sent to a prison asylum{n}instead of being put to death."
+[译文] "于是他没被判死刑，{n}而是被送进了监狱精神病院。"
+
+[scene62.script.txt:19] <对话>
+[原文] "It's my fault for using that{n}piece of evidence."
+[译文] "都怪我用了{n}那件证据。"
+
+[scene62.script.txt:21] <对话>
+[原文] "But you fought for what you thought{n}was right, after all."
+[译文] "可你毕竟是为了自己认为{n}正确的事而战的。"
+
+[scene62.script.txt:24] <对话>
+[原文] "Hardly. Apollo, you still don't know{n}the whole truth yet."
+[译文] "不见得。法介，你到现在还不知道{n}事件的全部真相。"
+
+[scene62.script.txt:25] <对话>
+[原文] "That verdict did not reflect{n}what had really happened."
+[译文] "那份判决根本没反映{n}真正发生的事。"
+
+[scene62.script.txt:26] <对话>
+[原文] "Jake Marshall...{p30} was set up. He wasn't{n}the one behind the forgery. {f}{sfx/Key.ogg}I was."
+[译文] "罪门恭介……{p30}是被陷害的。伪造证据的幕后主使不是{n}他。{f}{sfx/Key.ogg}是我。"
+
+[scene62.script.txt:30] <对话>
+[原文] "{sfx/shock.ogg}{s}You've got to be kidding me!"
+[译文] "{sfx/shock.ogg}{s}你开什么玩笑！"
+
+[scene62.script.txt:32] <对话>
+[原文] "It's the truth. But I wasn't{n}the only one involved."
+[译文] "这是事实。但卷进这摊浑水的{n}不止我一个。"
+
+[scene62.script.txt:33] <对话>
+[原文] "Judge Chambers, Chief Justice{n}Strings, and I made an arrangement."
+[译文] "述之审判长、首席法官高旋草，{n}还有我，我们三个达成了协议。"
+
+[scene62.script.txt:34] <对话>
+[原文] "I wanted Erlenmeyer's head on{n}a plate, Chambers wanted revenge{n}for the death of his brother,"
+[译文] "我要罪幸的人头落地，{n}述之要为他兄弟的死报仇，"
+
+[scene62.script.txt:35] <对话>
+[原文] "and Strings wanted more influence{n}within the judicial system."
+[译文] "高旋草则想在司法系统里{n}捞到更大的权力。"
+
+[scene62.script.txt:36] <对话>
+[原文] "Strings was to prepare the evidence{n}and cover everything up, I would{n}present it to the court,"
+[译文] "高旋草负责准备证据、{n}把一切压下去，我{n}负责把证据递上法庭，"
+
+[scene62.script.txt:37] <对话>
+[原文] "and Chambers would accept it. When{n}things went awry, Strings set{n}Marshall up to take the fall for us."
+[译文] "再由述之照单全收。等{n}事情败露，高旋草就把罪门推出来{n}替我们顶罪。"
+
+[scene62.script.txt:38] <对话>
+[原文] "Those two didn't have a very good{n}working relation, to say the least."
+[译文] "话说回来，那两个人{n}共事的关系可不怎么样。"
+
+[scene62.script.txt:40] <对话>
+[原文] "Wait a minute. How could Snow have{n}found out about this, then?"
+[译文] "等等。那雪见是怎么{n}查到这件事的？"
+
+[scene62.script.txt:42] <对话>
+[原文] "We must have been betrayed. I know{n}I wasn't the traitor, so it had to be{n}one of them."
+[译文] "我们当中肯定出了叛徒。我{n}自己不是，那就只能是{n}他们俩中的一个。"
+
+[scene62.script.txt:43] <对话>
+[原文] "Of course, neither would ever{n}admit it, so I can only guess."
+[译文] "当然，谁都不会{n}承认，所以我也只能猜。"
+
+[scene62.script.txt:45] <对话>
+[原文] "That reminds me...{p20} when I spoke to{n}Judge Chambers the other day,{n}Strings interrupted us."
+[译文] "你这么一说……{p20}前几天我跟{n}述之审判长说话的时候，{n}高旋草过来打断了。"
+
+[scene62.script.txt:46] <对话>
+[原文] "He said he wanted to talk about{n}{c900}business{c}. What if it was related to{n}what happened during that case?"
+[译文] "他说要谈{n}{c900}公事{c}。会不会跟{n}那案子的事有关？"
+
+[scene62.script.txt:48] <对话>
+[原文] "I suppose."
+[译文] "说得也是。"
+
+[scene62.script.txt:49] <对话>
+[原文] "My guess is that the judge was{n}tempted to use what he knew about{n}us to cut a deal with the police."
+[译文] "我猜审判长是想拿他手里{n}关于我们的把柄，{n}去跟警方做交易。"
+
+[scene62.script.txt:50] <对话>
+[原文] "His hope was probably that if he gave{n}them information about the forgery,"
+[译文] "他大概是觉得，只要向警方{n}透露伪证的内情，"
+
+[scene62.script.txt:51] <对话>
+[原文] "they could be persuaded to{n}testify in a manner more{n}favorable to his case."
+[译文] "就能换来他们{n}在他那案子上{n}给出更有利的证词。"
+
+[scene62.script.txt:52] <对话>
+[原文] "At least, that's probably what Strings{n}feared, and why he came to the{n}detention center."
+[译文] "至少，高旋草{n}怕的恐怕就是这个，所以他才会{n}跑到看守所来。"
+
+[scene62.script.txt:53] <对话>
+[原文] "He wanted to remind Chambers that{n}he was the one in charge,"
+[译文] "他是来提醒述之，{n}做主的人是他，"
+
+[scene62.script.txt:54] <对话>
+[原文] "and that he was friends with{n}the new Chief of Police."
+[译文] "而且他跟新任警察局长{n}交情不浅。"
+
+[scene62.script.txt:55] <对话>
+[原文] "If Chambers talked, Strings{n}would be safe, but he{n}would know of the betrayal,"
+[译文] "只要述之闭嘴，高旋草{n}就安全了，可他{n}也会记下这笔背叛。"
+
+[scene62.script.txt:56] <对话>
+[原文] "and there would be...{p20} ramifications."
+[译文] "然后就会……{p20}有严重的后果。"
+
+[scene62.script.txt:59] <对话>
+[原文] "Now do you see why I was convinced{n}that Judge was guilty?"
+[译文] "现在你明白我为什么确信{n}法官有罪了吧？"
+
+[scene62.script.txt:60] <对话>
+[原文] "Especially if you had seen how{n}devastated he was after Arthur's{n}death."
+[译文] "尤其是你要是见过他弟弟死后{n}他那副绝望的样子。"
+
+[scene62.script.txt:61] <对话>
+[原文] "He was willing to do anything to{n}avenge him."
+[译文] "为了给他报仇，{n}他什么都肯干。"
+
+[scene62.script.txt:62] <对话>
+[原文] "He had no trouble forging evidence{n}so that Erlenmeyer would be put{n}to death,"
+[译文] "他毫不犹豫地伪造证据，{n}就为了把罪幸送上死刑台，"
+
+[scene62.script.txt:63] <对话>
+[原文] "and when that plan failed, it{n}wouldn't be such a far cry to kill{n}Erlenmeyer himself."
+[译文] "那个计划失败之后，{n}他亲自动手杀掉罪幸{n}也不是没有可能。"
+
+[scene62.script.txt:64] <对话>
+[原文] "By that time, however, I had{n}become ashamed of what I did."
+[译文] "不过，到那个时候，我{n}已经对自己做过的事感到羞愧了。"
+
+[scene62.script.txt:65] <对话>
+[原文] "I couldn't stand to see him walk{n}down that path. Maybe because it{n}was so similar to my own."
+[译文] "我不忍心看他走上{n}那条路。也许是因为那{n}和我自己的路太像了吧。"
+
+[scene62.script.txt:66] <对话>
+[原文] "Prosecuting him was the only{n}way I could find peace of mind."
+[译文] "起诉他，是我能找到内心平静的{n}唯一办法。"
+
+[scene62.script.txt:68] <对话>
+[原文] "What are you going to do{n}now?"
+[译文] "那你现在打算{n}怎么办？"
+
+[scene62.script.txt:70] <对话>
+[原文] "I'm tired of all these lies.{n}Chambers's trial will be my last-{n}I'm going to turn myself in."
+[译文] "我受够了这些谎言。{n}述之的审判将是我的最后一场——{n}我要去自首。"
+
+[scene62.script.txt:74] <对话>
+[原文] "{s}{sfx/sfx general/sfx-badum.wav}What? Prosecutor Poole, you{n}can't give up like that!"
+[译文] "{s}{sfx/sfx general/sfx-badum.wav}什么？直秤检察官，你{n}不能就这么放弃啊！"
+
+[scene62.script.txt:76] <对话>
+[原文] "I've already made up my mind.{n}Apollo, let me be perfectly honest:"
+[译文] "我已经决定了。{n}法介，听我说句实话："
+
+[scene62.script.txt:77] <对话>
+[原文] "you're young, but you are{n}definitely one of the best attorneys{n}that I've ever faced in a court of law."
+[译文] "你还年轻，可你{n}绝对是我在法庭上碰到的{n}最棒的律师之一。"
+
+[scene62.script.txt:78] <对话>
+[原文] "Good luck with your career. One day,{n}I think your name may be even more{n}widespread than that"
+[译文] "祝你的职业生涯好运。总有一天，{n}我想你的名字说不定会比某位"
+
+[scene62.script.txt:79] <对话>
+[原文] "of a certain {c900}legendary defense{n}attorney."
+[译文] "祝你前程似锦。总有一天，{c900}你的名字说不定会比那位{n}传奇辩护律师还响亮。"
+
+[scene62.script.txt:81] <对话>
+[原文] "Yeah, won't that be the day.{n}{c099}(Speaking of which, the "legendary{n}defense attorney" is still"
+[译文] "啊，真希望有那么一天。{n}{c099}（说起来，“传奇辩护律师”{n}还在玻利维亚"
+
+[scene62.script.txt:82] <对话>
+[原文] "{c099}waiting for me in Bolivia."
+[译文] "{c099}在等我呢。"
+
+[scene62.script.txt:83] <对话>
+[原文] "{c099}I'd better come up with a{n}new excuse not to go see him.)"
+[译文] "{c099}得想个新借口{n}不去见他。）"
+
+[scene62.script.txt:85] <对话>
+[原文] "Goodbye, Apollo Justice. I{n}hope that you do not make the{n}same mistakes that I did."
+[译文] "再见了，王泥喜法介。{n}但愿你别犯下{n}和我一样的错。"
+
+[scene62.script.txt:89] <对话>
+[原文] "{c099}(Wow, it's gotten late...{p30} {sfx/shock.ogg}{s}Oh,{n}heck! I'm late for that date with{n}Rhea!)"
+[译文] "{c099}（哇，已经这么晚了……{p30} {sfx/shock.ogg}{s}啊，{n}糟了！我和安挞番的约会{n}要迟到了！）"

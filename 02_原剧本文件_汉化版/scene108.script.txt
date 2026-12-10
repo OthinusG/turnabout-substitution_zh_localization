@@ -1,0 +1,96 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+defense
+"{f}就在这里，{n}就在庭审资料里！"
+"这里写得清清楚楚，{n}你是{f}罪幸一案的{n}证人。"
+"可你成为证人，{n}并不是因为宾飞被杀了……{p60}{n}而是{sfx/Key.ogg}{f}{c900}恰恰相反{c}！"
+"宾飞被杀，{n}就是为了让你能当上{s 8 8}证人！"
+"你哥哥是受害者，这样一来，{n}就算你插手这起案件，{n}也不会有人起疑。"
+"你就能拿到{f}机密的{f}内部{n}情报，好让你……"
+"……比{n}警方抢先一步。"
+"最关键的是，你能利用这个{n}身份，{f}{s 10 10}把警方的矛头{n}引向一个替罪羊！"
+"指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，全都是为了{n}你自己！"
+"{enormal-nobrac}当然，这也是{n}你愿意当{n}{sfx/Key.ogg}{f}我助手的原因。"
+"你{f}加入我，就是为了确保{n}{s 8 8}真相大白，"
+"因为当你发现审判长{n}“杀死”了{n}罪幸时，你就觉得……"
+"……{f}事情没那么简单。"
+witness
+"{emad}……{p30}{sfx /Ding.ogg}{f}好吧，可{s 5 5}这{n}才只是个开始！"
+defense
+"我可没动摇，{n}短期内也{n}别想让我动摇。"
+witness
+"咱们来聊聊{n}凶手的{c900}作案手法{c}吧。"
+emo normal name=wc
+witness
+"{f}查尔斯·达尔文的签名……{n}罪幸可是个{f}{s 8 8}生物老师。"
+"一张{f}乐谱……{p20}罪幸{n}就算连一句完整的话都说不出来，{n}也照样能{f}{s 8 8}哼出旋律！"
+"{f}裸照……{p25}他的{n}精神状态肯定让他{n}{f}{s 8 8}性压抑！"
+"这些全都符合{n}罪幸的心理侧写，"
+"可跟我{n}{sfx/Dunnn.ogg}{f}{s 10 10}没有半点关系！"
+emo thinking-nobrac name=dc
+scrolldefense
+"是啊，可作案手法的{n}其他方面呢？"
+"那些被你{sfx/Key.ogg}{f}{c900}“顺手”{c}{n}忽略掉的方面？"
+"其中有一点特别{n}引起了我的注意……"
+"{f}尤其是我手上有{f}{s 10 10}证据{n}能证明你跟它有关！"
+goto beforecoup
+
+label beforecoup
+emo handsondesk-nobrac name=dc
+defense
+"{c090}没错，我说的就是{f}这个……！"
+present fail=108fail
+timer 5400 outoftime
+show_timer
+
+label photograph
+script scene109
+
+
+label 108fail
+fg TakeThatAnimApollo
+pause 5 script
+
+emo smiling2 name=wc
+witness
+"{sfx/Smack.ogg}{s 10 10}哈！{p30}这根本证明不了我和那些{n}罪行有关。"
+
+emo serious name=jc
+judge
+"我也看不出有什么关联。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"你真有这个证据吗？"
+
+emo nods-nobrac name=wc
+defense
+pause 60
+"{ehandsondesk}{f}有，审判长！"
+goto beforecoup
+
+label gameover
+script gameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

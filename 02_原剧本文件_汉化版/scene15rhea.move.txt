@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice
+
+list scene15rheamove
+li 成步堂万能事务所
+showlist
+menu scene15rhea
+
+label 成步堂万能事务所
+script scene11menu

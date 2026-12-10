@@ -1,0 +1,111 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+
+flag chosefileyourvictims fileyourvictims
+flag chosefileerlenmeyer fileerlenmeyer
+flag chosefilechambers filechambers
+
+label fileyourvictims
+defense
+"你在杀害受害者之前，{n}已经对他们{n}做了彻底的调查。"
+"{epointing-nobrac}{f}{s 5 5}{sfx/Shing.ogg}这份文件就是{n}那项调查的成果！"
+witness
+emo smiling2 name=wc
+"{sfx/Key.ogg}{f}错了，法介。"
+defense
+"{ethinking-nobrac}哦——{p20}{sfx/Ding.ogg}{f}是吗？{econfident-nobrac}证明给我看！"
+witness
+"那份文件本身就是证据。{p20}{n}宝月刑警只带了{n}那一份文件，对吧？"
+"如果这真是那项调查……{p30}{n}那每个受害者不都该{n}{sfx/Key.ogg}{f}有一份文件吗？"
+defense
+"{ethinking-nobrac}……{sfx/Ding.ogg}{f}{s 5 5}！"
+witness
+"我来告诉你那份文件到底是什么。"
+goto endcomputerfile
+
+label fileerlenmeyer
+defense
+"{ehandsondesk-nobrac}你设计让罪幸{n}为罪行自首之后，{n}就调查了他！"
+"{f}{s 5 5}{sfx/Shing.ogg}这就是那项调查的残留物！"
+witness
+emo surprised name=wc
+"……{p20}{sfx/Key.ogg}{f}既然是调查罪幸绍平，{n}我为什么还要{n}去查述之卓佳？"
+defense
+"{esweats-nobrac}{f}{s 5 5}{sfx/oops.wav}呃……"
+witness
+emo normal name=wc
+"我来告诉你那份文件到底是什么。"
+goto endcomputerfile
+
+label filechambers
+defense
+"{ehandsondesk-nobrac}为了让审判按你的计划{n}进行，你{f}{s 5 5}{sfx/Shing.ogg}调查了述之{n}审判长，还跟他交上了朋友！"
+"{enormal-nobrac}这也是那项调查的一部分。"
+witness
+emo mad name=wc
+"不——{p10}{f}{s 5 5}{sfx/Ding.ogg}不是的！{n}我来告诉你那份文件到底是什么。"
+goto endcomputerfile
+
+label endcomputerfile
+witness
+emo sad name=wc
+"罪幸杀了宾飞之后，{n}我就开始调查这个案子，{n}看看能不能帮上忙。"
+"我知道这想法很傻……{p20}{n}像我这样一个小姑娘，怎么可能找到{n}连当局都找不到的东西？"
+"可我不在乎，还是{n}查了下去。"
+"……{p20}审判结束、{n}罪幸进了监狱之后，{n}我就把大部分研究资料都删了。"
+"只留下了关于卓佳的那部分，{n}因为审判长是……{p30}{f}曾经是{n}我的挚友。"
+judge
+"我明白了。{p20}这个解释非常合理，{n}而且一点也{n}不值得怀疑。"
+defense
+"{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+judge
+"这回又出什么事了？"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+defense
+"安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+witness
+emo sweating name=wc
+"什——{p20}{s}{sfx/Shock.ogg}什么？！"
+defense
+"{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+set _speaking dc
+"{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+defense
+"{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"
+
+label exposedornot3
+timer 5400 outoftime
+show_timer
+set set _cr_back_button false
+present
+script specialendgameover
+
+label virus
+script specialendgameover
+
+label none
+script specialendgameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

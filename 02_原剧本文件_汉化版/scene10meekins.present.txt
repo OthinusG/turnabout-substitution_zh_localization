@@ -1,0 +1,21 @@
+#-version-1
+present
+label top
+menu scene10meekins
+bg ts/1clooneyprisonasylumentrance
+
+label none
+char Meekins
+"这……{n}这是本官的{sfx/Bwaaah.ogg}荣幸！"
+"本官给别人出示过{n}很多很多次东西！"
+"有时候还会把错误的东西{n}交给错误的人！"
+char Meekins e=megaphone
+"{sfx/megaphone.wav}但这是第一次{n}有人向本官出示{n}东——西——！"
+char apollo hide
+"那么，你对它{n}有什么看法？"
+char Meekins e=thoughtful
+"……本官对此{sfx/Key.ogg}一无所知！"
+char apollo hide
+"{c099}（看来，喜欢把错误的东西{n}出示给错误的人的，不止{n}他一个。）"
+char nothing
+goto top

@@ -1,0 +1,153 @@
+================================================================================
+# 文件：scene86.script.txt（无英文原版，仅汉化文本，共 50 条）
+================================================================================
+
+[scene86.script.txt:14] <对话>
+[译文] "{enormal}很好。"
+
+[scene86.script.txt:15] <对话>
+[译文] "非常感谢你的{n}证词，刑警。"
+
+[scene86.script.txt:16] <对话>
+[译文] "看来其他事项就不必{n}劳你作证了。"
+
+[scene86.script.txt:19] <对话>
+[译文] "{emad}真正的警长从不离开{n}证人席……{p40}{enormal}除非是去{n}吃顿美味的午餐牛排。"
+
+[scene86.script.txt:21] <对话>
+[译文] "{emad}{sfx/gunshot.wav}{f}后会有期！"
+
+[scene86.script.txt:25] <对话>
+[译文] "{esweats-nobrac}{c099}（再见，太空牛仔……）"
+
+[scene86.script.txt:34] <对话>
+[译文] "那么，本庭相信{n}检方还有第二位{n}证人。"
+
+[scene86.script.txt:36] <对话>
+[译文] "是的，法官阁下。"
+
+[scene86.script.txt:38] <对话>
+[译文] "{sfx /Ding.ogg}{f}{s 5 5}呃，我是说，其实没有了。"
+
+[scene86.script.txt:40] <对话>
+[译文] "{eshocked}{sfx /Shock.ogg}{f}{s 10 10}什么？！{p30}{eserious}可你之前告诉本庭，{n}绍平的精神科医生会{n}就他的作案动机作证！"
+
+[scene86.script.txt:42] <对话>
+[译文] "嗯，是的，可她{n}家里临时出了{f}丧事，{n}来不了了。"
+
+[scene86.script.txt:43] <对话>
+[译文] "对此我深表歉意，{n}法官阁下。"
+
+[scene86.script.txt:44] <对话>
+[译文] "不过，虽然比不上她{n}专业的证词，"
+
+[scene86.script.txt:45] <对话>
+[译文] "但我认为，被害者曾{n}把被告送进监狱，这一{n}众所周知的事实，就足以构成动机了。"
+
+[scene86.script.txt:47] <对话>
+[译文] "{ethinking}我明白了……{p30}{enormal}{sfx /Key.ogg}{f}{n}那么，{f}没有第二位证人了？"
+
+[scene86.script.txt:49] <对话>
+[译文] "没有了，法官阁下。"
+
+[scene86.script.txt:50] <对话>
+[译文] "因此，检方不得不{c900}{sfx /Key.ogg}{f}结束举证{c}。"
+
+[scene86.script.txt:51] <对话>
+[译文] "但我相信，我已提供了{n}{s 5 5}充分的证据证明被告有罪，"
+
+[scene86.script.txt:52] <对话>
+[译文] "而辩方未能对此进行反驳。"
+
+[scene86.script.txt:54] <对话>
+[译文] "{ehandsondesk-nobrac(blink)}{sfx /Ding.ogg}{f}！{p40}{n}{c099}（所以这是个陷阱……{p40}我{n}{f}{s 5 5}完全中计了。）"
+
+[scene86.script.txt:58] <对话>
+[译文] "{f}动机：{p40}将他送进监狱。"
+
+[scene86.script.txt:59] <对话>
+[译文] "{f}机会：{p40}他们在墓园的会面。"
+
+[scene86.script.txt:60] <对话>
+[译文] "{f}决定性证据：{p40}指纹，{n}以及发现绍平时的现场状况。"
+
+[scene86.script.txt:62] <对话>
+[译文] "{sfx /Dunnn.ogg}{f}{s 10 10}绍平的罪行显而易见！"
+
+[scene86.script.txt:64] <对话>
+[译文] "{p30}……那么，我想我们已经{n}得出了{f}结论。"
+
+[scene86.script.txt:65] <对话>
+[译文] "各位陪审员，你们已经{n}听取了所有证据，以及{n}控辩双方的陈述。"
+
+[scene86.script.txt:66] <对话>
+[译文] "现在，我将就相关法律{n}向各位进行说明。"
+
+[scene86.script.txt:68] <对话>
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（对不起，绍平……{p30}）"
+
+[scene86.script.txt:82] <对话>
+[译文] "{sfx/Dunnn.ogg}{f}!"
+
+[scene86.script.txt:84] <对话>
+[译文] "{sfx/Dunnn.ogg}{f}!"
+
+[scene86.script.txt:87] <对话>
+[译文] "嗯……{p50}是……{p50}{c900}是{sfx/Key.ogg}{f}我{c}。"
+
+[scene86.script.txt:89] <对话>
+[译文] "{ehandsondesk-nobrac(blink)}{sfx /Shock.ogg}{f}{s 15 15}{c099}（什么？！）"
+
+[scene86.script.txt:92] <对话>
+[译文] "{sfx /Smack.ogg}{f}别多管闲事，法介。"
+
+[scene86.script.txt:96] <对话>
+[译文] "抱歉，直秤女士，但这次{n}你骗不了我。"
+
+[scene86.script.txt:97] <对话>
+[译文] "如果正义小弟知道{n}在罪门刑警之后{n}就再没有其他证人了，"
+
+[scene86.script.txt:98] <对话>
+[译文] "我相信他不会这么轻易{n}就放弃的。"
+
+[scene86.script.txt:99] <对话>
+[译文] "我们处理的是关乎人命的事，{n}不能为了目的不择手段。"
+
+[scene86.script.txt:100] <对话>
+[译文] "{eserious}{sfx/ Smack.ogg}{s 8 8}说真的，正义小弟，{n}你刚才没有提出异议，{n}让我很失望！"
+
+[scene86.script.txt:101] <对话>
+[译文] "如果我们要进行公正的审判，{n}就必须表现出更多的专业精神……{p40}{n}我是说{f}你们俩。"
+
+[scene86.script.txt:103] <对话>
+[译文] "{p20}{sfx /Ding.ogg}{f}..!"
+
+[scene86.script.txt:105] <对话>
+[译文] "{enormal}我就再给你{f}{c900}最后一次机会{c}，{n}正义小弟。"
+
+[scene86.script.txt:108] <对话>
+[译文] "{eserious}{f}传唤一位证人，或者{f}出示证据，{n}拿出能让我相信{n}你的当事人是无辜的东西。"
+
+[scene86.script.txt:109] <对话>
+[译文] "否则，陪审团将{n}做出{s 8 8}真正的裁决，"
+
+[scene86.script.txt:110] <对话>
+[译文] "我想我们都清楚，{n}就目前情况他们会怎么判。"
+
+[scene86.script.txt:112] <对话>
+[译文] "{enormal-nobrac}我明白，法官阁下。"
+
+[scene86.script.txt:113] <对话>
+[译文] "{enormal-nobrac(blink)}{c099}({s 8 8}呼，好险！但我还不能{n}放松……{p40}要是这次搞砸了，{n}案子就真的完了！)"
+
+[scene86.script.txt:114] <对话>
+[译文] "{c099}（我得拿出点东西——{s 5 5}什么都行{n}——能证明绍平是无辜的！）"
+
+[scene86.script.txt:115] <对话>
+[译文] "{c099}（那么，我是出示证据，{n}还是传唤证人？）"
+
+[scene86.script.txt:118] <选项·无result同步原标签>
+[译文] li 出示证据
+
+[scene86.script.txt:119] <选项·无result同步原标签>
+[译文] li 传唤证人

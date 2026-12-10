@@ -1,0 +1,44 @@
+#-version-1
+label top
+bg aj/courtlobby fade
+
+examine
+region 6 15 98 146 doors
+region 146 76 98 55 couch
+region 179 16 53 44 painting            
+menu scene60
+
+label doors
+char apollo hide
+"我这才注意到，{n}自己一直盯着那扇门看，"
+"就好像它随时会把我叫进去，{n}再打一场不可能的官司。"
+"放轻松，法介——{n}一切都结束了。"
+char nothing
+goto top
+
+label couch
+char apollo hide
+"这张沙发太舒服了，好多律师{n}和委托人开庭前都爱{n}在这儿打盹。"
+"据我所知，以前就因为这出过{n}灾难性的岔子。"
+"我看他们该把它换成{n}一排廉价塑料椅，{n}免得再出"
+"那种事。"
+char nothing
+goto top
+
+label painting
+char apollo hide
+"这幅画能读出不少意思。{n}可以是位睿智的老人向太阳寻求指引，"
+"也可以是位年迈多病的瘸子{n}在眺望远方……"
+char poole fade e=normal-outofcourt
+"也可能是个签了卖身契的仆役，{n}干了一整天活，{n}满头大汗地抬头仰望。"
+char apollo hide
+"嗯……{p30}这我倒{n}没想过。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+char nothing
+goto top
+

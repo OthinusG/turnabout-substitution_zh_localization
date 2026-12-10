@@ -1,0 +1,144 @@
+#-version-1
+set nophoneincourt 1
+bg aj/courtlobby fade
+char rhea fade
+char nothing hide
+nt
+"{c090}{center}{type}12月27日 上午9点24分{n}地方法院{n}第4被告人休息室"
+mus 106 - Apollo Justice - Courtroom Lobby.ogg
+set _music_loop 106 - Apollo Justice - Courtroom Lobbyloop.ogg
+char Rhea
+"准备好了吗，法介？"
+char apollo hide
+"应该……算是准备好了吧……"
+char Rhea
+"{sfx/Dunnn.ogg}{f}这一案，很可能直接决定{n}你的职业生涯！"
+char apollo hide
+"嗯……也许吧……"
+char Rhea
+"{sfx/Smack.ogg}{s 15 15}没错！{n}要是搞砸了，{n}你这辈子就完了……"
+char apollo hide
+"这个我真不想去想……"
+char Rhea e=mad
+"而且一个{sfx/Smack.ogg}{s 15 15}无辜的老爷爷{n}就要进监狱了！"
+char apollo hide 
+"政实，你这也太夸张了……"
+char Rhea e=mad
+"还有那个真正的、邪恶的、{sfx/Smack.ogg}{s 15 15}{n}穷凶极恶的杀人犯，就要逍遥法外了！"
+char apollo hide
+"{sfx/Dunnn.ogg}{s}够了！"
+char Rhea e=sad
+"{sfx/Key.ogg}{f}可、可是……我只是想{n}帮你做做庭前准备嘛！"
+char apollo hide
+"行了。{c099}（虽然你做得一塌糊涂……）"
+char Rhea
+"{sfx/Ding.ogg}{f}哦！委托人来了！"
+char judge fade
+"……"
+char Rhea fade
+"怎么了？"
+char judge fade
+"你们俩知道{n}检察官是谁吗？"
+char apollo hide
+"高旋草先生说是直秤 秀，{n}不过我也是头一回听说她。"
+char Rhea fade
+"罪幸那案子我见过她，{n}但对她一无所知。"
+char judge fade
+"……"
+char apollo hide
+"怎么了？{n}您认识她？"
+char judge
+"当然。{n}我们……{sfx/Key.ogg}{f}曾经是恋人。"
+char Rhea fade
+"{sfx/Ding.ogg}{f}诶、诶？！"
+char judge fade
+char apollo hide
+"你们俩之间{n}到底发生过什么？"
+char judge
+"我们是在法学院认识的。"
+"像我这种书呆子，怎么追到{n}学校里的女王的，我自己也说不清，{n}反正就是追到了。"
+"可离开法学院之后，{n}她当上了地方检察官，然后……{n}然后就出了一件{sfx/Dunnn.ogg}{s 15 15}可怕的事！"
+char Rhea fade
+"什么事？"
+char judge fade
+"她……她甩了我，{n}变成了一个{sfx/Shatter.ogg}{s}{c900}约会狂人{c}！！"
+char apollo hide
+"……"
+char judge
+"啥？"
+char apollo hide
+"我还以为会是{n}更……更严重的事呢。"
+char Rhea fade e=mad
+"{sfx/Smack.ogg}{s 15 15}拜托，法介！{n}他不但失去了她，{n}连一句"
+"“她会和一个真正爱她、{n}关心她的人在一起”这样的安慰都得不到，"
+"因为她只是在{n}一段又一段短暂又肤浅的恋情里打转！"
+char apollo hide
+"嗯，你这么一说，{n}听着确实{n}挺惨的……"
+char Rhea
+"{sfx/Ding.ogg}{f}就是说啊！{n}那后来呢？"
+char judge fade
+"她收拾那些有权有势、腐败的{n}商界大佬和政客，{n}就跟抓抢钱包的小贼一样。"
+"她收到过不少死亡威胁。{n}那些威胁好像都没能影响到{n}她，可有一天她突然就……"
+"压力太大，垮了。{n}我们复合了，我陪着她{n}从抑郁里走了出来。"
+"可就在我准备向她求婚的时候，{n}她走了{n}离开了这个国家。"
+char Rhea fade e=sad
+"{sfx/Shock.ogg}{s}什么？！为什么？"
+char judge fade
+"我后来才知道，她又{n}收到了一次死亡威胁……"
+char apollo hide
+"她跑哪儿去了？"
+char judge
+"夏洛特阿马利亚。{n}她想找个{n}安静、平和的地方过日子。"
+"她嫁了个年轻人，{n}还生了个可爱的儿子。"
+"每个月她都会给我寄明信片，{n}跟我说说近况……"
+"她整个人{n}都变了。"
+char Rhea fade
+"既然她在群岛过得{n}那么舒坦，{n}那为什么还要回来？"
+char judge fade
+"……她的仇家找上门了。{n}黑帮当着她的面，{sfx/gunshot.wav}{f}杀了她的丈夫和{n}儿子。"
+"她立刻重返检察官的岗位，{n}斗志昂扬。"
+"她一年能给几十个{n}罪犯定罪，而且面对{n}任何威胁都绝不低头。"
+"卓佳遇害的时候，{n}她为了我，起诉了罪幸。"
+"王泥喜律师，{n}她可是个坚强又独立的女性。"
+"她办案是拿心在拼，{n}不坚持到最后一刻{n}绝不罢休。"
+"你想赢，{n}就得先赢得她的尊重。"
+char apollo hide
+"{sfx/Key.ogg}{f}等等……{n}你跟她交情这么深，{n}她怎么还千方百计要把你送进监狱？！"
+char judge
+"……"
+pause 30 script
+"……我昨天跟她谈过了。{n}她认定我有罪。{n}所以才亲自出马当检控官。"
+char apollo hide
+"呃……听着就是个硬茬……"
+"{sfx/Smack.ogg}{s 15 15}可至少在陪审团制度这块，{n}她跟我一样{n}都是新手！"
+char Rhea fade
+"严格来说，你的经验{n}不该更丰富吗？"
+char judge fade
+"没错，但现在你还得{n}把{n}陪审团的偏见算进去。"
+"他们可能更吃女性那一套，{n}不吃男性……尤其{n}是这么会拿捏人心的女人。"
+char Rhea fade e=sad
+"怎么会有人喜欢{n}善于操控人心的人？这听着{n}可不像什么好品质……"
+char apollo hide
+"他们会操控你，{n}让你喜欢上他们。"
+char Rhea
+"……有道理。"
+char judge fade
+"再说了，陪审团制度也没那么{n}天差地别，不至于让她这么多年的{n}检控经验全都白费。"
+char Bailiff hide
+"庭审马上就要开始了。"
+char judge
+"我们最好进去吧。{n}总不能{n}惹审判长不高兴。"
+char apollo hide
+"嗯……{sfx/Smack.ogg}{s 15 15}等等！{n}既然审判长不是你，{n}那会是谁？！"
+char judge
+"{sfx/Key.ogg}{f}{c900}高旋草{c}。"
+char apollo hide
+"{sfx/Ding.ogg}{f}王泥喜律师？！"
+char judge
+"不。是他的儿子，{sfx/Key.ogg}{f}{c900}高旋草 青晶{c}。"
+char apollo hide
+"他是——{next}"
+char Rhea fade
+"{sfx/Smack.ogg}{s 15 15}行了，法介，没时间{n}问这些傻问题！"
+"进去你就知道了，{n}快走吧！"
+script scene18

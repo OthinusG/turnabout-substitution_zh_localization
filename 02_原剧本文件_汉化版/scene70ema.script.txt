@@ -1,0 +1,12 @@
+bg policehq
+mus
+flag scene70repeat skipEma
+setflag scene70repeat
+nt
+"{c090}{center}{type}12月28日{n}警察局"
+char Ema e=hiya
+"嘿，法介。找到什么有意思的东西给我看了吗？"
+script scene70menu
+
+label skipEma
+script scene70menu

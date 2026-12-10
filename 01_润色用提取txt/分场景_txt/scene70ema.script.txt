@@ -1,0 +1,11 @@
+================================================================================
+# 文件：scene70ema.script.txt（中英对照，共 2 条）
+================================================================================
+
+[scene70ema.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 28{n}Police Headquarters"
+[译文] "{c090}{center}{type}12月28日{n}警察局"
+
+[scene70ema.script.txt:8] <对话>
+[原文] "Hey, Apollo. Found anything{n}interesting to show me?"
+[译文] "嘿，法介。找到什么有意思的东西给我看了吗？"

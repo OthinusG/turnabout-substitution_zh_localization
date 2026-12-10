@@ -1,0 +1,139 @@
+================================================================================
+# 文件：scene54Ema.talk.txt（中英对照，共 34 条）
+================================================================================
+
+[scene54Ema.talk.txt:6] <选项·无result同步原标签>
+[原文] li What happened?
+[译文] li 出什么事了？
+
+[scene54Ema.talk.txt:7] <选项·无result同步原标签>
+[原文] li What now?
+[译文] li 现在怎么办？
+
+[scene54Ema.talk.txt:13] <对话>
+[原文] "Well, as soon as it was revealed that{n}Strings was behind the escape, I{n}headed down to the"
+[译文] "那个，一发现高旋草就是逃脱案的{n}幕后黑手，我就带着一大帮人{n}赶去了"
+
+[scene54Ema.talk.txt:14] <对话>
+[原文] "Supreme Court Building with{n}plenty of men."
+[译文] "最高法院大楼。"
+
+[scene54Ema.talk.txt:15] <对话>
+[原文] "By the time we got here, though,{n}Paul Strings and Robert Erlenmeyer{n}were both gone."
+[译文] "可等我们赶到的时候，{n}高旋草 宗先和罪幸 绍平{n}都不见了。"
+
+[scene54Ema.talk.txt:16] <对话>
+[原文] "We searched everywhere and{n}couldn't find a trace of Erlenmeyer.{n}So we made ourselves scarce and,"
+[译文] "我们找遍了所有地方，{n}也没发现罪幸的踪迹。{n}于是我们躲了起来，"
+
+[scene54Ema.talk.txt:17] <对话>
+[原文] "sure enough, Strings returned."
+[译文] "果然，高旋草回来了。"
+
+[scene54Ema.talk.txt:18] <对话>
+[原文] "The moment he walked in, we had{n}additional forces surround the{n}building, and he was trapped."
+[译文] "他一走进来，我们就调{n}额外警力包围了{n}大楼，他成了瓮中之鳖。"
+
+[scene54Ema.talk.txt:19] <对话>
+[原文] "He didn't suspect a thing, and we{n}were able to apprehend him easily."
+[译文] "他毫无防备，我们就{n}轻而易举地把他抓捕了。"
+
+[scene54Ema.talk.txt:21] <对话>
+[原文] "Maybe Strings knew this would{n}happen, and intentionally released{n}Erlenmeyer before you arrived."
+[译文] "也许高旋草早料到会这样，{n}故意在你们到达之前{n}放走了罪幸。"
+
+[scene54Ema.talk.txt:23] <对话>
+[原文] "Then why would he return, if he{n}knew he would be arrested?{sfx/sfx general/sfx-stab.wav} Gah!"
+[译文] "那他明知道会被捕，{n}为什么还要回来呢？{sfx/sfx general/sfx-stab.wav}呃！"
+
+[scene54Ema.talk.txt:24] <对话>
+[原文] "If we had only got here faster, we{n}could have arrested Erlenmeyer and{n}this whole nightmare would be over."
+[译文] "要是我们能再快一点，{n}就能逮捕罪幸，这场{n}噩梦也就结束了。"
+
+[scene54Ema.talk.txt:26] <对话>
+[原文] "Don't get too upset, Detective Skye.{n}In so little time, Erlenmeyer can't{n}have gotten too far."
+[译文] "别太难过了，宝月刑警。{n}这么短的时间，罪幸跑不远的。"
+
+[scene54Ema.talk.txt:28] <对话>
+[原文] "No. He may not look it, but{n}Erlenmeyer runs fast."
+[译文] "不。罪幸虽然看着不像，{n}但他跑得很快。"
+
+[scene54Ema.talk.txt:29] <对话>
+[原文] "The entire area surrounding this{n}building have been blocked off by the{n}police for a while already,"
+[译文] "大楼周围的整个区域{n}已经被警方封锁{n}有一阵子了，"
+
+[scene54Ema.talk.txt:30] <对话>
+[原文] "and he would have been found by{n}now if he was still nearby."
+[译文] "如果他还在附近，{n}现在早就被发现了。"
+
+[scene54Ema.talk.txt:32] <对话>
+[原文] "How could this possibly{n}have happened? Erlenmeyer didn't{n}just happen to leave-"
+[译文] "怎么会发生{n}这种事？罪幸不可能{n}只是碰巧离开——"
+
+[scene54Ema.talk.txt:33] <对话>
+[原文] "He must have been{n}warned by someone."
+[译文] "他一定是{n}收到了某人的警告。"
+
+[scene54Ema.talk.txt:34] <对话>
+[原文] "Did Fisher betray us? That jerk!{n}{p40}{c099}(Wait, but that means... oh no, it's {sfx/Key.ogg}{f}my{n}fault that a serial killer escaped!)"
+[译文] "是茗柏寺背叛了我们吗？那个混蛋！{n}{p40}{c099}（等等，那也就意味着……{n}糟了，连环杀手逃跑{sfx/Key.ogg}{f}是我的责任！）"
+
+[scene54Ema.talk.txt:36] <对话>
+[原文] "It's not all your fault, Apollo. We{n}need to stay calm if we're going to{n}catch this killer, {c900}before he catches us."
+[译文] "不全是你的错，法介。我们{n}必须要保持冷静才能抓住这个杀手，{n}{c900}在他抓住我们之前。"
+
+[scene54Ema.talk.txt:38] <对话>
+[原文] "{c099}(How is saying something like that{n}going to help me stay calm!?)"
+[译文] "{c099}（说这种话怎么{n}能让我保持冷静啊！？）"
+
+[scene54Ema.talk.txt:46] <对话>
+[原文] "Well, if you guys discover any{n}information that could lead{n}us to Erlenmeyer,"
+[译文] "那个，如果你们发现了{n}任何能带我们找到罪幸的线索，"
+
+[scene54Ema.talk.txt:47] <对话>
+[原文] "come straight to{n}me, got it?"
+[译文] "直接来找我，明白吗？"
+
+[scene54Ema.talk.txt:49] <对话>
+[原文] "Well, sorry, but we really don't{n}have a clue at the moment."
+[译文] "呃，抱歉，可我们现在{n}真的一点头绪都没有。"
+
+[scene54Ema.talk.txt:51] <对话>
+[原文] "Me either."
+[译文] "我这边也没有。"
+
+[scene54Ema.talk.txt:53] <对话>
+[原文] "I guess we can try talking to Justice{n}Strings. After all, he's the most likely{n}to know where Erlenmeyer went."
+[译文] "看来只能去问问高旋草{n}首席法官了。毕竟他最有可能{n}知道罪幸的下落。"
+
+[scene54Ema.talk.txt:54] <对话>
+[原文] "If all else fails, I might be able{n}to use my bracelet to get him to talk."
+[译文] "实在不行，也许我能{n}用手镯让他开口。"
+
+[scene54Ema.talk.txt:56] <对话>
+[原文] "I thought you could only{n}use that in court."
+[译文] "我还以为你那玩意儿只能{n}在法庭上用呢。"
+
+[scene54Ema.talk.txt:58] <对话>
+[原文] "What? Why would you think{n}something like that?"
+[译文] "啥？你怎么会{n}这么想？"
+
+[scene54Ema.talk.txt:60] <对话>
+[原文] "It's just...{p40} never mind. I guess{n}that's a pretty good idea."
+[译文] "只是……{p40}算了。我觉得{n}这主意还不错。"
+
+[scene54Ema.talk.txt:62] <对话>
+[原文] "Anyway, good luck with your{n}investigation, Ema."
+[译文] "总之，祝你调查{n}顺利，宝月刑警。"
+
+[scene54Ema.talk.txt:64] <对话>
+[原文] "There's no such thing as luck,{n}scientifically speaking."
+[译文] "从科学上讲，{n}这世上根本不存在运气这种东西。"
+
+[scene54Ema.talk.txt:66] <对话>
+[原文] "And even if there is, I'll need{n}more than just luck to catch a serial{n}killer on the loose."
+[译文] "就算有，想抓一个在逃的{n}连环杀手，光靠运气{n}可不够。"
+
+[scene54Ema.talk.txt:67] <对话>
+[原文] "Make sure you come to me if{n}you find even the slightest clue as to{n}where Erlenmeyer might be hiding."
+[译文] "你要是发现一丁点儿{n}罪幸藏身处的线索，{n}一定来找我。"

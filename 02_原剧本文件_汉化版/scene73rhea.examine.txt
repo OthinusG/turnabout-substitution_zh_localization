@@ -1,0 +1,69 @@
+#-version-1
+label top
+bg ts/biologyclassroom
+
+examine
+region 142 132 25 13 sheetmusic
+region 186 135 37 57 photos
+region 103 49 41 28 mice
+region 0 87 143 105 tables
+region 55 12 186 39 blackboard
+menu scene73rhea
+
+label sheetmusic
+char Rhea
+char apollo hide
+"查尔斯·达尔文跟音乐到底有什么关系？警方没能找到"
+"任何关联……会不会是什么隐晦的精心设计？"
+
+char Rhea e=smiling2
+"也可能是凶手觉得酷呗。"
+
+char apollo hide
+"{c099}（……她回来了真好。）"
+goto top
+
+label photos
+char Rhea
+char apollo hide
+"{c099}(有了这些照片，真凶已经开始浮出水面……我松了口气"
+"{c099}知道罪幸是无辜的！我会尽全力{n}揭露真相！)"
+
+char Rhea e=surprised
+"{sfx/Shock.ogg}{s}呀啊啊啊！！"
+
+char apollo hide
+"什么？！"
+
+char Rhea e=sad
+"……我看了。好恶心……"
+
+char apollo hide
+"……"
+goto top
+
+label mice
+char Rhea
+char apollo hide
+"这些小白鼠病得不轻……{n}没精打采的，还全都发黄了。"
+
+char Rhea e=sad
+"唉，可怜的小家伙。{n}希望它们快点好起来……"
+goto top
+
+label tables
+char apollo hide
+"{c099}(把这些照片{n}摆成半身像的形状，一定很费劲吧……)"
+"{c099}……{n}当然，这也没能难倒……{n}摆出这形状的人。)"
+goto top
+
+label blackboard
+char apollo hide
+"{c099}(那块黑板，简直是每个学生的{n}噩梦……至少对我来说是。{n}就算换别人上去写"
+"{c099}我也会跟着紧张！{n}这大概就是{n}布英该家的血统在作祟吧……)"
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

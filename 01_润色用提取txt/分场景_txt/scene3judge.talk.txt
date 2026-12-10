@@ -1,0 +1,383 @@
+================================================================================
+# 文件：scene3judge.talk.txt（中英对照，共 95 条）
+================================================================================
+
+[scene3judge.talk.txt:6] <选项·无result同步原标签>
+[原文] li 被逮捕的原因
+[译文] li 被逮捕的原因
+
+[scene3judge.talk.txt:12] <选项·无result同步原标签>
+[原文] li 关于被害人
+[译文] li 关于被害人
+
+[scene3judge.talk.txt:18] <对话>
+[原文] "So, how did you wind up here?"
+[译文] "那么，您是因为什么被捕的呢？"
+
+[scene3judge.talk.txt:20] <对话>
+[原文] "Yesterday at about 1 AM I came{n}to visit a convict in his cell."
+[译文] "昨天凌晨1点左右，{n}我去牢房探望了一名犯人。"
+
+[scene3judge.talk.txt:22] <对话>
+[原文] "{sfx/Key.ogg}In his cell? Doesn't sound like{n}standard procedure to me."
+[译文] "{sfx/Key.ogg}去牢房？{n}这可不像是标准程序啊。"
+
+[scene3judge.talk.txt:24] <对话>
+[原文] "Let's just say I was granted{n}a special permission."
+[译文] "只能说，我拿到了特别许可。"
+
+[scene3judge.talk.txt:26] <对话>
+[原文] "Alright, what happened next?"
+[译文] "好吧，那后来发生了什么？"
+
+[scene3judge.talk.txt:28] <对话>
+[原文] "We were just talking{n}when I suddenly{n}became dizzy and fainted."
+[译文] "我们当时只是在说话，{n}然后我突然一阵头晕，就晕倒了。"
+
+[scene3judge.talk.txt:30] <对话>
+[原文] "Have you consulted a doctor{n}about this?"
+[译文] "关于这个，您咨询过医生吗？"
+
+[scene3judge.talk.txt:32] <对话>
+[原文] "{sfx/Smack.ogg}They won't believe me!"
+[译文] "{sfx/Smack.ogg}他们根本不信我的话！"
+
+[scene3judge.talk.txt:34] <对话>
+[原文] "Why is that?"
+[译文] "为什么？"
+
+[scene3judge.talk.txt:36] <对话>
+[原文] "Because according to them I'm{n}as fit as a fiddle!"
+[译文] "因为在他们看来，我健康得很！"
+
+[scene3judge.talk.txt:37] <对话>
+[原文] "Besides, when I came to, the{n}victim's body had {sfx/Shing.ogg}{c900}disappeared{c}!"
+[译文] "而且我醒过来的时候，{n}被害人的尸体竟然{sfx/Shing.ogg}{c900}不见了{c}！"
+
+[scene3judge.talk.txt:39] <对话>
+[原文] "{sfx/Shock.ogg}What?!"
+[译文] "{sfx/Shock.ogg}什么？！"
+
+[scene3judge.talk.txt:41] <对话>
+[原文] "{sfx/Key.ogg}{c900}His blood{c} was all over the place..."
+[译文] "{sfx/Key.ogg}{c900}他的血{c}溅得到处都是……"
+
+[scene3judge.talk.txt:42] <对话>
+[原文] "I was lying on the ground with a{n}{sfx/Key.ogg}{c900}gun{c} in my hand..."
+[译文] "我躺在地上，手里握着一把{n}{sfx/Key.ogg}{c900}枪{c}……"
+
+[scene3judge.talk.txt:43] <对话>
+[原文] "Apparently the weapon had been{n}{sfx/Key.ogg}{c900}fired twice{c}. One bullet was{n}recovered at the crime scene."
+[译文] "凶器显然被{n}{sfx/Key.ogg}{c900}开了两枪{c}，其中一颗子弹{n}在案发现场找到了。"
+
+[scene3judge.talk.txt:45] <对话>
+[原文] "{sfx/Ding.ogg}{f}But I didn't do it!"
+[译文] "{sfx/Ding.ogg}{f}可我什么都没干啊！"
+
+[scene3judge.talk.txt:47] <对话>
+[原文] "{c099}(I swear, Mommy! This priceless{n}vase just broke on its own...)"
+[译文] "{c099}（听着就像{n}“我发誓，妈妈！”{n}“这个无价的花瓶自己就碎了”……）"
+
+[scene3judge.talk.txt:48] <对话>
+[原文] "Any witness?"
+[译文] "有目击证人吗？"
+
+[scene3judge.talk.txt:50] <对话>
+[原文] "Yes, a prison guard. He claims to{n}have seen the actual{n}moment of the crime."
+[译文] "有，一名狱警。他声称自己{n}亲眼看到了案发瞬间。"
+
+[scene3judge.talk.txt:52] <对话>
+[原文] "Great. So you're basically telling{n}me this is a hopeless case."
+[译文] "漂亮。{n}我可以给你的案子宣判了，{n}有罪。"
+
+[scene3judge.talk.txt:54] <对话>
+[原文] "I told you to bring{n}Mr.Wright with you."
+[译文] "我早说过，该把成步堂先生也带来的。"
+
+[scene3judge.talk.txt:56] <对话>
+[原文] "Why specifically him?"
+[译文] "为什么非得是他？"
+
+[scene3judge.talk.txt:58] <对话>
+[原文] "Because he's a good lawyer?"
+[译文] "因为他是个好律师？"
+
+[scene3judge.talk.txt:60] <对话>
+[原文] "{c099}(Used to be. A lawyer.)"
+[译文] "{c099}（曾经是个好律师。{n}不，曾经是个律师。）"
+
+[scene3judge.talk.txt:62] <对话>
+[原文] "...Will you represent me?"
+[译文] "……你愿意当我的辩护律师吗？"
+
+[scene3judge.talk.txt:64] <对话>
+[原文] "{c099}(Your mother was a hamster and{n}your father smelt of{n}elderberries. Will you marry me?)"
+[译文] "{c099}（你妈是只仓鼠，{n}你爸闻着像接骨木果。{n}你愿意嫁给我吗？）"
+
+[scene3judge.talk.txt:65] <对话>
+[原文] "Well, it's not as if I had a choice..."
+[译文] "唉，我也没得选了……"
+
+[scene3judge.talk.txt:67] <对话>
+[原文] "{sfx/Ding.ogg}Thank you so much Mr. Justice!{n}I knew I could count on you!"
+[译文] "{sfx/Ding.ogg}太感谢你了，王泥喜律师！{n}我就知道能指望你！"
+
+[scene3judge.talk.txt:69] <对话>
+[原文] "{c099}(Flattery will get you nowhere,{n}Your Horror.)"
+[译文] "{c099}（拍马屁没用，审判长大人。）"
+
+[scene3judge.talk.txt:71] <对话>
+[原文] "Wait a second, I'll write you{n}a formal request."
+[译文] "等等，我给你写一份{n}正式的辩护委托书。"
+
+[scene3judge.talk.txt:75] <对话>
+[原文] "{sfx/evidence.wav}{c099}Chambers's Request added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}述之的委托书已收录{n}至法庭档案。"
+
+[scene3judge.talk.txt:77] <对话>
+[原文] "You need to tell them, Mr. Justice.{n}Tell them I'm innocent."
+[译文] "你得告诉他们，王泥喜律师。{n}告诉他们，我是无辜的。"
+
+[scene3judge.talk.txt:78] <对话>
+[原文] "I don't have long to live...{n}prison isn't going to change that."
+[译文] "我活不长了……{n}就算坐牢，也改变不了这个事实。"
+
+[scene3judge.talk.txt:79] <对话>
+[原文] "But I want my grandchildren to know{n}what kind of man their grandpa was."
+[译文] "但我想让孙子孙女们知道，{n}他们的爷爷是个什么样的人。"
+
+[scene3judge.talk.txt:87] <对话>
+[原文] "{c099}(...Pull yourself together, Apollo.)"
+[译文] "{c099}（……振作点，法介。）"
+
+[scene3judge.talk.txt:88] <对话>
+[原文] "{c099}(There's a life at stake.)"
+[译文] "{c099}（这可是人命关天啊。）"
+
+[scene3judge.talk.txt:90] <对话>
+[原文] "{c099}(He's innocent. He has to be.)"
+[译文] "{c099}（他是清白的。他一定是清白的。）"
+
+[scene3judge.talk.txt:91] <对话>
+[原文] "{c099}(This is what you always{n}wanted to do. To fight for{n}people like him.)"
+[译文] "{c099}（这就是你的理想。{n}为像他这样的人而战。）"
+
+[scene3judge.talk.txt:92] <对话>
+[原文] "{c099}(He spent his entire life fighting{n}for justice. It's time to{n}give him some.)"
+[译文] "{c099}（他穷极一生为正义而战。{n}现在是时候把正义还给他了。）"
+
+[scene3judge.talk.txt:93] <对话>
+[原文] "{c099}(Now act like his lawyer.{n}Act like someone he can trust.)"
+[译文] "{c099}（现在，拿出律师的架势来。{n}让他觉得你值得信赖。）"
+
+[scene3judge.talk.txt:99] <对话>
+[原文] "I...I'll do my best...Judge."
+[译文] "我……我尽力……审判长。"
+
+[scene3judge.talk.txt:100] <对话>
+[原文] "So, what about the victim?"
+[译文] "那么，被害人那边是怎么回事？"
+
+[scene3judge.talk.txt:107] <对话>
+[原文] "{c900}Robert Erlenmeyer{c} was the name{n}of the victim."
+[译文] "{c900}被害人名叫{n}罪幸 绍平。"
+
+[scene3judge.talk.txt:109] <对话>
+[原文] "{c900}Robert Erlenmeyer{c}...{n}What kind of man was he?"
+[译文] "{c900}罪幸 绍平{c}……{n}他是个什么样的人？"
+
+[scene3judge.talk.txt:111] <对话>
+[原文] "{sfx/Ding.ogg}You don't know him?"
+[译文] "{sfx/Ding.ogg}你不认识他？"
+
+[scene3judge.talk.txt:113] <对话>
+[原文] "Should I?"
+[译文] "我该认识他吗？"
+
+[scene3judge.talk.txt:115] <对话>
+[原文] "Hmmm..."
+[译文] "嗯……"
+
+[scene3judge.talk.txt:117] <对话>
+[原文] "Have you ever heard of{n}{sfx/Key.ogg}{c900}The Mysterious Bust Killings{c}?"
+[译文] "你听说过{n}{sfx/Key.ogg}{c900}神秘半身像连环杀人案{c}吗？"
+
+[scene3judge.talk.txt:119] <对话>
+[原文] "...Wait a minute..."
+[译文] "……等等……"
+
+[scene3judge.talk.txt:121] <对话>
+[原文] "{sfx/Shock.ogg}{s}!!"
+[译文] "{sfx/Shock.ogg}{s}！！"
+
+[scene3judge.talk.txt:122] <对话>
+[原文] "But these are {sfx/Owned.ogg}{c900}serial killings{c}!"
+[译文] "那不就是{sfx/Owned.ogg}{c900}连环杀人案{c}吗！"
+
+[scene3judge.talk.txt:126] <对话>
+[原文] "Truly horrible crimes indeed."
+[译文] "确实是非常可怕的案子。"
+
+[scene3judge.talk.txt:127] <对话>
+[原文] "{c900}No bodies{c} found... {c900}fake{n}photographs{c}on the floor,{n}forming a {c900}bust{c}..."
+[译文] "现场{c900}没找到任何尸体{c}……{n}只在地上留下拼成{c900}半身像{c}形状的{n}{c900}伪造照片{c}……"
+
+[scene3judge.talk.txt:128] <对话>
+[原文] "...and a music sheet signed{n}{c900}Charles Darwin{c}."
+[译文] "……还有一张署名{n}{c900}查尔斯·达尔文{c}的乐谱。"
+
+[scene3judge.talk.txt:129] <对话>
+[原文] "The police were desperate{n}for an explanation but couldn't{n}find anything."
+[译文] "警方拼了命想查清真相，{n}结果却一无所获。"
+
+[scene3judge.talk.txt:130] <对话>
+[原文] "One day, a man came{n}to the precinct."
+[译文] "直到有一天，一个男人{n}走进了警局。"
+
+[scene3judge.talk.txt:131] <对话>
+[原文] "An old biology teacher with{n}shabby clothes and ruffled hair."
+[译文] "一个衣衫破旧、头发乱糟糟的{n}老生物老师。"
+
+[scene3judge.talk.txt:132] <对话>
+[原文] "He confessed everything. And his{n}name was...{sfx/Key.ogg}{c900}Robert Erlenmeyer{c}."
+[译文] "他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸 绍平{c}。"
+
+[scene3judge.talk.txt:134] <对话>
+[原文] "What happened to him?"
+[译文] "后来他怎么样了？"
+
+[scene3judge.talk.txt:136] <对话>
+[原文] "The police believed his claim{n}because he knew details only{n}the killer would know."
+[译文] "警方采信了他的供词，{n}因为他知道只有凶手{n}才可能知道的细节。"
+
+[scene3judge.talk.txt:137] <对话>
+[原文] "{sfx/Owned.ogg}He was tried for all his crimes."
+[译文] "{sfx/Owned.ogg}他扛下了所有罪名{n}，接受了审判。"
+
+[scene3judge.talk.txt:138] <对话>
+[原文] "After a stormy trial he was declared{n}insane but still dangerous, and was{n}sent to a prison asylum."
+[译文] "经过一番激烈的庭审，他被判定为{n}精神失常但仍具危险性，随后被{n}送进了监狱精神病院。"
+
+[scene3judge.talk.txt:139] <对话>
+[原文] "{sfx/Ding.ogg}{c900}Clooney Prison's Asylum{c}...{n}That's where it all happened."
+[译文] "{sfx/Ding.ogg}{c900}剑域凤芝监狱精神病院{c}……{n}一切都是在那个地方发生的。"
+
+[scene3judge.talk.txt:140] <对话>
+[原文] "Ask for {c900}The Siamese's Cell{c} if you{n}want to investigate."
+[译文] "你要想去调查的话，{n}就问一声{c900}连体人牢房{c}在哪儿吧。"
+
+[scene3judge.talk.txt:142] <对话>
+[原文] "Before I do that, I just{n}want to know one thing."
+[译文] "不过在去之前，我还有{n}一件事想问。"
+
+[scene3judge.talk.txt:143] <对话>
+[原文] "{sfx/Key.ogg}Why did you come{n}to visit that man?"
+[译文] "{sfx/Key.ogg}你为什么要{n}去探望那个男人？"
+
+[scene3judge.talk.txt:147] <对话>
+[原文] "All human actions have one{n}or more of these seven causes:"
+[译文] "人类的一切行为，{n}都逃不出以下七种原因之一："
+
+[scene3judge.talk.txt:148] <对话>
+[原文] "chance, nature, compulsion, habit,{n}reason, passion, and desire,{n}Aristotle once said."
+[译文] "机遇、本性、强迫、习惯、{n}理性、激情与欲望，{n}亚里士多德是这么说的。"
+
+[scene3judge.talk.txt:149] <对话>
+[原文] "Which one was it this time,{n}Mr.Chambers?"
+[译文] "这次又是哪一种呢，{n}述之先生？"
+
+[scene3judge.talk.txt:154] <对话>
+[原文] "{sfx/Shock.ogg}{c099}(Gasp! Are power forwards allowed{n}in the detention center?)"
+[译文] "{sfx/Shock.ogg}{c099}（……！{n}看守所里{n}还允许篮球大前锋进来？）"
+
+[scene3judge.talk.txt:156] <对话>
+[原文] "I'm afraid these walls don't{n}suit your complexion, Your Honor."
+[译文] "审判长，这些高墙恐怕{n}不太合您的格调啊。"
+
+[scene3judge.talk.txt:160] <对话>
+[原文] "Corruptio optimi pessima,{n}Mr.Chambers."
+[译文] "至善之败坏，乃为至恶，{n}述之先生。"
+
+[scene3judge.talk.txt:162] <对话>
+[原文] "And yet I shall save you{n}from your sins once again."
+[译文] "不过，我仍会再一次{n}把您从罪恶中拯救出来。"
+
+[scene3judge.talk.txt:164] <对话>
+[原文] "{c099}(I wish I could talk...)"
+[译文] "{c099}（完全插不上话啊……）"
+
+[scene3judge.talk.txt:166] <对话>
+[原文] "Oh, and I've brought you a cup of{n}tea. I thought this might help."
+[译文] "哦，我还给您带了一杯茶。{n}我想这或许能帮您缓解一下心情。"
+
+[scene3judge.talk.txt:168] <对话>
+[原文] "Why thank y{next}"
+[译文] "哎呀，谢{next}"
+
+[scene3judge.talk.txt:170] <对话>
+[原文] "{sfx/Ding.ogg}Now, perhaps we can{n}talk about business."
+[译文] "{sfx/Ding.ogg}那么，现在咱们也许可以{n}谈点正事了。"
+
+[scene3judge.talk.txt:172] <对话>
+[原文] "{sfx/Smack.ogg}Excuse me, but Mr.Chambers{n}and I were{next}"
+[译文] "{sfx/Smack.ogg}不好意思，不过述之先生{n}和我正在{next}"
+
+[scene3judge.talk.txt:174] <对话>
+[原文] "{sfx/Key.ogg}And you are...?"
+[译文] "{sfx/Key.ogg}那么你是……？"
+
+[scene3judge.talk.txt:176] <对话>
+[原文] "I'm his lawyer. My name is{n}{sfx/Smack.ogg}Apollo Justice, and I'm {sfx/Smack.ogg}fine!"
+[译文] "我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜 法介，而且我{sfx/Smack.ogg}没有问题！"
+
+[scene3judge.talk.txt:178] <对话>
+[原文] "{sfx/oops.wav}{c099}(Darn, why did I say that?)"
+[译文] "{sfx/oops.wav}{c099}（……该死，说顺嘴了）"
+
+[scene3judge.talk.txt:182] <对话>
+[原文] "Oh, yes, Mr.Justice."
+[译文] "哦，对，王泥喜先生。"
+
+[scene3judge.talk.txt:183] <对话>
+[原文] "You're much appreciated amongst{n}my colleagues. They never stop{n}talking about you."
+[译文] "在我的同僚之中，您可是{n}备受赞誉。他们总是{n}把您挂在嘴边。"
+
+[scene3judge.talk.txt:185] <对话>
+[原文] "{sfx/Ding.ogg}{c099}(Really?)"
+[译文] "{sfx/Ding.ogg}{c099}（真的吗？）"
+
+[scene3judge.talk.txt:187] <对话>
+[原文] "It's a pleasure to finally{n}meet you, Mr.Justice."
+[译文] "很高兴终于能{n}见到您，王泥喜先生。"
+
+[scene3judge.talk.txt:188] <对话>
+[原文] "Now if you'll excuse us..."
+[译文] "那么如果不介意的话，请您……"
+
+[scene3judge.talk.txt:190] <对话>
+[原文] "{sfx/Smack.ogg}But!{next}"
+[译文] "{sfx/Smack.ogg}但是！{next}"
+
+[scene3judge.talk.txt:192] <对话>
+[原文] "There is no but. We have{n}important things to discuss."
+[译文] "没有但是。我们有{n}重要的事情要讨论。"
+
+[scene3judge.talk.txt:193] <对话>
+[原文] "You are a lawyer, are you not?{n}Don't you have any work to do?"
+[译文] "您是个律师，不是吗？{n}您就没有什么工作要做吗？"
+
+[scene3judge.talk.txt:195] <对话>
+[原文] "Well, I{next}"
+[译文] "这个嘛，我{next}"
+
+[scene3judge.talk.txt:197] <对话>
+[原文] "Good. Would you please go now."
+[译文] "很好。那么现在请您离开吧。"
+
+[scene3judge.talk.txt:199] <对话>
+[原文] "OK..."
+[译文] "啊……"
+
+[scene3judge.talk.txt:200] <对话>
+[原文] "{c099}(Sometimes I feel like I'm{n}a doormat in a world of boots...)"
+[译文] "{c099}（有时候我觉得自己就像{n}这世上任人踩踏的擦鞋垫……）"

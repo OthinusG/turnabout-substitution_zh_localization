@@ -1,0 +1,99 @@
+================================================================================
+# 文件：scene105.script.txt（中英对照，共 24 条）
+================================================================================
+
+[scene105.script.txt:11] <对话>
+[原文] "{ehandsondesk-nobrac}{s 8 8}Mrs. Poole told me all about{n}Erlenmeyer's first trial, where{n}you {f}{s 8 8}testified, Rhea!"
+[译文] "{ehandsondesk-nobrac}{s 8 8}直秤女士把{n}罪幸第一次审判的经过全告诉我了，{n}那次审判你{f}{s 8 8}出庭作证了，安挞番！"
+
+[scene105.script.txt:12] <对话>
+[原文] "And I specifically remember{n}this comment that{n}Erlenmeyer made.."
+[译文] "而且我清楚地记得{n}罪幸当时{n}说过这么一句话……"
+
+[scene105.script.txt:17] <对话>
+[原文] "I'm sorry...{p50} I've been a bad{n}boy...{p80} but there's no{n}need to send me away..."
+[译文] "对不起……{p50}我是个坏{n}孩子……{p80}可也没必要{n}把我送走啊……"
+
+[scene105.script.txt:18] <对话>
+[原文] "I'll punish myself...{p20} I promise,{n}I'll pay for everything...{p30}{n}as soon as I'm out of here..."
+[译文] "我会惩罚自己的……{p20}我保证，{n}我会为一切付出代价……{p30}{n}只要我一离开这里……"
+
+[scene105.script.txt:19] <对话>
+[原文] "{sfx /Ding.ogg}{f}Mice... they can be your{n}friends...{p60}{n}or your enemies just the same..."
+[译文] "{sfx /Ding.ogg}{f}小白鼠……它们可以是你的{n}朋友……{p60}{n}也一样能成为你的敌人……"
+
+[scene105.script.txt:20] <对话>
+[原文] "You shouldn't worry about{n}me... {p50} you should worry"
+[译文] "你不该担心{n}我……{p50}你该担心的是"
+
+[scene105.script.txt:21] <对话>
+[原文] "about them...{p60} they get{n}lonely in their cages... {p20}{n}you know?"
+[译文] "它们……{p60}它们待在笼子里{n}会寂寞的……{p20}{n}你懂吗？"
+
+[scene105.script.txt:33] <对话>
+[原文] "{p60}{sfx /Key.ogg}{f}"{c900}I'll punish myself as{n}soon as I get out of here{c}.""
+[译文] "{p60}{sfx /Key.ogg}{f}“{c900}只要我一离开这里，{n}我就会惩罚自己{c}。”"
+
+[scene105.script.txt:34] <对话>
+[原文] "{ehandsondesk-nobrac}{s 5 5}Meaning, as {f}{s 8 8}soon as{n}he got out of prison,{n}he'd {sfx/Shing.ogg}{f}{s 10 10}visit"
+[译文] "{ehandsondesk-nobrac}{s 5 5}意思是，{f}{s 8 8}只要{n}他一出狱，{n}他就会去{sfx/Shing.ogg}{f}{s 10 10}探望"
+
+[scene105.script.txt:35] <对话>
+[原文] "his mice in his{n}biology classroom!"
+[译文] "他养在生物教室里的{n}那些小白鼠！"
+
+[scene105.script.txt:36] <对话>
+[原文] "Everyone thought it was just{n}Erlenmeyer's usual nonsense,"
+[译文] "所有人都以为那只是{n}罪幸一贯的胡言乱语，"
+
+[scene105.script.txt:37] <对话>
+[原文] "{sfx /Key.ogg}{f}{enormal-nobrac}but you understood{n}what it meant, Rhea."
+[译文] "{sfx /Key.ogg}{f}{enormal-nobrac}可你明白{n}那句话的意思，安挞番。"
+
+[scene105.script.txt:38] <对话>
+[原文] "So when Erlenmeyer was{n}busted out of Clooney's Asylum,"
+[译文] "所以当罪幸从{n}凤芝精神病院逃出来时，"
+
+[scene105.script.txt:39] <对话>
+[原文] "while the authorities were{n}dumbfounded, you knew{n}{f}exactly where he was."
+[译文] "有关部门还{n}一头雾水，你就{n}{f}已经确切知道他在哪儿了。"
+
+[scene105.script.txt:41] <对话>
+[原文] "That reference to his mice{n}might make sense, but what{n}about {sfx/Slash.ogg}{f}punishing himself?"
+[译文] "提到他的小白鼠{n}也许说得通，可{n}“{sfx/Slash.ogg}{f}惩罚自己”又怎么解释？"
+
+[scene105.script.txt:42] <对话>
+[原文] "No blood, no instruments{n}of torture..."
+[译文] "没有血迹，也没有{n}任何刑具……"
+
+[scene105.script.txt:43] <对话>
+[原文] "This contradicts your theory{n}that his remark reflected{n}what he would do after his escape!"
+[译文] "这跟你的推论对不上啊——{n}你可是说，他的话预示了{n}他逃跑后会做的事！"
+
+[scene105.script.txt:45] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}Actually, I {f}do have evidence{n}that he {s 8 8}{f}"punished" himself!"
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}其实，我{f}手头就有证据{n}能证明他{s 8 8}{f}确实“惩罚”了自己！"
+
+[scene105.script.txt:66] <对话>
+[原文] "{sfx /Key.ogg}{f}I gotta say, Apollo, watching{n}you flounder around like{n}this is torture."
+[译文] "{sfx /Key.ogg}{f}我说啊，法介，看你{n}这副手足无措的样子{n}，真是种折磨。"
+
+[scene105.script.txt:67] <对话>
+[原文] "{esmiling2}Of course, that's the only{n}way that piece of evidence{n}can be used as a torture device."
+[译文] "{esmiling2}当然，那件证物{n}也只有这么用{n}才折磨得了人。"
+
+[scene105.script.txt:69] <对话>
+[原文] "{sfx /Ding.ogg}{f}An eye for an eye, Mr. Justice."
+[译文] "{sfx /Ding.ogg}{f}以牙还牙，王泥喜律师。"
+
+[scene105.script.txt:70] <对话>
+[原文] "You torture us...{p20}{n} and we torture you."
+[译文] "你折磨我们……{p20}{n}那我们也折磨你。"
+
+[scene105.script.txt:74] <对话>
+[原文] "Now, do you really{n}have proof he punished{n}himself?
+[译文] "那么，你真的{n}有证据证明他是{n}在自我惩罚吗？
+
+[scene105.script.txt:76] <对话>
+[原文] "{sfx /Ding.ogg}{f}Y-Yes!"
+[译文] "{sfx /Ding.ogg}{f}是、是的！"

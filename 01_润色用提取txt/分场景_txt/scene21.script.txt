@@ -1,0 +1,159 @@
+================================================================================
+# 文件：scene21.script.txt（中英对照，共 39 条）
+================================================================================
+
+[scene21.script.txt:11] <对话>
+[原文] "{sfx/Ding.ogg}{f}And are you sure{n}this is the right time?"
+[译文] "{sfx/Ding.ogg}{f}那你确定{n}现在是开庭时间吗？"
+
+[scene21.script.txt:13] <对话>
+[原文] "...{sfx/Smack.ogg}{s 10 10}Of course!{n}I have a watch, y'know."
+[译文] "……{sfx/Smack.ogg}{s 10 10}当然了！{n}我可是戴着表的。"
+
+[scene21.script.txt:15] <对话>
+[原文] "{sfx/Ding.ogg}{f}Is your watch working?"
+[译文] "{sfx/Ding.ogg}{f}你的表走时准吗？"
+
+[scene21.script.txt:17] <对话>
+[原文] "...{sfx/Shock.ogg}{s 10 10}Gah! I've gotta go--{p10}{next}"
+[译文] "……{sfx/Shock.ogg}{s 10 10}呀！我得走了——{p10}{next}"
+
+[scene21.script.txt:21] <对话>
+[原文] "I think this is the right{n}courtroom, Your Honor. She's{n}just messing with you."
+[译文] "审判长，我认为这里就是{n}对的法庭。她只是{n}在耍你而已。"
+
+[scene21.script.txt:24] <对话>
+[原文] "{sfx/Shock.ogg}{s 10 10}WHAT? Is this true?!"
+[译文] "{sfx/Shock.ogg}{s 10 10}什么？真的吗？！"
+
+[scene21.script.txt:26] <对话>
+[原文] "You were here when it{n}happened. Is it?"
+[译文] "事情发生的时候你就在场。{n}是这样吗？"
+
+[scene21.script.txt:29] <对话>
+[原文] "Gr... {sfx/Bwaaah.ogg}{s 20 20}penalties for the both of you!"
+[译文] "唔……{sfx/Bwaaah.ogg}{s 20 20}你们两个都给我处罚！"
+
+[scene21.script.txt:32] <对话>
+[原文] "{sfx/Shing.ogg}{f}I haven't done anything!"
+[译文] "{sfx/Shing.ogg}{f}我可什么都没做！"
+
+[scene21.script.txt:34] <对话>
+[原文] "...{sfx/Ding.ogg}{f}Fine. No penalties."
+[译文] "……{sfx/Ding.ogg}{f}好吧。不罚了。"
+
+[scene21.script.txt:38] <对话>
+[原文] "{c099}(But what about her?{n}Ugh... I have got to{n}win this trial...)"
+[译文] "{c099}（那她呢？{n}呃……我必须{n}赢下这场审理……）"
+
+[scene21.script.txt:39] <对话>
+[原文] "{c099}(I wouldn't be able to stand{n}this guy presiding over{n}all my future cases!)"
+[译文] "{c099}（我可受不了以后我所有的案子{n}都由这家伙来主持！）"
+
+[scene21.script.txt:41] <对话>
+[原文] "Now then, will the prosecution{n}give its opening statement?"
+[译文] "那么，检方{n}可以开始开庭陈述了吗？"
+
+[scene21.script.txt:43] <对话>
+[原文] "How do you know I'm ready?"
+[译文] "你怎么知道我准备好了？"
+
+[scene21.script.txt:46] <对话>
+[原文] "You already said you were!"
+[译文] "你刚才已经说你准备好了！"
+
+[scene21.script.txt:48] <对话>
+[原文] "{sfx/Key.ogg}{f}Oh really?"
+[译文] "{sfx/Key.ogg}{f}哦，是吗？"
+
+[scene21.script.txt:51] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Yes! Then you and the defense{n}started to argue why you{n}were invisible, but I..."
+[译文] "{sfx/Smack.ogg}{s 10 10}没错！然后你和辩方{n}就开始争论你为什么{n}是隐形的，可我……"
+
+[scene21.script.txt:52] <对话>
+[原文] "err... {sfx/oops.wav}never mind. A-are you ready?"
+[译文] "呃……{sfx/oops.wav}算了。你、你准备好了吗？"
+
+[scene21.script.txt:54] <对话>
+[原文] "Yes, and I will now give{n}my opening statement."
+[译文] "准备好了，我现在进行{n}开庭陈述。"
+
+[scene21.script.txt:57] <对话>
+[原文] "{sfx/Shing.ogg}{f}Wait! What about me?"
+[译文] "{sfx/Shing.ogg}{f}等等！那我呢？"
+
+[scene21.script.txt:59] <对话>
+[原文] "What about you, Lady Justice?"
+[译文] "你有什么事吗，小弟？"
+
+[scene21.script.txt:62] <对话>
+[原文] "...{sfx/Key.ogg}{f}Why is she speaking to Rhea?"
+[译文] "……{sfx/Key.ogg}{f}她怎么在跟安挞番说话？"
+
+[scene21.script.txt:65] <对话>
+[原文] "She's speaking to {sfx/Ding.ogg}{f}{c900}you{c}, Apollo!"
+[译文] "她是在跟{sfx/Ding.ogg}{f}{c900}你{c}说话啊，法介！"
+
+[scene21.script.txt:67] <对话>
+[原文] "{sfx/Shock.ogg}{s 10 10}What?!"
+[译文] "{sfx/Shock.ogg}{s 10 10}什么？！"
+
+[scene21.script.txt:70] <对话>
+[原文] "The defense is obviously not ready."
+[译文] "看来辩方还没准备好。"
+
+[scene21.script.txt:71] <对话>
+[原文] "Of course, whether he's ready{n}or not has no correlation to{n}the outcome of this trial."
+[译文] "当然，他准没准备好{n}跟本次审理的结果{n}毫无关系。"
+
+[scene21.script.txt:73] <对话>
+[原文] "I concur."
+[译文] "本席同意。"
+
+[scene21.script.txt:77] <对话>
+[原文] "{c099}(Huh?!)"
+[译文] "{c099}（哈？！）"
+
+[scene21.script.txt:79] <对话>
+[原文] "Your opening statement, please."
+[译文] "请开始你的开庭陈述吧。"
+
+[scene21.script.txt:83] <对话>
+[原文] "Four months ago, Robert Erlenmeyer{n}was convicted as the serial killer{n}behind the Mysterious Bust Killings."
+[译文] "四个月前，罪幸 绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
+
+[scene21.script.txt:85] <对话>
+[原文] "Although some might view{n}this as a righteous deed,{n}I certainly do not."
+[译文] "虽然有些人或许认为{n}这是正义之举，{n}但我绝不苟同。"
+
+[scene21.script.txt:86] <对话>
+[原文] "The killer of a murderer is a murderer{n}himself, no better - perhaps{n}even worse - than his victim."
+[译文] "杀害杀人犯的人自己也是杀人犯，{n}并不比他的受害者更高尚——{n}甚至可能更为恶劣。"
+
+[scene21.script.txt:88] <对话>
+[原文] "And I shall prove, by providing{n}motive, opportunity,{n}and decisive evidence,"
+[译文] "而我将通过出示{n}动机、机会和决定性证据，"
+
+[scene21.script.txt:89] <对话>
+[原文] "{sfx/Shing.ogg}{f}that Judge Chambers is{n}this murderer!"
+[译文] "{sfx/Shing.ogg}{f}证明述之审判长{n}就是那个杀人犯！"
+
+[scene21.script.txt:92] <对话>
+[原文] "Wow, she really is formidable...{n}That was an extremely{n}strong opening statement!"
+[译文] "哇，她真是气势逼人……{n}这开庭陈述真是{n}相当有力！"
+
+[scene21.script.txt:94] <对话>
+[原文] "Now, you are probably{n}wondering what ever could{n}make the police arrest an"
+[译文] "好了，各位可能正在好奇，{n}究竟是什么原因{n}能让警方逮捕一位"
+
+[scene21.script.txt:95] <对话>
+[原文] "upstanding member of{n}society like the defendant..."
+[译文] "像被告这样{n}品行端正的社会人士……"
+
+[scene21.script.txt:96] <对话>
+[原文] "...and I have a {sfx/Dunnn.ogg}{f}witness to{n}perfectly answer that question!"
+[译文] "……而我有一位{sfx/Dunnn.ogg}{f}证人，{n}能完美地回答这个问题！"
+
+[scene21.script.txt:97] <对话>
+[原文] "The prosecution calls{n}Ema Skye to the stand!"
+[译文] "检方传唤{n}宝月茜刑警上证人席！"

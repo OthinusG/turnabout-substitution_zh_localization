@@ -1,0 +1,27 @@
+================================================================================
+# 文件：macropreport.mcro（中英对照，共 6 条）
+================================================================================
+
+[macropreport.mcro:3] <按钮>
+[原文] gui Button {ppage3} x=115 y=200 Next
+[译文] gui Button {ppage3} x=115 y=200 下一页
+
+[macropreport.mcro:8] <按钮>
+[原文] gui Button {ppage4} x=115 y=200 Next
+[译文] gui Button {ppage4} x=115 y=200 下一页
+
+[macropreport.mcro:13] <按钮>
+[原文] gui Button {ppage5} x=115 y=200 Next
+[译文] gui Button {ppage5} x=115 y=200 下一页
+
+[macropreport.mcro:18] <按钮>
+[原文] gui Button {ppage6} x=115 y=200 Next
+[译文] gui Button {ppage6} x=115 y=200 下一页
+
+[macropreport.mcro:23] <按钮>
+[原文] gui Button {ppage7} x=115 y=200 Next
+[译文] gui Button {ppage7} x=115 y=200 下一页
+
+[macropreport.mcro:28] <按钮>
+[原文] gui Button {ppage8} x=115 y=200 Next
+[译文] gui Button {ppage8} x=115 y=200 下一页

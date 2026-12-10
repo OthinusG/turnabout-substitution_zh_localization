@@ -1,0 +1,61 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+defense
+emo handsondesk-nobrac name=dc
+"受害者的那些裸照，{n}当然是{f}伪造的。"
+mus
+"{sfx/Shing.ogg}{f}{s 10 10}就像你给我看的那张{n}你和你哥哥的合照一样！"
+"{ethinking-nobrac}{f}{s 8 8}HT5案件的相关人员里，{n}有几个人有技术能力{n}伪造这种东西？"
+
+emo thinking name=jc
+judge
+"嗯，{sfx/Ding.ogg}{f}算我一个。"
+
+emo thinking-nobrac name=dc
+defense
+sfx /Key.ogg
+"{f}可是，{f}{s 8 8}你在犯罪现场留下过什么东西吗，{n}还知道{f}{s 8 8}好几个{n}你本不该知道的细节？"
+
+emo shocked name=jc
+judge
+"没——{p15}{s 5 5}没有……{p20}可你这逻辑跳得也太{f}离谱了，{n}而且指控"
+"罪幸的案子还是更{n}站得住脚。"
+
+emo normal name=wc
+witness
+"我{sfx/Ding.ogg}{f}自己都说不出{n}比这更好的话了。"
+
+emo normal name=pc
+prosecutor
+"他说得对，天线头。"
+
+emo smiling2 name=wc
+witness
+"而且{sfx/Smack.ogg}{s 10 10}我还没说完呢！{p30}我{n}书里的高潮部分还没到，{n}那才是{s 8 8}最精彩的地方！"
+"你的{f}{s 8 8}{c900}前提{c}里有个{f}{s 8 8}{c900}致命漏洞{c}，{n}足以彻底{n}{f}{s 8 8}推翻你的全部论点！"
+
+emo sweats-nobrac name=dc
+scrolldefense
+sfx /Ding.ogg
+"{f}！"
+
+emo shocked name=jc
+judge
+sfx /Key.ogg
+"{f}真——{p20}真的吗？{eserious}{p30}{s 10 10}请立刻告诉法庭{n}这个漏洞是什么！"
+
+emo normal name=wc
+witness
+"当然，审判长。{p30}{n}你准备好了吗，法介？"
+"这就是，{n}{sfx/Dunnn.ogg}{s}{f}{c900}致命一击{c}！"
+set _allow_saveload true
+set _allow_click_load true
+script scene110rheatestimony3

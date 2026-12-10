@@ -1,0 +1,43 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+defense
+"{enormal-nobrac}辩方传唤{f}{s 10 10}被告罪幸 绍平{n}出庭作证！"
+"这起案子或许没有目击证人，{n}但还有一个人"
+"能为我们还原事发经过。"
+judge
+"{eserious}{sfx /Ding.ogg}{f}被告本人？"
+defense
+"{ehandsondesk-nobrac}辩方相信，他的{n}证词会带我们{n}看到截然不同的真相。"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"{sfx /Smack.ogg}{s 10 10}{f}当然不同！{n}被告只会撒谎，{n}尽说些{s 8 8}对自己有利的话来开脱！"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+"我和他谈过了，我觉得他{n}和我们一样，对那晚发生的事{n}一无所知。"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"{sfx /Smack.ogg}{s}那晚发生了什么，我们再清楚不过：{n}绍平开着自己的车碾死了{n}述之！"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+"{enormal-nobrac}{sfx /Ding.ogg}{f}要是绍平打算撒谎，{n}你觉得他会不早早给警方"
+"编个不在场证明，{n}或者想办法替自己开脱吗？"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"{p50}…… {p30}……{sfx /Key.ogg}{f}说实话，我真不想承认，{n}但这话确实有道理。"
+"不过话虽如此，{n}他现在的状态恐怕{n}不适合出庭作证。"
+judge
+"{enormal}我认为至少可以{n}先试试看，直秤女士。"
+"那就试试吧！"
+"请被告{n}到证人席。"
+clear
+script scene88

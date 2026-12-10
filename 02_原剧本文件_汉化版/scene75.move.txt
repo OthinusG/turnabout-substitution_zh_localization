@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/2cemeterycrimescenewithoutcar
+
+list scene75
+li 森骨墓园
+showlist
+menu scene75
+
+label 森骨墓园
+script scene68menu

@@ -1,0 +1,115 @@
+================================================================================
+# 文件：scene92.script.txt（中英对照，共 28 条）
+================================================================================
+
+[scene92.script.txt:10] <对话>
+[原文] "{prosecutor}That's a pretty hefty file.{n}Which part are you{n}referring to?"
+[译文] "那份档案可真够厚的。{n}你指的是{n}哪一部分？"
+
+[scene92.script.txt:13] <选项·无result同步原标签>
+[原文] li Case Summary
+[译文] li 案情概要
+
+[scene92.script.txt:14] <选项·无result同步原标签>
+[原文] li Victim Data
+[译文] li 被害人资料
+
+[scene92.script.txt:15] <选项·无result同步原标签>
+[原文] li Suspect Data
+[译文] li 嫌疑人资料
+
+[scene92.script.txt:16] <选项·无result同步原标签>
+[原文] li Trial Data
+[译文] li 庭审资料
+
+[scene92.script.txt:24] <对话>
+[原文] "{judge}{p40}{eserious}...As far as I'm concerned, there{n}might as well be only one word{n}printed on this page."
+[译文] "{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+
+[scene92.script.txt:27] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Key.ogg}{f}And what word would that be?"
+[译文] "{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+
+[scene92.script.txt:30] <对话>
+[原文] "{judge}{eserious}{sfx /Bwaaah.ogg}{s}Penalty!"
+[译文] "{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+
+[scene92.script.txt:33] <对话>
+[原文] "Now please show the page that{n}has information relevant{n}to what we're talking about."
+[译文] "现在请出示与{n}我们讨论内容相关的{n}那一页。"
+
+[scene92.script.txt:38] <对话>
+[原文] "{judge}{p40}{eserious}...As far as I'm concerned, there{n}might as well be only one word{n}printed on this page."
+[译文] "{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+
+[scene92.script.txt:41] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Key.ogg}{f}And what word would that be?"
+[译文] "{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+
+[scene92.script.txt:44] <对话>
+[原文] "{judge}{eserious}{sfx /Bwaaah.ogg}{s}Penalty!"
+[译文] "{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+
+[scene92.script.txt:47] <对话>
+[原文] "Now please show the page that{n}has information relevant{n}to what we're talking about."
+[译文] "现在请出示与{n}我们讨论内容相关的{n}那一页。"
+
+[scene92.script.txt:52] <对话>
+[原文] "{judge}{p40}{eserious}...As far as I'm concerned, there{n}might as well be only one word{n}printed on this page."
+[译文] "{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+
+[scene92.script.txt:55] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Key.ogg}{f}And what word would that be?"
+[译文] "{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+
+[scene92.script.txt:58] <对话>
+[原文] "{judge}{eserious}{sfx /Bwaaah.ogg}{s}Penalty!"
+[译文] "{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+
+[scene92.script.txt:61] <对话>
+[原文] "Now please show the page that{n}has information relevant{n}to what we're talking about."
+[译文] "现在请出示与{n}我们讨论内容相关的{n}那一页。"
+
+[scene92.script.txt:71] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene92.script.txt:72] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene92.script.txt:73] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene92.script.txt:77] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene92.script.txt:80] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene92.script.txt:84] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene92.script.txt:87] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene92.script.txt:88] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene92.script.txt:90] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene92.script.txt:91] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene92.script.txt:92] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene77ema.examine.txt（中英对照，共 17 条）
+================================================================================
+
+[scene77ema.examine.txt:13] <对话>
+[原文] "These detectives must have{n}a lot of work going{n}on with the case."
+[译文] "这帮刑警肯定为这案子{n}忙得团团转。"
+
+[scene77ema.examine.txt:15] <对话>
+[原文] "...{sfx/Key.ogg}This one's playing video games."
+[译文] "……{sfx/Key.ogg}这位在打游戏。"
+
+[scene77ema.examine.txt:17] <对话>
+[原文] "{sfx/Shock.ogg}{c900}Alex Trugh: Ace Attorney{c}?{n}What a {sfx/Smack.ogg}stupid name!"
+[译文] "{sfx/Shock.ogg}{c900}逆转裁判艾利克斯·特露{c}？{n}这名字真{sfx/Smack.ogg}够蠢的！"
+
+[scene77ema.examine.txt:19] <对话>
+[原文] "It's not Alex. It's {sfx/Ding.ogg}{c900}Axel{c}."
+[译文] "不是艾利克斯，是{sfx/Ding.ogg}{c900}埃斯克利{c}。"
+
+[scene77ema.examine.txt:21] <对话>
+[原文] "Maybe, but it's still a stupid name."
+[译文] "也许吧，可这名字还是蠢。"
+
+[scene77ema.examine.txt:27] <对话>
+[原文] "So, I wonder if it's a mannequin{n}again today..."
+[译文] "所以我在想，今天该不会{n}又是个假人吧……"
+
+[scene77ema.examine.txt:29] <对话>
+[原文] "H-Hey! Don't poke me like that!"
+[译文] "喂、喂！别戳我啊！"
+
+[scene77ema.examine.txt:31] <对话>
+[原文] "O-Oh! Sorry, I thought...{n}Never mind. So you gave up{n}using that mannequin?"
+[译文] "啊、啊！抱歉，我还以为……{n}算了。那你不用那个假人了？"
+
+[scene77ema.examine.txt:33] <对话>
+[原文] "Well, not exactly...{n}He's having brunch with my{n}mother-in-law!"
+[译文] "呃，也不全是……{n}他正跟我岳母{n}吃早午餐呢！"
+
+[scene77ema.examine.txt:35] <对话>
+[原文] "...{n}{c099}(The mannequin is at brunch,{n}but the dummy is right here.)"
+[译文] "……{n}{c099}（人偶去吃早午餐了，{n}但笨蛋就在我眼前。）"
+
+[scene77ema.examine.txt:40] <对话>
+[原文] "The Blue Badger, police mascot,{n}defender of truth and justice."
+[译文] "逮捕君，警察局的吉祥物，{n}真相与正义的守护者。"
+
+[scene77ema.examine.txt:41] <对话>
+[原文] "Now that's unfair competition.{n}Normally I'm the one{n}badgering witnesses."
+[译文] "这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+
+[scene77ema.examine.txt:43] <对话>
+[原文] "{sfx/Ding.ogg}You know what's funny with a{n}badger as a police mascot?{n}Badgers have poor vision."
+[译文] "{sfx/Ding.ogg}你知道逮捕君在其他国家被当成獾吗？{n}最好笑的一点是什么？{n}獾的视力很差。"
+
+[scene77ema.examine.txt:45] <对话>
+[原文] "Which is probably why this badger{n}doesn't look like a badger at all."
+[译文] "难怪这只獾{n}怎么看都不像獾。"
+
+[scene77ema.examine.txt:47] <对话>
+[原文] "On the other hand, badgers are{n}renowned for their{n}bravery and ferocity."
+[译文] "话说回来，獾可是出了名的{n}勇敢又凶猛。"
+
+[scene77ema.examine.txt:49] <对话>
+[原文] "{c099}(What's this, some kind{n}of animal documentary?)"
+[译文] "{c099}（这怎么还播起动物纪录片了？）"
+
+[scene77ema.examine.txt:55] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

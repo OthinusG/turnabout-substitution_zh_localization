@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene32.script.txt（中英对照，共 25 条）
+================================================================================
+
+[scene32.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 27, 1:21 PM{n}District Court{n}Defendant Lobby No. 4"
+[译文] "{c090}{center}{type}12月27日 下午1:21{n}地方法院{n}第4被告休息室"
+
+[scene32.script.txt:10] <对话>
+[原文] "...Phew. Are you nervous?"
+[译文] "……呼。你紧张吗？"
+
+[scene32.script.txt:12] <对话>
+[原文] "N-{sfx/Smack.ogg}{s 5 5}no! I'm fine!"
+[译文] "没、{sfx/Smack.ogg}{s 5 5}没有！我很好！"
+
+[scene32.script.txt:14] <对话>
+[原文] "{c099}(You look like you're{n}about to faint.)"
+[译文] "{c099}（你看上去都快晕倒了。）"
+
+[scene32.script.txt:16] <对话>
+[原文] "{sfx/Ding.ogg}{f}It's okay, Judge!{n}We're doing fine!"
+[译文] "{sfx/Ding.ogg}{f}没事的，审判长！{n}我们做得很好！"
+
+[scene32.script.txt:17] <对话>
+[原文] "Besides, if Poole had any decisive{n}evidence I'm sure she would've{n}presented it by now!"
+[译文] "再说了，直秤要是有什么决定性的证据，{n}我敢肯定她早就拿出来了！"
+
+[scene32.script.txt:18] <对话>
+[原文] "She's building up her case, brick by{n}brick, and we just need to{n}knock it down, brick by brick!"
+[译文] "她在一砖一瓦地搭她的论点，{n}我们只要一砖一瓦地把它拆掉就行！"
+
+[scene32.script.txt:20] <对话>
+[原文] "{c099}(Of course, we haven't done{n}much of that knocking{n}down part yet...)"
+[译文] "{c099}（当然，我们还没怎么进行过{n}“拆”这个部分……）"
+
+[scene32.script.txt:22] <对话>
+[原文] "But Jessica has {f}{sfx/Key.ogg}proven that{n}I had the opportunity and{n}provided the evidence."
+[译文] "但秀已经{f}{sfx/Key.ogg}证明{n}我有作案的机会，{n}还提供了证据。"
+
+[scene32.script.txt:23] <对话>
+[原文] "And Fisher's testimony will{n}probably be decisive enough{n}for a guilty verdict."
+[译文] "而且茗柏寺的证词很可能具有决定性，{n}足以让我被判有罪。"
+
+[scene32.script.txt:25] <对话>
+[原文] "{sfx/Ding.ogg}{f}But we've met Fisher, and know{n}his personality!"
+[译文] "{sfx/Ding.ogg}{f}可我们见过茗柏寺，{n}了解他的性格！"
+
+[scene32.script.txt:27] <对话>
+[原文] "Yeah, {sfx/Smack.ogg}{s 5 5}that's right!"
+[译文] "没错，{sfx/Smack.ogg}{s 5 5}就是这样！"
+
+[scene32.script.txt:28] <对话>
+[原文] "He's short-tempered,{n}so maybe if we anger him{n}enough he'll slip it up!"
+[译文] "他脾气暴躁，{n}所以只要把他惹得够火，{n}他多半就会露出破绽！"
+
+[scene32.script.txt:30] <对话>
+[原文] "That seems like as good{n}a plan as any."
+[译文] "这计划听起来很不错。"
+
+[scene32.script.txt:32] <对话>
+[原文] "{c099}(More like the only plan...)"
+[译文] "{c099}（不如说是唯一的计划……）"
+
+[scene32.script.txt:34] <对话>
+[原文] "Anyway, the recess is almost over.{n}We'd better get back inside!"
+[译文] "总之，休庭时间快结束了。{n}我们最好回法庭去！"
+
+[scene32.script.txt:36] <对话>
+[原文] "{c099}(Poole is two thirds of the way to a{n}guilty verdict. The only thing standing{n}between them is one testimony...)"
+[译文] "{c099}（直秤已经拿到了三分之二的有罪判决进度。{n}摆在他们面前的阻碍只剩下一份证词……）"
+
+[scene32.script.txt:37] <对话>
+[原文] "{c099}(I've got to find a way to break{n}the testimony, evidence and motive{n}all at once, or I'm finished!)"
+[译文] "{c099}（我得想办法一次性击破{n}证词、证据和动机，{n}不然我就完蛋了！）"
+
+[scene32.script.txt:52] <对话>
+[原文] "Court is back in session for{n}the trial of Judge Chambers."
+[译文] "关于述之审判长一案，现在继续开庭。"
+
+[scene32.script.txt:53] <对话>
+[原文] "Is the prosecution ready{n}to call its witness?"
+[译文] "检方准备好{n}传唤证人了吗？"
+
+[scene32.script.txt:55] <对话>
+[原文] "The prosecution was ready{n}before the recess. After all, the{n}break was your idea."
+[译文] "检方在休庭前就准备好了。{n}毕竟，休庭是您的主意。"
+
+[scene32.script.txt:58] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Ah! Right, I'm very sorry,{n}Mrs. Poole!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}啊！对了，真是抱歉，{n}直秤女士！"
+
+[scene32.script.txt:60] <对话>
+[原文] "It's okay, Your Honor."
+[译文] "没关系，审判长。"
+
+[scene32.script.txt:64] <对话>
+[原文] "{c099}(She's a crafty one, she is...)"
+[译文] "{c099}（这女人可真够狡猾的……）"
+
+[scene32.script.txt:66] <对话>
+[原文] "Anyway, the prosecution calls{n}Shawn O. Fisher to the stand!"
+[译文] "那么，检方传唤{n}茗柏寺 栽户人出庭作证！"

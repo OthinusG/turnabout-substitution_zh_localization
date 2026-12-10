@@ -1,0 +1,38 @@
+#-version-1
+mus
+bg aj/courtlobby
+flag Pooleintro60 skipPoole
+nt
+"{c090}{center}{type}12月27日{n}地方法院{n}第4被告人休息室"
+pause 60
+char apollo hide
+"{c099}（这气氛还挺压抑的。直秤{n}想跟我单独谈谈，{n}看来事情不小……）"
+"{c099}（会跟{n}案子有关吗？）"
+mus 145 - Turnabout Substitution - Jessica Poole - To the Bitter End.ogg
+set _music_loop 145 - Turnabout Substitution - Jessica Poole - To the Bitter Endloop.ogg
+char poole fade e=normal-outofcourt
+"啊，你终于来了，王泥喜律师。{esarcastic-outofcourt} 我都{n}等你半天了呢。"
+char apollo hide
+"我一直在忙罪幸{n}那边的事……"
+char poole e=serious-outofcourt
+"你是说他从宗先事务所{n}逃跑的事？别操心了。"
+"自从我得知这起事件后，{n}就一直在配合警方，"
+"确保在他再次犯案之前{n}将他逮捕归案。"
+"他的住处周围已经布满了{n}警察。机场、火车站、{n}出租车，"
+"就连那些爱让搭便车客上车的{n}蠢小鬼……{p40}他们也都已经收到了{n}关于他的妥善警告。"
+"他的脸现在电视上随处可见，{n}顺带一提，茗柏寺的也是。"
+"但说实话，法介，{n}我们今天不是来谈这个的。"
+"{enormal-outofcourt}哦，你介意我直接叫你{n}名字吗？你要愿意，{n}也可以叫我秀。"
+char apollo hide
+"呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？突然对我这么客气。）"
+char poole e=normal-outofcourt
+"来杯咖啡？"
+char apollo hide
+"呃，好的，谢谢。{c099}（不知道为什么，{n}但我总觉得这场谈话不太妙。）"
+"那么，我们打算{n}谈什么？"
+setflag Pooleintro60
+label scene60
+script scene60menu
+
+label skipPoole
+script scene60menu

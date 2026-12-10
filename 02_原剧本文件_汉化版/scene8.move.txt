@@ -1,0 +1,15 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrance fade
+
+list scene8move
+li 成步堂万能事务所
+li 连体人牢房
+showlist
+menu scene8
+
+label 成步堂万能事务所
+script scene5menu
+
+label 连体人牢房
+script scene7menu

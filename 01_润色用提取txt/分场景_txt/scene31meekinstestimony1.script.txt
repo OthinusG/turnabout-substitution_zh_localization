@@ -1,0 +1,575 @@
+================================================================================
+# 文件：scene31meekinstestimony1.script.txt（中英对照，共 143 条）
+================================================================================
+
+[scene31meekinstestimony1.script.txt:16] <对话>
+[原文] "I was on duty to make sure no{n}unauthorized personnel wouldn't{n}be allowed in the cells."
+[译文] "本官当时在值班，确保{n}没有无关人员被放进去{n}进入牢房。"
+
+[scene31meekinstestimony1.script.txt:17] <对话>
+[原文] "Chambers looked suspicious,{n}but I had to let him{n}through for two reasons."
+[译文] "述之那家伙看着就可疑，{n}可本官还是不得不放他进去，{n}原因有两个。"
+
+[scene31meekinstestimony1.script.txt:19] <对话>
+[原文] "First, he was wearing a{n}prison guard uniform, sir!"
+[译文] "第一，他穿着{n}狱警的制服，长官！"
+
+[scene31meekinstestimony1.script.txt:21] <对话>
+[原文] "The second reason was that he{n}had with him a gun only prison{n}guards usually have access to."
+[译文] "第二，他身上带着{n}一把枪，那玩意儿通常只有狱警{n}才拿得到。"
+
+[scene31meekinstestimony1.script.txt:23] <对话>
+[原文] "So either he really is a{n}senior officer, or the murder{n}was premeditated, sir!"
+[译文] "所以，要么他真是高级警官，{n}要么这起谋杀{n}就是蓄谋已久的，长官！"
+
+[scene31meekinstestimony1.script.txt:26] <对话>
+[原文] "As Mrs. Poole just said,{n}the sooner we start,{n}the sooner we're done."
+[译文] "正如直秤女士刚才所说，{n}我们越早开始，{n}就能越早结束。"
+
+[scene31meekinstestimony1.script.txt:27] <对话>
+[原文] "Please proceed, Mr. Justice."
+[译文] "请开始吧，王泥喜律师。"
+
+[scene31meekinstestimony1.script.txt:31] <对话>
+[原文] "{n}{c900}{center}-- It Was Premeditated, Ma'am! --"
+[译文] "{n}{c900}{center}——这是有预谋的，女士！——"
+
+[scene31meekinstestimony1.script.txt:40] <对话>
+[原文] "I was on duty to make sure no{n}unauthorized personnel wouldn't{n}be allowed in the cells."
+[译文] "本官当时在值班，确保{n}没有无关人员被放进去{n}进入牢房。"
+
+[scene31meekinstestimony1.script.txt:44] <对话>
+[原文] "Chambers looked suspicious,{n}but I had to let him{n}through for two reasons."
+[译文] "述之那家伙看着就可疑，{n}可本官还是不得不放他进去，{n}原因有两个。"
+
+[scene31meekinstestimony1.script.txt:49] <对话>
+[原文] "First, he was wearing a{n}prison guard uniform, sir!"
+[译文] "第一，他穿着{n}狱警的制服，长官！"
+
+[scene31meekinstestimony1.script.txt:54] <对话>
+[原文] "The second reason was that he{n}had with him a gun only prison{n}guards usually have access to."
+[译文] "第二个原因是，他身上带着{n}一把通常只有狱警{n}才能拿到的枪。"
+
+[scene31meekinstestimony1.script.txt:59] <对话>
+[原文] "So either he really is a{n}senior officer, or the murder{n}was premeditated, sir!"
+[译文] "所以，要么他真是{n}高级警官，要么这起谋杀{n}就是蓄谋已久的，长官！"
+
+[scene31meekinstestimony1.script.txt:65] <对话>
+[原文] "Meekins may be a silly fool,{n}but be careful, Apollo."
+[译文] "原灰看着像个傻瓜，{n}但还是要小心，法介。"
+
+[scene31meekinstestimony1.script.txt:67] <对话>
+[原文] "Huh? How come?"
+[译文] "哎？为什么？"
+
+[scene31meekinstestimony1.script.txt:70] <对话>
+[原文] "Even if he isn't that smart,{n}this testimony was still{n}prepped by Poole."
+[译文] "就算他没那么聪明，{n}这篇证词也是{n}直秤事先准备好的。"
+
+[scene31meekinstestimony1.script.txt:72] <对话>
+[原文] "Yeah, you're right."
+[译文] "嗯，你说得对。"
+
+[scene31meekinstestimony1.script.txt:73] <对话>
+[原文] "But she couldn't have prepped{n}everything, so I just need{n}to press a mistake out of him!"
+[译文] "但她不可能把所有事{n}都准备得完美无缺，我只需要{n}逼他露出破绽就行了！"
+
+[scene31meekinstestimony1.script.txt:81] <对话>
+[原文] "But that would mean you were to{n}make sure that authorized{n}personnel wouldn't be allowed."
+[译文] "但这就意味着你得{n}确保连有权限的{n}人员也不能进去。"
+
+[scene31meekinstestimony1.script.txt:83] <对话>
+[原文] "And, since the defendant{n}masqueraded as a senior{n}officer, you failed miserably."
+[译文] "再说，被告既然{n}伪装成了高级警官，{n}那你就是彻底失职了。"
+
+[scene31meekinstestimony1.script.txt:85] <对话>
+[原文] "H-{sfx/Ding.ogg}{f}huh? I meant to say that{n}no unauthorized personnel{n}would be allowed, sir!"
+[译文] "诶——{sfx/Ding.ogg}{f}啊？长官，我的意思是{n}不允许任何{n}未经授权的人员进入！"
+
+[scene31meekinstestimony1.script.txt:88] <对话>
+[原文] "But the defendant was actually{n}unauthorized, so you failed{n}in that respect, too."
+[译文] "但被告实际上就是{n}未经授权的，所以{n}在这一点上你也失职了。"
+
+[scene31meekinstestimony1.script.txt:91] <对话>
+[原文] "{sfx/Shock.ogg}{s 5 5}Wha--{p20{next}"
+[译文] "{sfx/Shock.ogg}{s 5 5}什——{p20{next}"
+
+[scene31meekinstestimony1.script.txt:94] <对话>
+[原文] "{sfx/Key.ogg}{f}I-I think this is kind of{n}irrelevant... Let's just get on{n}with the testimony."
+[译文] "{sfx/Key.ogg}{f}我、我觉得这有点{n}无关紧要……还是{n}继续作证吧。"
+
+[scene31meekinstestimony1.script.txt:102] <对话>
+[原文] "What exactly classified the{n}defendant as suspicious?"
+[译文] "被告到底哪里{n}显得可疑了？"
+
+[scene31meekinstestimony1.script.txt:105] <对话>
+[原文] "Well, for one, he had {sfx/Smack.ogg}{s 10 10}{c900}hair{c}!"
+[译文] "首先，他有{sfx/Smack.ogg}{s 10 10}{c900}头发{c}！"
+
+[scene31meekinstestimony1.script.txt:107] <对话>
+[原文] "...Hair?"
+[译文] "……头发？"
+
+[scene31meekinstestimony1.script.txt:110] <对话>
+[原文] "Many people have hair."
+[译文] "……头发？"
+
+[scene31meekinstestimony1.script.txt:112] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Yes! But his hair was at the{n}{sfx/Key.ogg}{f}{c900}bottom{c} of his head, not the top!"
+[译文] "{sfx/Smack.ogg}{s 10 10}没错！可他的头发长在{n}{sfx/Key.ogg}{f}脑袋的{c900}下半截{c}，不在头顶！"
+
+[scene31meekinstestimony1.script.txt:115] <对话>
+[原文] "You mean his beard?"
+[译文] "你是说他的胡子？"
+
+[scene31meekinstestimony1.script.txt:118] <对话>
+[原文] "Eh? Beard? Is that what those{n}things are called...?"
+[译文] "诶？胡子？那玩意儿{n}是叫这个名字吗……？"
+
+[scene31meekinstestimony1.script.txt:122] <对话>
+[原文] "{c099}(...I don't believe this.)"
+[译文] "{c099}（……真不敢相信。）"
+
+[scene31meekinstestimony1.script.txt:125] <对话>
+[原文] "Still, {sfx/Smack.ogg}{s 5 5}"bottom" is the opposite{n}of {sfx/Smack.ogg}{s 5 5}"top"! Just as {sfx/Smack.ogg}{s 5 5}"evil" is{n}the opposite of {sfx/Smack.ogg}{s 5 5}"good"!
+[译文] "不过呢，{sfx/Smack.ogg}{s 5 5}「下面」正是「上面」的{n}反面嘛！就像{sfx/Smack.ogg}{s 5 5}「邪恶」是{n}{sfx/Smack.ogg}{s 5 5}「善良」的反面一样！
+
+[scene31meekinstestimony1.script.txt:128] <对话>
+[原文] "...Were there any other reasons you{n}thought he was suspicious?"
+[译文] "……你觉得他可疑，{n}还有别的原因吗？"
+
+[scene31meekinstestimony1.script.txt:130] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Of course!"
+[译文] "{sfx/Smack.ogg}{s 10 10}当然有了！"
+
+[scene31meekinstestimony1.script.txt:132] <对话>
+[原文] "He was wearing a beige and light{n}brown uniform, as if he was on a{n}{sfx/Dunnn.ogg}{f}{c900}covert desert mission{c}!"
+[译文] "他穿着一套米色配浅棕的{n}制服，活像是在执行什么{n}{sfx/Dunnn.ogg}{f}{c900}秘密沙漠任务{c}似的！"
+
+[scene31meekinstestimony1.script.txt:134] <对话>
+[原文] "Uh... Don't you wear a beige and{n}light brown uniform while{n}on prison guard duty?"
+[译文] "呃……你当狱警执勤的时候，{n}穿的难道不也是米色配浅棕{n}的制服吗？"
+
+[scene31meekinstestimony1.script.txt:137] <对话>
+[原文] "But I'm not on a covert{n}desert mission, sir!"
+[译文] "可本官并没有在执行{n}秘密沙漠任务啊，长官！"
+
+[scene31meekinstestimony1.script.txt:140] <对话>
+[原文] "I don't think... {sfx/oops.wav}forget it."
+[译文] "我觉得不是……{sfx/oops.wav}算了。"
+
+[scene31meekinstestimony1.script.txt:142] <对话>
+[原文] "The defendant claimed to{n}be your senior officer, yet you had{n}never seen him or heard"
+[译文] "被告自称是你的上级，{n}可你以前从没见过他，{n}也没听过"
+
+[scene31meekinstestimony1.script.txt:143] <对话>
+[原文] "his name before, correct?"
+[译文] "他的名字，对吧？"
+
+[scene31meekinstestimony1.script.txt:145] <对话>
+[原文] "If I had to label him as someone I{n}knew or someone I didn't know, I{n}would have to label him the latter!"
+[译文] "非要本官在“认识的人”和{n}“不认识的人”里挑一个的话，那本官{n}只能把他归到后者了！"
+
+[scene31meekinstestimony1.script.txt:147] <对话>
+[原文] "That in and of itself is enough reason{n}for suspicion. Anyway, what was{n}the first of these reasons?"
+[译文] "这本身就够可疑了。{n}总之，这些原因里的第一条{n}是什么？"
+
+[scene31meekinstestimony1.script.txt:155] <对话>
+[原文] "Did Chambers show or say{n}anything that proved he{n}was a prison guard?"
+[译文] "述之有没有出示或说出{n}任何能证明他是狱警的东西？"
+
+[scene31meekinstestimony1.script.txt:158] <对话>
+[原文] "He said that he had urgent{n}work, and his boss told him to{n}get to Erlenmeyer's cell ASAP!"
+[译文] "他说他有紧急任务，{n}上司让他尽快赶到{n}罪幸的牢房去！"
+
+[scene31meekinstestimony1.script.txt:160] <对话>
+[原文] "And you didn't find it{n}strange that you'd never{n}heard of him before?"
+[译文] "你从没听说过他，{n}难道不觉得奇怪吗？"
+
+[scene31meekinstestimony1.script.txt:162] <对话>
+[原文] "A little, but questioning authority {n}wasn't on the job description..."
+[译文] "是有点奇怪，可质疑上级{n}不在本官的职责范围内……"
+
+[scene31meekinstestimony1.script.txt:164] <对话>
+[原文] "Besides, there are a lot of senior{n}officers I don't know, sir!"
+[译文] "再说，本官不认识的高级长官{n}多了去了，长官！"
+
+[scene31meekinstestimony1.script.txt:166] <对话>
+[原文] "The important thing here is{n}that the defendant was{n}pretending to be a prison guard,"
+[译文] "重点在于，被告{n}假扮成了狱警，"
+
+[scene31meekinstestimony1.script.txt:167] <对话>
+[原文] "not the witness's interpretation{n}of the situation."
+[译文] "而不是证人对当时{n}情况的看法。"
+
+[scene31meekinstestimony1.script.txt:168] <对话>
+[原文] "His break-in to the asylum{n}was carefully planned."
+[译文] "他潜入精神病院这一步{n}可是经过精心策划的。"
+
+[scene31meekinstestimony1.script.txt:172] <对话>
+[原文] "{c099}(By the real murderer!{n}If only I had that letter.)"
+[译文] "{c099}（那是真凶策划的！{n}要是那封信在我手上就好了。）"
+
+[scene31meekinstestimony1.script.txt:174] <对话>
+[原文] "Anyway, what was the{n}second reason?"
+[译文] "那么，第二个理由{n}又是什么？"
+
+[scene31meekinstestimony1.script.txt:183] <对话>
+[原文] "{c099}(Hm... There are plenty of things{n}to ask about here...)"
+[译文] "{c099}（嗯……这里头{n}可问的地方不少啊……）"
+
+[scene31meekinstestimony1.script.txt:185] <选项·无result同步原标签>
+[原文] li Meekins's gun
+[译文] li 原灰进的枪
+
+[scene31meekinstestimony1.script.txt:186] <选项·无result同步原标签>
+[原文] li How Meekins saw the gun
+[译文] li 原灰进是怎么看到那把枪的
+
+[scene31meekinstestimony1.script.txt:187] <选项·无result同步原标签>
+[原文] li How Chambers obtained the gun
+[译文] li 被告是怎么拿到那把枪的？
+
+[scene31meekinstestimony1.script.txt:191] <对话>
+[原文] "Does that mean you had access{n}to the same kind of gun?"
+[译文] "这是不是说，你也能接触到{n}同一种枪？"
+
+[scene31meekinstestimony1.script.txt:194] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}No, sir!"
+[译文] "{sfx/Smack.ogg}{s 5 5}不配枪，长官！"
+
+[scene31meekinstestimony1.script.txt:196] <对话>
+[原文] "So the regular prison guards{n}don't receive guns?"
+[译文] "也就是说，普通狱警{n}是不配枪的？"
+
+[scene31meekinstestimony1.script.txt:198] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}No, sir!"
+[译文] "{sfx/Smack.ogg}{s 5 5}不配枪，长官！"
+
+[scene31meekinstestimony1.script.txt:201] <对话>
+[原文] "{sfx/Ding.ogg}{f}What? But you just said..."
+[译文] "{sfx/Ding.ogg}{f}什么？可你刚才明明说……"
+
+[scene31meekinstestimony1.script.txt:203] <对话>
+[原文] "The other prison guards{n}have guns, sir!"
+[译文] "其他狱警{n}都配了枪，长官！"
+
+[scene31meekinstestimony1.script.txt:205] <对话>
+[原文] "The senior officers said they were{n}afraid of something happening,{n}although I can't imagine why..."
+[译文] "上头说他们{n}担心会出乱子，{n}虽然本官也想不通为什么……"
+
+[scene31meekinstestimony1.script.txt:208] <对话>
+[原文] "{c099}(I sure can.)"
+[译文] "{c099}（我倒是想通了。）"
+
+[scene31meekinstestimony1.script.txt:211] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}But I still didn't feel{n}safe in a prison full{n}of convicts unguarded!"
+[译文] "{sfx/Smack.ogg}{s 5 5}可本官还是觉得，{n}一座监狱里连件防身武器都没有，{n}太不安全了！"
+
+[scene31meekinstestimony1.script.txt:212] <对话>
+[原文] "That's why I bring a {sfx/Shing.ogg}{f}{c900}water{n}gun{c} to work every day!"
+[译文] "所以本官每天上班都带着{sfx/Shing.ogg}{f}{c900}水枪{n}{c}！"
+
+[scene31meekinstestimony1.script.txt:215] <对话>
+[原文] "...This isn't going anywhere.{n}Let's move on."
+[译文] "……这根本说不通。{n}继续吧。"
+
+[scene31meekinstestimony1.script.txt:220] <对话>
+[原文] "Why did you take note{n}of the weapon?"
+[译文] "你怎么会注意到{n}这件武器？"
+
+[scene31meekinstestimony1.script.txt:222] <对话>
+[原文] "{sfx/Ding.ogg}{f}Huh? I do not understand{n}what you mean, sir!"
+[译文] "{sfx/Ding.ogg}{f}啊？本官听不明白{n}您的意思！"
+
+[scene31meekinstestimony1.script.txt:228] <对话>
+[原文] "If most prison guards{n}have one, why would you{n}take note of it?"
+[译文] "既然大多数狱警{n}都有枪，你为什么{n}偏偏会注意到它？"
+
+[scene31meekinstestimony1.script.txt:229] <对话>
+[原文] "Wouldn't it be suspicious if he{n}{sfx/Key.ogg}{f}{c900}didn't{c} have a gun?"
+[译文] "他要是{n}{sfx/Key.ogg}{f}{c900}没带{c}枪，那才叫可疑吧？"
+
+[scene31meekinstestimony1.script.txt:232] <对话>
+[原文] "Well he had the gun in his{n}hands, and was {sfx/Smack.ogg}{s 10 10}waving{n}it around everywhere!"
+[译文] "那个，他手里拿着枪，{n}还到处{sfx/Smack.ogg}{s 10 10}乱挥！"
+
+[scene31meekinstestimony1.script.txt:233] <对话>
+[原文] "He even {sfx/Smack.ogg}{s 10 10}pointed it at me!"
+[译文] "他甚至{sfx/Smack.ogg}{s 10 10}拿枪指着本官！"
+
+[scene31meekinstestimony1.script.txt:236] <对话>
+[原文] "I believe that shows that{n}his mind was bent on{n}killing Erlenmeyer."
+[译文] "我看这正说明{n}他一心想要{n}杀害罪幸。"
+
+[scene31meekinstestimony1.script.txt:239] <对话>
+[原文] "Actually, I think this changes{n}the interpretation of a{n}certain piece of evidence..."
+[译文] "实际上，我认为这改变了对{n}某项证据的解释……"
+
+[scene31meekinstestimony1.script.txt:246] <对话>
+[原文] "It must have been difficult to{n}access such a restricted weapon."
+[译文] "要弄到这种管制武器{n}一定很困难。"
+
+[scene31meekinstestimony1.script.txt:248] <对话>
+[原文] "The defendant is a high-profile{n}judge - he has plenty of{n}contacts in law enforcement."
+[译文] "被告是一位备受瞩目的法官——{n}他在执法部门人脉很广。"
+
+[scene31meekinstestimony1.script.txt:249] <对话>
+[原文] "It would be futile to{n}try and prove he wasn't{n}able to obtain one."
+[译文] "想证明他弄不到枪，{n}那是白费力气。"
+
+[scene31meekinstestimony1.script.txt:253] <对话>
+[原文] "{c099}(I hate to admit it,{n}but she's got a point.)"
+[译文] "{c099}（真不想承认，{n}但她说得有道理。）"
+
+[scene31meekinstestimony1.script.txt:262] <对话>
+[原文] "Wait, so the defendant being{n}a senior officer... {esweats}{sfx/Key.ogg}{f}is{n}still a possibility?"
+[译文] "等等，这么说被告是高级官员……{n}{esweats}{sfx/Key.ogg}{f}仍然有可能？"
+
+[scene31meekinstestimony1.script.txt:264] <对话>
+[原文] "Well, I haven't seen or{n}heard anything to{n}prove otherwise..."
+[译文] "呃，本官还没看到或听到{n}任何能证明并非如此的证据……"
+
+[scene31meekinstestimony1.script.txt:267] <对话>
+[原文] "I think it would save you a{n}good deal of agitation if you just{n}don't reply, Lady Justice."
+[译文] "我想，你要是干脆不作答，{n}能省去不少麻烦，正义女士。"
+
+[scene31meekinstestimony1.script.txt:283] <对话>
+[原文] "Chambers's fingerprints are on{n}the gun only because he{n}held it in his hand."
+[译文] "枪上有述之的指纹，{n}仅仅是因为他拿过枪。"
+
+[scene31meekinstestimony1.script.txt:288] <对话>
+[原文] "{f}It {s 10 10}doesn't mean he{n}{f}actually {s 10 10}fired a bullet!"
+[译文] "{f}这{s 10 10}并不意味着他{n}{f}真的{s 10 10}开过枪！"
+
+[scene31meekinstestimony1.script.txt:289] <对话>
+[原文] "Someone else could have{n}fired it if they were{n}wearing gloves!"
+[译文] "如果是别人戴着手套开的枪，{n}也完全有可能！"
+
+[scene31meekinstestimony1.script.txt:292] <对话>
+[原文] "...Hmph. And this is{n}relevant...{p30} {sfx/Key.ogg}{f}how?"
+[译文] "……哼。那这跟本案{n}有……{p30} {sfx/Key.ogg}{f}什么关系？"
+
+[scene31meekinstestimony1.script.txt:295] <对话>
+[原文] "{sfx/Ding.ogg}{f}Huh?"
+[译文] "{sfx/Ding.ogg}{f}啊？"
+
+[scene31meekinstestimony1.script.txt:300] <对话>
+[原文] "The purpose of this testimony was{n}to determine if the murder{n}was premeditated."
+[译文] "这次作证的目的，是{n}确定这起谋杀是否蓄谋已久。"
+
+[scene31meekinstestimony1.script.txt:301] <对话>
+[原文] "That has nothing to{n}do with it."
+[译文] "这和那完全没关系。"
+
+[scene31meekinstestimony1.script.txt:304] <对话>
+[原文] "...{sfx/Slash.ogg}{s 10 10}Gah!"
+[译文] "……{sfx/Slash.ogg}{s 10 10}呃！"
+
+[scene31meekinstestimony1.script.txt:307] <对话>
+[原文] "So why don't you present{n}the evidence showing it{n}wasn't premeditated?"
+[译文] "那你为什么不提出{n}能证明它不是蓄谋的证据呢？"
+
+[scene31meekinstestimony1.script.txt:310] <对话>
+[原文] "As a matter of fact, I will...!{n}...{esheepish}{sfx/oops.wav}Right when I get it, that is..."
+[译文] "事实上，我会的……！{n}……{esheepish}{sfx/oops.wav}等我拿到证据的话……"
+
+[scene31meekinstestimony1.script.txt:312] <对话>
+[原文] "{c099}(She had me for a second here! I{n}can't get riled up like that.)"
+[译文] "{c099}（刚才还真被她将了一军！{n}我不能这么容易就被激怒。）"
+
+[scene31meekinstestimony1.script.txt:315] <对话>
+[原文] "Fine. I will now call my{n}{f}final witness, an {s 10 10}{sfx/Dunnn.ogg}{c900}eyewitness{c}{n}to the crime!"
+[译文] "很好。我现在传唤我的{n}{f}最后一位证人，一位犯罪现场的{s 10 10}{sfx/Dunnn.ogg}{c900}目击者{c}！"
+
+[scene31meekinstestimony1.script.txt:318] <对话>
+[原文] "Fisher."
+[译文] "茗柏寺。"
+
+[scene31meekinstestimony1.script.txt:320] <对话>
+[原文] "Witness, you know the gist{n}of Mr. Fisher's argument."
+[译文] "证人，您知道茗柏寺先生的{n}主张大意。"
+
+[scene31meekinstestimony1.script.txt:321] <对话>
+[原文] "I have one final question:{n}is his testimony plausible?"
+[译文] "我还有一个问题：{n}他的证词可信吗？"
+
+[scene31meekinstestimony1.script.txt:324] <对话>
+[原文] "When I left the cell, three{n}people were there: Chambers,{n}Erlenmeyer, and Fisher."
+[译文] "我离开牢房时，里面有三个人：{n}述之、罪幸，还有茗柏寺。"
+
+[scene31meekinstestimony1.script.txt:325] <对话>
+[原文] "So his testimony isn't{n}impossible, ma'am!"
+[译文] "所以他的证词{n}并非不可能，女士！"
+
+[scene31meekinstestimony1.script.txt:327] <对话>
+[原文] "Thank you. You may{n}leave the stand."
+[译文] "谢谢你。你可以{n}退庭了。"
+
+[scene31meekinstestimony1.script.txt:329] <对话>
+[原文] "I believe we have{n}heard enough for now."
+[译文] "我想我们现在{n}听得够多了。"
+
+[scene31meekinstestimony1.script.txt:330] <对话>
+[原文] "Mrs. Poole, I understand you are{n}eager to call your next witness, but{n}would it be okay it we took a recess?"
+[译文] "直秤女士，我理解你很想传唤你的{n}下一位证人，但是{n}我们先休庭一会儿好吗？"
+
+[scene31meekinstestimony1.script.txt:332] <对话>
+[原文] "Of course, Your Honor."
+[译文] "当然，审判长。"
+
+[scene31meekinstestimony1.script.txt:336] <对话>
+[原文] "{c099}(And I don't get a say in this?)"
+[译文] "{c099}（我就没有发言权吗？）"
+
+[scene31meekinstestimony1.script.txt:338] <对话>
+[原文] "We will now have a ten-minute{n}recess. Court is adjourned!"
+[译文] "现在休庭十分钟。{n}退庭！"
+
+[scene31meekinstestimony1.script.txt:350] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene31meekinstestimony1.script.txt:353] <对话>
+[原文] "W-{sfx/Ding.ogg}{f}Wait! My hand slipped!{n}I just picked the wrong{n}piece of evidence!"
+[译文] "等、{sfx/Ding.ogg}{f}等一下！我手滑了！{n}我只是选错了证据！"
+
+[scene31meekinstestimony1.script.txt:356] <对话>
+[原文] "Your excuses are getting{n}lamer and lamer."
+[译文] "你这借口越来越{n}蹩脚了。"
+
+[scene31meekinstestimony1.script.txt:359] <对话>
+[原文] "I must concur. Just{n}remember: this is more for{n}the excuse than the action."
+[译文] "我同意。记住一点：{n}借口归借口，{n}行动归行动。"
+
+[scene31meekinstestimony1.script.txt:365] <对话>
+[原文] "A-anyway, the real piece{n}of evidence is..."
+[译文] "总、总之，真正的证据是……"
+
+[scene31meekinstestimony1.script.txt:378] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene31meekinstestimony1.script.txt:381] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene31meekinstestimony1.script.txt:382] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene31meekinstestimony1.script.txt:383] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene31meekinstestimony1.script.txt:384] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene31meekinstestimony1.script.txt:387] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene31meekinstestimony1.script.txt:390] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}当然不对。"
+
+[scene31meekinstestimony1.script.txt:391] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene31meekinstestimony1.script.txt:397] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene31meekinstestimony1.script.txt:408] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene31meekinstestimony1.script.txt:413] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene31meekinstestimony1.script.txt:415] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene31meekinstestimony1.script.txt:418] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene31meekinstestimony1.script.txt:421] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene31meekinstestimony1.script.txt:422] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene31meekinstestimony1.script.txt:425] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene31meekinstestimony1.script.txt:427] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene31meekinstestimony1.script.txt:437] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene31meekinstestimony1.script.txt:439] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene31meekinstestimony1.script.txt:441] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene31meekinstestimony1.script.txt:447] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+
+[scene31meekinstestimony1.script.txt:460] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene31meekinstestimony1.script.txt:461] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene31meekinstestimony1.script.txt:462] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene31meekinstestimony1.script.txt:466] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene31meekinstestimony1.script.txt:469] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene31meekinstestimony1.script.txt:473] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene31meekinstestimony1.script.txt:476] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene31meekinstestimony1.script.txt:477] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene31meekinstestimony1.script.txt:479] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene31meekinstestimony1.script.txt:480] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene31meekinstestimony1.script.txt:481] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

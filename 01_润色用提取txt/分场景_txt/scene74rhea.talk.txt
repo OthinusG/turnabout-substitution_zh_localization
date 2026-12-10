@@ -1,0 +1,203 @@
+================================================================================
+# 文件：scene74rhea.talk.txt（中英对照，共 50 条）
+================================================================================
+
+[scene74rhea.talk.txt:7] <选项·无result同步原标签>
+[原文] li The Case
+[译文] li 关于案件
+
+[scene74rhea.talk.txt:8] <选项·无result同步原标签>
+[原文] li Any Ideas?
+[译文] li 有什么想法吗？
+
+[scene74rhea.talk.txt:20] <选项·无result同步原标签>
+[原文] li Suspects
+[译文] li 关于嫌疑人
+
+[scene74rhea.talk.txt:24] <选项·无result同步原标签>
+[原文] li Why Poole?
+[译文] li 为什么是直秤 秀？
+
+[scene74rhea.talk.txt:32] <对话>
+[原文] "This case keeps on getting more{n}and more complex... That second{n}crime scene in the classroom"
+[译文] "这个案件越来越复杂了……{n}教室里的第二个犯罪现场"
+
+[scene74rhea.talk.txt:33] <对话>
+[原文] "affirms Erlenmeyer's innocence...{n}but now I have absolutely no idea{n}what happened."
+[译文] "证明了罪幸的清白……{n}但现在我完全不知道发生了什么。"
+
+[scene74rhea.talk.txt:34] <对话>
+[原文] "When and why Judge and the killer{n}met, whether it was premeditated{n}or an accident..."
+[译文] "法官和凶手何时见面、为何见面，{n}是预谋还是意外……"
+
+[scene74rhea.talk.txt:35] <对话>
+[原文] "Everything I can think of{n}contradicts the evidence{n}at some point."
+[译文] "我能想到的每一种可能，{n}都在某些方面与证据相矛盾。"
+
+[scene74rhea.talk.txt:38] <对话>
+[原文] "But one of those scenarios is{n}the {sfx/Ding.ogg}{c900}truth{c}, and can't have any{n}contradictions."
+[译文] "但这些可能性中只有一个是{c900}真相{c}，{n}不能有任何矛盾。"
+
+[scene74rhea.talk.txt:39] <对话>
+[原文] "Maybe you should try thinking{n}of it from another perspective?"
+[译文] "也许你该试着换个角度想想？"
+
+[scene74rhea.talk.txt:42] <对话>
+[原文] "{c099}(...Why does that sound{n}so familiar?)"
+[译文] "{c099}（……为什么这话听起来这么耳熟？）"
+
+[scene74rhea.talk.txt:43] <对话>
+[原文] "I wish I could, but I just{n}can't make sense of it all!"
+[译文] "我也想啊，可就是想不通！"
+
+[scene74rhea.talk.txt:44] <对话>
+[原文] "And there's still the biggest{n}hole: if Erlenmeyer is innocent...{n}{sfx/Key.ogg}{c900}who is guilty{c}?"
+[译文] "而且最大的漏洞是：如果罪幸是清白的……{n}{sfx/Key.ogg}{c900}谁是真凶{c}？"
+
+[scene74rhea.talk.txt:47] <对话>
+[原文] "...Well, any thoughts on{n}the suspects?"
+[译文] "……好吧，关于嫌疑人有什么想法吗？"
+
+[scene74rhea.talk.txt:57] <对话>
+[原文] "So, any ideas on what to do?"
+[译文] "那么，你有什么想法吗？"
+
+[scene74rhea.talk.txt:59] <对话>
+[原文] "Well, I know you investigated{n}a lot of the places by yourself..."
+[译文] "好吧，我知道你独自调查了很多地方……"
+
+[scene74rhea.talk.txt:60] <对话>
+[原文] "{esmiling2}But now that I'm here,{n}let's do a once-over again!"
+[译文] "{esmiling2}但既然我来了，{n}让我们再梳理一遍吧！"
+
+[scene74rhea.talk.txt:70] <对话>
+[原文] "I've been doing some thinking{n}about suspects..."
+[译文] "我一直在思考嫌疑人……"
+
+[scene74rhea.talk.txt:71] <对话>
+[原文] "I'm convinced the murderer in this{n}case is connected to the{n}Mysterious Bust killings."
+[译文] "我确信，这起案件的凶手{n}与神秘半身像杀人案有关。"
+
+[scene74rhea.talk.txt:72] <对话>
+[原文] "Otherwise he couldn't have{n}made that crime scene and{n}framed Erlenmeyer."
+[译文] "否则他不可能制造出那个犯罪现场{n}并陷害罪幸。"
+
+[scene74rhea.talk.txt:75] <对话>
+[原文] "And he had to know that{n}Erlenmeyer escaped from prison{n}before everyone else."
+[译文] "而且他肯定知道，罪幸比谁都先越了狱。"
+
+[scene74rhea.talk.txt:78] <对话>
+[原文] "Yeah. And that narrows down our{n}list considerably. Initially,{n}I suspected Paul Strings."
+[译文] "是啊。这大大缩小了我们的嫌疑人范围。{n}最初，我怀疑的是高旋草宗先。"
+
+[scene74rhea.talk.txt:81] <对话>
+[原文] "Why?"
+[译文] "为什么？"
+
+[scene74rhea.talk.txt:84] <对话>
+[原文] "Well, I thought it would make more{n}sense for him to break Erlenmeyer{n}out of jail to create an"
+[译文] "嗯，我觉得是他把罪幸{n}从监狱里救出来{n}制造了一个机会。"
+
+[scene74rhea.talk.txt:85] <对话>
+[原文] "opportunity to murder Judge than{n}just for "justice." And he had{n}that large bust in his office..."
+[译文] "更合理来谋杀法官，而不是为了"正义"。{n}而且他办公室里有{n}那个大型半身像..."
+
+[scene74rhea.talk.txt:86] <对话>
+[原文] "Of course, he was under police{n}surveillance the moment of the{n}crime."
+[译文] "当然，案发时他正处在{n}警方的监视之下。"
+
+[scene74rhea.talk.txt:87] <对话>
+[原文] "{c099}(Although he was Chief Justice...{n}Maybe at this point I shouldn't{n}completely rule out"
+[译文] "{c099}（虽然他是首席法官……{n}也许现在我不应该完全排除"
+
+[scene74rhea.talk.txt:88] <对话>
+[原文] "{c099}the possibility that Strings{n}pulled some strings?)"
+[译文] "{c099}高旋草{n}动用关系的可能性？）"
+
+[scene74rhea.talk.txt:91] <对话>
+[原文] "By that logic it couldn't be{n}Fisher, either."
+[译文] "照这么说，{n}茗柏寺也不可能是凶手。"
+
+[scene74rhea.talk.txt:94] <对话>
+[原文] "Yeah. And that leaves us with{n}only one person..."
+[译文] "是啊。那就只剩下{n}一个人了……"
+
+[scene74rhea.talk.txt:97] <对话>
+[原文] "R-{f}{s 5 5}Really?{p20} Who?"
+[译文] "啊——{f}{s 5 5}真的吗？{p20}是谁？"
+
+[scene74rhea.talk.txt:101] <对话>
+[原文] "{sfx/Key.ogg}{c900}Jessica Poole{c}."
+[译文] "{sfx/Key.ogg}{c900}直秤秀{c}。"
+
+[scene74rhea.talk.txt:111] <对话>
+[原文] "You really think Mrs. Poole{n}could be responsible for{n}everything?"
+[译文] "你真的觉得直秤女士{n}有可能是这一切的{n}幕后黑手吗？"
+
+[scene74rhea.talk.txt:114] <对话>
+[原文] "Yeah... and it actually{n}fits together.{n}Think about it:"
+[译文] "是啊……而且确实{n}能串起来。{n}你想想："
+
+[scene74rhea.talk.txt:115] <对话>
+[原文] "Judge said she came back to the{n}country from the Virgin Islands{n}to prosecute Erlenmeyer."
+[译文] "法官说她是从维尔京群岛{n}回国起诉罪幸的。"
+
+[scene74rhea.talk.txt:116] <对话>
+[原文] "But what if she had come back long{n}before that, or never truly left?{n}Most people eventually forgot"
+[译文] "但如果她早就回来了，{n}或者压根没离开过呢？{n}大多数人早就把她忘了，"
+
+[scene74rhea.talk.txt:117] <对话>
+[原文] "about her, and those who didn't{n}thought she was in the{n}Virgin Islands."
+[译文] "而那些还记得她的人，{n}都以为她人在维尔京群岛。"
+
+[scene74rhea.talk.txt:120] <对话>
+[原文] "Of course! No one would suspect{n}her of the crimes."
+[译文] "没错！这样就没人会怀疑她犯罪了。"
+
+[scene74rhea.talk.txt:123] <对话>
+[原文] "Exactly! And when Erlenmeyer{n}suddenly confessed to the crimes,{n}she reappeared to prosecute him."
+[译文] "对！而当罪幸突然认罪时，{n}她又冒出来起诉他。"
+
+[scene74rhea.talk.txt:124] <对话>
+[原文] "She took the case to ensure that{n}he would be sent to jail in her{n}place!"
+[译文] "她接下这个案子，就是为了确保{n}他替她顶罪入狱！"
+
+[scene74rhea.talk.txt:125] <对话>
+[原文] "It could be the {sfx/Key.ogg}{c900}real reason{c} she{n}forged evidence to have him{n}convicted. She could have even"
+[译文] "这也许就是她{n}伪造证据给他定罪的{c900}真正原因{c}。{n}她甚至可能"
+
+[scene74rhea.talk.txt:126] <对话>
+[原文] "continued killing after Erlenmeyer{n}was in prison, as long as she{n}changed her m.o.!"
+[译文] "在罪幸入狱后继续作案，{n}只要换个作案手法就行！"
+
+[scene74rhea.talk.txt:129] <对话>
+[原文] "Then, when she found out{n}Erlenmeyer broke out of prison,{n}she told him the police would be"
+[译文] "然后，当她得知{n}罪幸越狱后，{n}就告诉他警方正在搜捕他！"
+
+[scene74rhea.talk.txt:130] <对话>
+[原文] "looking for him!{n}I'm sure she knew Strings'{n}secret phone number..."
+[译文] "她肯定知道高旋草的{n}秘密电话号码……"
+
+[scene74rhea.talk.txt:131] <对话>
+[原文] "After that she arranged to meet{n}with him, then framed him for{n}Judge's murder!"
+[译文] "之后她安排与他见面，{n}再陷害他谋杀法官！"
+
+[scene74rhea.talk.txt:134] <对话>
+[原文] "And to top it all off,{n}she has no known alibi{n}for last night."
+[译文] "最重要的是，{n}她昨晚没有不在场证明。"
+
+[scene74rhea.talk.txt:137] <对话>
+[原文] "That explains everything{n}perfectly!{n}You're amazing, Polly!"
+[译文] "这样就全说通了！{n}你太厉害了，小王！"
+
+[scene74rhea.talk.txt:141] <对话>
+[原文] "...It's still far-fetched,{n}and just a hunch."
+[译文] "……不过还是很牵强，{n}只是我的直觉。"
+
+[scene74rhea.talk.txt:142] <对话>
+[原文] "I also only have{n}circumstantial evidence...{n}nothing directly incriminates her."
+[译文] "我也只有{n}间接证据……{n}没有直接证明她有罪。"
+
+[scene74rhea.talk.txt:145] <对话>
+[原文] "You know what that means, right?{n}We just have some more{n}investigating to do!"
+[译文] "你知道这意味着什么，对吧？{n}我们还得继续{n}调查！"

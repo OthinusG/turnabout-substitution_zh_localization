@@ -1,0 +1,43 @@
+macro outoftime
+mus
+bg judgestand
+char G.Strings e=serious
+"正义小子，{n}你的时间已经用完了。"
+bg defence
+fg dbench
+char apollo e=ohshit-nobrac
+"什——{p15}{sfx/Shock.ogg}{s 20 20}什么？！"
+bg witness
+fg wbench
+char Rhea e=smiling1
+"{sfx/Ding.ogg}{f}太慢了，法介。"
+bg judgestand
+char G.Strings e=serious
+"给了你这么多时间{n}准备，既然拿不出证据，"
+"就说明你{f}{s 5 5}根本就是无证可举。"
+"因此，没有必要{n}继续这场审理了！"
+"各位陪审员，你们已经{n}听取了所有证据，以及{n}控辩双方的陈述。"
+"接下来，我将向各位说明相关法条。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"各位陪审员。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+endmacro

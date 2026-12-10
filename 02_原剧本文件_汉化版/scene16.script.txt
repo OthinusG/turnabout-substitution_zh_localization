@@ -1,0 +1,31 @@
+#-version-1
+noflag firststringsinoffice introductionscene16
+flag firststringsinoffice scene16
+label introductionscene16
+mus
+bg ts/1stringsoffice fade
+char ??? hide
+"啊，王泥喜先生。让你久等了，{n}实在是非常抱歉。"
+"请接受我{n}最诚挚的歉意。"
+mus 140 - Turnabout Substitution - Paul Strings - Ex officio.ogg
+set _music_loop 140 - Turnabout Substitution - Paul Strings - Ex officioloop.ogg
+char strings fade
+char apollo hide
+"{sfx/Smack.ogg}王泥喜先生！{n}能来到这里是我的荣幸，先生。"
+char Strings
+"谢谢。请问，{n}这位参与你调查的美丽公主{n}是哪位？"
+char rhea
+"{sfx/Ding.ogg}{f}啊！我是安挞番 政实。{n}非常荣幸见到您，先生。"
+char Strings
+"……我今天叫你来，{n}是想劝你明天别在法庭上{n}为述之审判长辩护。"
+"这个案子，你赢不了的，{n}王泥喜先生。"
+"我在政界混了这么久，{n}很清楚声誉就是一切。"
+char apollo hide
+"{sfx/Smack.ogg}我不在乎什么声誉！{n}{sfx/Smack.ogg}我知道述之审判长是无辜的！"
+char Strings e=thinking
+"……我就知道你会{n}这么说。"
+char Strings
+"……{p30}那好吧。既然这样，{n}我这儿有些关于本案的{n}情报要给你。"
+setflag firststringsinoffice
+label scene16
+script scene16menu

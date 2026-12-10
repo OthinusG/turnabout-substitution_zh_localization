@@ -1,0 +1,15 @@
+#-version-1
+set _textbox_delay 4
+set _font_nt simsun.ttc
+set _font_nt_size 14
+set _font_tb simsun.ttc
+set _font_tb_size 14
+set _textbox_wrap false
+set _textbox_lines 3
+include evidence
+
+addev attorneybadge
+addev bracelet
+addev apollo$
+
+script scene1

@@ -1,0 +1,284 @@
+#-version-1
+label top
+bg ts/judgesbedroom
+
+examine
+region 424 31 62 161 closet
+region 173 59 24 43 painting
+region 210 101 65 15 pillow
+region 196 116 81 53 bed
+region 122 124 92 48 bed2
+region 0 17 95 162 balcony
+region 213 69 8 10 postit
+region 342 72 86 39 desk
+menu scene76
+
+
+label closet
+char apollo hide
+"在我看来这只是一个普通的衣柜……{n}里面没藏什么见不得人的东西。"
+goto top
+
+
+label painting
+char apollo hide
+"没想到审判长还喜欢现代艺术……{n}真够难看的。"
+goto top
+
+
+label pillow
+char apollo hide
+"{s}啊哈！{n}看看他枕头底下藏着什么！{p30}{n}……什么都没有……"
+
+char Rhea
+"你指望能找到什么？"
+
+char apollo hide
+"不知道！{n}法槌之类的？"
+
+char Rhea e=smiling2
+"……那就继续发挥你的逻辑推理吧，{n}大律师。"
+goto top
+
+
+label bed
+char Rhea
+"这张床……就我觉得有点瘆人吗？"
+
+char apollo hide
+"……瘆人？{n}不就是张床吗。"
+
+char Rhea
+"嗯，审判长每天早上都在这张床上醒来。"
+
+char apollo hide
+"……然后呢？"
+
+char Rhea
+"每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+"他压根没想到，一切会结束得那么突然。{n}可怕的是，你醒来的时候，"
+"根本不知道这是最后一次……"
+
+char apollo hide
+"你想知道自己什么时候会死？"
+
+char Rhea e=mad
+"是啊，{n}这样我就能死得勇敢又有尊严。"
+
+char apollo hide
+"……行吧，你这话开始让我发毛了。"
+
+char Rhea e=sad
+"……对不起，法介。"
+goto top
+
+label bed2
+char Rhea
+"这张床……就我觉得有点瘆人吗？"
+
+char apollo hide
+"……瘆人？{n}不就是张床吗。"
+
+char Rhea
+"嗯，审判长每天早上都在这张床上醒来。"
+
+char apollo hide
+"……然后呢？"
+
+char Rhea
+"每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+"他压根没想到，一切会结束得那么突然。{n}可怕的是，你醒来的时候，"
+"根本不知道这是最后一次……"
+
+char apollo hide
+"你想知道自己什么时候会死？"
+
+char Rhea e=mad
+"是啊，{n}这样我就能死得勇敢又有尊严。"
+
+char apollo hide
+"……行吧，你这话开始让我发毛了。"
+
+char Rhea e=sad
+"……对不起，法介。"
+goto top
+
+
+label balcony
+char apollo hide
+"嘿，他卧室还有个阳台……"
+
+char Rhea
+"{s}{sfx/Smack.ogg}别开门！"
+
+char apollo hide
+"咦？"
+
+char Rhea
+"……外面的雪会吹进来的。{n}你忍心把审判长的房间弄成这样？"
+"从这里就能看到，外面什么也没有。"
+
+char apollo hide
+"……嗯，你说得对。"
+goto top
+
+
+label desk
+char apollo hide
+"这是审判长的书桌……{n}也许能找到线索！{n}仔细看看……"
+bg ts/judgesdesk stack fade
+JudgesDesk
+
+
+label postit
+char Rhea
+"嘿！便利贴什么的也太九十年代了吧。{n}他怎么不用手机备忘录？"
+
+char apollo hide
+"看看他写了什么……{n}“12/27 森骨墓园”。哇！"
+"这正是案发的日期和地点！{n}肯定不是巧合！"
+
+char Rhea
+"……严格来说，{n}谋杀案发生在28号。"
+
+char apollo hide
+"嗯，他应该是27号晚上去的。"
+"总之，这张便利贴说明他特意记了一笔，{n}免得自己忘了去墓园。"
+"当然，{n}现在得搞清楚他为什么要去……"
+
+flag openScene77 top
+flag postitAdded top
+char game hide
+nt 
+addev postit
+ev postit
+"{sfx/evidence.wav}{c099}便利贴已添加到法庭记录。"
+setflag postitAdded
+flag postitAdded AND soporificAdded EmaCalls
+goto top
+
+
+#----- Judge's Desk Zoom -----#
+macro JudgesDesk
+label examineDesk
+bg ts/judgesdesk
+examine
+region 103 0 39 114 lamp
+region 178 35 78 96 ArthurPic
+region 25 49 80 99 dogPic
+region 142 80 36 67 bottles
+script scene76menu
+
+
+label lamp
+char apollo hide
+"是盏台灯。……政实，你干嘛呢？"
+
+char Rhea hide
+"擦擦看会不会有精灵冒出来！"
+
+char apollo hide
+"{c099}（……她好像玩得很开心。{n}我就不扫她的兴了。）"
+goto examineDesk
+
+
+label ArthurPic
+char apollo hide
+"是审判长弟弟卓佳的照片……"
+
+char Rhea hide
+"嗯。他们兄弟感情很好……{n}桌上摆张照片也不奇怪。"
+"他家里到处都挂着卓佳的照片。"
+
+char apollo hide
+"{c099}（现在述之兄弟俩都不在了……）"
+goto examineDesk
+
+
+label dogPic
+char apollo hide
+"嘿，审判长以前养过狗吗？"
+
+char Rhea hide
+"他从没提过。"
+
+char apollo hide
+"那这肯定是重要线索！{n}我敢说这张照片就是整个案子的关键！"
+"它出现在这儿{sfx/Bwaaah.ogg}完全{s}{n}说不通啊！"
+
+char Rhea hide
+"……要么就是他小时候养过狗，{n}留张照片当纪念，"
+"就像他留着卓佳的照片一样。"
+
+char apollo hide
+"……也有这个可能。"
+goto examineDesk
+
+
+label bottles
+char apollo hide
+"这儿有两瓶药。{n}看看……{n}蓝瓶标签上写着“镇静剂”。"
+
+char Rhea hide
+"他当法官这些年肯定压力不小。{n}经历了这么多事，"
+"我有点理解他了……说实话，{n}我现在都想吃一片。"
+
+char apollo hide
+"……你说真的？"
+
+char Rhea hide
+"当然了。"
+
+char apollo hide
+"呃，好吧……你小心点……{n}这东西吃多了可不好。"
+
+char Rhea hide
+"知道了知道了……"
+
+flag tranqAdded DoneAddingTranq
+addev tranquilizer
+ev tranquilizer name=tranq x=185
+char game hide
+nt
+"{sfx/Ding.ogg}{c099}把镇静剂交给了政实。"
+delete name=tranq
+setflag tranqAdded
+goto DoneAddingTranq
+
+label DoneAddingTranq
+char apollo hide
+"总之，这瓶绿色的应该就是安眠药。"
+
+char Rhea hide
+"审判长跟我说过，{n}卓佳走后他一直睡不好觉。"
+
+char apollo hide
+"不知道这些药跟咱们的案子有没有关系。{n}……话说回来，审判长为什么"
+"要把这两瓶长得这么像的药放在一块儿啊！"
+
+flag soporificAdded examineDesk
+addev soporific
+ev soporific
+char game hide
+nt
+"{sfx/evidence.wav}{c099}安眠药已加入法庭记录。"
+setflag soporificAdded
+goto examineDesk
+
+
+label none
+char apollo hide
+"这里没有线索。"
+goto examineDesk
+endmacro
+#--- End Judge's Desk Zoom ---#
+
+
+label EmaCalls
+script scene76end
+
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

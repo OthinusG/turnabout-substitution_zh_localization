@@ -1,0 +1,367 @@
+================================================================================
+# 文件：scene27ematestimony2.script.txt（中英对照，共 91 条）
+================================================================================
+
+[scene27ematestimony2.script.txt:17] <对话>
+[原文] "The defendant would only have{n}infiltrated a prison to kill{n}a convict with good reason."
+[译文] "被告人潜入监狱去杀害{n}一名囚犯，肯定{n}有充分的理由。"
+
+[scene27ematestimony2.script.txt:19] <对话>
+[原文] "And what better reason{n}than revenge? The victim had{n}murdered his brother."
+[译文] "还有什么理由比复仇{n}更充分？被害人{n}杀害了他的弟弟。"
+
+[scene27ematestimony2.script.txt:21] <对话>
+[原文] "Still, Erlenmeyer got off with a{n}lighter sentence than expected,{n}even with Chambers as a judge."
+[译文] "可罪幸的判决结果{n}比预想的要轻，{n}而且当时述之还是主审法官。"
+
+[scene27ematestimony2.script.txt:23] <对话>
+[原文] "Which is why, dissatisfied{n}with the verdict, he decided{n}to render his own."
+[译文] "所以，他对判决心怀不满，{n}决定亲手{n}执行自己的裁决。"
+
+[scene27ematestimony2.script.txt:26] <对话>
+[原文] "You may begin the{n}cross-examination."
+[译文] "你可以开始{n}询问了。"
+
+[scene27ematestimony2.script.txt:30] <对话>
+[原文] "{n}{c900}{center}-- Chambers's Motive --"
+[译文] "{n}{c900}{center}—— 述之的动机 ——"
+
+[scene27ematestimony2.script.txt:40] <对话>
+[原文] "The defendant would only have{n}infiltrated a prison to kill{n}a convict with good reason."
+[译文] "被告人潜入监狱去杀害{n}一名囚犯，肯定{n}有充分的理由。"
+
+[scene27ematestimony2.script.txt:45] <对话>
+[原文] "And what better reason{n}than revenge? The victim had{n}murdered his brother."
+[译文] "还有什么理由比复仇{n}更充分？被害人{n}杀害了他的弟弟。"
+
+[scene27ematestimony2.script.txt:50] <对话>
+[原文] "Still, Erlenmeyer got off with a{n}lighter sentence than expected,{n}even with Chambers as a judge."
+[译文] "可罪幸的判决结果{n}比预想的要轻，{n}而且当时述之还是主审法官。"
+
+[scene27ematestimony2.script.txt:55] <对话>
+[原文] "Which is why, dissatisfied{n}with the verdict, he decided{n}to render his own."
+[译文] "所以，他对判决心怀不满，{n}决定亲手{n}执行自己的裁决。"
+
+[scene27ematestimony2.script.txt:61] <对话>
+[原文] "So Erlenmeyer's past is coming{n}back to haunt Judge."
+[译文] "这么说，罪幸的旧账{n}又找上法官了。"
+
+[scene27ematestimony2.script.txt:63] <对话>
+[原文] "It's a legitimate motive."
+[译文] "动机倒是说得通。"
+
+[scene27ematestimony2.script.txt:66] <对话>
+[原文] "But it's not the right one!"
+[译文] "但这根本不是真正的动机！"
+
+[scene27ematestimony2.script.txt:68] <对话>
+[原文] "True."
+[译文] "没错。"
+
+[scene27ematestimony2.script.txt:71] <对话>
+[原文] "And we know what his{n}real motive was for{n}going to the prison!"
+[译文] "而且他跑去监狱的{n}真正动机，咱们已经查清楚了！"
+
+[scene27ematestimony2.script.txt:72] <对话>
+[原文] "So hurry up and{n}present it!"
+[译文] "那就赶紧{n}出示吧！"
+
+[scene27ematestimony2.script.txt:83] <对话>
+[原文] "But we don't know that he{n}is actually the criminal!"
+[译文] "可我们并不知道他{n}就是真凶啊！"
+
+[scene27ematestimony2.script.txt:85] <对话>
+[原文] "True, but he still infiltrated{n}the prison. That fact{n}speaks for itself."
+[译文] "没错，但他毕竟潜入了{n}监狱。这个事实{n}本身就说明了一切。"
+
+[scene27ematestimony2.script.txt:86] <对话>
+[原文] "Besides, why else would he{n}sneak into a prison?"
+[译文] "再说了，要不然他干嘛要{n}偷偷溜进监狱？"
+
+[scene27ematestimony2.script.txt:89] <对话>
+[原文] "Well..."
+[译文] "这个嘛……"
+
+[scene27ematestimony2.script.txt:91] <对话>
+[原文] "Don't even think of answering{n}that question unless you have{n}the evidence to back it up."
+[译文] "除非你有证据撑腰，{n}否则这个问题想都别想回答{n}。"
+
+[scene27ematestimony2.script.txt:98] <对话>
+[原文] "The defendant's brother was{n}Arthur Chambers, correct?"
+[译文] "被告的弟弟就是{n}卓佳·述之，对吧？"
+
+[scene27ematestimony2.script.txt:101] <对话>
+[原文] "Yes."
+[译文] "是的。"
+
+[scene27ematestimony2.script.txt:103] <对话>
+[原文] "I knew him personally, and let me{n}say that even though on the surface{n}Judge and Arthur often quarreled,"
+[译文] "我私下里认识他，请允许我{n}说一句：表面上{n}审判长和卓佳经常吵架，"
+
+[scene27ematestimony2.script.txt:104] <对话>
+[原文] "they had a deep relationship{n}and were very close."
+[译文] "可他们感情很深，{n}关系非常好。"
+
+[scene27ematestimony2.script.txt:106] <对话>
+[原文] "Many siblings are like that."
+[译文] "兄弟姐妹大多都是这样。"
+
+[scene27ematestimony2.script.txt:109] <对话>
+[原文] "The defendant was devastated by{n}the murder of his brother. I kept{n}a letter he sent me about it."
+[译文] "弟弟被谋杀，被告{n}悲痛欲绝。他为此寄给我的信，我{n}还留着。"
+
+[scene27ematestimony2.script.txt:112] <对话>
+[原文] "I see..."
+[译文] "我明白了……"
+
+[scene27ematestimony2.script.txt:115] <对话>
+[原文] "{sfx/Key.ogg}{f}I also wrote down conversations{n}we had on this matter."
+[译文] "{sfx/Key.ogg}{f}我们谈这件事的{n}内容，我也全都记下来了。"
+
+[scene27ematestimony2.script.txt:118] <对话>
+[原文] "She's a bit neurotic,{n}isn't she?"
+[译文] "她是不是有点神经质啊？"
+
+[scene27ematestimony2.script.txt:120] <对话>
+[原文] "{sfx/Key.ogg}{f}In addition, I have recorded phone{n}calls in which he said{n}this world would be a better"
+[译文] "{sfx/Key.ogg}{f}另外，我还录下了电话{n}录音，他在里面说{n}要是这世上没有"
+
+[scene27ematestimony2.script.txt:121] <对话>
+[原文] "place if Erlenmeyer{n}wasn't in it."
+[译文] "罪幸这个人，{n}世界会更美好。"
+
+[scene27ematestimony2.script.txt:124] <对话>
+[原文] "I think we get it!"
+[译文] "我想大家都听明白了！"
+
+[scene27ematestimony2.script.txt:126] <对话>
+[原文] "{c099}(...It's like she knew this trial{n}would come and has been{n}preparing her whole life.)"
+[译文] "{c099}（……感觉她好像早就知道会有这场审判，{n}而且为此准备了{n}一辈子似的。）"
+
+[scene27ematestimony2.script.txt:128] <对话>
+[原文] "I believe just about any older{n}sibling would feel the same{n}way in the defendant's place."
+[译文] "我相信任何一个哥哥姐姐{n}处在被告的境地，{n}都会有同样的感受。"
+
+[scene27ematestimony2.script.txt:131] <对话>
+[原文] "But the defendant was a judge,{n}which changed things a lot."
+[译文] "可被告是一名法官，{n}情况就大不一样了。"
+
+[scene27ematestimony2.script.txt:139] <对话>
+[原文] "Why did the victim receive{n}a lighter sentence?"
+[译文] "为什么被害人{n}只被判了轻罪？"
+
+[scene27ematestimony2.script.txt:142] <对话>
+[原文] "Well, the defense attorney{n}proved he was {sfx/Key.ogg}{f}deranged."
+[译文] "嗯，因为辩护律师{n}证明了他{sfx/Key.ogg}{f}精神错乱。"
+
+[scene27ematestimony2.script.txt:144] <对话>
+[原文] "So the question became: should{n}we kill him because of{n}his mental disorder?"
+[译文] "所以问题就变成了：我们该{n}因为他的精神障碍{n}就杀了他吗？"
+
+[scene27ematestimony2.script.txt:146] <对话>
+[原文] "That might be what you or an{n}average person would think, but{n}Chambers was close to the victim."
+[译文] "这可能是你或者普通人{n}会有的想法，但{n}述之和被害人关系亲近。"
+
+[scene27ematestimony2.script.txt:148] <对话>
+[原文] "If someone murdered your family{n}in front of your eyes..."
+[译文] "如果有人在你眼前{n}谋杀了你的家人……"
+
+[scene27ematestimony2.script.txt:149] <对话>
+[原文] "If someone did that, wouldn't{n}you want to get retribution{n}no matter what?"
+[译文] "真有人那么做了，难道你{n}不会不惜一切代价{n}想要复仇吗？"
+
+[scene27ematestimony2.script.txt:152] <对话>
+[原文] "{sfx/Ding.ogg}{f}!"
+[译文] "{sfx/Ding.ogg}{f}！"
+
+[scene27ematestimony2.script.txt:154] <对话>
+[原文] "{c099}(Could that have affected why{n}she thinks Chambers is guilty?)"
+[译文] "{c099}（难道这就是她认为{n}述之有罪的原因吗？）"
+
+[scene27ematestimony2.script.txt:155] <对话>
+[原文] "{c099}(That doesn't matter right now.)"
+[译文] "{c099}（现在那不重要。）"
+
+[scene27ematestimony2.script.txt:156] <对话>
+[原文] "{c099}(What does matter is that{n}Judge would never take someone's{n}life, no matter what!)"
+[译文] "{c099}（重要的是，{n}无论如何，审判长都绝不会{n}夺走他人的生命！）"
+
+[scene27ematestimony2.script.txt:157] <对话>
+[原文] "{c099}(...{p30}Now I just gotta prove that.)"
+[译文] "{c099}（……{p30}现在我只要证明这一点就行了。）"
+
+[scene27ematestimony2.script.txt:165] <对话>
+[原文] "Why would an old man like the{n}defendant suddenly decide to{n}become some sort of vigilante hero?"
+[译文] "像被告这样的老人，{n}为什么会突然决定{n}当起义警英雄来呢？"
+
+[scene27ematestimony2.script.txt:167] <对话>
+[原文] "You're implying the defendant's age{n}means he is less likely{n}to be the culprit,"
+[译文] "你是在暗示被告的年龄{n}意味着他不太可能{n}是罪犯，"
+
+[scene27ematestimony2.script.txt:168] <对话>
+[原文] "but the opposite is true! Because he{n}is old, he would have nothing{n}to lose if he were caught."
+[译文] "但事实恰恰相反！正因为他{n}年纪大了，就算被抓也{n}没什么可失去的。"
+
+[scene27ematestimony2.script.txt:170] <对话>
+[原文] "Besides, he didn't suddenly{n}and spontaneously change."
+[译文] "再说了，他也不是突然{n}自发地改变的。"
+
+[scene27ematestimony2.script.txt:171] <对话>
+[原文] "Emotional trauma like the{n}death of a loved one{n}can change people..."
+[译文] "像失去挚爱这种{n}情感创伤，{n}是会改变一个人的……"
+
+[scene27ematestimony2.script.txt:174] <对话>
+[原文] "{c099}(She's bringing psychology into this,{n}and I won't be able to{n}beat her with that.)"
+[译文] "{c099}（她把心理学都扯进来了，{n}这方面我可说不过她。）"
+
+[scene27ematestimony2.script.txt:175] <对话>
+[原文] "{c099}(But what I can beat her{n}with is... evidence.)"
+[译文] "{c099}（但我能用来打败她的{n}是……证据。）"
+
+[scene27ematestimony2.script.txt:187] <对话>
+[原文] "The defendant did have a good{n}reason for entering Clooney Prison...{n}{f}and {f}it {sfx/Shing.ogg}{f}wasn't murder!"
+[译文] "被告进凤芝监狱确实有{n}正当理由……{n}{f}但{f}那{sfx/Shing.ogg}{f}绝不是为了杀人！"
+
+[scene27ematestimony2.script.txt:189] <对话>
+[原文] "{c099}(This is the only way...{n}I have to do this!)"
+[译文] "{c099}（这是唯一的办法了……{n}我必须这么做！）"
+
+[scene27ematestimony2.script.txt:190] <对话>
+[原文] "{c099}(Poole is going to rip my{n}case to shreds, but the jury{n}just might believe me...)"
+[译文] "{c099}（直秤会把我的论点{n}撕得粉碎，但陪审团{n}说不定会相信我……）"
+
+[scene27ematestimony2.script.txt:193] <对话>
+[原文] "So what is his other motive?"
+[译文] "那他另一个动机是什么？"
+
+[scene27ematestimony2.script.txt:196] <对话>
+[原文] "Chambers told me something very{n}interesting when I spoke{n}with him yesterday..."
+[译文] "昨天我和述之谈话时，{n}他告诉了我一件非常{n}有意思的事……"
+
+[scene27ematestimony2.script.txt:210] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene27ematestimony2.script.txt:213] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene27ematestimony2.script.txt:214] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene27ematestimony2.script.txt:215] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene27ematestimony2.script.txt:216] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene27ematestimony2.script.txt:219] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene27ematestimony2.script.txt:222] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}那当然是不可能的。"
+
+[scene27ematestimony2.script.txt:223] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene27ematestimony2.script.txt:229] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene27ematestimony2.script.txt:240] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene27ematestimony2.script.txt:245] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene27ematestimony2.script.txt:247] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene27ematestimony2.script.txt:250] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene27ematestimony2.script.txt:253] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene27ematestimony2.script.txt:254] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene27ematestimony2.script.txt:257] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene27ematestimony2.script.txt:259] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene27ematestimony2.script.txt:269] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene27ematestimony2.script.txt:271] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene27ematestimony2.script.txt:273] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene27ematestimony2.script.txt:279] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+
+[scene27ematestimony2.script.txt:292] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene27ematestimony2.script.txt:293] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene27ematestimony2.script.txt:294] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene27ematestimony2.script.txt:298] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene27ematestimony2.script.txt:301] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene27ematestimony2.script.txt:305] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene27ematestimony2.script.txt:308] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene27ematestimony2.script.txt:309] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene27ematestimony2.script.txt:311] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene27ematestimony2.script.txt:312] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene27ematestimony2.script.txt:313] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

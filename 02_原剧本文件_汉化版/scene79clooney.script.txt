@@ -1,0 +1,43 @@
+#-version-1
+label top
+mus
+bg ts/1clooneyprisonasylumentrancewithoutwig fade
+
+flag scene79repeat skipClooney
+
+char apollo hide
+nt
+"{c090}{center}{type}12月28日{n}剑域凤芝监狱 精神病区"
+
+char apollo hide
+"{c099}（我还在想，这地方第二次来会不会{n}没那么瘆人……{p25}.{p25}.{p25}嗯，还是瘆人。）"
+
+char Rhea
+"你还等什么呢，法介？{n}我们快去拿那份评估报告吧！"
+
+char hotti nametag=???
+"{f}嗯，有访客，{f}没错！"
+
+char apollo hide
+"{s}{sfx/Shock.ogg}啊啊啊啊啊！{n}{c099}（他从哪儿冒出来的？！）"
+
+char hotti nametag=???
+"我是{sfx/Key.ogg}剑域凤芝院长，没错……"
+
+char hotti nametag=Clooney
+"就像牌子上写的那样……{n}剑域凤芝监狱。"
+addev hotti$
+
+char Rhea e=smiling1
+"哦，他看起来挺正经的嘛！{n}应该能帮上我们吧？"
+
+char apollo hide
+"是、是啊……{n}{c099}（我怎么总觉得在哪儿见过他？）"
+
+setflag scene79repeat
+mus 126 - Apollo Justice - Eccentric.ogg
+menu scene79clooney
+
+label scene79repeat
+mus 126 - Apollo Justice - Eccentric.ogg
+menu scene79clooney

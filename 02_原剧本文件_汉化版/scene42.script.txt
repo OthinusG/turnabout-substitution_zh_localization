@@ -1,0 +1,85 @@
+#-version-1
+set _list_back_button false
+set _cr_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+judge
+present
+
+label none
+set _cr_back_button true
+prosecutor
+"他到底要怎么用那东西{n}来伪装成茗柏寺？"
+defense
+emo sweats name=dc
+"呃……这不是明摆着吗？"
+scrollprosecutor
+emo sarcastic name=pc
+"明摆着的只有一件事……{n}你{sfx/Slash.ogg}{f}{s 15 15}完全搞错了！"
+defense
+"{sfx/oops.wav}{s 5 5}哎呀。"
+judge
+emo serious name=jc
+"光说一句“哎呀”{n}可糊弄不过去，王泥喜律师！"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"那么，要不要再试一次？"
+helper
+emo aideserious name=hc
+"{sfx/Smack.ogg}{s 10 10}振作点！你明明能做得{n}更好！"
+set _speaking dc
+"要证明有两个人长得一模一样{n}可没那么容易！"
+helper
+emo aide name=hc
+"嗯，你得先弄清楚那个人{n}到底是谁！犯罪现场几乎{n}找不到任何线索，所以你"
+"得从这些嫌疑人里找出{n}谁有可能伪装成茗柏寺。"
+set _speaking dc
+"好的……"
+helper
+emo aide name=hc
+"一旦知道是谁，证明这点的{n}证据应该就{sfx/Ding.ogg}{f}一目了然了！"
+set _speaking dc
+"看来是这样。好吧，{n}我们再试一次……"
+setflag doubleevidence
+script scene41
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

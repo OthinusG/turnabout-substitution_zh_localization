@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene73rhea.examine.txt（中英对照，共 17 条）
+================================================================================
+
+[scene73rhea.examine.txt:16] <对话>
+[原文] "I wonder what Charles Darwin{n}has to do with music. The police{n}weren't able to figure out"
+[译文] "查尔斯·达尔文跟音乐到底有什么关系？警方没能找到"
+
+[scene73rhea.examine.txt:17] <对话>
+[原文] "a connection... Could it be{n}an esoteric, elaborate reference?"
+[译文] "任何关联……会不会是什么隐晦的精心设计？"
+
+[scene73rhea.examine.txt:20] <对话>
+[原文] "Or something the killer found cool."
+[译文] "也可能是凶手觉得酷呗。"
+
+[scene73rhea.examine.txt:23] <对话>
+[原文] "{c099}(...It's good to have her back.)"
+[译文] "{c099}（……她回来了真好。）"
+
+[scene73rhea.examine.txt:29] <对话>
+[原文] "{c099}(With these pictures, the real{n}killer has begun to reveal{n}himself... I feel much better"
+[译文] "{c099}(有了这些照片，真凶已经开始浮出水面……我松了口气"
+
+[scene73rhea.examine.txt:30] <对话>
+[原文] "{c099}knowing Erlenmeyer is innocent!{n}I'll do whatever I can to{n}bring the truth to light!)"
+[译文] "{c099}知道罪幸是无辜的！我会尽全力{n}揭露真相！)"
+
+[scene73rhea.examine.txt:33] <对话>
+[原文] "{sfx/Shock.ogg}{s}EEEEEK!!"
+[译文] "{sfx/Shock.ogg}{s}呀啊啊啊！！"
+
+[scene73rhea.examine.txt:36] <对话>
+[原文] "What?!"
+[译文] "什么？！"
+
+[scene73rhea.examine.txt:39] <对话>
+[原文] "...I looked. Gross..."
+[译文] "……我看了。好恶心……"
+
+[scene73rhea.examine.txt:42] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene73rhea.examine.txt:48] <对话>
+[原文] "These mice are really sick...{n}They're lethargic, and all yellow."
+[译文] "这些小白鼠病得不轻……{n}没精打采的，还全都发黄了。"
+
+[scene73rhea.examine.txt:51] <对话>
+[原文] "Aw, poor mice.{n}I hope they get better..."
+[译文] "唉，可怜的小家伙。{n}希望它们快点好起来……"
+
+[scene73rhea.examine.txt:56] <对话>
+[原文] "{c099}(It must have been hard to{n}arrange these pictures into{n}the shape of a bust with all"
+[译文] "{c099}(把这些照片{n}摆成半身像的形状，一定很费劲吧……)"
+
+[scene73rhea.examine.txt:57] <对话>
+[原文] "{c099}the tables in the way...{n}Of course, that didn't stop...{n}whoever did this.)"
+[译文] "{c099}……{n}当然，这也没能难倒……{n}摆出这形状的人。)"
+
+[scene73rhea.examine.txt:62] <对话>
+[原文] "{c099}(That blackboard, every student's{n}nightmare... or at least mine.{n}Even when someone else went up"
+[译文] "{c099}(那块黑板，简直是每个学生的{n}噩梦……至少对我来说是。{n}就算换别人上去写"
+
+[scene73rhea.examine.txt:63] <对话>
+[原文] "{c099}there I would get nervous!{n}I guess that was the{n}Gramarye blood at work...)"
+[译文] "{c099}我也会跟着紧张！{n}这大概就是{n}布英该家的血统在作祟吧……)"
+
+[scene73rhea.examine.txt:68] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

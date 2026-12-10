@@ -1,0 +1,24 @@
+#-version-1
+present
+label top
+bg aj/wrightanything
+menu scene11rhea
+
+label none
+char rhea
+char apollo hide
+"安挞番……你对{n}这件证据怎么看？"
+char Rhea
+"{sfx/Ding.ogg}法介，你其实并不是真的想{n}知道我的看法吧。"
+pause 30 script
+"你真正感兴趣的，{n}是我的反应吧。"
+char apollo hide
+"{c099}（这家伙到底{n}以为自己是谁啊？）"
+char Rhea e=smiling1
+"你要是想打听我私生活里{n}什么劲爆的细节，{n}就直截了当地问嘛。"
+pause 30 script
+"……免得你好奇，{n}我讨厌加拿大口音，"
+"还有我咀嚼的习惯{n}绝对非常迷人。"
+char apollo hide
+"{c099}（谁来管管她啊。）"
+goto top

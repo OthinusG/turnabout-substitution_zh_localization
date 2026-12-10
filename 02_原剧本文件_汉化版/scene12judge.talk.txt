@@ -1,0 +1,197 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+list scene12judgetalk
+li 神秘的访客
+li 你的动机
+li 阴谋?
+showlist
+menu scene12judge
+
+label 神秘的访客
+char Udgey y=22 nametag=Judge
+char apollo hide
+"刚才和你说话的{n}那个男人……"
+char Udgey y=22 nametag=Judge
+"他叫高旋草 宗先。{n}是新上任的{sfx/Key.ogg}{c900}首席法官{c}。"
+addev pstrings$
+"这人权势大得很……"
+char apollo hide
+"宪法上有没有写{n}他的战斗力是多少？"
+char Udgey e=surprised y=22 nametag=Judge
+"恐怕宪法上没怎么提。"
+char apollo hide
+"{sfx/Shock.ogg}什么，九千？！"
+"……等等，我还以为您会说……{n}你看……{p40}呃，{p40}{sfx/oops.wav}{n}当我没说。"
+"总之……他跟您{n}是什么关系？"
+char Udgey y=22 nametag=Judge
+"嗯，算不上是{n}朋友，不过我们之间有很深的……{n}工作关系。"
+"波鲁吉尼亚的丑闻凸显了{n}建立健全、透明的司法体系的{n}必要性……"
+"高旋草首席法官代表了新一代的{n}法学家，他们更关心伦理{n}而非政治。"
+"他很有能力，值得信赖，{n}而且，是的，我想你可以说{n}我很尊重他的工作。"
+char apollo hide
+"我明白了……{n}那么，你们两个{n}刚才在聊什么？"
+char Udgey y=22 nametag=Judge
+"{sfx/Ding.ogg}!{p10}{next}"
+char Udgey e=warning y=22 nametag=Judge
+"……"
+pause 60 script
+char Udgey y=22
+"{sfx/Ding.ogg}他还有个儿子——听说他儿子{n}前途无量呢{p10}{next}"
+mus
+char apollo hide
+"{sfx/Key.ogg}您还没回答我的问题。"
+pause 60 script
+sfx /Heartbeat.wav
+pause 60 script
+char apollo hide
+"{c099}(！！)"
+sfx /evidenceshoop.wav
+ev bracelet name=bracelet x=185
+"{c099}(我的{c900}手镯{c}……有反应了！)"
+sfx /evidenceshoop.wav
+delete name=bracelet
+pause 60 script
+mus 124 - Apollo Justice - Police Cell.ogg
+char Udgey y=22 nametag=Judge
+"{sfx/Ding.ogg}(我的{n}手镯{n}……有反应了！)"
+char apollo hide
+"{c099}(首席法官的办公室，吗？{n}难道和我们的案子有关？)"
+setflag stringsoffice
+char nothing
+goto top
+
+label 你的动机
+char Udgey y=22 nametag=Judge
+char apollo hide
+"{n}(首席法官的办公室，吗？{n}难道和我们的案子有关？)"
+char rhea e=sad
+"……{sfx/Key.ogg}这都是为了卓佳，对吧？"
+char apollo hide
+"卓佳？"
+char rhea
+"述之 卓佳——审判长{n}{sfx/Ding.ogg}的{c900}弟弟{c}。"
+char apollo hide
+"{sfx/Smack.ogg}等等……你、你是说……{n}他、他该不会……是吧？"
+mus 
+char Udgey y=22 nametag=Judge
+"……"
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+"是的。述之 卓佳正是{n}罪幸案的其中一名{sfx/Dunnn.ogg}{c900}受害者{c}。"
+addev achambers$
+char apollo hide
+"{sfx/Shock.ogg}什——————么？！！！！{p10}{next}"
+char rhea e=sad
+"这里恐怕不是{n}谈这件事的地方。"
+char apollo hide
+"对、对不起……我不知道……"
+char Udgey y=22 nametag=Judge
+"不必道歉。你毕竟是在{n}调查一桩谋杀案。{n}你有权知道。"
+char Udgey y=22 nametag=Judge
+"那是圣诞夜……{n}我收到了罪幸寄来的一封信。"
+"他在信里说，只要我去见他，{n}就把一切{n}都解释清楚。"
+"我弟弟到底是怎么死的……还有，{n}他究竟为什么要犯下{n}这种滔天大罪……"
+"我实在太想知道了……{n}哪怕要为此违法。"
+char apollo hide
+"{c099}（所以他的弟弟也{n}是被罪幸杀害的……）"
+"{c099}（现在我明白他为什么会{n}同情安挞番了。）"
+mus
+"{c099}{sfx/Ding.ogg}（等等。这意味着……）"
+char rhea
+"这就说明他动机明确。{n}检方绝不会放过{n}这么好的机会。"
+char apollo hide
+"……"
+pause 30 script
+"那明天在庭上，{n}那封信的事最好还是别提。"
+mus 124 - Apollo Justice - Police Cell.ogg
+setflag achambers
+char nothing 
+goto top
+
+label 阴谋?
+char Udgey y=22 nametag=Judge
+char apollo hide
+"调查案发现场时，{n}我们找到了大量{n}对您不利的证据。"
+sfx /evidenceshoop.wav
+ev gun name=gun x=185
+"您身上不仅带着{n}凶器……"
+sfx /evidenceshoop.wav
+ev uniform name=uniform x=185
+"……甚至还乔装打扮，{n}想骗过{n}监狱的看守！"
+sfx /evidenceshoop.wav
+delete name=uniform
+delete name=gun
+char apollo hide
+"那我就直说了。"
+mus
+pause 60 script
+"{sfx/Key.ogg}不是您干的，对吧？"
+char Udgey e=surprised y=22
+"{sfx/Ding.ogg}！"
+char apollo hide
+"我是说，这一切肯定{n}都是有原因的吧？{n}{sfx/Smack.ogg}对吧？"
+pause 60 script
+char Udgey e=thinking y=22 nametag=Judge
+"……"
+char Udgey y=22 nametag=Judge
+"那把枪……那身制服……{n}都不是我的主意。"
+"我是在一个包裹里收到它们的，{n}和信放在一起。这些都是{n}罪幸提出的条件。"
+char rhea e=surprised
+"那么把这些东西寄给您的{n}人，不是别人……{n}{sfx/Dunnn.ogg}正是受害者本人！"
+char Udgey y=22 nametag=Judge
+"看来是这样。"
+char apollo hide
+"{c099}（嗯……）"
+"{sfx/Ding.ogg}我们来梳理一下已知的信息。"
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+char Udgey y=22 nametag=Judge
+char apollo hide
+"首先，有人让您带着那把{c900}枪{c}{n}去见罪幸 绍平。"
+"然后您一进牢房，{n}就突然{c900}失去了意识{c}。"
+"等您醒过来，人已经{n}因为{c900}谋杀{c}的罪名{n}被抓了。"
+"那么，如果您说的都是实话，{n}这一切就只能得出一个{n}结论："
+mus
+"述之审判长，您是被人{sfx/Dunnn.ogg}{c900}陷害{c}了。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+"而陷害您的人，{n}就是那个{sfx/Key.ogg}{c900}写信的人{c}。"
+char Udgey e=surprised y=22 nametag=Judge
+"{sfx/Shing.ogg}啊啊啊啊啊啊啊！！！{n}{sfx/Dunnn.ogg}{c900}罪幸 绍平{c}！"
+char apollo hide
+"不对。除非这是一场精心策划的{n}自杀，否则罪幸恰恰是唯一{n}不可能做到这件事的人。"
+"{sfx/Smack.ogg}但是！只要核对笔迹{p10}{next}"
+char Rhea e=mad
+"{s 5 5}{sfx/Shock.ogg}法介！你疯了吗？"
+"这封信一拿出来，{n}审判长或许能洗清{n}谋杀的罪名……"
+"……可他就得亲口承认{n}自己故意{sfx/Dunnn.ogg}触犯了法律！"
+"这种事，我们绝不能让它发生，法介！"
+char apollo hide
+"{sfx/Smack.ogg}可这是我们唯一的证{p10}{next}"
+char Udgey e=warning y=22 nametag=Judge
+"你{sfx/Ding.ogg}不会把这份证据{n}提交给法庭的。"
+char apollo hide
+"{sfx/Smack.ogg}为什么？"
+char Udgey e=warning y=22 nametag=Judge
+"因为它{sfx/Key.ogg}已经不存在了。{n}有人告诉我，信一读完{n}就得烧掉。"
+char apollo hide
+"……"
+mus
+"哦。那……太可惜了。"
+"{c099}（他们当然会叫他烧掉信了。{n}真是的，法介，但凡有点脑子的人{n}都能想到这一点吧。）"
+char game hide
+nt
+addev letter
+"{sfx/evidence.wav}{c099}信件已加入法庭档案。"
+char apollo hide
+"谢谢您，审判长。{n}谢谢您……愿意说出真相。"
+char Udgey y=22 nametag=Judge
+"……"
+char apollo hide
+"那个，嗯……那{n}明天庭审上见吧。"
+mus 124 - Apollo Justice - Police Cell.ogg
+setflag letter
+char nothing
+goto top

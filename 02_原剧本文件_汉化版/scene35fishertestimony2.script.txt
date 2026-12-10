@@ -1,0 +1,478 @@
+#-version-1
+set _list_back_button false
+set wrongevidence 1
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+label start
+startcourt
+cross fishertestimony2
+
+statement fisher2A
+witness
+emo boastful name=wc
+"我的工作是确保罪幸{n}乖乖待在他的牢房里。"
+
+statement fisher2B
+witness
+emo normal name=wc
+"凌晨1点，进带着述之来了。{n}他说上司命令他{n}来检查牢房，然后进就离开了。"
+
+statement fisher2C
+witness
+"我们一进牢房，述之{n}突然拔出枪{n}开了一枪，但没打中。"
+
+statement fisher2D
+witness
+"罪幸和述之{n}扭打在了一起。"
+
+statement fisher2E
+witness
+"述之一枪打中了罪幸的{n}额头！{sfx/gunshot.wav}{s}砰！"
+
+statement fisher2F
+witness
+emo complaining name=wc
+"然后他又用枪把我{n}打晕了！{sfx/Slash.ogg}{s}咣！"
+endcross
+
+label comments
+helper
+emo aideserious name=hc
+"{sfx/Smack.ogg}{s 5 5}拜托，法介，动动脑子！要是{n}有第二次证言会怎么样？"
+"找出这段证言里不对劲的地方，{n}然后逼问他！"
+goto start
+
+label press fisher2A
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo objects name=dc
+"那么……{sfx/Shing.ogg}{f}{s 5 5}你那一整晚都在{n}看守那间牢房吗！"
+scrollwitness
+"是的。"
+scrolldefense
+emo confident name=dc
+"哦，真的吗？"
+scrollwitness
+emo boastful name=wc
+"真的。"
+scrolldefense
+emo sheepish name=dc
+"说真的？"
+scrollwitness
+emo boastful name=wc
+"说真的。"
+emo laughing name=wc
+pause 100 script
+emo boastful name=wc
+scrollprosecutor
+"你问的这个问题可真够蠢的。"
+"首先，你要是真有证据证明他{n}擅离职守，直接出示就行了。"
+"其次，就算他离开过也改变不了什么，{n}因为谋杀发生时他在现场。"
+scrolldefense
+emo sweats name=dc
+"我不是这个意思……{n}我只是想多了解点情况。"
+judge
+emo serious name=jc
+"王泥喜律师，请您集中精神，{n}只问与本案相关的问题。"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+set _speaking dc
+"{c099}（不会吧……）"
+is penalty 0 gameover
+resume
+
+label press fisher2B
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"您确定案发时间是{n}凌晨1点吗？"
+scrollwitness
+"呃，我确实{n}戴着表。"
+scrollprosecutor
+"而且原灰肯定会记录下{n}他放谁进了监狱，{n}以及进入的时间。"
+"这起谋杀发生在凌晨1点——{n}这点毫无疑问。"
+judge
+"我相信这已经彻底击溃了你{n}可能抱有的任何推论，{n}王泥喜律师。"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo handsondesk name=dc
+"{sfx/Ding.ogg}{f}等等！我还有{n}一个问题！"
+is penalty 0 gameover
+resume
+
+label press fisher2C
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"这把枪有什么{sfx/Key.ogg}{f}{c900}不寻常{c}{n}的地方吗？"
+scrollwitness
+"没有。这是配发给狱警的{n}制式手枪。"
+scrollprosecutor
+emo serious name=pc
+"别再问这种毫无意义的{n}问题了，王泥喜律师！"
+"您这是在浪费法庭的时间。"
+judge
+"我同意检方意见。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"现在提个相关且有意义的{n}问题，否则就别再{n}浪费我们的时间！"
+helper
+emo aideserious name=hc
+"哇，连高旋草都对你{n}发火了！你最好{n}赶紧的！"
+resume
+
+label press fisher2D
+mus
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo confident name=dc
+"那么，在争斗发生时，{sfx/Key.ogg}{f}你到底在做什么？"
+scrollwitness
+"我……{sfx/Ding.ogg}{f}{s 5 5}！"
+scrolldefense
+set _speaking dc
+"{c099}（抓到你了，茗柏寺！）"
+"为什么你没有采取任何行动{n}来阻止这场争斗？"
+scrollwitness
+emo complaining name=wc
+"我……我{sfx/Smack.ogg}{s 10 10}不知道！我能怎么办啊？"
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"你是个狱警。防止这种事情发生{n}{sfx/Shing.ogg}{f}{s 5 5}本来就是你的职责！"
+scrollwitness
+emo complaining name=wc
+"呃……那我该怎么阻止这该死的争斗呢？"
+scrolldefense
+emo pointing name=dc
+"你身上不是带着{sfx/Shock.ogg}{s 10 10}枪吗？"
+scrollwitness
+"{sfx/Slash.ogg}{s 5 5}呃……我当时……{n}{sfx/Ding.ogg}{f}{s 5 5}吓坏了，根本动弹不得！{n}我整个人都僵住了！"
+judge
+emo thinking name=jc
+"如果两个人当着我的面{n}像那样打起来，{n}我也会害怕的。"
+defense
+emo thinking name=dc
+set _speaking dc
+"{c099}（嗯，他给出的回答还算可信……{n}我该怎么办？）"
+list fishersmistake
+li 退让
+li 再追问下去
+showlist
+label 退后
+mus
+defense
+emo normal name=dc
+"好吧。那我现在就回到{n}询问……{p10}{next}"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"{sfx/Smack.ogg}{s 5 5}没那么快！你之前说的{n}那个矛盾怎么没下文了？"
+scrolldefense
+emo sheepish name=dc
+"{sfx/Key.ogg}{f}噢，这个嘛……"
+judge
+"您不必回答这个问题。{n}我直接给您扣分就好了。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+helper
+emo aideserious name=hc
+"{sfx/Ding.ogg}{f}{s 5 5}振作点，法介！你的思路{n}明明没错！"
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+clear
+goto start
+label 再追问下去
+defense
+emo handsondesk name=dc
+"{sfx/Smack.ogg}{s 10 10}别开玩笑了，茗柏寺！你可是{n}受过专业训练的狱警！"
+"述之不过是个连枪都没碰过的{n}老人家罢了。"
+emo objects name=dc
+"你根本{sfx/Shing.ogg}{f}{s 10 10}{epointing}不可能制不住他，{n}更何况你手里还有枪！"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"你这是在{sfx/Ding.ogg}{f}{s 5 5}威逼{n}我的证人！快住口！"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+emo pointing name=dc
+"我{sfx/Smack.ogg}{s 10 10}绝不相信{n}他就那么干站着！"
+scrollwitness
+"要是我根本来不及{n}反应呢，{sfx/Smack.ogg}{s 5 5}臭小子？"
+"述之一进牢房{sfx/gunshot.wav}{s 5 5}就开枪了！"
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"你当然来得及{n}反应！"
+"第一枪打偏了，{n}随后发生了缠斗！"
+scrollwitness
+"我……{sfx/Shock.ogg}{f}{s 5 5}当时太紧张了！"
+scrolldefense
+"你可是受过专业训练的狱警，{n}述之不过是个{f}老人！{s 10 10}"
+"{sfx/Shing.ogg}{f}{s 20 20}换谁都能制止{n}那场缠斗！！"
+scrollwitness
+mus
+"难道有人能在{s 5 5}{n}{sfx/Bwaaah.ogg}{f}{s 20 20}{c900}昏迷{c}的时候{n}做什么吗？！？！"
+defense
+set _speaking dc
+"{sfx/Ding.ogg}{f}{s 10 10}！"
+pause 60 script
+prosecutor
+"{sfx/Awe.ogg}{f}{s 5 5}……"
+judge
+"{sfx/Awe.ogg}{f}{s 5 5}……"
+witness
+pause 60 script
+"……"
+pause 60 script
+"……{sfx/oops.wav}{f}{s 5 5}哎呀。"
+sfx /Jury.ogg
+pause 60 script
+judge
+"{sfx/Gavel.ogg}{s 5 5}肃静！{sfx/Gavel.ogg}{s 5 5}肃静！"
+emo shocked name=jc
+"缠斗发生的时候，你……{n}{sfx/Key.ogg}{f}{c900}昏过去了{c}？"
+witness
+"……{f}是的。"
+prosecutor
+"把经过说清楚。现在。"
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+witness
+"我第一个走进牢房，{n}结果刚一进去，被告就用枪砸了我的头.
+"我晕倒的时候{n}听到了第一声枪响。"
+scrolldefense
+"那你证词里说的，{n}全是{sfx/Key.ogg}{f}{c900}弥天大谎{c}？"
+scrollwitness
+"呃，从缠斗开始……{n}是的。"
+"但我{sfx/Ding.ogg}{f}{s 5 5}觉得，那是唯一{n}可能发生的情况！"
+"{sfx/Smack.ogg}{s 10 10}所以我才那么说的！"
+scrollprosecutor
+emo serious name=pc
+"就算把证人证词里的那部分排除掉……"
+"……被告{sfx/Shing.ogg}{f}{s 10 10}还是袭击了证人，{n}还开了枪！"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+emo pointing name=dc
+"{sfx/Ding.ogg}{f}{s 5 5}那一枪打偏了！你们根本没有证据{n}证明述之开了第二枪！"
+mus
+fg ani-judge-gavel.png
+pause 30 script
+judge
+"辩方说得有理。{n}虽然被告有罪几乎已是板上钉钉{n}。"
+"可是，犯罪现场没有{n}目击者，所以"
+"尚有一丝疑点。"
+"本庭将延长一天审理，{n}让控辩双方——{p10}{next}"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+"不必了，{n}审判长。"
+"您想打消那一丝疑点的话……"
+"……我只需要短暂休庭，{n}准备一下{sfx/Key.ogg}{f}{c900}证人{c}。"
+judge
+"……你确定这位证人能{n}消除所有疑虑吗？"
+prosecutor
+"当然了。"
+mus
+judge
+"很好。"
+"本庭现在休庭10分钟！"
+fg ani-judge-gavel.png
+pause 30 script
+script scene36
+
+label press fisher2E
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo thinking name=dc
+"为什么述之这次能射中罪幸，{n}第一枪却打偏了？"
+scrollwitness
+"大概是运气吧。"
+"再加上罪幸刚经历缠斗还没缓过来，{n}所以比第一枪时更容易射中。"
+scrollprosecutor
+"之前的询问不是已经说得很清楚了吗？{n}{sfx/Bwaaah.ogg}{s 5 5}扣分，王泥喜律师！"
+scrolldefense
+emo sweats name=dc
+"{sfx/Shock.ogg}{s 10 10}等等！你不能扣我的分！"
+judge
+"{sfx/Gavel.ogg}{s 5 5}安静，你们两个！{n}你们都没错！"
+emo sarcastic name=jc
+"直秤女士无权扣分……{n}不过王泥喜律师还是得扣分。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"好了，继续吧！"
+resume
+
+label press fisher2F
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"你被打中了头部的哪里？"
+scrollwitness
+"太阳穴。我还有一块难看的{n}淤青可以证明！"
+scrolldefense
+"……{p30}我什么都没看到。"
+scrollwitness
+"……{p30}{sfx/Key.ogg}{f}我认识一个不错的{n}化妆师。"
+scrollprosecutor
+"调查组确认了茗柏寺头上{n}有淤青。{n}你问了个废问题。"
+judge
+emo sarcastic name=jc
+"不过，我保证这次扣分不会白扣！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo handsondesk name=dc
+"{sfx/Ding.ogg}{f}等等！请让我{n}再问一个问题！"
+is penalty 0 gameover
+judge
+emo serious name=jc
+"好吧，但别再浪费我们的时间了！"
+resume
+
+label none
+is wrongevidence 1 wrongevidence1
+is wrongevidence 2 wrongevidence2
+is wrongevidence 3 wrongevidence3
+
+label wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo objects name=dc
+"{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+judge
+emo shocked name=jc
+"……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+"……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+"像这种事……在本法庭上{n}简直前所未闻！"
+"你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+defense
+emo confident name=dc
+"对吧？对吧？"
+judge
+emo sarcastic name=jc
+"……{sfx/oops.wav}当然不是。"
+"在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我的自尊心……好痛……）"
+is penalty 0 gameover
+set wrongevidence 2
+clear
+goto start
+
+label wrongevidence2
+fg ObjectionAnimApollo
+pause 5 script
+judge
+emo serious name=jc
+"{sfx/Dunnn.ogg}{s}惩罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo objects name=dc
+"{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+judge
+"但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+defense
+set _speaking dc
+"{c099}（实际上……还真被他说中了……）"
+judge
+emo sarcastic name=jc
+"所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+"你该感谢我才对。"
+defense
+emo sheepish name=dc
+"谢谢您，审判长。"
+set _speaking dc
+"{c099}（虽然我现在就已经够尴尬的了……）"
+is penalty 0 gameover
+set wrongevidence 3
+clear
+goto start
+
+label wrongevidence3
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+"……"
+emo sheepish name=dc
+"{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+judge
+"……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+is penalty 0 gameover
+set wrongevidence 1
+clear
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

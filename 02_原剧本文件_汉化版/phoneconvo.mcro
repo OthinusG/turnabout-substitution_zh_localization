@@ -1,0 +1,742 @@
+macro phoneconversation
+is nophoneincourt 1 nocall
+
+label whotocall
+mus
+list thepageis
+li 打给成步堂
+li 打给美贯
+li 打给优海
+showlist
+endscript
+
+label 打给成步堂
+flag phone2 secondconversationphoenix
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+pause 5 script
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg phonenofeed
+mus 06 - Phoenix Wright - Objection! 2001.ogg
+set _music_loop 06 - Phoenix Wright - Objection! 2001loop.ogg
+char Phoenix hide
+"喂，王泥喜。{p20}{n}那边情况怎么样？"
+char apollo hide
+"还是老样子，糟透了。"
+char Phoenix hide
+"哈哈，是吗……{p30}{n}查到什么新线索了吗？"
+char apollo hide
+"倒也没有特别的……"
+"事情看起来正在一件件理顺，{n}{p15}不过有几件事实在很蹊跷……"
+char Phoenix hide
+"讲讲看。"
+char apollo hide
+"呃，最棘手的是，{n}绍平的尸体居然不见了。"
+char Phoenix hide
+"那你确实该从这方面好好查查。"
+char apollo hide
+"我也是这么想的。"
+char Phoenix hide
+"哦，对了，{sfx/Ding.ogg}{f}{s 5 5}王泥喜？"
+char apollo hide
+"嗯？"
+char Phoenix hide
+"请在哔声后留言。"
+char apollo hide
+"什——{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+char apollo hide
+"……{p30}我只想对你这个怪人说一句话……{p30}{next}"
+fg ObjectionAnimApollo
+pause 30 script 
+goto endconversation
+
+label 打给美贯
+flag phone2 secondconversationtrucy
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone2
+mus Trucy's theme.ogg
+set _music_loop Trucy's themeloop.ogg
+char 美贯 hide
+"喂？"
+char 王泥喜 hide
+"喂，美贯。"
+char 美贯 hide
+"哦，{sfx/Ding.ogg}{f}嗨，小喜！{p15}{n}真不敢相信，你居然没赶上咱们的航班！"
+char 王泥喜 hide
+"是——{p15}是啊……我知道……{p20}{n}但我现在被审判长这个案子缠住了，实在走不开。"
+char 美贯 hide
+"我知道……{p20}爸爸都跟我说了。{n}但我还是希望你能跟我们一起来嘛。"
+"或者至少我留在家里还能帮帮你。{p20}我是说，你{sfx/Ding.ogg}{f}真觉得没有我，自己能搞定这个案子吗？"
+char 王泥喜 hide
+"我想就这一次的话应该没问题……{p20}{n}而且有个叫安挞番·政实的女人在帮我。"
+char 美贯 hide
+"{sfx/Key.ogg}{f}嗯？{p15}{s 5 5}真的？"
+char 王泥喜 hide
+"是啊。她是审判长的朋友，而且跟我一样，坚信他是无辜的。"
+char 美贯 hide
+"审判长的朋友啊？{p15}那位{n}老奶奶{f}肯定最配你的性格了。"
+char 王泥喜 hide
+"她是审判长的朋友，可她才{s 8 8}23岁！"
+char 美贯 hide
+"{sfx/Ding.ogg}{f}{s 5 5}我就说嘛，是个老奶奶！"
+char 王泥喜 hide
+"{c099}（……{p20}美贯真是十五岁的年纪，五岁的心思。）"
+char 美贯 hide
+"不管怎么说，你可不知道自己错过了什么好玩的！"
+char 王泥喜 hide
+"哦？是吗？错过什么了？"
+char 美贯 hide
+"哼哼，我们去了一家美术馆哦！"
+"那里立着一座好大的雕像……{p15}{n}好像叫什么{f}阿莱夫·里德之类的……"
+"……不过爸爸给我讲了一个跟这尊雕像有关的{sfx/Shing.ogg}{f}{s 8 8}超有趣的案子！"
+char 王泥喜 hide
+"真——{p15}{s 5 5}真的吗？！{p15} 案子？{s 5 5}后来怎么样了！？"
+char 美贯 hide
+"……{p20}{sfx/Key.ogg}{f}我不记得了。{p15}当时根本没仔细听……"
+"我光顾着看他们展出的{f}丝绸礼帽和{f}斗篷了！"
+char 王泥喜 hide
+"这——{p15}这样啊……"
+char 美贯 hide
+"唉，你要是也来了，就能亲耳听那个故事了。"
+"而且你还错过了好多和{sfx/Ding.ogg}{f}妈妈在一起的时光呢！"
+char 王泥喜 hide
+"{c099}（是啊，优海……{p20} 想到要管她叫“妈妈”，感觉还真挺奇妙的。）"
+char 美贯 hide
+"她还给我热了牛奶烤了饼干呢……"
+char 王泥喜 hide
+"饼——{p15}{sfx/Ding.ogg}{f}{s 5 5}饼干？"
+char 美贯 hide
+"而且她每天晚上都会给我讲睡前故事呢。"
+char 王泥喜 hide
+"{c099}（我都多大的人了还听这个？{p20}不对，难道{s 8 8}她自己就不嫌幼稚吗？）"
+char 美贯 hide
+"她还教我怎么{f}{s 5 5}骑自行车呢！"
+char 王泥喜 hide
+"……{p20}你不是{sfx/oops.wav}{s 5 5}本来就会骑吗？"
+char 美贯 hide
+"会呀，但我们觉得这是弥补错过时光的好办法。"
+char 王泥喜 hide
+"……{p15}行吧，你说是就是吧。"
+"不管怎样，听到你过得开心我也放心了，不过我该回去继续查案子了。"
+char 美贯 hide
+"啊，对哦。{p15}一定要快点赢下官司，{f}然后赶紧过来找我们！"
+char 王泥喜 hide
+"好……{p20}一定。{p15}回头见。"
+char 美贯 hide
+"嗯！{f}拜拜，小喜！"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+goto endconversation
+
+label 打给优海
+flag phone2 secondconversationthalassa
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone3
+mus Thalassa's theme.ogg
+char 优海 hide
+"喂？"
+char 王泥喜 hide
+"您好，呃……{p20}那个，我是王泥喜。"
+char 优海 hide
+"你好啊，王泥喜！{p15}{n}你最近好吗？"
+char 王泥喜 hide
+"挺——{p15}{s 5 5}挺好的，当然！{p20}{n}您——{p15}{s 5 5}您怎么样……{p20}{f}呃……{p20}"
+char 优海 hide
+"你想怎么称呼我都行，王泥喜。"
+"{f}妈妈、{f}母亲、{f}优海……{p20}{n}甚至叫我{sfx/Ding.ogg}{f}拉米洛娃都行，只要你觉得最自在。"
+char 王泥喜 hide
+"嗯，叫{f}优海就好……"
+char 优海 hide
+"那要是我换个称呼，不叫你“王泥喜”，会让你更自在些吗？"
+char 王泥喜 hide
+"不——{p15}不用了，叫王泥喜就挺好……"
+char 优海 hide
+"那么，我听成步堂说你抽不开身过来，是因为接了个案子？"
+char 王泥喜 hide
+"哦——{p15}{sfx/Ding.ogg}{f}哦，对。{p15}就是马奇案和绘濑薇拉案里的那位审判长……{p20}{n}他被指控{sfx/Key.ogg}{f}谋杀。"
+char 优海 hide
+"是他？"
+"虽然我并不认识他本人，但从那两次庭审中的表现来看，"
+"我实在无法想象他会做出违法的事，{p20}{n}尤其是谋杀。"
+char 王泥喜 hide
+"我知道！所以我才接了这个案子。{p15}{n}但是……{p30}情况不太乐观。"
+"被害人就是杀害审判长弟弟的那个{sfx/Key.ogg}{f}连环杀手。"
+char 优海 hide
+"真的吗？……{p20}那这么说，案发地点是在监狱里？"
+char 王泥喜 hide
+"其——{p15}其实是个监狱兼精神病院……"
+char 优海 hide
+"……{p20}我{sfx/Key.ogg}{f}实在不太放心让你在一个满是{f}精神不稳定的{s 5 5}罪犯的地方到处打探……"
+char 王泥喜 hide
+"我——{p15}{sfx/Smack.ogg}{s 8 8}我会没事的，真的！"
+char 优海 hide
+"……{p20}一定要小心啊。{p15}{n}务必时刻跟狱警待在一起。"
+sfx /swoop.wav
+char Meekins fade
+pause 60 script
+char 王泥喜 hide
+"{c099}（……{p20}要是她见识过原灰进那副样子，恐怕就会完全反过来劝我了。）"
+sfx /swoop.wav
+char nothing fade
+char 王泥喜 hide
+"不——{p15}总之，我想我现在该回去继续调查了……"
+char 优海 hide
+"啊，好的。{p15} {f}祝你一切顺利，王泥喜！"
+char 王泥喜 hide
+"谢——{p15}谢谢您……"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+goto endconversation
+
+label secondconversationphoenix
+flag phone3 thirdconversationphoenix
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone1
+mus 06 - Phoenix Wright - Objection! 2001.ogg
+set _music_loop 06 - Phoenix Wright - Objection! 2001loop.ogg
+char Phoenix hide
+"喂，王泥喜。{p20}{n}出什么事了吗？"
+char 王泥喜 hide
+"啊……{p30} 没、没什么。{n}{c099}（这次最好真的是他……）"
+char Phoenix hide
+"哦？这么说你很快就能过来跟我们汇合了？"
+char 王泥喜 hide
+"{sfx/Ding.ogg}{f}{s 5 5}啊！我——{p15}我说漏嘴了，我手头的案子还有{p20}{n}大把事情要忙呢！"
+char Phoenix hide
+"这么说，你没法在一天之内把案子了结掉？"
+char 王泥喜 hide
+"是——{p15}是啊……{p20} 今天的情况变得有点失控了。{n}还有几个没解开的疑点需要我查清楚。"
+char Phoenix hide
+"没解开的疑点？{sfx/Key.ogg}{f}比如……？"
+char 王泥喜 hide
+"呃——{p20}嗯，这个嘛……{p25} 我有种直觉，搞不好整件事其实是一起{sfx/Shing.ogg}{f}{s 8 8}越狱案！"
+char Phoenix hide
+"一起……{sfx/Dunnn.ogg}{f}{s 10 10}{c900}越狱案{c}？"
+char 王泥喜 hide
+"对！他们帮绍平越了狱，而且用的手段是{f}陷害审判长，把谋杀绍平的罪名栽赃给他！"
+char Phoenix hide
+"……{p20} 这可不好说……{p30}{n}听起来未免有点太牵强了。"
+"真的会有人为了掩盖越狱，专门去伪造一起谋杀案吗？"
+"也许你该{sfx/oops.wav}{s 5 5}重新梳理一下这个推理了，王泥喜。"
+char 王泥喜 hide
+"呃……{p30} 我再看看吧。{p20}{n}我还想再深挖一下线索。"
+char Phoenix hide
+"好吧。{p20} 那“他们”指的又是谁？"
+char 王泥喜 hide
+"谁{sfx/Ding.ogg}{f}是谁？"
+char Phoenix hide
+"你刚才说‘{sfx/Key.ogg}{f}{c900}他们{c}帮绍平越了狱’。{p20}{n}‘他们’到底是谁？"
+char 王泥喜 hide
+"啊——{p15}啊……{p20}这个我也得查……"
+char Phoenix hide
+"好了，赶紧把这个案子结了吧。"
+char 王泥喜 hide
+"我尽力。"
+char Phoenix hide
+"你可得{s 5 5}赶紧过来！{p15}{n}你不想看看世界上最大的{f}茧吗？"
+char 王泥喜 hide
+"当——{p15}{sfx/Ding.ogg}{f}{s 5 5}当然想！"
+char Phoenix hide
+"那我期待很快见到你！{p15}{n}就让看茧这个念头{s 5 5}推着你往前走吧，王泥喜！"
+"我是说，想想你能用它做出多少{sfx/Key.ogg}{f}毒药！{p20}{n}好了，回头再聊。"
+char 王泥喜 hide
+"好，回头见……"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+char 王泥喜 hide
+"{c099}(……{p20}等等，他怎么不说说能用那个茧做出多少{sfx/Key.ogg}{f}{c900}解药{c}？)"
+goto endconversation
+
+
+label secondconversationtrucy
+flag phone3 thirdconversationtrucy
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone2
+mus Trucy's theme.ogg
+set _music_loop Trucy's themeloop.ogg
+char 美贯 hide
+"[�|$*�!&$$�]"
+char 王泥喜 hide
+"呃……"
+char 美贯 hide
+"那是波尔吉尼亚语里的{sfx/Ding.ogg}{f}{s 5 5}“你好”，小喜！"
+char 王泥喜 hide
+"那呃，{p20} ]|$*!$&$ 也给你。"
+char 美贯 hide
+"{sfx/Smack.ogg}{s 8 8}不对，小喜！"
+"是 [|$*!&$$]，不是 ]|$*!$&$！"
+"天哪，{p15}你学语言真是没一点天赋……"
+char 王泥喜 hide
+"{c099}（异——{sfx/Shing.ogg}{f}{s 8 8}异议あり！）"
+char 美贯 hide
+"那，你今天能飞过来吗？"
+char 王泥喜 hide
+"对——{p15}对不起，不行……{p20}我没能在一天之内结案。"
+char 美贯 hide
+"{f}{s 5 5}啊——！！{p15}可是我想和你一起去参加{s 8 8}波尔吉尼亚月亮节啊！"
+char 王泥喜 hide
+"我——{p15}看来只能等明年了……"
+char 美贯 hide
+"你是说等下一次的{sfx/Key.ogg}{f}28年后。{p20}{n}等它再出现的时候。"
+char 王泥喜 hide
+"{sfx/Shock.ogg}{s 8 8}28年？！"
+char 美贯 hide
+"根据波尔吉尼亚神话，他们的{sfx/Key.ogg}{f}{c900}月亮女神{c}得花那么长时间才能找到{f}{c900}壁虎王子！{c}"
+char 王泥喜 hide
+"真——{p15}{s 5 5}真的吗？"
+char 美贯 hide
+"嗯……{p20}我买了本讲这个的儿童读物……"
+"我唯一能认出来的词就是 [*$|*!$$]，所以我对这个神话的理解基本是靠看图猜出来的！"
+char 王泥喜 hide
+"{c099}（什么样的图会涉及壁虎王子啊？）"
+char 美贯 hide
+"当然，我可能把别的部分理解错了……{p20}也许是每{sfx/Ding.ogg}{f}28天一次？"
+char 王泥喜 hide
+"{c099}（……{p20}肯定不是。{p15}{n}那样才说得通。）"
+char 美贯 hide
+"不管怎样，{f}快点处理你的案子！"
+"说不定你至少还能赶上看到他们把东西全拆下来。"
+char 王泥喜 hide
+"也——{p15}也许吧……"
+char 美贯 hide
+"我{sfx/Ding.ogg}{f}{s 5 5}就知道，那个叫安挞番的女人，根本不像我这么会当助手！"
+"要是当时有我陪着你，{s 5 5}案子肯定早就结了。"
+char 王泥喜 hide
+"也——{p15}也许吧……{p20}这我倒是不怀疑，美贯。"
+char 美贯 hide
+"你想想，如果当时我在场，{f}会怎么做。"
+"那你{s 5 5}肯定一下子就把案子解决了！"
+char 王泥喜 hide
+"……{p20}你会把证物一股脑全塞进你的{f}神奇魔术裤里，{p20}然后我就再也别想见到了。"
+char 美贯 hide
+"说得对。{p20} ……{sfx/Ding.ogg}{f}不过还是试试看吧！"
+char 王泥喜 hide
+"……{p20}好吧。{p15}我这就去试试。"
+char 美贯 hide
+"真——{p15}{sfx/Ding.ogg}{f}真的吗？{p15}{n}{c090}{f}嘿，爸爸！{p15}我觉得我们终于说动小喜了！"
+char 王泥喜 hide
+"……{p20}*叹气*"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+goto endconversation
+
+label secondconversationthalassa
+flag phone3 thirdconversationthalassa
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone3
+mus Thalassa's theme.ogg
+char 优海 hide
+"喂？"
+char 王泥喜 hide
+"唉……{p20}优——{p15}{s 5 5}优海。"
+char 优海 hide
+"{f}你好，王泥喜！{p15}{n}庭审怎么样了？"
+char 王泥喜 hide
+"不——{p15}{s 8 8}不太顺利。{p15}{n}又推迟了一天……"
+"所以我{s 8 8}还不能马上飞过去。"
+char 优海 hide
+"……{p20}{sfx/Key.ogg}{f}王泥喜。"
+"咱们虽然最近才相认，可我终究是你母亲，而且"
+"我觉得你不该对我{sfx/Ding.ogg}{f}撒谎。"
+char 王泥喜 hide
+"什——{p15}{sfx/Shock.ogg}{s 10 10}什么？！"
+char 优海 hide
+"{sfx/Ding.ogg}{f}你干嘛这么吃惊？"
+"就算我以前不知道，可我身上流了这么多年的格拉马耶血统，"
+"所以别人紧不紧张，我一直都能轻易察觉。"
+"再说，我以前是{f}盲人，{n}只能靠别人的语调来判断。"
+"你和美贯能靠一个人的{f}肢体语言看出紧张，"
+"可我能靠那个人的{f}语调听出来……"
+"……{p20}所以你刚才在{s 5 5}撒谎，我听得一清二楚。"
+char 王泥喜 hide
+"{c099}（厉——{p15}厉害……）"
+char 优海 hide
+"好了，快告诉我，庭审{f}到底怎么样了。"
+char 王泥喜 hide
+"我——{p15}我……我{sfx/Ding.ogg}{f}{s 8 8}赢了！"
+char 优海 hide
+"那太{f}好了！"
+char 王泥喜 hide
+"结果查出来，那其实是罪犯们策划的一场{f}越狱，"
+"他们把它伪装成了审判长犯下的{f}谋杀案。"
+char 优海 hide
+"原来是这样……{p30}{n}那你一开始为什么要对我{f}撒谎？"
+char 王泥喜 hide
+"呃……{p30}我{s 5 5}有点想自己在这边再多待一会儿。"
+char 优海 hide
+"所以你想{f}{c900}一个人{c}待着……"
+char 王泥喜 hide
+"{sfx/Ding.ogg}{f}{s 8 8}啊！{p15} {f}不是！{p15}{n}不是我不想和你们待在一起……"
+char 优海 hide
+"哦。{p20}{n}那是{f}成步堂和{f}美贯？"
+char 王泥喜 hide
+"呃……{p30}是——{p15}{s 5 5}是啊。"
+char 优海 hide
+"可他们那么{f}有趣、那么有活力！"
+"也是，跟他们住上一阵子，说不定就会觉得……{p20}有点累。"
+"尤其是像你这样性子比较……{n}{p20}{sfx/Key.ogg}{f}内敛的人。"
+char 王泥喜 hide
+"是——{p15}是啊……{p20} 我只是想稍微离他们远一点。{p20} 仅此而已。"
+char 优海 hide
+"我理解。{p20}但你要尽快{f}飞过来，好吗？"
+char 王泥喜 hide
+"好——{p15}好的。{p20}当然。"
+char 优海 hide
+"很好。{p20}别担心，我{f}不会告诉成步堂或美贯的。"
+char 王泥喜 hide
+"谢谢。"
+char 优海 hide
+"回头再聊，王泥喜。"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+goto endconversation
+
+label thirdconversationphoenix
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone1
+mus 06 - Phoenix Wright - Objection! 2001.ogg
+set _music_loop 06 - Phoenix Wright - Objection! 2001loop.ogg
+char Phoenix hide
+"喂，王泥喜。{p20}{n}那边情况怎么样？"
+char 王泥喜 hide
+"唉，又来这套……"
+char Phoenix hide
+"哈哈，是吗……{p30}{n}查到什么新线索了吗？"
+char 王泥喜 hide
+"至少你的答录机留言毫无新意。"
+char Phoenix hide
+"讲讲看。"
+char 王泥喜 hide
+"我只希望这条{sfx/Smack.ogg}{s 8 8}蠢留言能短一点！"
+char Phoenix hide
+"那你确实该从这方面好好查查。"
+char 王泥喜 hide
+"是是是，你赶紧说完……"
+char Phoenix hide
+"哦，对了{sfx/Ding.ogg}{f}{s 5 5}王泥喜？"
+char 王泥喜 hide
+"我知道，'请在哔声后留言'是吧——{p20}{next}"
+char Phoenix hide
+"这次是{f}我本人。"
+char 王泥喜 hide
+"{sfx/Shock.ogg}{f}{s 10 10}哇啊啊啊！！"
+char Phoenix hide
+"拜托，王泥喜。{p20}你真听不见背景里{n}美贯和优海的声音吗？"
+char 王泥喜 hide
+"听——{p15}不到……{p20} {n}但你为什么老是{s 8 8}捉弄我啊？！"
+char Phoenix hide
+"因为好玩又容易啊。"
+char 王泥喜 hide
+"请你别——{p15}{s 5 5}别这样了……"
+char Phoenix hide
+"{sfx/Ding.ogg}{f}{s 5 5}才不要！"
+char 王泥喜 hide
+"{sfx/Smack.ogg}{s 8 8}成步堂先生……！"
+char Phoenix hide
+"至少我很坦诚，{n}没给你虚假的安全感。"
+char 王泥喜 hide
+"……{p20}我……{p20}这么说倒也是。"
+char Phoenix hide
+"对了，你不是说有什么{f}事情要告诉我吗？"
+char 王泥喜 hide
+"哦对…… {p15}{c099}（我完全忘了！）"
+char Phoenix hide
+"案子进展得怎么样了？"
+char 王泥喜 hide
+"挺怪的……{p15} 为一个连环杀手辩护，{n}总觉得哪里不太对劲。"
+char Phoenix hide
+"别被先入为主的观念蒙蔽了双眼。"
+char 王泥喜 hide
+"可确实有太多不利于绍平的证据了……"
+char Phoenix hide
+"照这么说的话，{n}当时不利于{n}{f}我、{f}王都楼、{n}{f}真琴、{f}土武六还有{f}审判长的证据，可也多得是啊。"
+"但那些以前也没能难倒你，不是吗？"
+char 王泥喜 hide
+"我——{p20}{s 5 5}我知道，可是我还是觉得……{p25}{n}唉，我真不知道该怎么形容。"
+char Phoenix hide
+"放轻松点。{p20}你要是一直这样紧绷，{n}不管是搜查还是上庭都办不好案的。"
+"做个深呼吸，找回你的自信与从容。"
+char 王泥喜 hide
+"好——{p15}好的……"
+char Phoenix hide
+"曾经有人对我说过，{n}律师的使命就是{f}{c900}给人们带来笑容{c}。"
+char 王泥喜 hide
+"笑——{p15}{sfx/Ding.ogg}{f}{s 5 5}笑容！？"
+char Phoenix hide
+"没错。"
+"不管局势有多绝望，你都要为了{n}委托人{f}保持微笑，{n}坚持战斗到{sfx/Key.ogg}{f}{c900}最后一刻{c}。"
+char 王泥喜 hide
+"啊……{p20}我想我有点明白了……"
+char Phoenix hide
+"这就对了。{n}{p15}那意思就是说，你很快就能把案子办结，{n}然后{sfx/Ding.ogg}{f}飞过来跟我们碰头了！"
+"这里的国家动物园里，波尔吉尼亚豹猫{n}一个月才叫一次，{p15}{n}就在{s 5 5}两天后哦！"
+"我知道你肯定不想错过的。"
+char 王泥喜 hide
+"是——{p15}是不想……{p20}我会尽全力的。"
+char Phoenix hide
+"太棒了。{p15}{f}祝你好运，王泥喜君！"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+char 王泥喜 hide
+"{c099}（律师的使命就是{f}{c900}微笑{c}……{p25}唔……{p20}{n}唉，不管了，先回去继续搜查吧。）"
+goto endconversation
+
+label thirdconversationtrucy
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone2
+mus Trucy's theme.ogg
+set _music_loop Trucy's themeloop.ogg
+char 王泥喜 hide
+"喂，美贯。{p15}是我……{p20}王泥喜。"
+char 美贯 hide
+"你——{p15}{s 5 5}阿波……"
+char 王泥喜 hide
+"……"
+char 美贯 hide
+"……"
+char 王泥喜 hide
+"{sfx/Key.ogg}{f}怎么了吗，美贯？"
+char 美贯 hide
+"爸爸他……{p20}{f}已经把审判长的事都告诉我了。"
+char 王泥喜 hide
+"这样啊……{p20}嗯，我正接手这起案子呢，{n}一定要抓到杀害他的凶手。"
+char 美贯 hide
+"嗯——{p15}嗯……{p20}你可绝对{sfx/Smack.ogg}{s 10 10}要把那家伙绳之以法啊！"
+char 王泥喜 hide
+"放心吧，包在我身上。"
+char 美贯 hide
+"{sfx/Ding.ogg}{f}{s 5 5}太棒了！"
+char 王泥喜 hide
+"{c099}（呼，听上去她精神好点了……）"
+char 美贯 hide
+"{sfx/Ding.ogg}{f}哼，别以为我没看出来。"
+char 王泥喜 hide
+"看出来什么……？"
+char 美贯 hide
+"你刚才叫自己{sfx/Key.ogg}{f}“小喜”了！"
+char 王泥喜 hide
+"……{p20}{sfx/Shock.ogg}{s 8 8}啊！{p15}还真是！{n}{c099}（这下她永远都不会放过这个了！）"
+char 美贯 hide
+"那么，{sfx/Key.ogg}{f}{c900}小喜{c}，你什么时候过来这边？"
+char 王泥喜 hide
+"等我结案之后……{p20}{n}但我不确定什么时候能结。{n}{p15}这个案子相当复杂。"
+char 美贯 hide
+"{f}{s 5 5}啊……{p15}那我给你点{sfx/Ding.ogg}{f}动力怎么样？"
+char 王泥喜 hide
+"……{p20}我听着觉得不太妙。"
+char 美贯 hide
+"首先，你得把{f}钱包拿出来。{p15}{n}你带着呢，对吧？"
+char 王泥喜 hide
+"嗯，就在我口袋里。"
+char 美贯 hide
+"好。{p15}把手伸进口袋，掏出来。"
+char 王泥喜 hide
+"{c099}（她到底想干嘛……？）"
+"好，掏出来了……{p20}等——{p15}{sfx/Shock.ogg}{f}{s 10 10}等一下！{p15}{n}这——{p15}{s 8 8}这是……！"
+sfx /evidenceshoop.wav
+ev rheabusinesscard name=businesscard x=185
+pause 80 script
+sfx /evidenceshoop.wav
+delete name=businesscard
+char 美贯 hide
+"看来我的{sfx/Shing.ogg}{f}魔术奏效了！"
+char 王泥喜 hide
+"美——{p15}美贯，{s 8 8}我钱包呢！{p20}{n}我{s 8 8}找不着了！"
+char 美贯 hide
+"别担心。{p20}它跟我在一起呢，在波尔吉尼亚，{n}安全得很！{sfx/Ding.ogg}{f}"
+char 王泥喜 hide
+"可——{p15}{s 8 8}可我今早还从钱包里{n}掏钱买{f}零食了啊！"
+"这么点工夫，你怎么可能{n}把我的钱包偷走？！"
+char 美贯 hide
+"想知道答案，{n}还想拿回你的{f}钱包的话……"
+"{s 8 8}那就把案子结了，{n}然后{sfx/Ding.ogg}{f}去波尔吉尼亚！"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+char 王泥喜 hide
+"……{p20}*叹气*{p15}人都跑到大西洋对岸了，{n}还能这么耍我……"
+goto endconversation
+
+label thirdconversationthalassa
+fg Phone0A
+pause 5 script
+fg Phone0B
+pause 5 script
+fg Phone0C
+pause 5 script
+fg Phone0D
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+pause 60 script
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+fg Phone3
+mus Thalassa's theme.ogg
+char 优海 hide
+"喂？"
+char 王泥喜 hide
+"嗨……"
+char 优海 hide
+"嗨，王泥喜。{p15}{n}成步堂把事情的经过都告诉我了。{n}{p20}{n}我觉得这太{f}可怕了。"
+char 王泥喜 hide
+"是啊……{p20}我也这么觉得。"
+char 优海 hide
+"你是在给那个{n}被指控{sfx/Key.ogg}{f}杀害审判长的人辩护，{n}对吧？"
+char 王泥喜 hide
+"{s 5 5}嗯。"
+"我要……{p20}我一定要{s 8 8}揪出杀害审判长的凶手，{n}然后{sfx/Smack.ogg}{s 10 10}让他伏法！"
+char 优海 hide
+"我{s 7 7}相信你做得到。"
+char 王泥喜 hide
+"{c099}（{s 5 5}嗯？{p15}我——{p15}我想……{p20}{n}她声音里好像透着一丝紧张……{p20}{n}还是别的什么……）"
+"嗯……{p20}优——{p15}优海，{n}是不是有什么事让你放心不下？"
+char 优海 hide
+"{sfx/Ding.ogg}{f}{s 5 5}啊……！……{p20}{n}有时候我会忘记，别人身上也流着格拉马耶的血。"
+char 王泥喜 hide
+"所以，你是在担心什么事。"
+char 优海 hide
+"……{p30}{sfx/Key.ogg}{f}{c900}就是{c}你。"
+char 王泥喜 hide
+"{sfx/Ding.ogg}{f}哎？！{p15} 可——{p15}{n}可我接的案子全都是杀人审判啊……"
+"你怎么比平时还要担心我？"
+char 优海 hide
+"这起案件……{p30} {n}和那个{f}神秘半身像连环杀人案{n}彻底交织在一起了，对吧？"
+char 王泥喜 hide
+"没——{p15}没有啦……"
+char 优海 hide
+"那就意味着这场审判{f}{c900}关系重大{c}。"
+"也许你的委托人并不是当年的那个连环杀手，{n}真正的{f}凶手至今还在逍遥法外{s 7 7}。"
+"那么对他来说最大的威胁……{p20} {n}就是{sfx/Ding.ogg}{f}{s 5 5}你。"
+"而且考虑到他是个连环杀手，{n}我不觉得他在{f}{s 7 7}除掉你这件事上{n}会有丝毫犹豫。"
+"不仅如此，除了凶手本人，{n}恐怕还有其他人不希望真相大白，{n}他们一样会对你不利。"
+char 王泥喜 hide
+"我——{p15}{s 5 5}我知道了……"
+char 优海 hide
+"要是你因为自私决定在家里多留几天，"
+"而导致我没能和我这唯一的儿子相知相伴……"
+"……{p20} 我可不会{sfx/Ding.ogg}{f}原谅你的。"
+char 王泥喜 hide
+"……{p15}{sfx/Ding.ogg}{s 5 5}！……{p20} 我保证，{n}几天后我一定会平平安安抵达波尔吉尼亚！"
+"别担心……{p30}妈——{p15}{sfx/Key.ogg}{f}{s 5 5}妈妈。"
+char 优海 hide
+"{sfx/Ding.ogg}{f}{s 5 5}！"
+char 王泥喜 hide
+"{sfx/Smack.ogg}{f}{s 8 8}啊！"
+mus
+char Phone hide
+sfx /bip.wav
+"{c090}咔哒{p30}{next}"
+char 王泥喜 hide
+"{c099}(我——{p15}我还以为那么叫不会觉得尴尬呢。{p20}{n}看来是我错得离谱……)"
+goto endconversation
+
+label 不打电话
+char 王泥喜 hide
+"{c099}(现在可不是跟家里人闲聊的时候……{p30}我得集中精力救出我的委托人。)"
+goto endconversation
+
+label endconversation
+endmacro

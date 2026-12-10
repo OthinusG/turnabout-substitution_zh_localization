@@ -1,0 +1,427 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Jake
+startcourt
+
+witness
+char Jake 
+"{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+char Jake 
+"{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+char Jake 
+"{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+char Jake 
+"{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+"而这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+char Jake 
+"{emad}所以那个亡命之徒有罪……{n}不然我就不是得克萨斯人！"
+mus
+defense
+char apollo
+"{enormal-nobrac}……{p30}这么说，您是认了？"
+mus
+witness
+char Jake 
+"{emad}{sfx/gunshot2.wav}{f}你说什么……？！{p30}{n}{enormal}在得克萨斯，光凭这个就能毙了你！"
+helper
+char Rhea e=aide
+"或者用{sfx/Key.ogg}{f}电锯把你{n}大卸八块。"
+prosecutor
+char poole
+"我们是来裁定被告有罪的，{n}不是来证明“刑警”罪门是个{n}冒牌货的。"
+witness
+char Jake 
+"{enormal}当心点，老姐。"
+"不在牛群里的公牛{n}可不一定守规矩。"
+prosecutor
+char poole
+"哼。{p30}{n}你没听说过也不奇怪，{n}不过这是我最后一场审判了……"
+"{sfx /Smack.ogg}{f}{s 10 10}我可以对你为所欲为，{n}毫无顾忌！"
+helper
+char Rhea e=aideserious
+"嘿，法介，只要警方和{n}检察官互相掐起来，{n}他们就没空对付罪幸绍平了！"
+char apollo hide
+"{c099}（但愿如此吧……）"
+witness
+char Jake 
+"{enormal}看来这会是一场狂野之旅。{n}这里从来不会无聊。"
+judge
+char G.Strings
+"那么，这场{n}牛仔竞技该开场了！"
+
+set wrongevidence1
+
+pause 20
+witness
+char Jake
+fg Cross-ExaminationAnim fade
+nt
+"{n}{c900}{center}——绝对是他，老兄。"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+label start
+cross jaketestimony1
+
+statement jake1A
+witness
+char Jake 
+"{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+
+statement jake1B
+witness
+char Jake 
+"{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+
+statement jake1C
+witness
+char Jake 
+"{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+
+statement jake1D
+witness
+char Jake 
+"{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+
+statement jake1E
+witness
+char Jake 
+"{enormal}这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+endcross
+
+label comments
+set _cr_button true
+helper
+char Rhea e=aideserious
+"{sfx/Key.ogg}{f}你不觉得奇怪吗？那个想当科学搜查官的家伙{n}居然没来。{p30}有点不对劲……"
+char apollo hide
+"嗯，我也有同感。{n}希望茜没事。"
+"……{p30}但现在，我们得{n}集中精力对付这家伙。"
+"之前听成步堂先生提起过他，{n}一个刚复职的临时刑警，{n}对案子居然这么了解……"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}{f}他可是前警察局长。"
+char apollo hide
+"想从他的证词里{n}找出矛盾，恐怕不容易。"
+"{c099}（可要是罪幸绍平真是无辜的，{n}就一定能找到！）"
+set _cr_button false
+goto start
+
+label press jake1A
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}您说的{sfx /Ding.ogg}“座驾”{p30}{ethinking-nobrac}是指他的车，对吧？"
+witness
+char Jake 
+"{enormal}看来咱们这只小长耳兔{n}功课还没做足啊。"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}我、我做足了！只是……{p40}{n}还不太习惯您那种……{p40}{n}说话方式。"
+witness
+char Jake 
+"{enormal}你踏上得克萨斯的第一步，就会踩进陷阱，{n}老兄。"
+judge
+char G.Strings
+"请回答问题，{n}刑警。"
+witness
+char Jake 
+"{enormal}没错，就是受害人的车。"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Key.ogg}{f}可这不奇怪吗？"
+"{enormal-nobrac}毕竟，这跟罪幸绍平{n}一贯的作案手法对不上啊！"
+"所以这恰恰说明，这起谋杀{n}并非预谋。"
+witness
+char Jake 
+"{emad}{sfx/gunshot2.wav}{f}别急着下结论，{n}小鬼。"
+char Jake 
+"{enormal}我们的小推论{n}大概就是这么回事……"
+"受害人被撞到车上{n}，当场失去意识，"
+"这一撞触发了汽车警报。"
+"罪幸绍平必须抓紧时间，{n}所以才改用汽车，{n}没使他一贯的手法。"
+"就算他没打算用车杀他，{n}也不代表他没打算杀他！"
+prosecutor
+char poole
+"我得说，你干得比{n}我预想的要好，{n}刑警。"
+witness
+char Jake 
+"{enormal}这是我的本职工作，老姐。"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}嘿，要是直秤算老姐，{n}你算小鬼，那我{n}算什么呀！"
+char apollo hide
+"别引起他注意，{n}你就有希望不用知道了。"
+helper
+char Rhea e=aideserious
+"{sfx /Smack.ogg}{f}要知道，有些女孩子{n}就喜欢粗犷的西部长相呢。"
+char apollo hide
+"{c099}（而有些女孩子就喜欢{n}脚踏实地的男人。）"
+prosecutor
+char poole
+"那你是怎么知道{n}死亡时间的？"
+setflag jakepressA
+flag jakepressA AND jakepressB AND jakepressC AND jakepressD AND jakepressE judjesquestion
+resume
+
+label press jake1B
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{ethinking-nobrac}澄清一下，您的意思是……"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}“述之的车警报通知了{n}警方，我们因此知道了{n}死亡时间”。"
+witness
+char Jake 
+"{enormal}你脑袋上那对角长得不错啊，{n}小鬼。"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Ding.ogg}{f}但罪幸绍平怎么知道{n}汽车警报会通知警方？"
+"{enormal-nobrac}有这种功能的车可不多。"
+witness
+char Jake 
+"{enormal}{sfx /Ding.ogg}{f}也许是警方接电话的时候？"
+"如果我是个不法之徒，{n}“警察”可不是我喜欢的词。"
+defense
+char apollo
+"{enormal-nobrac}我明白了……{p90}{ethinking-nobrac}{sfx /Ding.ogg}{f}有意思。"
+prosecutor
+char poole
+"……我得夸你一句，{n}天线头。"
+"那真是最令人信服的{sfx /Smack.ogg}{f}装-{sfx /Smack.ogg}{f}傻-{sfx /Smack.ogg}{f}" 
+"-让-{p30}-检-{sfx /Smack.ogg}{f}方-{n}{sfx /Smack.ogg}{f}轻-敌-{sfx /Smack.ogg}{f}的计谋了……"
+"{sfx /Smack.ogg}{s}但我不会上当！"
+defense
+char apollo
+set _speaking dc
+"{esweats-nobrac}{c099}（我是该闭嘴，保住这份虚假的尊重，{n}还是开口争取一点真正的尊重？）"
+prosecutor
+char poole
+"请继续。{n}还有别人可能{n}犯下这桩罪行吗？"
+setflag jakepressB
+flag jakepressA AND jakepressB AND jakepressC AND jakepressD AND jakepressE judjesquestion
+resume
+
+label press jake1C
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}你凭什么这么肯定？"
+witness
+char Jake 
+"{emad}你觉得凌晨1点的墓地{n}能看见几个人？"
+char Jake 
+"{enormal}反正我一个都没见过。"
+judge
+char G.Strings
+"我也是。"
+"当然，也可能是因为我{n}从来不会凌晨一点{n}跑去墓地闲逛……"
+prosecutor
+char poole
+"就算真有别人{n}在那儿，可能性也微乎其微……"
+"{sfx /Ding.ogg}{f}可现场根本没有第三个人的痕迹！"
+"没有指纹，没有血迹，什么都没有……"
+"要证明存在第三个人，{n}是辩方的责任，"
+"可他们当然{f}拿不出{n}证据。"
+"刑警，继续作证！"
+defense
+char apollo
+set _speaking dc
+"{esweats-nobrac}{c099}{sfx /Shock.ogg}（她连让我{n}反驳的机会都不给！{p90}……她说得一点没错，{n}可是……）"
+setflag jakepressC
+flag jakepressA AND jakepressB AND jakepressC AND jakepressD AND jakepressE judjesquestion
+resume
+
+label press jake1D
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}{sfx /Key.ogg}{f}罪幸绍平到底留下了什么样的{n}“痕迹”？"
+witness
+char Jake 
+"{enormal}{c900}指纹。{p20}{c}清清楚楚，{n}毫无疑问就是罪幸绍平的。"
+defense
+char apollo
+"{enormal-nobrac}可这些指纹也可能是栽赃的！"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+char poole
+"{sfx /Key.ogg}{f}谁栽的？{p30}现场只有{n}被害人和被告！"
+defense
+char apollo
+"{enormal-nobrac}我不是——{p30}{next}"
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s 5 5}{f}再说，栽赃指纹{n}可没那么容易。"
+defense
+char apollo
+"{enormal-nobrac}这也许——{p30}{next}"
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s 8 8}{f}况且，要栽赃指纹{n}可不是那么容易的事。"
+defense
+char apollo
+"我能——{esweats-nobrac}{p30}{next}"
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s 10 10}{f}你难道要指控这些无辜、{n}辛勤工作的警察{n}篡改证据吗？"
+"当然不能！{p40} {sfx/Bwaaah.ogg}{s 10 10}我绝不允许你这么做！"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{f}正义小弟，别乱扣帽子，{n}{n}尤其别冲着警方来！"
+defense
+char apollo
+"{enormal-nobrac}嘿！{p30}{n}那些疯狂的推测可都是直秤秀提出的。"
+prosecutor
+char poole
+"你接下来要说的那些疯狂推测，{n}我全都否定了。"
+defense
+char apollo
+"{enormal-nobrac}你怎么知道我要说——{p30}{next}"
+judge
+char G.Strings
+"{sfx /Bwaaah.ogg}{s 10 10}{f}都给我安静，你们两个！{p30}"
+"“指纹是罪幸绍平留下的”{n}总比“有人栽赃”来得简单……"
+"按被告心理档案里的{n}麦卡尼 斯坦伯格 测试报告，{n}这个说法最容易让人接受。"
+"所以，除非你们哪一方能拿出证据{n}推翻这个说法，{n}否则本庭目前就采信它。"
+prosecutor
+char poole
+"法官大人，检方手上的证据{n}全都支持这个说法。"
+defense
+char apollo
+"{enormal-nobrac}辩方……{p30}{esweats-nobrac}会{f}随时{n}向您汇报进展，法官大人。"
+prosecutor
+char poole
+"刑警，你们是在哪儿{n}发现被害人的？"
+witness
+char Jake 
+"{enormal}{sfx /Key.ogg}呵呵……"
+prosecutor
+char poole
+"……{sfx /Ding.ogg}{f}什么意思？"
+witness
+char Jake 
+"{enormal}真没想到，一只小长耳兔{n}就能把你耍得团团转，{n}老姐。"
+prosecutor
+char poole
+"{p60}……回答我的问题。"
+setflag jakepressD
+flag jakepressA AND jakepressB AND jakepressC AND jakepressD AND jakepressE judjesquestion
+resume
+
+label press jake1E
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}也就是说，罪幸绍平被发现的时候{n}{sfx /Key.ogg}{f}{c900}是昏迷的？"
+witness
+char Jake 
+"{enormal}我就是这么说的。"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Key.ogg}{f}那他怎么会昏迷？"
+witness
+char Jake 
+"{enormal}大概是杀了{n}那老家伙，冲击太大吧。"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（这话听着，怎么有点像{n}两天前那件事……）"
+"{edocument-nobrac}可这说不通啊。"
+"如果他真是个以虐杀为乐的连环杀手，{n}而述之先生是他的{n}第十三个目标——"
+"{econfident-nobrac}{sfx /Key.ogg}{f}那他为什么会有{n}那种反应？"
+prosecutor
+char poole
+"你的思路方向错了。"
+"你的思路跑偏了。他那么震惊，不是因为他{n}不敢相信自己干了什么。"
+"他震惊，是因为{sfx /Key.ogg}{f}{c900}他意识到自己跑不掉了{c}。"
+"罪幸绍平以前能一次次逃脱制裁，{n}靠的就是藏匿受害者尸体、"
+"销毁大量证据。"
+"可警察赶到时，他{n}才发现自己根本没时间{n}善后了。"
+"他这人，凡事都得{n}按计划走才行，"
+"一冒出意外因素，{n}他就扛不住那份压力。"
+judge
+char G.Strings
+"这么一说，{n}我觉得挺有道理。"
+setflag jakepressE
+flag jakepressA AND jakepressB AND jakepressC AND jakepressD AND jakepressE judjesquestion
+resume
+
+label none
+is wrongevidence 1 wrongevidence1
+
+label wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+defense
+char apollo
+"{epointing-nobrac}这份证据明摆着——{p30}{next}"
+witness
+char Jake 
+"{emad}{sfx /Ding.ogg}{f}等等，小子。{n}你是在说我撒谎？"
+defense
+char apollo
+"{enormal-nobrac}呃，倒不算撒谎，{n}只是——{p30}{next}"
+witness
+char Jake 
+"{emad}{sfx/gunshot2.wav}{f}要搁得克萨斯，{n}光凭这个就能把你毙了！"
+judge
+char G.Strings
+"行了行了，先别急着定罪，{n}听听正义小弟怎么说。{n}你的证据呢？"
+defense
+char apollo
+"{esweats-nobrac}是……{p50}就是这个，法官大人。"
+judge
+char G.Strings
+"{enormal(blink)}{p40}……{f}砰！"
+sfx /gunshot2.wav
+penalty -20
+is penalty 0 gameover
+helper
+char Rhea e=aide
+"这位刑警的{n}影响力，未免也太大了点。"
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label judjesquestion
+mus
+clear
+script scene85

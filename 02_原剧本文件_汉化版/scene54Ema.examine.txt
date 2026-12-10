@@ -1,0 +1,150 @@
+#-version-1
+label top
+bg ts/1stringsoffice
+
+examine
+region 75 50 22 35 bust
+region 485 75 15 20 goldenplate
+region 0 10 70 75 books
+region 100 10 75 85 windowA
+region 185 10 83 85 windowB
+menu scene54Ema
+
+label bust
+char apollo hide
+"看看这半身像……{n}电话……什么的，{n}还真跟高旋草长得一模一样。"
+char Rhea fade e=normal
+"你说得很对——才怪。{n}这跟高旋草一点关系{n}都没有。"
+"真不敢相信你居然觉得{n}这玩意儿像列奥尼达。"
+char apollo hide
+"本来就是列奥尼达啊。{n}而且这话还是你自己说的！"
+char Rhea e=normal
+"噢，也对哦……"
+char apollo hide
+"不过，想象一下高旋草首席法官{n}率领300名斯巴达勇士{n}对抗邪恶的薛西斯王庞大的波斯军队"
+"确实有点奇怪。"
+char Rhea e=mad
+"王泥喜，{n}你要是再提一次那部斯巴达电影，{n}我就取消约会。"
+char apollo hide
+sfx /shock.ogg
+"什么！？这太疯……{p50}{c099}（哇，{n}差点脱口而出。）{n}{c}呃，没什么。"
+char Rhea e=smiling1
+"乖孩子，法介。"
+char apollo hide
+"{c099}{s}（等等，我一开始什么时候{n}答应要去约会了！？{sfx/shock.ogg}）"
+char nothing
+goto top
+
+label goldenplate
+char apollo hide
+"“480才是真正的政变！他是个罪犯！”"
+char Rhea fade e=mad
+"上面写了什么，我们早就知道了，{n}法介。"
+char apollo hide
+"是啊，不过我……{p25}觉得你可能{n}想复习一下。"
+char Rhea e=normal
+"可最开始是我弄明白{n}那是什么意思的。"
+char apollo hide
+"噢，也对。{c099}{n}（还是换个话题吧。）"
+"话说回来，谁能想到{n}这密码指的是{n}高旋草的儿子呢？"
+char Rhea e=normal
+"是我想到的。"
+char apollo hide
+"什么？不对，明明是我{n}弄清楚的。"
+char Rhea e=mad
+"哎呀，我早就解出来了，{n}只是把说出来的机会{n}让给你而已。"
+char apollo hide
+"不对，我觉得你根本没解出来。你就是{n}不想承认我自己{n}弄明白了一些事情。"
+char Rhea e=mad
+"你搞错了。"
+char apollo hide
+"不，我没搞错。"
+char Rhea e=mad
+"……{p70}好吧，你赢了。是你{n}弄明白的。"
+"那么，为这么蠢的事情{n}吵一架，{n}真的值得吗？"
+char apollo hide
+"……{p70}算了，不值得。"
+char Rhea e=normal
+"这就对了。"
+char apollo hide
+"{c099}（怎么感觉刚才那场争论{n}反倒是我输了？）"
+char nothing
+goto top
+
+
+label books
+char apollo hide
+char rhea e=sad
+"呃。法律书。{n}看着就让人头皮发麻。"
+"它们让我想起了前男友：{n}你把他们从记忆里抹掉，{n}因为你怕他们哪天又"
+"回来缠着你。我自己{n}把所有让我想起{n}前男友的东西都埋了。"
+pause 60 script
+char rhea
+"……{sfx/Key.ogg}当然，{n}不包括前面提到的男友本人。"
+"说真的，王泥喜律师也{n}该这么干。"
+"在学校读了那么多法律书，{n}你可能会觉得会想{n}办个小小的焚书派对吧。"
+char apollo hide
+"抱歉，我得打断一下你的比喻{p10}{next}"
+char Rhea e=mad
+"{sfx/Smack.ogg}这是明喻！"
+char apollo hide
+"是明喻没错，可这些书{n}绝对不是什么法律书。"
+"荷马的《伊利亚特》……《伊索寓言》……{n}柏拉图的《理想国》……{n}索福克勒斯的《俄狄浦斯王》……"
+"我看他简直就是个{n}希腊神话宅。"
+char rhea
+"我看你简直就是个{sfx/Ding.ogg}蠢货。"
+char apollo hide
+"说得也是……"
+char nothing
+goto top
+
+label windowA
+char rhea e=sad
+"多可怜啊，{n}这扇忧郁的窗户。"
+char apollo hide
+"{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+char Rhea e=mad
+"你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+"你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+char apollo hide
+"你这……现编动词的本事{n}还真是惊人。"
+char Rhea
+"我知道。"
+char apollo hide
+"我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+char Rhea
+"{sfx/Key.ogg}……"
+char apollo hide
+"这个……双关语不太好笑。"
+char Rhea
+"我知道。"
+char nothing
+goto top
+
+label windowB
+char rhea
+"多可怜啊，{n}这扇忧郁的窗户。"
+char apollo hide
+"{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+char Rhea
+"你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+"你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+char apollo hide
+"你这……现编动词的本事{n}还真是惊人。"
+char Rhea
+"我知道。"
+char apollo hide
+"我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+char Rhea
+"{sfx/Key.ogg}……"
+char apollo hide
+"这个……双关语不太好笑。"
+char Rhea
+"我知道。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

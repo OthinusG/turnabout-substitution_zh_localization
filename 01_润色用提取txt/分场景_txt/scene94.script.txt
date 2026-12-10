@@ -1,0 +1,359 @@
+================================================================================
+# 文件：scene94.script.txt（中英对照，共 89 条）
+================================================================================
+
+[scene94.script.txt:11] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}On the night of December 27th, Robert{n}Erlenmeyer was not preparing{n}to kill Judge Chambers...{p40}"
+[译文] "{ehandsondesk-nobrac}12月27日晚，罪幸绍平并没有{n}打算杀害述之审判长……{p40}"
+
+[scene94.script.txt:12] <对话>
+[原文] "{epointing-nobrac}{sfx /Shing.ogg}{f}He was about to be killed by the{n}{c900}real Mysterious Bust Killer{c}!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}他才是要被{c900}真正的神秘半身像杀手{c}{n}杀害的那个人！"
+
+[scene94.script.txt:13] <对话>
+[原文] "{ethinking-nobrac}The fact that every detail{n}of the crime scene besides{n}the photos matches"
+[译文] "{ethinking-nobrac}除了照片，案发现场的{n}每个细节都符合连环杀手的"
+
+[scene94.script.txt:14] <对话>
+[原文] "the serial killer's usual{n}M.O. proves it wasn't just{n}a copycat."
+[译文] "一贯作案手法，{n}这说明凶手不只是模仿犯。"
+
+[scene94.script.txt:15] <对话>
+[原文] "{enormal-nobrac}Plus, the photographs{n}match up if Erlenmeyer really{n}is the intended victim."
+[译文] "{enormal-nobrac}而且，如果罪幸绍平真是{n}预定的受害者，这些照片{n}就说得通了。"
+
+[scene94.script.txt:18] <对话>
+[原文] "{epointing-nobrac}{sfx /Shing.ogg}{f}Not only is Erlenmeyer innocent{n}of this murder...{p60} but also {sfx/Dunnn.ogg}{f}{s 15 15}every{n}other Mysterious Bust murder!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}罪幸绍平不仅在这起谋杀案中{n}是无辜的……{p60}而且{sfx/Dunnn.ogg}{f}{s 15 15}在所有其他{n}神秘半身像谋杀案中他也是无辜的！"
+
+[scene94.script.txt:21] <对话>
+[原文] "{prosecutor}{sfx /Shock.ogg}{f}{s 15 15}WHAAAT?!{p80}{n}{sfx /Smack.ogg}{s}That's utterly, completely insane!"
+[译文] "{sfx /Shock.ogg}{f}{s 15 15}什么？！{p80}{n}{sfx /Smack.ogg}{s}简直是一派胡言！"
+
+[scene94.script.txt:24] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}If my theory is so insane,{n}then {s 8 8}come and disprove it!"
+[译文] "{ehandsondesk-nobrac}既然我的理论这么荒唐，{n}那{s 8 8}你就来反驳啊！"
+
+[scene94.script.txt:25] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{c099}(I've {f}done it!{p20}{n}I've {f}turned the case around!)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（我{f}成功了！{p20}{n}我{f}把局面扳回来了！）"
+
+[scene94.script.txt:28] <对话>
+[原文] "{prosecutor}That's not the way things{n}work, rookie."
+[译文] "事情可不是这么运作的，菜鸟。"
+
+[scene94.script.txt:29] <对话>
+[原文] "I don't need to disprove that{n}theory, however, {s 8 8}I can and will{n}show you how {sfx/Smack.ogg}{s 8 8}ludicrous it is!"
+[译文] "用不着反驳，{n}不过，{s 8 8}我倒是可以好好{n}告诉你它有多{sfx/Smack.ogg}{s 8 8}荒唐！"
+
+[scene94.script.txt:30] <对话>
+[原文] "First of all, Erlenmeyer has{n}already confessed to{n}the crime."
+[译文] "第一，罪幸绍平已经{n}认罪了。"
+
+[scene94.script.txt:33] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}He's mentally unstable!"
+[译文] "{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}他精神状态很不稳定！"
+
+[scene94.script.txt:36] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}{f}Or is he? You can't ignore the{n}fact that he confessed to the{n}crime multiple times,"
+[译文] "{sfx /Ding.ogg}{f}是吗？可他{n}多次认罪这件事，你总不能视而不见吧，"
+
+[scene94.script.txt:37] <对话>
+[原文] "and was declared guilty{n}for those crimes in a court{n}of law."
+[译文] "况且法庭已经裁定他{n}犯有这些罪行。"
+
+[scene94.script.txt:38] <对话>
+[原文] "Plus, you've failed to present a{n}single piece of evidence that"
+[译文] "再说，你压根没拿出任何证据，{n}能证明凶手是被告以外的{n}其他人！"
+
+[scene94.script.txt:39] <对话>
+[原文] "Even you should have the mental{n}capacity to remember that you"
+[译文] "你自己也该记得吧，{n}你"
+
+[scene94.script.txt:40] <对话>
+[原文] "couldn't prove a third person{n}was at the cemetary."
+[译文] "根本证明不了当时墓地里{n}还有第三个人。"
+
+[scene94.script.txt:43] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Ding.ogg}{f}Well, for now..."
+[译文] "{ethinking-nobrac}{sfx /Ding.ogg}{f}嗯，就目前来说……"
+
+[scene94.script.txt:46] <对话>
+[原文] "{prosecutor}Do you expect us to wait{n}for you to receive an{n}epiphany from God?"
+[译文] "你指望我们干等着{n}你灵光一闪吗？"
+
+[scene94.script.txt:47] <对话>
+[原文] "Either you {f}can prove it or{n}you {f}can't."
+[译文] "你要么{f}拿得出证据，要么{f}拿不出。"
+
+[scene94.script.txt:48] <对话>
+[原文] "And finally...{p30} If Erlenmeyer was the{n}intended {f}victim, {sfx/Dunnn.ogg}{f}{s 10 10}why is he alive{n}and well while"
+[译文] "最后……{p30}如果罪幸绍平是{f}预定的受害者，{n}{sfx/Dunnn.ogg}{f}{s 10 10}为什么他还活着，"
+
+[scene94.script.txt:49] <对话>
+[原文] "Judge Chambers is in the next world?"
+[译文] "而述之审判长却去了另一个世界？"
+
+[scene94.script.txt:50] <对话>
+[原文] "And {sfx/Dunnn.ogg}{f}{s 10 10}why was Erlenmeyer found{n}in Chambers' blood with his{n}fingerprints on the steering wheel?"
+[译文] "反倒是述之审判长丢了性命？还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
+
+[scene94.script.txt:53] <对话>
+[原文] "{defense}{enormal-nobrac}{p50}...{sfx /Key.ogg}{f}Why indeed?"
+[译文] "{enormal-nobrac}{p50}……{sfx /Key.ogg}{f}是啊，为什么呢？"
+
+[scene94.script.txt:54] <对话>
+[原文] (原版无对应行)
+[译文] "{f}他明明记得的最后一件事，{n}就是在生物教室里{sfx/Ding.ogg}{f}和他的小白鼠{n}待在一起……"
+
+[scene94.script.txt:55] <对话>
+[原文] (原版无对应行)
+[译文] "……{p30}为什么却出现在{n}森骨墓园？"
+
+[scene94.script.txt:58] <对话>
+[原文] (原版无对应行)
+[译文] "他去那儿{s 8 8}就是为了杀述之审判长，{n}这还用问。"
+
+[scene94.script.txt:61] <对话>
+[原文] (原版无对应行)
+[译文] "{ehandsondesk-nobrac}可{sfx/Ding.ogg}{f}他怎么会知道{n}述之会在那儿？"
+
+[scene94.script.txt:64] <对话>
+[原文] "{f}Why did he turn up in{n}Forest Bones Cemetery,{n}when the last thing he remembers"
+[译文] "那得看{f}被害人{n}自己为什么去那儿了。"
+
+[scene94.script.txt:67] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}But {sfx/Ding.ogg}{f}how could he have{n}known that Chambers would{n}be there?"
+[译文] "{ehandsondesk-nobrac}正是如此。{p30}而被害人{n}那时在墓地……{p50}{sfx /Ding.ogg}{f}{c900}纯属偶然{c}。"
+
+[scene94.script.txt:68] <对话>
+[原文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}It was just a big accident!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}这纯粹是个天大的巧合！"
+
+[scene94.script.txt:71] <对话>
+[原文] "{prosecutor}An...{p40}{sfx /Key.ogg}{f}{c900} accident{c}?"
+[译文] "巧……{p40}{sfx /Key.ogg}{f}{c900}巧合{c}？"
+
+[scene94.script.txt:74] <对话>
+[原文] "{defense}{enormal-nobrac}That's right."
+[译文] "{enormal-nobrac}没错。"
+
+[scene94.script.txt:75] <对话>
+[原文] "Chambers had intended to visit the{n}cemetery that afternoon,"
+[译文] "述之那天下午本来就打算{n}去墓地，"
+
+[scene94.script.txt:76] <对话>
+[原文] "for it was the{n}anniversary of his{n}brother's death."
+[译文] "因为那天是他弟弟的{n}忌日。"
+
+[scene94.script.txt:77] <对话>
+[原文] "However, when he got home from the{n}trial, he accidentally mistook his{n}{f}soporifics for his {f}tranquilizer pills."
+[译文] "可审判结束回到家后，{n}他把{f}安眠药错当成了{f}镇静剂。"
+
+[scene94.script.txt:78] <对话>
+[原文] "As a result, he slept until{n}about midnight."
+[译文] "结果一觉睡到了{n}大半夜。"
+
+[scene94.script.txt:79] <对话>
+[原文] "{s 5 5}Panicked, he rushed to the{n}cemetery in the middle of{n}the night."
+[译文] "{s 5 5}他慌了神，半夜{n}匆匆赶往墓地。"
+
+[scene94.script.txt:80] <对话>
+[原文] "Although someone might have{n}anticipated that Chambers would visit{n}the graveyard..."
+[译文] "有人猜到述之{n}会去墓地，倒也不奇怪……"
+
+[scene94.script.txt:81] <对话>
+[原文] "{sfx /Key.ogg}{f}There's no way they would guess{n}he'd mix up his pills!"
+[译文] "{sfx /Key.ogg}{f}但绝不可能猜到他会{n}搞混药片！"
+
+[scene94.script.txt:84] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}{f}What's your point?"
+[译文] "{sfx /Ding.ogg}{f}你到底想说什么？"
+
+[scene94.script.txt:87] <对话>
+[原文] "{defense}{ehandsondesk}My point is that the killer couldn't{n}have known Chambers would be in the{n}graveyard at the time!"
+[译文] "{ehandsondesk}我的意思是，凶手根本不可能{n}知道述之会在那个时间{n}出现在墓地！"
+
+[scene94.script.txt:90] <对话>
+[原文] "{prosecutor}You already said that, but{n}it doesn't make a difference."
+[译文] "这话你已经说过了，但{n}这没有任何区别。"
+
+[scene94.script.txt:91] <对话>
+[原文] "Whether Erlenmeyer planned it or if{n}it was by chance, they met and{n}Erlenmeyer killed Chambers."
+[译文] "不管罪幸绍平是早有预谋，还是{n}碰巧撞上，两人终究是碰了面，{n}然后罪幸绍平杀了述之。"
+
+[scene94.script.txt:92] <对话>
+[原文] "You {s 8 8}can't deny that simple truth!"
+[译文] "这个简单的事实，你{s 8 8}赖不掉！"
+
+[scene94.script.txt:95] <对话>
+[原文] "{helper}{sfx /Ding.ogg}{f}Hey, Polly."
+[译文] "{sfx /Ding.ogg}{f}喂，法介。"
+
+[scene94.script.txt:96] <对话>
+[原文] "Do you know why I hate playing{n}billiards on a pool table?"
+[译文] "你知道我为什么讨厌在{n}台球桌上打台球吗？"
+
+[scene94.script.txt:98] <对话>
+[原文] "Uh...{p30} because you're{n}a stickler for syntax?"
+[译文] "呃……{p30}因为你对{n}语法很讲究？"
+
+[scene94.script.txt:101] <对话>
+[原文] "{helper}{sfx /Key.ogg}{f}Because it just isn't{n}right...{p30} just like this."
+[译文] "{sfx /Key.ogg}{f}因为那根本说不通……{p30}就跟现在一样。"
+
+[scene94.script.txt:103] <对话>
+[原文] "Yeah... "
+[译文] "是啊……"
+
+[scene94.script.txt:106] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}It's not as {f}simple as{n}you may think, Mrs. Poole."
+[译文] "{ehandsondesk-nobrac}事情可没您想的那么{f}简单，{n}直秤女士。"
+
+[scene94.script.txt:107] <对话>
+[原文] "It raises an {f}important {f}issue,{n}and that issue is..."
+[译文] "这就引出了一个{f}关键的{f}问题，{n}那就是……"
+
+[scene94.script.txt:109] <选项·无result同步原标签>
+[原文] li The Motive
+[译文] li 动机
+
+[scene94.script.txt:110] <选项·无result同步原标签>
+[原文] li The M.O.
+[译文] li 作案手法
+
+[scene94.script.txt:111] <选项·无result同步原标签>
+[原文] li The Premeditation
+[译文] li 预谋
+
+[scene94.script.txt:117] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}The Mysterious Bust Killer {s 5 5}always{n}followed a specific modus operandi{n}when killing his victims,"
+[译文] "{ehandsondesk-nobrac}神秘半身像杀手每次行凶，{s 5 5}都{n}遵循固定的作案手法，"
+
+[scene94.script.txt:118] <对话>
+[原文] "and killing random passerby{n}wasn't a part of it!"
+[译文] "而杀害路过的陌生人{n}根本不在其中！"
+
+[scene94.script.txt:121] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}{f}How can you know that? Although we{n}know the Mysterious Bust Killer{n}killed at least 12 victims"
+[译文] "{sfx /Ding.ogg}{f}你怎么能确定？案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
+
+[scene94.script.txt:122] <对话>
+[原文] "he still could've killed many more{n}people with a different method!{n}You {s 5 5}can't prove the contrary!"
+[译文] "但他完全可能用别的手法{n}杀了更多人！{n}你{s 5 5}证明不了不是这样！"
+
+[scene94.script.txt:125] <对话>
+[原文] "{judge}{enormal}If I remember correctly, the police{n}found bodies dumped in forests{n}and lakes which they believed"
+[译文] "{enormal}我没记错的话，警方{n}在森林和湖泊里发现的尸体，{n}他们认为"
+
+[scene94.script.txt:126] <对话>
+[原文] "were victims of the Mysterious{n}Bust Killer."
+[译文] "都是神秘半身像杀手的受害者。"
+
+[scene94.script.txt:127] <对话>
+[原文] "{eserious}But enough about this."
+[译文] "{eserious}不过，这个话题就到此为止吧。"
+
+[scene94.script.txt:128] <对话>
+[原文] "{sfx /Ding.ogg}{f}Was this the "important issue"{n}you mentioned before,{n}Mr. Justice?"
+[译文] "{sfx /Ding.ogg}{f}这就是您之前提到的{n}“重要问题”吗，{n}正义小弟？"
+
+[scene94.script.txt:131] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}N-No!{enormal-nobrac}{n}The issue was something else entirely!"
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}不——不是！{enormal-nobrac}{n}完全是另一回事！"
+
+[scene94.script.txt:134] <对话>
+[原文] "{judge}{enormal}In other words, you were just{n}having a completely pointless{n}conversation with the prosecution."
+[译文] "{enormal}也就是说，您刚才只是跟检方{n}进行了一场{n}毫无意义的对话。"
+
+[scene94.script.txt:137] <对话>
+[原文] "{defense}{esweats-nobrac}Yeah... I guess..."
+[译文] "{esweats-nobrac}嗯……应该是吧……"
+
+[scene94.script.txt:140] <对话>
+[原文] "{judge}{eserious}Then I suppose you won't mind{n}this completely pointless{n}penalty."
+[译文] "{eserious}那我想，您应该不会介意{n}这个毫无意义的处罚吧。"
+
+[scene94.script.txt:144] <对话>
+[原文] "{eserious}So tell us what this important{n}issue was, and this time{n}make sure it's relevant!"
+[译文] "{eserious}那就说说这个重要问题是什么，{n}这次请确保它跟本案有关！"
+
+[scene94.script.txt:149] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}If they met by chance, then{n}{f}{s 8 8}the murder could not have{n}been premeditated!"
+[译文] "{ehandsondesk-nobrac}如果他们是偶然相遇，{n}那{f}{s 8 8}这场谋杀就不可能是预谋的！"
+
+[scene94.script.txt:152] <对话>
+[原文] "{p40}...I {sfx/Key.ogg}{f}never said it was."
+[译文] "{p40}……我{sfx/Key.ogg}{f}可没说过这是预谋。"
+
+[scene94.script.txt:153] <对话>
+[原文] "And whether it was or wasn't,{n}it won't help your client."
+[译文] "预谋也好，不预谋也罢，{n}对您的当事人可都没好处。"
+
+[scene94.script.txt:156] <对话>
+[原文] "{judge}{enormal}{sfx /Ding.ogg}{f}Was this the "important issue"{n}you mentioned before,{n}Mr. Justice?"
+[译文] "{enormal}{sfx /Ding.ogg}{f}这就是您之前提到的{n}“重要问题”吗，{n}正义小弟？"
+
+[scene94.script.txt:159] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}N-No!{enormal-nobrac}{n}The issue was something else entirely!"
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}不——不是！{enormal-nobrac}{n}完全是另一回事！"
+
+[scene94.script.txt:162] <对话>
+[原文] "{judge}{enormal}In other words, you were just{n}having a completely pointless{n}conversation with the prosecution."
+[译文] "{enormal}也就是说，您刚才只是跟检方{n}进行了一场{n}毫无意义的对话。"
+
+[scene94.script.txt:165] <对话>
+[原文] "{defense}{esweats-nobrac}Yeah... I guess..."
+[译文] "{esweats-nobrac}嗯……应该是吧……"
+
+[scene94.script.txt:168] <对话>
+[原文] "{judge}{eserious}Then I suppose you won't mind{n}this completely pointless{n}penalty."
+[译文] "{eserious}那我想，您应该不会介意{n}这个毫无意义的处罚吧。"
+
+[scene94.script.txt:172] <对话>
+[原文] "{eserious}So tell us what this important{n}issue was, and this time{n}make sure it's relevant!"
+[译文] "{eserious}那就说说这个重要问题是什么，{n}这次请确保它跟本案有关！"
+
+[scene94.script.txt:185] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene94.script.txt:186] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene94.script.txt:187] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene94.script.txt:191] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene94.script.txt:194] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene94.script.txt:198] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene94.script.txt:201] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene94.script.txt:202] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene94.script.txt:204] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene94.script.txt:205] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene94.script.txt:206] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

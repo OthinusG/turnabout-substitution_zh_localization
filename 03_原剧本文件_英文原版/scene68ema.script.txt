@@ -1,0 +1,59 @@
+mus
+bg ts/2cemetery
+
+flag scene68repeat skipEma
+nt
+"{c090}{center}{type}December 28{n}Forest Bones Cemetery{n}Entrance"
+char 王泥喜 hide
+"It's so gloomy...{n}Almost like a horror movie."
+"Of course, it is a graveyard{n}AND a crime scene."
+char 茜 e=hiya
+"Hi, Apollo."
+mus 122 - Apollo Justice - Ema.ogg
+char 王泥喜 hide
+"Hey, Ema. How are you doing?"
+char 茜 e=mu
+"{sfx\Smack.ogg}{s}I was woken up early in the{n}morning to investigate the second{n}gruesome murder in a week!"
+"How do you {f}think I feel?"
+char 王泥喜 hide
+"S-Sorry..."
+char 茜 e=uninterested
+"So much for a Christmas break...{n}Say, where's your girlfriend? Did she{n}ditch you after Chambers' trial?"
+char 王泥喜 hide
+"N-No... We had a fight."
+char 茜 e=hair
+"Hmph. So, I'm guessing you're{n}Erlenmeyer's attorney?"
+char 王泥喜 hide
+ev awfulrequest x=16 y=16 name=moo
+"{sfx\evidenceshoop.wav}Y-Yeah. {c099}(Why am I even showing{n}her this? It's not like anyone{n}would accept it...)"
+delete name=moo
+char 茜
+"...Okay, I guess that means I need{n}to tell you what happened."
+char 王泥喜 hide
+"Thank you, Ema."
+char 茜 e=profile
+"Don't thank me yet. You're{n}defending a well-known serial{n}killer, and this case is more"
+"open-and-shut than that{n}Misham one."
+"Are you doing this for your{n}career, or do you really{n}think he's innocent?"
+char 王泥喜 hide
+"I think he's innocent."
+"...If I start to think he's guilty,{n}I'm dropping the case."
+char 茜 e=smirks
+"Then at least one of us will get a{n}Christmas break..."
+char 王泥喜 hide
+"{c099}(Thanks for the confidence boost.)"
+char 茜 e=snacks
+"..."
+char 王泥喜 hide
+"...What?"
+char 茜 e=profile
+"Oh, nothing. It's just{n}that... {ehiya}you really are{n}Mr. Wright's prot�g�."
+char 王泥喜 hide
+"N-Never mind.{n}Let's get down to business."
+mus 122 - Apollo Justice - Ema.ogg
+setflag scene68repeat
+menu scene68ema
+
+label skipEma
+mus 122 - Apollo Justice - Ema.ogg
+menu scene68ema

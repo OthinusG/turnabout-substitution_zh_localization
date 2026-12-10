@@ -1,0 +1,455 @@
+================================================================================
+# 文件：scene103.script.txt（中英对照，共 113 条）
+================================================================================
+
+[scene103.script.txt:19] <对话>
+[原文] "Court is back in session for{n}the trial of Robert{n}Erlenmeyer!"
+[译文] "现在继续开庭，{n}审理绍平{n}罪幸一案！"
+
+[scene103.script.txt:20] <对话>
+[原文] "{eserious}Are you ready, Mr. Justice?"
+[译文] "{eserious}王泥喜律师，准备好了吗？"
+
+[scene103.script.txt:22] <对话>
+[原文] "{enormal-nobrac}{sfx/Shing.ogg}{f}{s 10 10}I was born ready!"
+[译文] "{enormal-nobrac}{sfx/Shing.ogg}{f}{s 10 10}早就准备好了！"
+
+[scene103.script.txt:24] <对话>
+[原文] "{eserious}{p20}{sfx /Ding.ogg}{f}...But are you ready now?"
+[译文] "{eserious}{p20}{sfx /Ding.ogg}{f}……可你现在准备好了吗？"
+
+[scene103.script.txt:26] <对话>
+[原文] "{enormal-nobrac}Oh...{p40}{esweats-nobrac}{sfx/oops.wav}{f}yeah."
+[译文] "{enormal-nobrac}哦……{p40}{esweats-nobrac}{sfx/oops.wav}{f}是啊。"
+
+[scene103.script.txt:29] <对话>
+[原文] "{esad}{sfx /Key.ogg}{f}Y-{p15}Your Honor?"
+[译文] "{esad}{sfx /Key.ogg}{f}法、{p15}法官大人？"
+
+[scene103.script.txt:30] <对话>
+[原文] "B-{p15}{s 5 5}Before the defense starts{n}harshly attacking me, I'd{n}like to make a...{p60}{sfx /Key.ogg}{f}{c900}{enormal} special request{c}."
+[译文] "在、{p15}{s 5 5}在辩护方开始{n}对我猛烈攻击之前，我{n}想提一个……{p60}{sfx /Key.ogg}{f}{c900}{enormal} 特殊请求{c}。"
+
+[scene103.script.txt:34] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{sfx /Ding.ogg}{f}!"
+[译文] "{ehandsondesk-nobrac(blink)}{sfx /Ding.ogg}{f}！"
+
+[scene103.script.txt:36] <对话>
+[原文] "{enormal}What is it, Ms. Wits?"
+[译文] "{enormal}什么事，安挞番？"
+
+[scene103.script.txt:38] <对话>
+[原文] "This trial has {s 8 8}unquestionably shown{n}what I believe is a{sfx /Ding.ogg}{f}{c900} fundamental flaw{c}{n}in our new legal system."
+[译文] "这场审理{s 8 8}无疑暴露了{n}我认为是新司法体系中的一个{n}{sfx /Ding.ogg}{f}{c900}根本性缺陷{c}。"
+
+[scene103.script.txt:39] <对话>
+[原文] "Of course, I'm talking{n}about the {s 8 8}unquestionable bias{n}for the defense!"
+[译文] "当然，我说的就是{n}对辩护方{s 8 8}毫无底线的偏袒！"
+
+[scene103.script.txt:41] <对话>
+[原文] "{esweats-nobrac(blink)}{sfx /Smack.ogg}{s}{c099}(What?! She can't be serious! Our{n}position was less disadvantageous{n}in the Middle Ages!)"
+[译文] "{esweats-nobrac(blink)}{sfx /Smack.ogg}{s}{c099}(什么？！她不是在开玩笑吧！{n}咱们的处境在中世纪{n}都比现在有利！)"
+
+[scene103.script.txt:43] <对话>
+[原文] "As you would obviously know,{n}Your Honor, criminal law in the{n}past few years"
+[译文] "法官大人，您想必也清楚，{n}过去这几年{n}刑法"
+
+[scene103.script.txt:44] <对话>
+[原文] "has been based on the{n}{f}following principle:"
+[译文] "一直建立在{n}{f}这样一条原则上："
+
+[scene103.script.txt:45] <对话>
+[原文] "one who has been arrested by the{n}police on solid grounds is most{n}likely {sfx/Ding.ogg}{f}guilty."
+[译文] "被警方以确凿证据逮捕的人，{n}极有可能{sfx/Ding.ogg}{f}有罪。"
+
+[scene103.script.txt:46] <对话>
+[原文] "This seems like a good way for{n}prosecutors to be able to do{n}their job,"
+[译文] "乍看之下，这似乎能让检察官{n}更好地履行{n}职责，"
+
+[scene103.script.txt:47] <对话>
+[原文] "but it has some undesired...{p60}{sfx /Key.ogg}{f}{n}side effects."
+[译文] "但也带来了一些不愿看到的……{p60}{sfx /Key.ogg}{f}{n}副作用。"
+
+[scene103.script.txt:48] <对话>
+[原文] "{esmiling2}For instance, the {s 8 8}only way for a{n}defense attorney to get an acquittal{n}is
+[译文] "{esmiling2}比如说，{s 8 8}辩护律师要想获得无罪判决，{n}唯一的办法就是……
+
+[scene103.script.txt:49] <对话>
+[原文] "to {s 8 8}accuse someone else of the crime!"
+[译文] "有人就借此{s 8 8}指控他人犯罪！"
+
+[scene103.script.txt:50] <对话>
+[原文] "Therefore, defense attornies like{n}the {f}now-disbarred Phoenix Wright{n}and the man"
+[译文] "所以，像{n}{f}这位如今已被吊销执照的成步堂龙一{n}，还有这位先生——这样的辩护律师"
+
+[scene103.script.txt:51] <对话>
+[原文] "to my right have {s 8 8}shamelessly{n}and {s 8 8}unexpectedly accused{n}witnesses!"
+[译文] "——我右边这位——{s 8 8}都曾无耻地、{n}出人意料地{s 8 8}指控过{n}证人！"
+
+[scene103.script.txt:52] <对话>
+[原文] "{emad}They are {s 10 10}pressured and{n}pressured, until they"
+[译文] "{emad}他们被{s 10 10}一再施压、{n}一再施压，直到"
+
+[scene103.script.txt:53] <对话>
+[原文] "finally {sfx/Dunnn.ogg}{f}{s 10 10}crack and admit to{n}a crime they didn't commit!"
+[译文] "最终{sfx/Dunnn.ogg}{f}{s 10 10}崩溃，承认了{n}自己根本没犯过的罪行！"
+
+[scene103.script.txt:54] <对话>
+[原文] "Defense attorneys have access to{n}all sorts of {f}documents and{n}{f}information,"
+[译文] "辩护律师能接触到{n}各种各样的{f}文件和{n}{f}信息，"
+
+[scene103.script.txt:55] <对话>
+[原文] "and have plenty of time to{n}devise arguments and {f}"find"{n}evidence to distort the truth."
+[译文] "还有充足的时间{n}设计论点、{f}“找”{n}证据来歪曲事实。"
+
+[scene103.script.txt:56] <对话>
+[原文] "On the other hand, witnesses have{n}{f}no extra information, and are{n}expected to {f}quickly refute"
+[译文] "可证人呢，{n}{f}手里没有任何额外信息，却被{n}要求{f}立刻反驳"
+
+[scene103.script.txt:57] <对话>
+[原文] "the defense's arguments on the{n}spot, lest they be declared guilty."
+[译文] "辩护方的当庭论证，{n}否则就可能被判有罪。"
+
+[scene103.script.txt:58] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Especially now that we have{n}jurists, who can easily be {s 10 10}swayed{n}by professional liars like Apollo!"
+[译文] "{sfx/Smack.ogg}{s 10 10}更何况现在有了{n}陪审员，他们太容易被法介{n}这种职业骗子{s 10 10}牵着鼻子走了！"
+
+[scene103.script.txt:60] <对话>
+[原文] "{eserious}{sfx /Ding.ogg}{f}What exactly are you{n}proposing, Ms. Wits?"
+[译文] "{eserious}{sfx /Ding.ogg}{f}安挞番，你到底{n}在提议什么？"
+
+[scene103.script.txt:62] <对话>
+[原文] "{enormal}{sfx /Key.ogg}{f}I propose we make the game even."
+[译文] "{enormal}{sfx /Key.ogg}{f}我提议，让这场游戏公平一点。"
+
+[scene103.script.txt:63] <对话>
+[原文] "Just as witnesses only have a{n}limited time to {c900}respond{c} to{n}the defense's arguments,"
+[译文] "既然证人只有有限的时间{n}来{c900}回应{c}辩护方的论点，"
+
+[scene103.script.txt:64] <对话>
+[原文] "the defense should only have limited{n}time to {sfx/Ding.ogg}{f}{c900}present{c} said arguments!{p20} It's{n}only {f}{c900}logical{c}!"
+[译文] "那辩护方也该只有有限的时间{n}来{sfx/Ding.ogg}{f}{c900}陈述{c}这些论点！{p20}这{n}才{f}{c900}合乎逻辑{c}！"
+
+[scene103.script.txt:66] <对话>
+[原文] "{ehandsondesk-nobrac}Wh-{p10}{sfx /Shock.ogg}{f}{s 12 12}What?!"
+[译文] "{ehandsondesk-nobrac}什——{p10}{sfx /Shock.ogg}{f}{s 12 12}什么？！"
+
+[scene103.script.txt:68] <对话>
+[原文] "{esmiling1}{sfx /Ding.ogg}{f}Why are you so concerned, Polly?"
+[译文] "{esmiling1}{sfx /Ding.ogg}{f}你紧张什么呀，法介？"
+
+[scene103.script.txt:69] <对话>
+[原文] "You just had half an hour{n}to prepare your arguments..."
+[译文] "你刚才不是有半个小时{n}来准备论点吗……"
+
+[scene103.script.txt:70] <对话>
+[原文] "You {s 8 8}shouldn't need extra{n}time to get it together!"
+[译文] "你{s 8 8}总不需要再花时间{n}斟酌措辞了吧！"
+
+[scene103.script.txt:72] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{sfx /Key.ogg}{f}!"
+[译文] "{ehandsondesk-nobrac(blink)}{sfx /Key.ogg}{f}！"
+
+[scene103.script.txt:73] <对话>
+[原文] "{c099}(She was planning this{n}the entire time...{p40}{sfx /Smack.ogg}{s} I fell{n}for her trap completely!)"
+[译文] "{c099}（她从一开始就{n}在打这个算盘……{p40}{sfx /Smack.ogg}{s}我完全{n}中了她的圈套！）"
+
+[scene103.script.txt:74] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}Th-{p15}{s 12 12}This isn't standard{n}procedure!{p20} It {s 10 10}has to be{n}illegal!"
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}这、{p15}{s 12 12}这不符合标准{n}程序！{p20}这{s 10 10}肯定是{n}违法的！"
+
+[scene103.script.txt:76] <对话>
+[原文] "I'm afraid it's not,{n}Mr. Justice."
+[译文] "恐怕并非如此，{n}王泥喜律师。"
+
+[scene103.script.txt:77] <对话>
+[原文] "In anticipation for my first trial, I{n}perused the new laws of the{n}Jurist System,"
+[译文] "为了准备我的第一场审理，我{n}仔细研读过陪审员制度的{n}新法规，"
+
+[scene103.script.txt:78] <对话>
+[原文] "and nowhere is Ms. Wits' idea{n}{f}expressly prohibited, whether it is{n}a good idea or not."
+[译文] "无论安挞番的想法{n}{f}是好是坏，法律条文中都没有{n}明文禁止。"
+
+[scene103.script.txt:79] <对话>
+[原文] "{enormal}{sfx /Ding.ogg}{f}Besides, there are many{n}precedents of judges experimenting{n}with procedure."
+[译文] "{enormal}{sfx /Ding.ogg}{f}此外，法官在庭审程序上{n}进行尝试也是有诸多{n}先例的。"
+
+[scene103.script.txt:81] <对话>
+[原文] "{esweats-nobrac}Wh-{p10}{sfx /Shock.ogg}{f}{s 10 10}What?!
+[译文] "{esweats-nobrac}什-{p10}{sfx /Shock.ogg}{f}{s 10 10}什么?!
+
+[scene103.script.txt:82] <对话>
+[原文] "{esweats-nobrac(blink)}{c099}(Why did I have to get the{n}{f}only judge that actually{n}knows law?)"
+[译文] "{esweats-nobrac(blink)}{c099}(为什么偏偏让我碰上{n}{f}唯一一个真正{n}懂法的法官啊？)"
+
+[scene103.script.txt:84] <对话>
+[原文] "{esmiling1}Wasn't the motto of judicial reform{n}in the 21st century {sfx/Ding.ogg}{f}"Flexible with{n}methods, {f}inflexible with results"?"
+[译文] "{esmiling1}21世纪司法改革的口号{n}不就是{sfx/Ding.ogg}{f}“方法要灵活，{n}{f}结果不妥协”吗？"
+
+[scene103.script.txt:86] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{c099}(If this is what they call{n}"justice," {s 8 8}I'd better change{n}my name back to Gramarye!)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}(如果这就是他们所谓的{n}“正义”，{s 8 8}那我干脆把名字{n}改回布英该算了！)"
+
+[scene103.script.txt:88] <对话>
+[原文] "Just think, Your Honor..."
+[译文] "您想想啊，法官大人……"
+
+[scene103.script.txt:89] <对话>
+[原文] "If this works, you'll get{n}all the {c900}{f}{s 5 5}{sfx /Ding.ogg}credit{c}!"
+[译文] "如果这方法行得通，您就能独揽{n}所有的{c900}{f}{s 5 5}{sfx /Ding.ogg}功劳{c}！"
+
+[scene103.script.txt:90] <对话>
+[原文] "Other judges will follow{n}in your footsteps!"
+[译文] "其他法官都会追随{n}您的步伐！"
+
+[scene103.script.txt:91] <对话>
+[原文] "They'll dub you a {s 5 5}{c900}genius{c} for{n}devising this system in only{n}your second trial!"
+[译文] "他们会称您为{s 5 5}{c900}天才{c}，因为您{n}才第二次开庭就设计出了{n}这套系统！"
+
+[scene103.script.txt:93] <对话>
+[原文] "{eshocked}{f}{sfx /Ding.ogg}!!{p20}{ethinking}{n}...{s 5 5}True, but...{p30} I'm {s 5 5}not sure...{n}{enormal} this would go through."
+[译文] "{eshocked}{f}{sfx /Ding.ogg}!!{p20}{ethinking}{n}……{s 5 5}话是这么说，但是……{p30}我{s 5 5}不太确定……{n}{enormal}这能不能通过。"
+
+[scene103.script.txt:94] <对话>
+[原文] "Perhaps it would get caught{n}on {s 8 8}something stupid, like{n}{c900}{f}{sfx /Key.ogg}human rights{c}?"
+[译文] "说不定它会因为某些{n}{s 8 8}荒唐的理由而受阻，比如{n}{c900}{f}{sfx /Key.ogg}人权{c}之类的？"
+
+[scene103.script.txt:96] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene103.script.txt:98] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{s}{sfx /Smack.ogg}{c099}(What is going on here?)"
+[译文] "{ehandsondesk-nobrac(blink)}{s}{sfx /Smack.ogg}{c099}（这到底是怎么回事？）"
+
+[scene103.script.txt:99] <对话>
+[原文] "{c099}(It's like Rhea is...{p60}{c900}{sfx /Key.ogg}{f}{witness} infecting{n}{c}everyone with her insanity!)"
+[译文] "{c099}(简直就像是安挞番……{p60}{c900}{sfx /Key.ogg}{f}把她的疯狂{n}{c}传染给了所有人！)"
+
+[scene103.script.txt:101] <对话>
+[原文] "And of all people, you know{n}who would respect you the most{n}for this, don't you?"
+[译文] "而且，您知道会因此而最敬重您的人{n}是谁，{n}对吧？"
+
+[scene103.script.txt:102] <对话>
+[原文] "{c900}Your father,{c}{p50} of course."
+[译文] "{c900}那当然是您的父亲了。{c}{p50}"
+
+[scene103.script.txt:105] <对话>
+[原文] "{eshocked}{sfx /Key.ogg}{f}{s 10 10}!!!!"
+[译文] "{eshocked}{sfx /Key.ogg}{f}{s 10 10}！！！！"
+
+[scene103.script.txt:106] <对话>
+[原文] "{enormal}V-{p15}{s 8 8}Very well!"
+[译文] "{enormal}那、{p15}{s 8 8}那好吧！"
+
+[scene103.script.txt:107] <对话>
+[原文] "Your request is perfectly...{p50}{n}{s 5 5}reasonable, and shall{n}be implemented"
+[译文] "您的请求非常……{p50}{n}{s 5 5}合理，本庭{n}予以采纳，"
+
+[scene103.script.txt:108] <对话>
+[原文] "for the remainder{n}of this trial."
+[译文] "在本次审理的{n}剩余时间内有效。"
+
+[scene103.script.txt:112] <对话>
+[原文] "{ehandsondesk-nobrac}{f}{s 8 8}Don't listen to her!"
+[译文] "{ehandsondesk-nobrac}{f}{s 8 8}别听她的！"
+
+[scene103.script.txt:113] <对话>
+[原文] "{enormal-nobrac}Aren't you the one who said earlier{n}that when {s 8 8}dealing with men's lives,{n}the {f}ends don't justify the {f}means?"
+[译文] "{enormal-nobrac}您刚才不是还说，{n}在人命关天的大事上，{n}绝不能{f}为达目的{f}不择手段吗？"
+
+[scene103.script.txt:115] <对话>
+[原文] "{sfx /Ding.ogg}{f}Be quiet, Mr. Justice."
+[译文] "{sfx /Ding.ogg}{f}请安静，王泥喜律师。"
+
+[scene103.script.txt:117] <对话>
+[原文] "{enormal-nobrac}If this doesn't work, your{n}career will--{p10}{next}"
+[译文] "{enormal-nobrac}如果这行不通，您的{n}职业生涯可就——{p10}{next}"
+
+[scene103.script.txt:119] <对话>
+[原文] "{eserious}{sfx /Bwaaah.ogg}{f}{s 20 20}SHUT UP!"
+[译文] "{eserious}{sfx /Bwaaah.ogg}{f}{s 20 20}住口！"
+
+[scene103.script.txt:120] <对话>
+[原文] "I've had enough of you questioning{n}my judgment, {s 10 10}especially when you{n}aren't experienced yourself!"
+[译文] "我受够你质疑{n}我的判断了，{s 10 10}尤其你{n}自己也根本毫无经验！"
+
+[scene103.script.txt:122] <对话>
+[原文] "{sfx /Key.ogg}{f}Hee hee..."
+[译文] "{sfx /Key.ogg}{f}嘻嘻……"
+
+[scene103.script.txt:123] <对话>
+[原文] "Honestly, Apollo. You need{n}to learn some respect."
+[译文] "说真的，法介。你可得{n}学会尊重别人。"
+
+[scene103.script.txt:125] <对话>
+[原文] "{f}That's right!"
+[译文] "{f}没错！"
+
+[scene103.script.txt:126] <对话>
+[原文] "I have been very indulgent with{n}you, and given you the benefit{n}of the doubt many times."
+[译文] "本庭一直对你{n}非常宽容，也给了你{n}很多次机会。"
+
+[scene103.script.txt:127] <对话>
+[原文] "You are making extremely {s 8 8}grave{n}accusations, and will thus{n}be held {f}accountable in exchange."
+[译文] "你正在提出极其{s 8 8}严重的{n}指控，所以相对地，{n}你也要为此{f}负起责任。"
+
+[scene103.script.txt:128] <对话>
+[原文] "You will have a {sfx/Ding.ogg}{f}limited time to{n}present proof to substantiate"
+[译文] "你只有{sfx/Ding.ogg}{f}有限的时间{n}来出示证据，以证实"
+
+[scene103.script.txt:129] <对话>
+[原文] "the claims you are making{n}against Ms. Wits."
+[译文] "你对安挞番小姐{n}提出的主张。"
+
+[scene103.script.txt:132] <对话>
+[原文] "{ehandsondesk-nobrac}{sfx /Key.ogg}All right..."
+[译文] "{ehandsondesk-nobrac}{sfx /Key.ogg}好吧……"
+
+[scene103.script.txt:133] <对话>
+[原文] "Rhea, you {s 8 8}may have changed{n}the rules of the game, but{n}you {s 8 8}still won't win!"
+[译文] "安挞番，你{s 8 8}或许改变了{n}游戏规则，但{n}你{s 8 8}还是赢不了！"
+
+[scene103.script.txt:134] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{c099}(...{p30}Okay. Right now, the only{n}person I can rely on is{n}{f}myself.)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（……{p30}好吧。现在，我唯一{n}能依靠的人就是{n}{f}我自己了。）"
+
+[scene103.script.txt:135] <对话>
+[原文] "{c099}(But it's okay, because{n}I have the {s 8 8}evidence{n}on my side!)"
+[译文] "{c099}（不过没关系，因为{n}{s 8 8}证据{n}是站在我这边的！）"
+
+[scene103.script.txt:136] <对话>
+[原文] "{ethinking-nobrac(blink)}{c099}(I just need to {s 5 5}stay calm,{n}{s 5 5}think logically, and {s 5 5}trust{n}my intuition.)"
+[译文] "{ethinking-nobrac(blink)}{c099}（我只需要{s 5 5}保持冷静，{n}{s 5 5}进行逻辑思考，然后{s 5 5}相信{n}我的直觉。）"
+
+[scene103.script.txt:138] <对话>
+[原文] "{sfx /Ding.ogg}{f}This is your last chance{n}to save yourself from{n}a humiliating defeat, Apollo."
+[译文] "{sfx /Ding.ogg}{f}这是你避免{n}耻辱性失败的{n}最后机会了，法介。"
+
+[scene103.script.txt:139] <对话>
+[原文] "Are you {f}{s 5 5}sure you want to go through{n}with this then, even though it's{n}{f}{s 5 5}obvious you're going to lose?"
+[译文] "既然你{n}{f}{s 5 5}明摆着要输，{f}{s 5 5}你确定{n}还要继续？"
+
+[scene103.script.txt:143] <对话>
+[原文] "{enormal-nobrac}{sfx /Key.ogg}{f}Of course."
+[译文] "{enormal-nobrac}{sfx /Key.ogg}{f}当然。"
+
+[scene103.script.txt:144] <对话>
+[原文] "Even if I'm the {s 8 8}only person in{n}this room who hasn't fallen{n}for your tricks,"
+[译文] "就算这法庭里{s 8 8}只有我一个人{n}没被你的{n}花招骗到，"
+
+[scene103.script.txt:145] <对话>
+[原文] "{ehandsondesk-nobrac}{sfx/Smack.ogg}{s 10 10}I still won't let you win!"
+[译文] "{ehandsondesk-nobrac}{sfx/Smack.ogg}{s 10 10}我也绝不会让你赢！"
+
+[scene103.script.txt:148] <对话>
+[原文] "Very well."
+[译文] "很好。"
+
+[scene103.script.txt:149] <对话>
+[原文] "You may now present your{n}arguments, Mr. Justice."
+[译文] "王泥喜律师，现在你可以{n}开始陈述了。"
+
+[scene103.script.txt:151] <对话>
+[原文] "{enormal-nobrac(blink)}{c099}(Okay, I need to be careful{n}about that {f}{c900}number{c} in{n}the upper-left corner now...)"
+[译文] "{enormal-nobrac(blink)}{c099}（好吧，我现在得小心{n}左上角的那个{f}{c900}数字{c}了……）"
+
+[scene103.script.txt:152] <对话>
+[原文] "{enormal-nobrac}All right.{p40}{n}{ehandsondesk-nobrac(blink)}{c099}(Here comes Justice!)"
+[译文] "{enormal-nobrac}好的。{p40}{n}{ehandsondesk-nobrac(blink)}{c099}（正义登场！）"
+
+[scene103.script.txt:153] <对话>
+[原文] "{ehandsondesk-nobrac}On the night of December 27th, you{n}snuck out of my office{n}and came to {f}{s 8 8}this place...!"
+[译文] "{ehandsondesk-nobrac}12月27日晚上，你{n}偷偷溜出我的事务所，{n}跑到了{f}{s 8 8}这个地方……！"
+
+[scene103.script.txt:183] <对话>
+[原文] "{sfx /Ding.ogg}{f}{emad}Hey, if there's {sfx/Ding.ogg}{f}any{n}place I didn't go to,{n}it's there."
+[译文] "{sfx /Ding.ogg}{f}{emad}喂，要说我{sfx/Ding.ogg}{f}有哪个{n}地方没去，{n}那就是那儿了。"
+
+[scene103.script.txt:184] <对话>
+[原文] "{enormal}After all, that's{n}where I started."
+[译文] "{enormal}毕竟，我就是{n}从那儿出发的。"
+
+[scene103.script.txt:186] <对话>
+[原文] "Yes, that is true."
+[译文] "是的，没错。"
+
+[scene103.script.txt:190] <对话>
+[原文] "Now you'd {s 10 10}better get{n}your story together, Mr.{n}Justice!"
+[译文] "王泥喜律师，{n}你现在{s 10 10}最好把{n}话说清楚！"
+
+[scene103.script.txt:206] <对话>
+[原文] "{sfx /Ding.ogg}{f}{emad}That's where I was{n}trying to go."
+[译文] "{sfx /Ding.ogg}{f}{emad}那正是我{n}想去的地方。"
+
+[scene103.script.txt:207] <对话>
+[原文] "I was kinda {f]kidnapped by{n}Erlenmeyer and didn't{n}make it."
+[译文] "我不是被{n}罪幸给{f]绑架了，{n}所以没去成嘛。"
+
+[scene103.script.txt:209] <对话>
+[原文] "{eserious}{sfx /Ding.ogg}{f}Or are you saying{n}that she {c900}did{c} make it?"
+[译文] "{eserious}{sfx /Ding.ogg}{f}还是说，你的意思是{n}她{c900}确实{c}到过那里？"
+
+[scene103.script.txt:211] <对话>
+[原文] "{esweats-nobrac}N-No..."
+[译文] "{esweats-nobrac}不、不是……"
+
+[scene103.script.txt:213] <对话>
+[原文] "{eserious}Then please don't waste{n}the court's time like{n}this, Mr. Justice."
+[译文] "{eserious}那么王泥喜律师，{n}请别再这样{n}浪费法庭的时间了。"
+
+[scene103.script.txt:217] <对话>
+[原文] "Now {s 10 10}get your{n}story together!"
+[译文] "现在，{s 10 10}把你的{n}话说清楚！"
+
+[scene103.script.txt:233] <对话>
+[原文] "{esmiling1}{sfx /Ding.ogg}{f}Why would I go there?"
+[译文] "{esmiling1}{sfx /Ding.ogg}{f}我为什么要去那里？"
+
+[scene103.script.txt:234] <对话>
+[原文] "If Judge went there by chance, and{n}Erlenmeyer wasn't actually planning{n}to murder anyone..."
+[译文] "如果审判长只是碰巧去了那里，而{n}罪幸也并没有真的计划{n}要谋杀谁的话……"
+
+[scene103.script.txt:236] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}Oh,{p10}{esweats-nobrac} good point..."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}哦，{p10}{esweats-nobrac}说得有道理……"
+
+[scene103.script.txt:238] <对话>
+[原文] "{eserious}While that seems like the{n}obvious answer, it certainly{n}isn't the correct one."
+[译文] "{eserious}虽然这看起来像是{n}显而易见的答案，但它{n}绝不是正确的答案。"
+
+[scene103.script.txt:242] <对话>
+[原文] "Now {s 10 10}get your story{n}together, Mr. Justice!"
+[译文] "王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"
+
+[scene103.script.txt:258] <对话>
+[原文] "{esmiling1}{sfx /Ding.ogg}{f}Why would I go there?"
+[译文] "{esmiling1}{sfx /Ding.ogg}{f}我为什么要去那里？"
+
+[scene103.script.txt:259] <对话>
+[原文] "If Judge went there by chance, and{n}Erlenmeyer wasn't actually planning{n}to murder anyone..."
+[译文] "如果审判长只是碰巧去了那里，而{n}罪幸也并没有真的计划{n}要谋杀谁的话……"
+
+[scene103.script.txt:261] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}Oh,{p10}{esweats-nobrac} good point..."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}哦，{p10}{esweats-nobrac}说得有道理……"
+
+[scene103.script.txt:263] <对话>
+[原文] "{eserious}While that seems like the{n}obvious answer, it certainly{n}isn't the correct one."
+[译文] "{eserious}虽然这看起来像是{n}显而易见的答案，但它{n}绝不是正确的答案。"
+
+[scene103.script.txt:267] <对话>
+[原文] "Now {s 10 10}get your story{n}together, Mr. Justice!"
+[译文] "王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"
+
+[scene103.script.txt:291] <对话>
+[原文] "{sfx /Ding.ogg}{f}...I'll put it bluntly:{p20} there's{n}no way I would've{n}gone there."
+[译文] "{sfx /Ding.ogg}{f}……我就直说了：{p20}我{n}根本不可能{n}去过那种地方。"
+
+[scene103.script.txt:293] <对话>
+[原文] "Yes, I must agree."
+[译文] "嗯，这一点我不得不同意。"
+
+[scene103.script.txt:297] <对话>
+[原文] "Now {s 10 10}get your story{n}together, Mr. Justice!"
+[译文] "王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"

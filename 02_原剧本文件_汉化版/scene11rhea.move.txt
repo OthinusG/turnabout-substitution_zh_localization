@@ -1,0 +1,87 @@
+#-version-1
+label top
+bg aj/wrightanything
+
+list scene11rheamove1
+li 看守所
+li 剑域凤芝监狱 精神病区
+li 警察局 刑事科
+flag deekayandcooffice deekayandcooffice
+flag stringsoffice stringsoffice
+label scene11rheamove2
+showlist
+menu scene11rhea
+label stringsoffice
+li 首席法官 办公室
+goto scene11rheamove2
+label deekayandcooffice
+li 首席法官 办公室
+li 安挞番 办公室
+goto scene11rheamove2
+
+label 看守所
+noflag meekinsconversation AND wig stringsin
+flag meekinsconversation AND wig stringsout
+label stringsin
+mus
+bg aj/detentioncenter fade
+sfx /swoop.wav
+char Strings
+char apollo hide
+"{c099}（哎呀！还是晚点再来吧。）"
+char nothing
+bg aj/wrightanything fade
+script scene5menu
+label stringsout
+noflag judgerheaconversation scene12
+flag judgerheaconversation scene12menu
+label scene12
+script scene12
+label scene12menu
+script scene12menu
+
+label 剑域凤芝监狱 精神病区
+script scene10menu
+
+label 警察局 刑事科
+noflag achambers AND letter AND threateningmessage nofisher
+flag achambers AND letter AND threateningmessage fisher
+label nofisher
+mus
+bg nothing
+noflag firstcriminalaffairs introductionskyenothere
+flag firstcriminalaffairs skyenothere
+label introductionskyenothere
+char game hide
+nt
+"{c090}{center}{type}12月26日{n}警察局{n}刑事科"
+setflag firstcriminalaffairs
+label skyenothere
+bg policehq fade
+char Police hide
+"你们要找{n}宝月刑警的话，她{n}在讯问室里。"
+"哦对了，要是你们{n}听到像黑猩猩一样的尖叫声，别在意。{n}那大概是目击者发出来的。"
+"她……心情不太好。"
+char apollo hide
+"{c099}（感觉不妙啊。）"
+"{c099}（还是晚点再来吧……{n}如果非来不可的话。）"
+char nothing
+script scene11menu
+label fisher
+noflag firstfisher scene14
+flag firstfisher scene14menu
+label scene14
+script scene14
+label scene14menu
+script scene14menu
+
+label 首席法官 办公室
+noflag stringsin stringsout
+flag stringsin stringsin
+label stringsout
+script scene13
+label stringsin
+script scene16
+
+label 安挞番 办公室
+script scene15menu

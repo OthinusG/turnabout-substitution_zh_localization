@@ -1,0 +1,84 @@
+#-version-1
+mus
+set _cr_button true
+nt
+"{c090}{center}{type}12月26日，凌晨4:28{n}成步堂万能事务所{n}王泥喜的卧室"
+bg apolloroom fade
+char apollo hide
+"甜蜜的家啊……"
+pause 60
+"嘿，脑子里的声音？你好啊？{n}很高兴又见到你了。"
+pause 120
+"……现在终于有机会{n}{s 5 5}*嗝* 把话都说出来了。"
+"{f}{sfx/Bwaaah.ogg}这个圣诞派对比我想象的{n}还要糟糕！"
+"大家{s 5 5}*嗝* 连自己喝得烂醉都不知道……"
+sfx /Awe.ogg
+"就连音乐也跟{n}{s 5 5}*嗝* 成步堂先生弹的钢琴一样烂！"
+pause 120
+"……我的手机是关着的，对吧？"
+pause 60
+"……当然关着。我就是因为这个{n}才错过了去波鲁吉尼亚的飞机。"
+"我是说，那个奇怪的北欧{n}国家不去也罢……"
+"更别说还要跟着一个魔术捣蛋鬼和{n}扑克牌出老千的前律师一起去。"
+pause 60
+"算了，还是先收拾{n}东西吧。"
+pause 120
+"……转念一想，还是{n}明天再说吧。"
+pause 60
+"我真的得睡一觉了……{n}{s 5 5}*嗝*"
+pause 60
+"好，放点好听的音乐，{n}然后上床睡觉。"
+pause 60
+mus 130 - Apollo Justice - Guitar Serenade.ogg
+pause 1200
+"{c099}(把他们当成我的家人，{n}感觉还是有点怪。){p60}{next}"
+"{c099}(说真的，对他们来说{n}肯定也很怪吧。){p60}{next}"
+"{c099}(我是说，摊上我这样的儿子，{n}大概还不如去当一桩谋杀案的{n}目击证人，这点是肯定的。){p120}{next}"
+"{c099}(成步堂先生还真是分得清{n}轻重缓急啊。){p60}{next}"
+"{c099}("圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈"){p120}{next}"
+"{c099}(哦，顺便一提，这是你的{n}亲妹妹。开心吗？{n}……他说完了。){p120}{next}"
+"{c099}(真是个抠门的老糊涂。){p120}{next}"
+"{c099}(我在想事情。不，别想了。{n}该睡了。){p60}{next}"
+"{c099}(……还在想。){p30}{next}"
+"{c099}(快点啊，睡神，你还{n}等什么呢？){p30}{next}"
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+char apollo hide
+"{c099}(……唉，真希望现在没人来打搅我……{n}我的电话就没消停过……){p30}{next}"
+mus
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+char ??? hide 
+"{s}{sfx/Shock.ogg}{c900}{center}救命啊！！！！"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+char apollo hide
+"{c099}(搞什么……？){p60}{next}"
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+sfx /bip.wav
+"{c090}*哔*{p30}{next}"
+char ??? hide
+"{f}抱歉，我刚才想按{n}免提来着！"
+"我耳朵不太好使了，{n}大不如前了……"
+"{sfx/Dunnn.ogg}总之！你马上给我去{n}看守所！{sfx/Dunnn.ogg}立刻！"
+"哦，还有，能不能请你把成步堂先生{n}也一起带来？"
+char apollo hide
+"恐怕他现在{n}不在这里。"
+"……{sfx/Key.ogg}等等！现在去探视{n}是不是有点太早了？"
+char ??? hide
+"去探险……太早了？抱歉，我可没工夫{n}去露营野游。"
+char apollo hide
+"{sfx/Smack.ogg}可现在才凌晨4点啊！听我说，能不能{n}晚点再谈？"
+char ??? hide
+"{sfx/Smack.ogg}等等，已经凌晨4点了？……总之，{n}你赶紧过来。{n}谢谢你！"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+char apollo hide
+"{c099}（谢谢你毁了我的睡眠……）{p30}{next}"
+"{c099}(唉，算了。){p60}{next}"
+"{c099}(这声音有点耳熟……{n}我们是不是在哪见过？){p60}{next}"
+script scene3

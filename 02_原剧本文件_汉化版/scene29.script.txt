@@ -1,0 +1,73 @@
+#-version-1
+sfx /swoop.wav
+bg aj/detentioncenter fade
+char Udgey e=warning y=22
+"我被告知读完信后{n}要立刻烧掉。"
+delete
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Ema
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus
+prosecutor
+"……也就是说，被告{n}声称自己被陷害了，{n}而你只有他的一面之词。"
+scrolldefense
+set _speaking dc
+"{c099}（不幸的是……）"
+emo nods name=dc
+pause 60 script
+emo normal name=dc
+"是的。"
+scrollprosecutor
+emo sarcastic name=pc
+"要是光凭一面之词就能定罪，{n}那街上早就{n}全是逍遥法外的罪犯了。"
+scrollwitness
+"而且别忘了，我们在被告体内{n}{sfx/Key.ogg}{f}{c900}没查出任何药物{c}，{n}所以他不可能被下药。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+defense
+emo ohshit name=dc
+"{sfx/Slash.ogg}{s 10 10}什么？！"
+scrollprosecutor
+emo sarcastic name=pc
+"哈！你这个骗子。"
+"哪有辩护律师会{n}提出这么{n}站不住脚的论点，"
+"尤其是在有这种{n}化学矛盾的情况下。"
+"事实上，我觉得那甚至{n}{c900}对我的案子有帮助{c}。"
+"我看我现在就可以走了，{n}你也能顺顺利利{n}给述之定罪。"
+defense
+emo sweats name=dc
+"呃……"
+helper
+emo aideserious name=pc
+"{sfx/Ding.ogg}{f}别听她的，法介！{n}你只是做了该做的事！"
+"述之关于那封信说的都是实话，{n}这一点我们都清楚。"
+"现在最要紧的是——{n}真相。"
+"得先把真相弄清楚，{n}证据的事回头再说！"
+mus
+fg ani-judge-gavel.png
+pause 30 script
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _witness Ema
+set _judge G.Strings
+set _helper Rhea
+startcourt
+judge
+emo serious name=jc
+"让我来说说{n}我对这件事的看法。"
+"虽然辩方提出了被告{n}可能遭人栽赃的可能性，"
+"但辩方并未提供任何支持证据。"
+"但被告动机明确，{n}且存在大量不利于他的证据。"
+prosecutor
+emo serious name=pc
+"审判长，您虽然年轻，{n}但您很明智。"
+"总之，本庭认为刑警{n}的证词已经足够充分。"
+emo normal name=pc
+"现在本庭传唤下一位{f}证人，{n}他将{f}确凿地证明这{n}是一场{sfx/Shing.ogg}{f}蓄谋已久的谋杀！"
+script scene30

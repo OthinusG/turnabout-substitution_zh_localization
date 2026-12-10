@@ -1,0 +1,143 @@
+================================================================================
+# 文件：scene114drug.script.txt（中英对照，共 35 条）
+================================================================================
+
+[scene114drug.script.txt:15] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 5 5}Judge Chambers! {p20}That's how you{n}rendered him unconscious!"
+[译文] "{sfx/Shing.ogg}{f}{s 5 5}述之审判长！{p20}你就是用这个{n}把他弄晕的！"
+
+[scene114drug.script.txt:18] <对话>
+[原文] "...{p20}{sfx/Ding.ogg}{f}Really? {p20}First of all,{n}if I was the killer,{n}would it make a difference if I"
+[译文] "……{p20}{sfx/Ding.ogg}{f}是吗？{p20}先说第一点，{n}如果我是凶手，{n}那我到底是下药"
+
+[scene114drug.script.txt:19] <对话>
+[原文] "rendered him unconscious with{n}drugs or by knocking him{n}against the car?"
+[译文] "把他迷晕，还是把他{n}按到车上撞晕，{n}又有什么区别？"
+
+[scene114drug.script.txt:20] <对话>
+[原文] "Second,{p10} how would I get him to{n}ingest the drugs while{n}we were struggling?"
+[译文] "再说第二点，{p10}我俩{n}扭打成一团的时候，我哪有机会{n}让他把药吞下去？"
+
+[scene114drug.script.txt:21] <对话>
+[原文] "And {f}finally, if such a substance{n}were found in his body,"
+[译文] "还有，{f}最后一点，要是他体内{n}真查出了这种东西，"
+
+[scene114drug.script.txt:22] <对话>
+[原文] "don't you think there would{n}have been a {sfx/Key.ogg}{f}police report about it?"
+[译文] "你觉得警方报告里{n}会只字不提吗？{sfx/Key.ogg}{f}"
+
+[scene114drug.script.txt:24] <对话>
+[原文] "{ethinking-nobrac}Uh...{p20} {esweats-nobrac}{sfx/oops.wav}{f}{s 5 5}I guess?"
+[译文] "{ethinking-nobrac}呃……{p20} {esweats-nobrac}{sfx/oops.wav}{f}{s 5 5}应该……会写吧？"
+
+[scene114drug.script.txt:27] <对话>
+[原文] "{sfx/Ding.ogg}{f}Exactly.{p20} Meaning there is {s 5 5}no{n}way I used this to drug Judge!"
+[译文] "{sfx/Ding.ogg}{f}没错。{p20}也就是说，我{s 5 5}绝{n}不可能用这东西给审判长下药！"
+
+[scene114drug.script.txt:28] <对话>
+[原文] "Honestly, why should I get arrested{n}as a murderer just because{n}I have a {f}{s 5 5}sleep disorder?"
+[译文] "说真的，凭什么就因为{n}我有点{f}{s 5 5}睡眠障碍，{n}就要被当成杀人犯抓起来？"
+
+[scene114drug.script.txt:30] <对话>
+[原文] "Yes, your arguments are{n}perfectly sound."
+[译文] "没错，你的论点{n}无懈可击。"
+
+[scene114drug.script.txt:32] <对话>
+[原文] "{ehandsondesk-nobrac}...{sfx/Ding.ogg}{f}! W-{p20}{s 5 5}{f}Wait, Your Honor!"
+[译文] "{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+
+[scene114drug.script.txt:34] <对话>
+[原文] "What is it now?"
+[译文] "这回又出什么事了？"
+
+[scene114drug.script.txt:38] <对话>
+[原文] "What Rhea said just now...{p40} is a{n}{sfx/Key.ogg}{s 5 5}{f}{c900}giant contradiction{c}!"
+[译文] "安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+
+[scene114drug.script.txt:41] <对话>
+[原文] "Wh-{p20}{s}{sfx/Shock.ogg}What?!"
+[译文] "什——{p20}{s}{sfx/Shock.ogg}什么？！"
+
+[scene114drug.script.txt:43] <对话>
+[原文] "{econfident-nobrac}You've just undone yourself!"
+[译文] "{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+
+[scene114drug.script.txt:45] <对话>
+[原文] "{c099}(This is it,{p15} the break{n}I've been waiting for!)"
+[译文] "{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+
+[scene114drug.script.txt:47] <对话>
+[原文] "{epointing-nobrac}What you've just said, coupled{n}with this piece of evidence,{n}{s 5 5}{f}exposes you as the killer!"
+[译文] "{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"
+
+[scene114drug.script.txt:52] <对话>
+[原文] "Your {sfx/Shing.ogg}{f}{s 5 5}victims in the first set{n}of Mysterious Bust killings{n}were {f}drugged with this!"
+[译文] "在第一批{n}半身像连环杀人案中，{n}你的{sfx/Shing.ogg}{f}{s 5 5}受害者们{f}就是被这个下了药！"
+
+[scene114drug.script.txt:53] <对话>
+[原文] "You rendered them unconscious,{p15}{n}and killed them!"
+[译文] "你把他们弄晕，{p15}{n}然后杀了他们！"
+
+[scene114drug.script.txt:56] <对话>
+[原文] "...{p20}{sfx/Key.ogg}{f} Proof."
+[译文] "……{p20}{sfx/Key.ogg}{f}证据呢。"
+
+[scene114drug.script.txt:58] <对话>
+[原文] "{ethinking-nobrac}{sfx/Ding.ogg}{f}{s 5 5}Eh?"
+[译文] "{ethinking-nobrac}{sfx/Ding.ogg}{f}{s 5 5}诶？"
+
+[scene114drug.script.txt:60] <对话>
+[原文] "Did you find the bodies, examine{n}them, and find this drug{n}in their system?{p20} Didn't think so."
+[译文] "你找到尸体，检查了他们，{n}然后在他们体内发现了这种药吗？{p20}我猜没有。"
+
+[scene114drug.script.txt:61] <对话>
+[原文] "Even if you did find the bodies,{n}the traces of the drug{n}would be long gone."
+[译文] "就算你找到了尸体，{n}药物的痕迹{n}也早就消失了吧。"
+
+[scene114drug.script.txt:63] <对话>
+[原文] "{eohshit-nobrac}Wh-{p20}{sfx/Shock.ogg}{f}{s 10 10}What?!"
+[译文] "{eohshit-nobrac}什——{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+
+[scene114drug.script.txt:66] <对话>
+[原文] "It's {sfx/Ding.ogg}{f}baseless conjecture!"
+[译文] "这不过是{sfx/Ding.ogg}{f}毫无根据的推测！"
+
+[scene114drug.script.txt:67] <对话>
+[原文] "Not only do you not have any {f}{s 5 5}proof{n}that your assertion is true, but it{n}wouldn't make a {f}{s 5 5}difference anyway!"
+[译文] "你不仅拿不出任何{f}{s 5 5}证据{n}来证明你的说法，{n}就算有也{f}{s 5 5}毫无意义！"
+
+[scene114drug.script.txt:68] <对话>
+[原文] "Honestly, why should I get arrested{n}as a murderer just because{n}I have a {f}{s 5 5}sleep disorder?"
+[译文] "说真的，凭什么就因为{n}我有点{f}{s 5 5}睡眠障碍，{n}就要被当成杀人犯抓起来？"
+
+[scene114drug.script.txt:70] <对话>
+[原文] "I must agree with you{n}on that point."
+[译文] "关于这一点，{n}我不得不认同你的看法。"
+
+[scene114drug.script.txt:72] <对话>
+[原文] "{ehandsondesk-nobrac}...{sfx/Ding.ogg}{f}! W-{p20}{s 5 5}{f}Wait, Your Honor!"
+[译文] "{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+
+[scene114drug.script.txt:74] <对话>
+[原文] "What is it now?"
+[译文] "这回又出什么事了？"
+
+[scene114drug.script.txt:78] <对话>
+[原文] "What Rhea said just now...{p40} is a{n}{sfx/Key.ogg}{s 5 5}{f}{c900}giant contradiction{c}!"
+[译文] "安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+
+[scene114drug.script.txt:81] <对话>
+[原文] "Wh-{p20}{s}{sfx/Shock.ogg}What?!"
+[译文] "什——{p20}{s}{sfx/Shock.ogg}什么？！"
+
+[scene114drug.script.txt:83] <对话>
+[原文] "{econfident-nobrac}You've just undone yourself!"
+[译文] "{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+
+[scene114drug.script.txt:85] <对话>
+[原文] "{c099}(This is it,{p15} the break{n}I've been waiting for!)"
+[译文] "{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+
+[scene114drug.script.txt:87] <对话>
+[原文] "{epointing-nobrac}What you've just said, coupled{n}with this piece of evidence,{n}{s 5 5}{f}exposes you as the killer!"
+[译文] "{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"

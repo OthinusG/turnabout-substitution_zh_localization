@@ -1,0 +1,107 @@
+================================================================================
+# 文件：scene104.script.txt（中英对照，共 26 条）
+================================================================================
+
+[scene104.script.txt:17] <对话>
+[原文] "{ehandsondesk-nobrac}You went to {sfx/Shing.ogg}{f}{s 10 10}Larry{n}Butz High School!"
+[译文] "{ehandsondesk-nobrac}你去过{sfx/Shing.ogg}{f}{s 10 10}矢张政志{n}高校！"
+
+[scene104.script.txt:18] <对话>
+[原文] "Specifically, this {f}{s 10 10}biology classroom!"
+[译文] "具体来说，就是这间{f}{s 10 10}生物教室！"
+
+[scene104.script.txt:33] <对话>
+[原文] "{ehandsondesk-nobrac}You went to the {sfx/Shing.ogg}{f}{s 10 10}biology classroom{n}in Larry Butz High School!"
+[译文] "{ehandsondesk-nobrac}你去过{sfx/Shing.ogg}{f}{s 10 10}矢张政志高校的{n}生物教室！"
+
+[scene104.script.txt:37] <对话>
+[原文] "You went there to murder not{n}Judge Chambers, but {f}{s 10 10}Robert{n}Erlenmeyer!"
+[译文] "你去那儿，不是为了杀{n}述之审判长，而是为了{f}{s 10 10}罪幸{n}绍平！"
+
+[scene104.script.txt:39] <对话>
+[原文] "{esmiling1}{sfx /Smack.ogg}{s}Ha!"
+[译文] "{esmiling1}{sfx /Smack.ogg}{s}哈！"
+
+[scene104.script.txt:40] <对话>
+[原文] "Your {s 8 8}first argument, and{n}your story has already{n}fallen apart!"
+[译文] "你的{s 8 8}第一个论点，{n}这就{n}土崩瓦解了！"
+
+[scene104.script.txt:41] <对话>
+[原文] "How could I possibly {f}know{n}Robert Erlenmeyer would be there{n}in the middle of the night?"
+[译文] "我怎么可能{f}知道{n}罪幸绍平会{n}大半夜出现在那儿？"
+
+[scene104.script.txt:42] <对话>
+[原文] "Even the {s 8 8}police{n}had no idea!"
+[译文] "连{s 8 8}警方{n}都毫不知情！"
+
+[scene104.script.txt:44] <对话>
+[原文] "{enormal-nobrac}{sfx /Key.ogg}{f}You knew."
+[译文] "{enormal-nobrac}{sfx /Key.ogg}{f}你知道吧。"
+
+[scene104.script.txt:45] <对话>
+[原文] "You knew because of{n}{f}{s 5 5}something you {f}witnessed{n}on this day..!"
+[译文] "你知道，是因为{n}{f}{s 5 5}你那天{f}亲眼看到了{n}某件事……！"
+
+[scene104.script.txt:51] <选项·无result同步原标签>
+[原文] li Chambers' Trial (Investigation)
+[译文] li 述之案的调查
+
+[scene104.script.txt:52] <选项·无result同步原标签>
+[原文] li Chambers' Trial (Trial)
+[译文] li 述之案的庭审
+
+[scene104.script.txt:53] <选项·无result同步原标签>
+[原文] li Erlenmeyer's First Trial (Day 1)
+[译文] li 绍平第一次庭审（第一天）
+
+[scene104.script.txt:54] <选项·无result同步原标签>
+[原文] li Erlenmeyer's First Trial (Day 2)
+[译文] li 绍平第一次庭审（第二天）
+
+[scene104.script.txt:60] <对话>
+[原文] "{emad}{sfx /Ding.ogg}{f}And what exactly happened{n}that day that would cause{n}me to know?"
+[译文] "{emad}{sfx /Ding.ogg}{f}那天到底发生了什么{n}能让我知道这事？"
+
+[scene104.script.txt:62] <对话>
+[原文] "Uh, well...{p30}{esweats-nobrac} I {sfx/oops.wav}{f}thought that..."
+[译文] "呃，那个……{p30}{esweats-nobrac}我{sfx/oops.wav}{f}还以为……"
+
+[scene104.script.txt:64] <对话>
+[原文] "If you actually had something{n}in mind, I'd think you{n}would be coherent."
+[译文] "你要真有想法，{n}至少该{n}说得有条理些吧。"
+
+[scene104.script.txt:68] <对话>
+[原文] "Now {s 10 10}stop wasting the{n}court's time and give{n}us a real answer!"
+[译文] "好了，{s 10 10}别再浪费{n}法庭的时间了，给我们{n}一个真正的答案！"
+
+[scene104.script.txt:73] <对话>
+[原文] "{emad}{sfx /Ding.ogg}{f}And what exactly happened{n}that day that would cause{n}me to know?"
+[译文] "{emad}{sfx /Ding.ogg}{f}那天到底发生了什么{n}能让我知道这事？"
+
+[scene104.script.txt:75] <对话>
+[原文] "Uh, well...{esweats-nobrac} I thought that..."
+[译文] "呃，那个……{esweats-nobrac}我以为……"
+
+[scene104.script.txt:77] <对话>
+[原文] "If you actually had something{n}in mind, I'd think you{n}would be coherent."
+[译文] "你要真有想法，{n}至少该{n}说得有条理些吧。"
+
+[scene104.script.txt:81] <对话>
+[原文] "Now stop wasting the{n}court's time and give{n}us a real answer!"
+[译文] "别再浪费{n}法庭的时间了，{n}给我们一个真正的答案！"
+
+[scene104.script.txt:86] <对话>
+[原文] "{emad}{sfx /Ding.ogg}{f}And what exactly happened{n}that day that would cause{n}me to know?"
+[译文] "{emad}{sfx /Ding.ogg}{f}那天到底发生了什么{n}能让我知道这事？"
+
+[scene104.script.txt:88] <对话>
+[原文] "Uh, well...{esweats-nobrac} I thought that..."
+[译文] "呃，那个……{esweats-nobrac}我以为……"
+
+[scene104.script.txt:90] <对话>
+[原文] "If you actually had something{n}in mind, I'd think you{n}would be coherent."
+[译文] "你要真有想法，{n}至少该{n}说得有条理些吧。"
+
+[scene104.script.txt:94] <对话>
+[原文] "Now stop wasting the{n}court's time and give{n}us a real answer!"
+[译文] "别再浪费{n}法庭的时间了，{n}给我们一个真正的答案！"

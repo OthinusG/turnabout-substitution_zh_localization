@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/judgesbedroom
+
+list scene76
+li 成步堂万能事务所
+showlist
+menu scene76
+
+label 成步堂万能事务所
+script scene66menu

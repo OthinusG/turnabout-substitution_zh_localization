@@ -1,0 +1,267 @@
+================================================================================
+# 文件：scene64.script.txt（中英对照，共 66 条）
+================================================================================
+
+[scene64.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 28{n}Wright Anything Agency{n}Apollo's Bedroom"
+[译文] "{c090}{center}{type}12月28日{n}成步堂万能事务所{n}法介的卧室"
+
+[scene64.script.txt:7] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene64.script.txt:8] <对话>
+[原文] "... Fine, *snort* I'll give{n}"cromulent"... but no triple{n}word score! *snore*"
+[译文] "……好吧，*呼噜* 算你这词{n}“合乎规范”……但别指望{n}拿三倍积分！*呼噜*"
+
+[scene64.script.txt:9] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene64.script.txt:12] <对话>
+[原文] "{sfx/Ding.ogg}{f}Hey, Polly. Wake up."
+[译文] "{sfx/Ding.ogg}{f}嘿，小王。醒醒。"
+
+[scene64.script.txt:14] <对话>
+[原文] "Eh... huh? O-Oh... Hi, Rhea."
+[译文] "呃……啊？哦、哦……早啊，安挞番。"
+
+[scene64.script.txt:16] <对话>
+[原文] "Sleep well?"
+[译文] "睡得好吗？"
+
+[scene64.script.txt:18] <对话>
+[原文] "Yeah... The couch wasn't so bad..."
+[译文] "嗯……沙发其实也没那么糟……"
+
+[scene64.script.txt:20] <对话>
+[原文] "Thanks for letting me stay over,{n}and sleep in your bed..."
+[译文] "谢谢你让我借宿，{n}还让我睡你的床……"
+
+[scene64.script.txt:21] <对话>
+[原文] "I just didn't feel comfortable going{n}home alone with Erlenmeyer{n}on the loose."
+[译文] "罪幸还在逃，{n}让你一个人回家，我实在不放心。"
+
+[scene64.script.txt:23] <对话>
+[原文] "He's on the run...{n}I'm sure he's miles away.{n}But no problem."
+[译文] "他都在跑路了……{n}肯定早逃到十万八千里外了。{n}不过没关系。"
+
+[scene64.script.txt:25] <对话>
+[原文] "So, do you want--{next}"
+[译文] "那，你要不要——{next}"
+
+[scene64.script.txt:27] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene64.script.txt:30] <对话>
+[原文] "{sfx\Phone.wav}Hello..?"
+[译文] "{sfx\Phone.wav}喂……？"
+
+[scene64.script.txt:32] <对话>
+[原文] "You awake, Polly? I know it's{n}early for you."
+[译文] "醒了吗，小王？我知道{n}这对你来说有点早。"
+
+[scene64.script.txt:34] <对话>
+[原文] "No, I'm still sleeping."
+[译文] "没醒，我还在梦游呢。"
+
+[scene64.script.txt:36] <对话>
+[原文] "Now's not the time for this, Apollo.{n}You need to cancel your{n}flight to Borginia."
+[译文] "现在不是开玩笑的时候，法介。{n}你得把去波鲁吉尼亚的航班取消掉。"
+
+[scene64.script.txt:38] <对话>
+[原文] "What..?"
+[译文] "什么……？"
+
+[scene64.script.txt:40] <对话>
+[原文] "There's been an {f}{c900}emergency{c999}."
+[译文] "出{f}{c900}大事了{c999}。"
+
+[scene64.script.txt:43] <对话>
+[原文] "{sfx\Shock.ogg}{s}WHAT?! Is it Trucy? Or Thalassa?{n}Why shouldn't I come over!?"
+[译文] "{sfx\Shock.ogg}{s}什么？！是美贯？还是优海？{n}为什么我不能去！？"
+
+[scene64.script.txt:45] <对话>
+[原文] "...It happened on your end, not mine.{n}It's... {c900}{f}the Judge{c}."
+[译文] "……事情出在你那边，不在我这里。{n}是……{c900}{f}审判长{c}。"
+
+[scene64.script.txt:49] <对话>
+[原文] "{c900}{sfx\Whaaa.ogg}{s}Judge Chambers{c}?"
+[译文] "{c900}{sfx\Whaaa.ogg}{s}述之审判长{c}？"
+
+[scene64.script.txt:51] <对话>
+[原文] "{f}!"
+[译文] "{f}！"
+
+[scene64.script.txt:53] <对话>
+[原文] "Yeah... I'm just going to say it:{n}he's {f}dead.{n}{sfx\Dunnn.ogg}{c900}Murdered{c}."
+[译文] "是的……我就直说了：{n}他{f}死了。{n}{sfx\Dunnn.ogg}是{c900}被谋杀{c}的。"
+
+[scene64.script.txt:55] <对话>
+[原文] "{s}{sfx/Bwaaah.ogg}Whaaaat?! Dead?!"
+[译文] "{s}{sfx/Bwaaah.ogg}什什什什么？！死了？！"
+
+[scene64.script.txt:57] <对话>
+[原文] "{sfx\Slash.ogg}{f}WHAT!?! Polly, what happened?!"
+[译文] "{sfx\Slash.ogg}{f}什么！？！小王，出什么事了？！"
+
+[scene64.script.txt:59] <对话>
+[原文] "Y-Yeah! Mr. Wright,{n}what happened?"
+[译文] "对、对啊！成步堂先生，{n}到底出什么事了？"
+
+[scene64.script.txt:61] <对话>
+[原文] "According to the police, he was{n}run over by his car in a cemetery."
+[译文] "据警方说，{n}他在公墓里被自己的车碾死了。"
+
+[scene64.script.txt:63] <对话>
+[原文] "What..?"
+[译文] "什么……？"
+
+[scene64.script.txt:64] <对话>
+[原文] "{c099}(For Judge to die... for him to {s 5 5}{f}die{n}this way... It's, {s 5 5}{f}it's...Ugh! Way{n}too early...)"
+[译文] "{c099}（审判长竟然死了……竟然就这么{s 5 5}{f}死了{n}……这、{s 5 5}{f}这也……呃！未免{n}太突然了……）"
+
+[scene64.script.txt:65] <对话>
+[原文] "When's the funeral?"
+[译文] "葬礼什么时候举行？"
+
+[scene64.script.txt:67] <对话>
+[原文] "After the case is over. But there's{n}something more important you{n}need to deal with."
+[译文] "等案子结了以后。不过你现在有{n}更重要的事要处理。"
+
+[scene64.script.txt:69] <对话>
+[原文] "What's more important than this!?"
+[译文] "还有什么事比这更重要！？"
+
+[scene64.script.txt:72] <对话>
+[原文] "The man they arrested.{n}One {f}{c900}Robert Erlenmeyer{c}."
+[译文] "他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸 绍平{c}的人。"
+
+[scene64.script.txt:74] <对话>
+[原文] "{sfx\Slash.ogg}{s 20 20}ERLENMEYER?!"
+[译文] "{sfx\Slash.ogg}{s 20 20}罪幸？！"
+
+[scene64.script.txt:76] <对话>
+[原文] "Wh-What?!{n}What does he have to do with this?"
+[译文] "什、什么？！{n}他跟这事有什么关系？"
+
+[scene64.script.txt:78] <对话>
+[原文] "He was arrested as{n}Judge's murderer."
+[译文] "他作为杀害审判长的凶手{n}被捕了。"
+
+[scene64.script.txt:80] <对话>
+[原文] "What...? N-No... This is{n}going too far, Polly!"
+[译文] "什么……？不、不是吧……这也{n}太离谱了，小王！"
+
+[scene64.script.txt:82] <对话>
+[原文] "...Wait. Mr. Wright, there's only{n}one reason this would{n}concern me..."
+[译文] "……等等。成步堂先生，这事会找上我，{n}只有一种可能……"
+
+[scene64.script.txt:84] <对话>
+[原文] "Looks like you finally figured it out."
+[译文] "看来你终于明白了。"
+
+[scene64.script.txt:86] <对话>
+[原文] "I'm sorry, Mr. Wright, but there's {n}{sfx\Smack.ogg}just no way--{next}"
+[译文] "很抱歉，成步堂先生，但这{n}{sfx\Smack.ogg}绝对不可能——{next}"
+
+[scene64.script.txt:88] <对话>
+[原文] "You'll defend him? He initially{n}wanted me to defend him."
+[译文] "你会为他辩护吗？他最初{n}是想让我为他辩护的。"
+
+[scene64.script.txt:89] <对话>
+[原文] "But of course, I'm retired and on{n}the other side of the Atlantic, so{n}I referred him to you."
+[译文] "但你也知道，我已经退役了，而且{n}还在大西洋彼岸，所以{n}我把他推荐给了你。"
+
+[scene64.script.txt:94] <对话>
+[原文] "He was my biology teacher in high{n}school... a bit boring, but he seemed{n}like a nice enough guy."
+[译文] "他是我高中的生物老师……{n}虽然有点无聊，但人看起来{n}还挺不错的。"
+
+[scene64.script.txt:96] <对话>
+[原文] "B-But why me?! I can't defend{n}a serial killer..."
+[译文] "可、可是为什么是我？！我没法{n}给一个连环杀手辩护啊……"
+
+[scene64.script.txt:97] <对话>
+[原文] "I mean, you got Mr. Engarde{n}convicted when you found out he{n}was actually guilty, didn't you?"
+[译文] "我是说，当年你发现王都楼{n}确实有罪时，不是也选择{n}让他被定罪了吗？"
+
+[scene64.script.txt:99] <对话>
+[原文] "I'm not asking you to defend a guilty{n}man. {sfx\Ding.ogg}But do you really know that{n}Erlenmeyer is guilty?"
+[译文] "我不是要求你为有罪的人辩护。{n}{sfx\Ding.ogg}但你真的确定{n}罪幸是有罪的吗？"
+
+[scene64.script.txt:100] <对话>
+[原文] "Our job is to make sure no one who{n}is innocent gets declared guilty..."
+[译文] "我们的工作，就是确保每一个无辜的人{n}都不会被判有罪……"
+
+[scene64.script.txt:101] <对话>
+[原文] "Do you really want to turn him down{n}without even hearing him out?"
+[译文] "你真的想连他的话都不听完，{n}就直接拒绝他吗？"
+
+[scene64.script.txt:103] <对话>
+[原文] "Uh..."
+[译文] "呃……"
+
+[scene64.script.txt:105] <对话>
+[原文] "Good. I knew I could count on you.{n}Don't worry, you'll come to Borginia{n}afterwards!"
+[译文] "很好，我就知道能指望你。{n}别担心，事情结束后{n}你可以来波鲁吉尼亚！"
+
+[scene64.script.txt:106] <对话>
+[原文] "We'd never let you miss the{n}world's largest collection of{n}lawyer-themed video games.{sfx\Phone.wav}"
+[译文] "我们绝对不会让你错过{n}世界上最大规模的{n}律师主题电玩收藏的。{sfx\Phone.wav}"
+
+[scene64.script.txt:111] <对话>
+[原文] "You can't even consider defending{n}Erlenmeyer, Polly."
+[译文] "小王，你根本不该考虑{n}为罪幸辩护。"
+
+[scene64.script.txt:112] <对话>
+[原文] "Are you really going to defend{n}the man who killed{n}my brother?!"
+[译文] "你真的要为那个{n}杀了我哥哥的男人辩护吗？！"
+
+[scene64.script.txt:114] <对话>
+[原文] "{sfx\Key.ogg}Are you sure he did?"
+[译文] "{sfx\Key.ogg}你确定是他干的吗？"
+
+[scene64.script.txt:116] <对话>
+[原文] "...He wasn't convicted for no{n}reason. {enormal}And he confessed."
+[译文] "……他被判有罪又不是没理由的。{n}{enormal}而且他自己也认罪了。"
+
+[scene64.script.txt:118] <对话>
+[原文] "...If I'm going to turn down his{n}request, I at least need to do{n}it in person."
+[译文] "……要拒绝他的委托，{n}我至少得当面跟他说清楚。"
+
+[scene64.script.txt:120] <对话>
+[原文] "...Okay."
+[译文] "……好吧。"
+
+[scene64.script.txt:121] <对话>
+[原文] "But the only thing I want you to do{n}there is look Erlenmeyer in the eye{n}and tell him you can't defend him."
+[译文] "我只希望你在那儿做一件事：{n}看着罪幸的眼睛，{n}亲口告诉他你没法为他辩护。"
+
+[scene64.script.txt:123] <对话>
+[原文] "All right, let's go!"
+[译文] "好，走吧！"
+
+[scene64.script.txt:124] <对话>
+[原文] "{c099}(Judge... Yesterday he said he had{n}an early matter to attend to, and{n}now he's gone....)"
+[译文] "{c099}（裁判长……昨天他说一早{n}有事要办，现在{n}人却不在了……）"
+
+[scene64.script.txt:125] <对话>
+[原文] "{c099}(He may have been a bit{n}absent-minded, but he was one of{n}the nicest people I knew.)"
+[译文] "{c099}（他有时候是有点心不在焉，{n}但在我认识的人里，{n}他算最和蔼的了。）"
+
+[scene64.script.txt:126] <对话>
+[原文] "{c099}(Whoever killed him... he's{n}going to pay.)"
+[译文] "{c099}（不管是谁杀了他……{n}都得付出代价。）"
+
+[scene64.script.txt:127] <对话>
+[原文] "{c099}(...)"
+[译文] "{c099}（……）"
+
+[scene64.script.txt:128] <对话>
+[原文] "{c099}(...W-{f}Wait!! My... {c900}My bracelet is{n}gone{c099}! Could I have dropped it? No,{n}it's too tight-fitting...)"
+[译文] "{c099}（……等、{f}等等！！我的……{c900}手镯{n}不见了{c099}！难道是我弄掉了？不，{n}那手镯很紧的……）"
+
+[scene64.script.txt:129] <对话>
+[原文] "{c099}(Was it {c900}stolen{c}? Oh, I don't have{n}time for this..! I'll just file a police{n}report when I get a chance...)"
+[译文] "{c099}（是被{c900}偷了{c}吗？噢，现在{n}没空管这个……！找个机会{n}再去报警吧……）"

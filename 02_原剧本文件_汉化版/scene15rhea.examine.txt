@@ -1,0 +1,47 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice
+
+examine
+region 250 110 5 10 computer
+region 35 101 10 10 picture
+menu scene15rhea
+
+label computer
+char rhea
+char apollo hide
+"我还不知道你{n}这么懂电脑呢。"
+char Rhea
+"真的，法介。你这话就跟说{n}“我都不知道你{n}居然会系鞋带”一样。"
+char apollo hide
+"{c099}（系鞋带有什么了不起的吗？）"
+"那你平时喜欢用电脑{n}做些什么呢？"
+char Rhea
+"哦，你知道的，就那些日常。"
+"在网上聊天，制作{n}水肺潜水模拟器，黑进{n}五角大楼的服务器……"
+"……诸如此类。"
+char apollo hide
+"{c099}（骗人！她绝对不可能{n}知道怎么在网上聊天。）"
+char nothing
+goto top
+
+label picture
+char apollo hide
+"这张照片里牵着你的手的{n}男人……他是……"
+mus
+char rhea
+"{sfx/Key.ogg}宾飞——我哥哥。你知道的，{n}就是那个被残忍杀害的哥哥？"
+char apollo hide
+"我……我或许不该{n}提这件事的。"
+char Rhea
+"{sfx/Ding.ogg}没关系，法介。{n}真相我扛得住。"
+char apollo hide
+"……你能再多跟我{n}讲讲他的事吗？"
+setflag nathan
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

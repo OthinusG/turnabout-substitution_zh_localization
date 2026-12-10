@@ -1,0 +1,57 @@
+label top
+bg policehq
+
+list scene70ematalk
+li 案件基本情况
+li 证据?
+showlist
+menu scene70ema
+
+#TALK 1 FACTS OF THE CASE
+label 案件基本情况
+char Ema
+"先说结论，凶案发生在{n}今天凌晨1点。"
+char apollo hide
+"{sfx\Ding.ogg}{c099}(那不就是{f}罪幸越狱的{n}同一时间吗！)"
+char Ema e=mu
+"述之是被他自己的车{n}碾死的。"
+char apollo hide
+"真的？为什么要用{n}这么奇怪的方式杀人？"
+char Ema e=won't-share
+"看样子述之和罪幸之间发生过扭打……"
+"……因为触发了车子的警报系统，{n}还自动通知了{n}警方。"
+"结果罪幸时间紧迫，{n}所以就开车把述之{n}碾死了。"
+char apollo hide
+"车子的警报系统会联系你们？"
+char Ema e=hiya
+"对。那是新设备，{n}会自动联系警方，{n}并把车辆位置发给我们……"
+"……只要它被触发就会这样。"
+char Ema e=profile
+"等述之昏过去之后，{n}罪幸拿上车钥匙，{n}开车来回碾压他。"
+"……反反复复好几趟，{n}直到确认他断了气。"
+char apollo hide
+"这……这也太狠了！"
+char Ema e=uninterested
+"总之，我们发现罪幸昏倒在{n}述之的血泊里。{n}只好先把他逮捕了……"
+"{ehair}因为他杀了述之审判长，{n}而不仅仅因为他是个越狱逃犯。"
+goto top
+
+
+#TALK 2 EVIDENCE
+label 证据?
+char Ema
+char apollo hide
+"有目击证人吗？"
+char Ema
+"据我们所知，没有。"
+char apollo hide
+"……也就是说，当时现场{n}只有罪幸和述之两个人。"
+char Ema e=smirks
+"没错。从死因来看，{n}自杀根本不可能成立，{n}也就是说你这边没戏了……"
+"……除非你打算{n}告一只僵尸。"
+char apollo hide
+"{c099}（她说得对{n}！这种情况下，他根本不可能{n}被判无罪……）"
+"你们手上有{n}决定性证据吗？"
+char Ema e=uninterested
+"……抱歉，我们手里的牌{n}不能全亮给你看。"
+goto top

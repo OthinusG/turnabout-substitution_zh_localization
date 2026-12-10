@@ -1,0 +1,111 @@
+================================================================================
+# 文件：scene10.script.txt（中英对照，共 27 条）
+================================================================================
+
+[scene10.script.txt:6] <对话>
+[原文] "Um...!"
+[译文] "那个……！"
+
+[scene10.script.txt:8] <对话>
+[原文] "{sfx/Smack.ogg}Excuse me!"
+[译文] "{sfx/Smack.ogg}打扰一下！"
+
+[scene10.script.txt:12] <对话>
+[原文] "{sfx/megaphone.wav}SIIIIIIIR!{n}Officer Mike Meekins reporting, sir!"
+[译文] "{sfx/megaphone.wav}报告——！{n}本官原灰进巡警，前来报到！"
+
+[scene10.script.txt:14] <对话>
+[原文] "{c099}({sfx/Shock.ogg}Gasp! Who needs Chords of Steel{n}when you have THIS ?)"
+[译文] "{c099}({sfx/Shock.ogg}哇啊！有了这玩意儿，{n}谁还需要练什么大嗓门啊？)"
+
+[scene10.script.txt:15] <对话>
+[原文] "Yes, what is it?"
+[译文] "呃，请问有什么事吗？"
+
+[scene10.script.txt:17] <对话>
+[原文] "I'm looking for an{n}asylum, sir! {sfx/Smack.ogg}An asylum!"
+[译文] "本官正在寻找一间{n}精神病院！{sfx/Smack.ogg}精神病院！"
+
+[scene10.script.txt:19] <对话>
+[原文] "You're standing right in front of it."
+[译文] "你眼前这栋不就是吗。"
+
+[scene10.script.txt:21] <对话>
+[原文] "...{sfx/Key.ogg}Excuse me sir, but{n}are you a police offisir?"
+[译文] "……{sfx/Key.ogg}失礼了，{n}请问您也是警察吗，长官！？"
+
+[scene10.script.txt:22] <对话>
+[原文] "{c099}({sfx/Smack.ogg}Damn, it's contagious!)
+[译文] "{c099}({sfx/Smack.ogg}完了，这病传染给我了！)
+
+[scene10.script.txt:24] <对话>
+[原文] "{sfx/Ding.ogg}Sir!"
+[译文] "{sfx/Ding.ogg}长官！"
+
+[scene10.script.txt:25] <对话>
+[原文] "I mean, {sfx/Ding.ogg}sure!"
+[译文] "本官的意思是，{sfx/Ding.ogg}那是自然！"
+
+[scene10.script.txt:27] <对话>
+[原文] "...I mean, {sfx/oops.wav}not exactly."
+[译文] "……本官的意思是，{sfx/oops.wav}其实也不算啦。"
+
+[scene10.script.txt:28] <对话>
+[原文] "If you have to label me{n}as police officer or {sfx/Key.ogg}{c900}prison guard{c},{n}sir..."
+[译文] "如果您非要在{n}警察还是{sfx/Key.ogg}{c900}狱警{c}里给本官选个头衔的话，{n}……"
+
+[scene10.script.txt:30] <对话>
+[原文] "{sfx/Smack.ogg}...then label me prison guard!"
+[译文] "{sfx/Smack.ogg}……那就叫本官狱警吧！"
+
+[scene10.script.txt:33] <对话>
+[原文] "{c099}(A prison guard?{n}That's interesting...)"
+[译文] "{c099}（狱警？{n}有意思……）"
+
+[scene10.script.txt:34] <对话>
+[原文] "So, what are you doing{n}here anyway?"
+[译文] "所以，你跑来这里到底要干嘛？"
+
+[scene10.script.txt:36] <对话>
+[原文] "{sfx/Key.ogg}Excuse me sir, but are{n}you an attorney{n}with hideous horns?"
+[译文] "{sfx/Key.ogg}冒昧问一句，请问您就是那位长着{n}丑陋犄角的律师吗？"
+
+[scene10.script.txt:38] <对话>
+[原文] "Why?"
+[译文] "你说什么？！"
+
+[scene10.script.txt:40] <对话>
+[原文] "Because, {sfx/Smack.ogg}sir, I was told not{n}to say anything to attorneys{n}with hideous horns, {sfx/Smack.ogg}sir!"
+[译文] "因为，{sfx/Smack.ogg}长官，有人特意嘱咐过本官{n}绝对不能和长着丑陋犄角的律师{n}讲半句话{sfx/Smack.ogg}！"
+
+[scene10.script.txt:42] <对话>
+[原文] "{sfx/megaphone.wav}ARE YOU AN ATTORNEY{n}WITH HIDEOUS HORNS, SIR ?"
+[译文] "{sfx/megaphone.wav}请问您究竟是不是那位{n}长着丑陋犄角的律师？！"
+
+[scene10.script.txt:44] <对话>
+[原文] "Er, nope?{n}{c099}(What's wrong with this guy ?)"
+[译文] "呃，应该……不是吧？{n}{c099}（这家伙脑子没问题吧？）"
+
+[scene10.script.txt:46] <对话>
+[原文] "{sfx/Ding.ogg}Sir? Were you by any chance{n}involved in the Erlenmeyer incident?"
+[译文] "{sfx/Ding.ogg}警官？请问您{n}也参与了罪幸案的调查吗？"
+
+[scene10.script.txt:48] <对话>
+[原文] "Sir, {sfx/Smack.ogg}yes sir!"
+[译文] "{sfx/Smack.ogg}报告长官，是的！"
+
+[scene10.script.txt:50] <对话>
+[原文] "{c099}(I'm not sure she qualifies as a sir...)"
+[译文] "{c099}（我不觉得她能算得上是“长官”吧……）"
+
+[scene10.script.txt:52] <对话>
+[原文] "The prosecutor had to deal with a{n}personal emergency, so I had to{n}replace him... her... the prosecutor."
+[译文] "负责的检察官因为私事急着{n}抽不开身，所以现在由我{n}代替他……她……代替检方。"
+
+[scene10.script.txt:53] <对话>
+[原文] "Could you please tell us about{n}what happened last night, sir?"
+[译文] "能请您告诉我们{n}昨晚究竟发生了什么吗，警官？"
+
+[scene10.script.txt:55] <对话>
+[原文] "Sir, {sfx/Smack.ogg}yes sir!"
+[译文] "{sfx/Smack.ogg}报告长官，是的！"

@@ -1,0 +1,335 @@
+set _cr_button false
+
+bg inmemory fade
+
+pause 120 script
+
+nt
+"{sound}{c900}{center}制作团队：{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Ping' 又名 法棍大师（Master Baguette）{p60}{next}"
+"{sound}{center}创始人、{n}项目负责人、{n}剧本主笔、{p60}{next}"
+"{sound}{center}台词编剧{n}（第一部分）、{n}脚本演出（第一、二、四部分）{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Ceres 又名 {n}像素界米开朗基罗{p60}{next}"
+"{sound}{center}美术负责人、{n}像素绘制、{n}动画制作、{p60}{next}"
+"{sound}{center}证物绘制、{n}背景美术{n}及各类美术素材{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Bad Player 又名 {n}SuperBad / 善良BP{p60}{next}"
+"{sound}{center}台词编剧{n}（第二至四部分）、{n}β测试员{p60}{next}"
+"{sound}哦，对了，我有没有提过，{n}他的游戏《沉默的逆转》{n}超赞的？{p60}{next}"
+"{sound}算我求求你，{n}快去玩玩看吧。{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}YggdrasilsSword 又名 {n}Yggy{p60}{next}"
+"{sound}{center}台词编剧{n}（第三部分）{p60}{next}"
+"{sound}也去玩玩《Damion Shard》吧，{n}那部作品总被人遗忘。{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Tap 又名 {n}千万别叫他Pat{p60}{next}"
+"{sound}{center}PyWright脚本师{n}（第三、四部分）、{n}β测试员{p60}{next}"
+"{sound}{center}各类美术素材、{n}PyWright精灵图集、{n}各类建议{p60}{next}"
+"{sound}还有《逆转投篮》呢？{n}那一部也不能落下啊。{p60}{next}"
+
+pause 120 script
+
+bg detention fade
+fg detentionfg loops=0 nowait
+char Strings fade e=normal
+"{sound}人在牢狱之中所能学到的诸多教训之一，{n}就是事物皆有其本来的面貌，{p60}{next}"
+"{sound}也必将走向其既定的归宿——{n}奥斯卡·王尔德如是说。{p60}{next}"
+"{sound}毫无疑问，用这句妙语来形容{n}我当下的处境，真是再贴切不过了，{n}你不觉得吗？{p60}{next}"
+"{sound}虽然我也不敢说自己完全参透了{n}那句话背后的{n}哲学深意……{p60}{next}"
+pause 120 script
+
+bg inmemory fade
+nt
+
+pause 60 script
+"{sound}{c099}{center}StBacchus 又名{n}高效圣徒{p60}{next}"
+"{sound}{center}PyWright脚本师{n}（第三、四部分）{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Filip1236 又名{n}你漏了4和5{p60}{next}"
+"{sound}{center}PyWright脚本师{n}（第四部分）{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}MrCheeze 又名{n}绝对不是废物{p60}{next}"
+"{sound}{center}PyWright脚本师{n}（第三部分）{p60}{next}"
+
+
+pause 60 script
+"{sound}{c099}{center}saluk 又名 案件工匠的缔造者{p60}{next}"
+"{sound}{center}编程支持{p60}{next}"
+
+pause 120 script
+
+bg records fade
+char G.Strings fade e=normal-outofcourt
+"{sound}我终于找到梦寐以求的{n}工作啦！我敢打赌你绝对猜不到……{p30}{n}我成了一名{f}游戏开发者！{p60}{next}"
+"{sound}这份工作{s 5 5}简直太棒了，{n}把我热爱的一切都融在了一起……{p60}{next}"
+"{sound}我甚至还在开发自己的游戏呢：{n}{f}{s 5 5}《{c900}索尔·平斯：明断法官{c}》！{p60}{next}"
+"{sound}是我老爸给了我制作它的灵感！{n}……{p30}不过游戏标题我还没想好。{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+pause 60 script
+"{sound}{c099}{center}Greeny 又名{n}西部最快像素师{p60}{next}"
+"{sound}{center}像素图、{n}证物{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Glace Leau 又名{n}女艺术大师{p60}{next}"
+"{sound}{center}立绘、{n}动画{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Chesu 又名大胡子胡萝卜{p60}{next}"
+"{sound}{center}像素图{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Cardiovore 又名{n}全能队长{p60}{next}"
+"{sound}{center}开场动画、{n}像素图、{n}动画{p60}{next}"
+"{sound}请务必去玩他的同人游戏《替罪羊的逆转》，{n}否则就做好惨死的准备吧。{p60}{next}"
+
+pause 120 script
+
+bg aj/courtlobby fade
+char poole fade e=normal-outofcourt
+"{sound}……真没想到你还会来这里，{n}尤其是在拒绝担任我的{n}辩护律师之后！{p60}{next}"
+"{sound}当然了，既然我确实有罪，{n}本来也没什么好替我辩护的，{p60}{next}"
+"{sound}{esarcastic-outofcourt}而且我也清楚，伪造证据{n}可不是你的强项。{p60}{next}"
+"{sound}{enormal-outofcourt}真的没关系。{p30}……我对你可是寄予厚望的……{p30} {n}所以{eserious-outofcourt}别{f}{s 5 5}让我失望，正义小弟！{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+pause 60 script
+"{sound}{c099}{center}Arvron 又名{n}科技有时真坑爹{p60}{next}"
+"{sound}{center}立绘、动画{p60}{next}"
+
+paue 60 script
+"{sound}{c099}{center}.Marisa. 又名{n}不是Marisa，是.Marisa.{p60}{next}"
+"{sound}{center}立绘、动画{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Sketchinmaster（又名）{n}动画师{p60}{next}"
+"{sound}{center}立绘、{n}动画{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}LawfulMagician（又名）{n}或许是魔法，但合法吗？{p60}{next}"
+"{sound}{center}立绘、{n}动画{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Zinle（又名 Mozavinci）{p60}{next}"
+"{sound}{center}立绘、{n}动画{p60}{next}"
+"{sound}{center}音乐{n}（未在最终版中使用）{p60}{next}"
+
+pause 120 script
+
+
+bg ts/biologyclassroom
+char erlenmeyer fade
+"{sound}很高兴又见到你了，{n}王泥喜律师！{p60}{next}"
+char erlenmeyer e=sad
+"{sound}……不过你来得真不巧，{n}我正在上课呢。{p60}{next}"
+char erlenmeyer e=normal
+"{sound}这门课虽然只是高中生物，{n}但也非常重要，{n}可不能小瞧！{p60}{next}"
+char erlenmeyer
+"{sound}……好了，我们继续上课，{n}来讲讲{f}{c900}查尔斯·达尔文{c}。{p60}{next}"
+char erlenmeyer e=normal
+"{sound}从1831年起，他搭乘{n}“{f}{c900}小猎犬号{c}”开始了{n}环球航行……{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+pause 60 script
+"{sound}{c099}{center}LadyK（又名）{n}证物女王{p60}{next}"
+"{sound}{center}证物{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}looby 又名{n}迷人露比{p60}{next}"
+"{sound}{center}证物{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Travolta3335 又名{n}万千图腾柱之神{p60}{next}"
+"{sound}{center}预告片制作{p60}{next}"
+
+pause 120 script
+
+bg detention fade
+fg detentionfg loops=0 nowait
+char fisher fade
+"{sound}把我扔进这种鬼地方，{n}现在倒好意思跑来找我说话？！{p60}{next}"
+"{sound}你这家伙到底想干嘛？不过嘛……{p30}{n}{enormal}看在你帮了绍平的份上，{n}我就不跟你计较了。{p60}{next}"
+"{sound}……{p30}说真的，谢谢你{n}所做的一切。{p60}{next}"
+char fisher e=normal
+"{sound}哪怕我得在这儿蹲上一阵子，{n}只要阿罪能变回原本的样子，{p60}{next}"
+"{sound}不用再背着杀人犯的污名，{n}那也全值了！{p60}{next}"
+char fisher e=laughing
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+pause 60 script
+"{sound}{c099}{center}RandomJibberish 又名{n}乱码大师Azefgsguvbio{p60}{next}"
+"{sound}{center}PyWright素材制作{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}RandomJibberish 又名{n}Azefgsguvbio{p60}{next}"
+"{sound}{center}美术作品{p60}{next}
+
+pause 60 script
+"{sound}{c099}{center}MapleRose 又名{n}我更喜欢枫糖浆{p60}{next}"
+"{sound}{center}美术作品{p60}{next}
+
+pause 60 script
+"{sound}{c099}{center}Diana Rose（又名 完美主义者）{p60}{next}"
+"{sound}{center}语音片段{p60}{next}"
+
+pause 60 script
+"{sound}{c099}{center}Rina-chan（又名 千喉之声）{p60}{next}"
+"{sound}{center}语音片段{p60}{next}"
+
+pause 120 script
+
+bg policehq fade
+char Ema e=mu fade
+"{sound}我第一眼看到那女孩，{n}就知道她{n}{f}有问题！{p60}{next}"
+"{sound}这事不用{n}谢我。{p60}{next}"
+char Ema
+"{sound}哦对，你说得一点没错，{n}安挞番确实把受害者{n}藏进墓地里了。{p60}{next}"
+char Ema e=profile
+"{sound}当然，这下又冒出{n}个新麻烦……{p60}{next}"
+char Ema e=uninterested
+"{sound}半身像连环杀人案的受害者，{n}我们是找到了，{p60}{next}"
+"{sound}可那些坟墓的{s 8 8}正主{n}反倒不见了！{p60}{next}"
+"{sound}干我们这行的，{n}真是一波未平一波又起……{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+"{sound}{c900}{center}特别鸣谢：{p60}{next}"
+
+"{sound}{c099}{center}Percei（又名“推动者”）{p60}{next}"
+"{sound}{center}创办Ace Fancase论坛，{n}以及大量图像编辑作品{p60}{next}"
+pause 60 script
+
+"{sound}{c099}{center}Brawldud（又名“PyWright先生”）{p60}{next}"
+"{sound}{center}各类图像编辑、{n}β测试员{p60}{next}"
+pause 60 script
+
+"{sound}{c099}{center}Nose（又名“幸运儿”）{p60}{next}"
+"{sound}{center}β测试员{p60}{next}"
+pause 60 script
+
+"{sound}{c099}{center}Supersonic808，又名{n}最佳模型师，与545并列{p60}{next}"
+"{sound}{center}β测试员{p60}{next}"
+pause 60 script
+
+pause 120 script
+
+bg aj/wrightanything
+char Trucy e=humph fade
+"{sound}真不敢相信，{s 5 5}小喜！{p30}{n}你居然真会抛下美贯，{n}自己一个人跑去接案子……{p60}{next}"
+char Trucy e=thoughtful
+"{sound}美贯在想这到底是不是巧合呢，{n}你不带着我，结果找来的新助手{n}居然是个疯女人。{p60}{next}"
+char Trucy e=bounce
+"{sound}说不定你{f}被魔龙诅咒了，以后没有美贯陪着的{n}案子全都会变成这样哦！{p60}{next}"
+char Trucy e=pose
+"{sound}你的第一个案子{n}也是这样，对吧？{p60}{next}"
+"{sound}……{p30}{f}干嘛啦？{p20}别苦着一张脸嘛！{p20}{n}你想想看啊：{p15}这样一来，{n}揪出真凶{f}不就容易多了嘛！{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+"{sound}{c099}{center}Gerkuman（又名 Gerk）{p60}{next}"
+"{sound}{center}头脑风暴众筹组{p60}{next}"
+pause 60 script
+
+"{sound}{c099}{center}Croik（又名 万恶之源）{p60}{next}"
+"{sound}{center}在Court Records论坛上{n}宣传本游戏{p60}{next}"
+pause 60 script
+
+"{sound}{c099}{center}感谢你的支持！{p60}{next}"
+"{sound}{center}感谢各位游玩本作{p60}{next}"
+pause 120 script
+
+bg aj/wrightanything
+char thalassa fade
+"{sound}有你这么个儿子，{n}我真是{f}太骄傲了！{p60}{next}"
+"{sound}我听龙一说，{n}你之前扳倒过几个相当危险的罪犯。{p60}{next}"
+"{sound}还说你一直都在用{n}那个手镯{n}帮自己的忙。{p60}{next}"
+char Phoenix e=glare fade
+"{sound}别再夸他了，{n}优海。{p60}{next}"
+char Phoenix e=big-eyes
+"{sound}不然指不定哪天，{n}他都要拿那个手镯{n}在打扑克时{f}出老千了！{p60}{next}"
+char thalassa fade
+"{sound}……{p30}{f}我可注意到了，龙一。{p60}{next}"
+char Phoenix e=heh fade
+"{sound}？{p60}{next}"
+char thalassa fade
+"{sound}美贯也都告诉我了。{p60}{next}"
+char Phoenix e=heh fade
+"{sound}……{p30}{f}！{p60}{next}"
+char thalassa e=surprised fade
+"{sound}我{s 5 5}真不敢相信，你{n}竟然那样利用我的女儿！{p60}{next}"
+char Phoenix e=big-eyes fade
+"{sound}呃……{p30}{f}那个，你看啊……{p60}{next}"
+char thalassa e=normal fade
+"{sound}我{f}开玩笑的啦。{p20}我以前也经常靠它{n}赢21点呢！{p60}{next}"
+char Phoenix e=lol fade
+"{sound}啊……{p30}其实利用美贯这事，{n}一开始还是她自己的主意呢。{p60}{next}"
+"{sound}看来这还真是{n}{f}家族遗传啊！{p20}你知道这意味着什么吧……{p60}{next}"
+"{sound}我们以后在庭审时，{n}可得盯紧法介了！{p60}{next}"
+
+pause 120 script
+
+bg inmemory fade
+nt
+
+"{sound}{center}高旋草 宗先 - 依职权{n}主题曲：{p60}{next}"
+"{sound}{center}C小调双大键琴协奏曲{n}作曲：约翰·塞巴斯蒂安·巴赫{p60}{next}"
+"{sound}{center}安挞番 政实 - 六尺之下{n}主题曲为{p60}{next}"
+"{sound}{center}《达芙妮与克罗埃》 - 第一部分{n}2. 中板{n}作曲：莫里斯·拉威尔{p60}{next}"
+"{sound}{center}追忆 - 查尔斯·达尔文{n}与音乐{n}主题曲：{p60}{next}"
+"{sound}{center}《达芙妮与克罗埃》{n}第一部分：间奏曲{n}作曲：莫里斯·拉威尔{p60}{next}"
+"{sound}{center}我就是这么“成步堂”的{n}主题曲：{p60}{next}"
+"{sound}{center}《永不放弃你》{n}演唱：里克·阿斯特利{p60}{next}"
+"{sound}{center}罪幸 绍平 - 本性难移{n}主题曲：{p60}{next}"
+"{sound}{center}《献给阿耆尼·亚维什塔的双人舞》{n}第77-78号 第1首{n}作曲：让·阿兰{p60}{next}"
+"{sound}{center}直秤 秀 - 至死方休{n}主题曲：{p60}{next}"
+"{sound}{center}《弦乐四重奏》——第二乐章：相当活泼，{n}节奏感强{n}作曲：莫里斯·拉威尔{p60}{next}"
+"{sound}{center}这曲子我{n}好像在哪儿听过{n}主题曲为{p60}{next}"
+"{sound}{center}《废弃的游乐园》{n}出自《雷顿教授与{n}不可思议的小镇》原声带{p60}{next}"
+"{sound}{center}最终决战{n}主题曲为{p60}{next}"
+"{sound}{center}《连祷文》Ja 119{n}作曲：让·阿兰{p60}{next}"
+pause 120 script
+bg black fade
+pause 300 script
+"{sound}《逆转裁判》系列{n}版权归卡普空公司所有。{p60}{next}"
+"{sound}本同人游戏与卡普空公司{n}没有任何关系，{n}纯属粉丝创作，为爱发电。"
+pause 300 script
+mus Epilogue.ogg
+bg 2 fade
+pause 500 script
+bg scarhea fade
+pause 600 script
+bg theend fade
+pause 800 script
+exit
+

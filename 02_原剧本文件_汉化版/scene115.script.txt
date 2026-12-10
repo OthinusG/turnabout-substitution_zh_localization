@@ -1,0 +1,54 @@
+mus
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+defense
+"{ehandsondesk-nobrac}在矢张政志高校的{n}生物教室里，{p20}{n}你见到罪幸的时候……"
+"{epointing-nobrac}你{sfx/Shing.ogg}{f}{s 5 5}用这种药让他{n}失去意识，这样你就能{n}轻易地转移并{f}{s 5 5}杀害他！"
+witness
+"别逗了，法介。{p20}{n}现在自相矛盾的{sfx/Key.ogg}{f}{c900}是你自己{c}。"
+defense
+"{ethinking-nobrac}{sfx/Ding.ogg}{f}{s 5 5}诶？"
+witness
+"还记得你之前说的吗？{n}关于他感染的{f}五号病原体。"
+"它引起的{f}{s 10 10}{sfx/Key.ogg}抽搐，{n}会让他没法吸收药物。"
+judge
+"我明白了：{p15}看来情况{n}并非如此。"
+emo serious name=jc
+"本法庭对于虚张声势{n}可不会宽容，{p10}王泥喜律师。"
+witness
+emo mad name=wc
+"说真的，凭什么就因为{n}我有点{f}{s 5 5}睡眠障碍，{n}就要被当成杀人犯抓起来？"
+defense
+"{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+judge
+"这回又出什么事了？"
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+defense
+"安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+witness
+emo sweating name=wc
+"什——{p20}{s}{sfx/Shock.ogg}什么？！"
+defense
+"{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+set _speaking dc
+"{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+defense
+"{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"
+
+present
+
+label virus
+script scene116
+
+label none
+script specialendgameover

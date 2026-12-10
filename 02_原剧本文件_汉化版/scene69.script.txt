@@ -1,0 +1,16 @@
+bg ts/2cemeterycrimescene
+mus
+flag repeatScene69 skipApollo
+setflag repeatScene69
+nt
+nt
+"{c090}{center}{type}12月28日{n}森骨墓园{n}案发现场"
+char apollo hide
+"这次我孤身一人，{n}而且还要为一个连环杀手辩护……"
+"这次只有我一个人，{n}还得替一个连环杀手辩护……"
+mus 123 - Apollo Justice - Search Opening.ogg
+menu scene69
+
+label skipApollo
+mus 123 - Apollo Justice - Search Opening.ogg
+menu scene69

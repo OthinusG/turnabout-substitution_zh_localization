@@ -1,0 +1,135 @@
+================================================================================
+# 文件：scene52.script.txt（中英对照，共 33 条）
+================================================================================
+
+[scene52.script.txt:4] <对话>
+[原文] "{c090}{center}{type}December 27, 3:33 PM{n}District Court{n}Defendant Lobby No. 4"
+[译文] "{c090}{center}{type}12月27日 下午3:33{n}地方法院{n}第4被告人休息室"
+
+[scene52.script.txt:8] <对话>
+[原文] "{sfx/Ding.ogg}{f}Hey, Apollo! Rhea!"
+[译文] "{sfx/Ding.ogg}{f}嘿，法介！安挞番！"
+
+[scene52.script.txt:10] <对话>
+[原文] "Hey, Ema."
+[译文] "嘿，宝月警官。"
+
+[scene52.script.txt:12] <对话>
+[原文] "Thanks for figuring all{n}that out for us."
+[译文] "谢谢你帮我们{n}弄清楚了这一切。"
+
+[scene52.script.txt:14] <对话>
+[原文] "The police are already on their way{n}to the Chief Justice's office!"
+[译文] "警方已经在去{n}首席法官办公室的路上了！"
+
+[scene52.script.txt:16] <对话>
+[原文] "No problem. Just doing my job."
+[译文] "没问题。这只是我的工作。"
+
+[scene52.script.txt:18] <对话>
+[原文] "And {sfx/Ding.ogg}{s 5 5}helping him with it!"
+[译文] "并且{sfx/Ding.ogg}{s 5 5}帮他一起完成！"
+
+[scene52.script.txt:20] <对话>
+[原文] "It should be easy to get{n}them, since they aren't aware{n}we're after them."
+[译文] "要抓住他们应该很容易，{n}因为他们还没意识到{n}我们已经盯上他们了。"
+
+[scene52.script.txt:22] <对话>
+[原文] "We'll have our criminal{n}behind bars in no time!"
+[译文] "我们很快就能把{n}罪犯送进监狱！"
+
+[scene52.script.txt:23] <对话>
+[原文] "Anyway, {f}congratulations{n}on winning the case!"
+[译文] "总之，{f}恭喜你们{n}打赢了官司！"
+
+[scene52.script.txt:24] <对话>
+[原文] "See you guys later!"
+[译文] "回头见！"
+
+[scene52.script.txt:26] <对话>
+[原文] "{sfx/Key.ogg}{f}..."
+[译文] "{sfx/Key.ogg}{f}……"
+
+[scene52.script.txt:28] <对话>
+[原文] "Judge, what's wrong?{n}We {f}won the case!"
+[译文] "裁判长，怎么了？{n}咱们{f}不是赢了吗！"
+
+[scene52.script.txt:30] <对话>
+[原文] "...I am so grateful, Apollo, Rhea, for{n}everything you two have done,{n}{sfx/Key.ogg}{f}but... I don't understand."
+[译文] "……法介、安挞番，我真的很感激，{n}谢谢你们俩做的一切，{n}{sfx/Key.ogg}{f}可是……我有一件事想不通。"
+
+[scene52.script.txt:32] <对话>
+[原文] "You don't understand what?"
+[译文] "您想不通什么？"
+
+[scene52.script.txt:34] <对话>
+[原文] "I've known Paul for so long...{n}Why would he frame me for murder?"
+[译文] "我认识高旋草这么多年了……{n}他为什么要诬陷我杀人？"
+
+[scene52.script.txt:36] <对话>
+[原文] "...Actually, I think I might know."
+[译文] "……其实，我大概知道原因。"
+
+[scene52.script.txt:41] <对话>
+[原文] "{sfx/Ding.ogg}{f}!"
+[译文] "{sfx/Ding.ogg}{f}！"
+
+[scene52.script.txt:43] <对话>
+[原文] "He did it all for his son."
+[译文] "他做这一切，都是为了他儿子。"
+
+[scene52.script.txt:44] <对话>
+[原文] "He wanted his son to become{n}the top judge in the city... and that{n}meant taking care of you."
+[译文] "他想让他儿子当上{n}这座城市的高级法官……而要做到那一步，{n}就得先把您除掉。"
+
+[scene52.script.txt:46] <对话>
+[原文] "He would really do that... {sfx/Key.ogg}{f}for his son?"
+[译文] "他真的会做到那种地步……{sfx/Key.ogg}{f}就为了他儿子？"
+
+[scene52.script.txt:51] <对话>
+[原文] "I'm sorry, I still don't understand."
+[译文] "抱歉，我还是没听明白。"
+
+[scene52.script.txt:53] <对话>
+[原文] "...Uh..."
+[译文] "……呃……"
+
+[scene52.script.txt:55] <对话>
+[原文] "{sfx/Ding.ogg}{f}No, no it's okay.{n}It really didn't matter."
+[译文] "{sfx/Ding.ogg}{f}不，没关系。{n}这事真的不重要。"
+
+[scene52.script.txt:60] <对话>
+[原文] "{sfx/Ding.ogg}{f}Hey, why don't you two come{n}over to my place and we'll{n}have a drink to celebrate?"
+[译文] "{sfx/Ding.ogg}{f}嘿，你们俩要不要来{n}我家，一起喝一杯庆祝庆祝？"
+
+[scene52.script.txt:62] <对话>
+[原文] "Sure."
+[译文] "好啊。"
+
+[scene52.script.txt:64] <对话>
+[原文] "I'm sorry, but I must decline."
+[译文] "抱歉，恕我不能奉陪。"
+
+[scene52.script.txt:65] <对话>
+[原文] "I have an {sfx/Key.ogg}{f}important{n}matter to attend to."
+[译文] "我还有一件{sfx/Key.ogg}{f}要紧的{n}事要办。"
+
+[scene52.script.txt:66] <对话>
+[原文] "I will see you two later,{n}and once again, thank you."
+[译文] "回头见，{n}再次感谢你们。"
+
+[scene52.script.txt:68] <对话>
+[原文] "You're welcome, Judge!"
+[译文] "不客气，审判长！"
+
+[scene52.script.txt:69] <对话>
+[原文] "...Anyway, it looks like it's {sfx/Ding.ogg}{f}just{n}the two of us, Apollo..."
+[译文] "……总之，看来{sfx/Ding.ogg}{f}就剩{n}咱们俩了，法介……"
+
+[scene52.script.txt:71] <对话>
+[原文] "{c099}(I thought Rhea had a good{n}idea, to celebrate the end{n}of this with a drink.)"
+[译文] "{c099}（安挞番这主意不错，{n}就喝一杯，庆祝这事了结吧。）"
+
+[scene52.script.txt:72] <对话>
+[原文] "{c099}(Little did I know,{n}it wasn't the end at all...)"
+[译文] "{c099}（可我万万没想到，{n}这压根就不是了结……）"

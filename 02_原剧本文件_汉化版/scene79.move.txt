@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrancewithoutwig
+
+list scene79
+li 成步堂万能事务所
+showlist
+menu scene79
+
+label 成步堂万能事务所
+script scene66menu

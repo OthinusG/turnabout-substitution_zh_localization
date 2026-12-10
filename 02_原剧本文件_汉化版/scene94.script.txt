@@ -1,0 +1,209 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+mus
+defense
+char apollo
+"{ehandsondesk-nobrac}12月27日晚，罪幸绍平并没有{n}打算杀害述之审判长……{p40}"
+"{epointing-nobrac}{sfx /Shing.ogg}{f}他才是要被{c900}真正的神秘半身像杀手{c}{n}杀害的那个人！"
+"{ethinking-nobrac}除了照片，案发现场的{n}每个细节都符合连环杀手的"
+"一贯作案手法，{n}这说明凶手不只是模仿犯。"
+"{enormal-nobrac}而且，如果罪幸绍平真是{n}预定的受害者，这些照片{n}就说得通了。"
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+"{epointing-nobrac}{sfx /Shing.ogg}{f}罪幸绍平不仅在这起谋杀案中{n}是无辜的……{p60}而且{sfx/Dunnn.ogg}{f}{s 15 15}在所有其他{n}神秘半身像谋杀案中他也是无辜的！"
+prosecutor
+char poole
+"{sfx /Shock.ogg}{f}{s 15 15}什么？！{p80}{n}{sfx /Smack.ogg}{s}简直是一派胡言！"
+defense
+char apollo
+"{ehandsondesk-nobrac}既然我的理论这么荒唐，{n}那{s 8 8}你就来反驳啊！"
+"{ehandsondesk-nobrac(blink)}{c099}（我{f}成功了！{p20}{n}我{f}把局面扳回来了！）"
+prosecutor
+char poole
+"事情可不是这么运作的，菜鸟。"
+"用不着反驳，{n}不过，{s 8 8}我倒是可以好好{n}告诉你它有多{sfx/Smack.ogg}{s 8 8}荒唐！"
+"第一，罪幸绍平已经{n}认罪了。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}他精神状态很不稳定！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}是吗？可他{n}多次认罪这件事，你总不能视而不见吧，"
+"况且法庭已经裁定他{n}犯有这些罪行。"
+"再说，你压根没拿出任何证据，{n}能证明凶手是被告以外的{n}其他人！"
+"你自己也该记得吧，{n}你"
+"根本证明不了当时墓地里{n}还有第三个人。"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Ding.ogg}{f}嗯，就目前来说……"
+prosecutor
+char poole
+"你指望我们干等着{n}你灵光一闪吗？"
+"你要么{f}拿得出证据，要么{f}拿不出。"
+"最后……{p30}如果罪幸绍平是{f}预定的受害者，{n}{sfx/Dunnn.ogg}{f}{s 10 10}为什么他还活着，"
+"而述之审判长却去了另一个世界？"
+"反倒是述之审判长丢了性命？还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
+defense
+char apollo
+"{enormal-nobrac}{p50}……{sfx /Key.ogg}{f}是啊，为什么呢？"
+"{f}他明明记得的最后一件事，{n}就是在生物教室里{sfx/Ding.ogg}{f}和他的小白鼠{n}待在一起……"
+"……{p30}为什么却出现在{n}森骨墓园？"
+prosecutor
+char poole
+"他去那儿{s 8 8}就是为了杀述之审判长，{n}这还用问。"
+defense
+char apollo
+"{ehandsondesk-nobrac}可{sfx/Ding.ogg}{f}他怎么会知道{n}述之会在那儿？"
+prosecutor
+char poole
+"那得看{f}被害人{n}自己为什么去那儿了。"
+defense
+char apollo
+"{ehandsondesk-nobrac}正是如此。{p30}而被害人{n}那时在墓地……{p50}{sfx /Ding.ogg}{f}{c900}纯属偶然{c}。"
+"{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}这纯粹是个天大的巧合！"
+prosecutor
+char poole
+"巧……{p40}{sfx /Key.ogg}{f}{c900}巧合{c}？"
+defense
+char apollo
+"{enormal-nobrac}没错。"
+"述之那天下午本来就打算{n}去墓地，"
+"因为那天是他弟弟的{n}忌日。"
+"可审判结束回到家后，{n}他把{f}安眠药错当成了{f}镇静剂。"
+"结果一觉睡到了{n}大半夜。"
+"{s 5 5}他慌了神，半夜{n}匆匆赶往墓地。"
+"有人猜到述之{n}会去墓地，倒也不奇怪……"
+"{sfx /Key.ogg}{f}但绝不可能猜到他会{n}搞混药片！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}你到底想说什么？"
+defense
+char apollo
+"{ehandsondesk}我的意思是，凶手根本不可能{n}知道述之会在那个时间{n}出现在墓地！"
+prosecutor
+char poole
+"这话你已经说过了，但{n}这没有任何区别。"
+"不管罪幸绍平是早有预谋，还是{n}碰巧撞上，两人终究是碰了面，{n}然后罪幸绍平杀了述之。"
+"这个简单的事实，你{s 8 8}赖不掉！"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}{f}喂，法介。"
+"你知道我为什么讨厌在{n}台球桌上打台球吗？"
+char apollo hide
+"呃……{p30}因为你对{n}语法很讲究？"
+helper
+char Rhea e=aideserious
+"{sfx /Key.ogg}{f}因为那根本说不通……{p30}就跟现在一样。"
+char apollo hide
+"是啊……"
+defense
+char apollo
+"{ehandsondesk-nobrac}事情可没您想的那么{f}简单，{n}直秤女士。"
+"这就引出了一个{f}关键的{f}问题，{n}那就是……"
+list theproblem
+li 动机
+li 作案手法
+li 预谋
+showlist 
+scene14
+label 作案手法
+defense
+char apollo
+"{ehandsondesk-nobrac}神秘半身像杀手每次行凶，{s 5 5}都{n}遵循固定的作案手法，"
+"而杀害路过的陌生人{n}根本不在其中！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}你怎么能确定？案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
+"但他完全可能用别的手法{n}杀了更多人！{n}你{s 5 5}证明不了不是这样！"
+judge
+char G.Strings
+"{enormal}我没记错的话，警方{n}在森林和湖泊里发现的尸体，{n}他们认为"
+"都是神秘半身像杀手的受害者。"
+"{eserious}不过，这个话题就到此为止吧。"
+"{sfx /Ding.ogg}{f}这就是您之前提到的{n}“重要问题”吗，{n}正义小弟？"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}不——不是！{enormal-nobrac}{n}完全是另一回事！"
+judge
+char G.Strings
+"{enormal}也就是说，您刚才只是跟检方{n}进行了一场{n}毫无意义的对话。"
+defense
+char apollo
+"{esweats-nobrac}嗯……应该是吧……"
+judge
+char G.Strings
+"{eserious}那我想，您应该不会介意{n}这个毫无意义的处罚吧。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"{eserious}那就说说这个重要问题是什么，{n}这次请确保它跟本案有关！"
+goto theproblem
+label 预谋
+defense
+char apollo
+"{ehandsondesk-nobrac}如果他们是偶然相遇，{n}那{f}{s 8 8}这场谋杀就不可能是预谋的！"
+prosecutor
+char poole
+"{p40}……我{sfx/Key.ogg}{f}可没说过这是预谋。"
+"预谋也好，不预谋也罢，{n}对您的当事人可都没好处。"
+judge
+char G.Strings
+"{enormal}{sfx /Ding.ogg}{f}这就是您之前提到的{n}“重要问题”吗，{n}正义小弟？"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}不——不是！{enormal-nobrac}{n}完全是另一回事！"
+judge
+char G.Strings
+"{enormal}也就是说，您刚才只是跟检方{n}进行了一场{n}毫无意义的对话。"
+defense
+char apollo
+"{esweats-nobrac}嗯……应该是吧……"
+judge
+char G.Strings
+"{eserious}那我想，您应该不会介意{n}这个毫无意义的处罚吧。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"{eserious}那就说说这个重要问题是什么，{n}这次请确保它跟本案有关！"
+goto theproblem
+
+label 动机
+script scene95
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,189 @@
+#-version-1
+present
+label top
+bg aj/detentioncenter
+menu scene78erlenmeyer
+
+
+label judgescar
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"这辆车是审判长的，也就是被害人的……{n}凶手就是用它撞死了他，{n}而方向盘上查出了你的指纹。"
+"你知道指纹是怎么留在上面的吗？"
+
+char erlenmeyer
+"……不知道……{n}但我不会用车杀人……"
+
+char apollo hide
+"{sfx/Bwaaah.ogg}为、为什么这么说？"
+
+char erlenmeyer
+"我更喜欢{sfx/Key.ogg}{c900}坐地铁{c}。"
+
+char Rhea hide
+"至少他选的出行方式还挺环保。"
+goto top
+
+
+label erlenmeyerphotos
+fg detentionfg loops=0 nowait
+char erlenmeyer
+"这张照片挺有意思……{n}是扫帚的照片。"
+
+char apollo hide
+"{c099}（可、可这照片上的人是你自己啊！……当然，{n}看发型确实有点像……）"
+
+char erlenmeyer e=sad
+"一定很冷……{n}连衣服都没穿。"
+
+char apollo hide
+"是、是啊……{n}{c099}（……扫帚穿什么衣服啊？{n}算了，他看起来对这些照片）"
+"{c099}完全摸不着头脑……）"
+goto top
+
+
+label sheetmusic
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"关于这张乐谱，您能告诉我些什么？"
+
+char erlenmeyer e=squinting
+"……旋律是这样的……{n}啦，啦——啦，啦，——啦啦啦啦啦，{n}啦啦啦啦啦啦啦啦。"
+
+char apollo hide
+"……这……听着有点瘆人。"
+
+char Rhea hide
+"不过我觉得这旋律挺适合{n}当他的主题曲的。"
+goto top
+
+
+label miceupdated
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"罪幸绍平先生，我们在您的{n}教室里发现了这样几只小白鼠……"
+"您了解它们吗？"
+
+char erlenmeyer e=squinting
+"我知道……松饼人。"
+
+char apollo hide
+"呃……检测结果显示，它们携带{n}五号病毒。这种病毒会让{n}它们变黄并麻痹。"
+"您有印象吗？"
+
+char erlenmeyer
+"我能听见钟声……{n}总有一天我会和{n}我心爱的林克在一起……"
+
+mus
+char Rhea hide
+"……你根本没法跟他沟通。{n}这种疯子，你还能指望怎么跟他说话？"
+"他简直像在说另一种语言！"
+
+char apollo hide
+"{c099}（我早就领教过了。{n}……这回至少比上次糟上二十倍。）"
+"……说起来，我一直在琢磨……{n}罪幸绍平那场审判，最大的问题{n}就出在那份伪造的"
+"心理评估报告上。可奇怪的是，{n}事情闹得这么大……我们{n}却从没见过他真正的评估报告。"
+"要是能读到那份报告，说不定{n}就能找到跟他沟通的办法……"
+
+char Rhea hide
+"嗯……凤芝精神病区{n}应该会留一份副本。"
+"想给他治疗的人，{n}总得先看那份报告吧？"
+
+char apollo hide
+"嗯，去那儿查查总没错。{n}走吧。"
+
+setflag openScene79
+goto top
+
+
+label wigupdated
+fg detentionfg loops=0 nowait
+char erlenmeyer
+"我的魔术帽……还有我的{n}魔术面具。戴上这两样，{n}我就是罪幸绍平……要是都没有，"
+"我就是茗柏寺。{n}只戴一样，我什么都不是。"
+char apollo hide
+"{c099}{sfx\Ding.ogg}（啊……！我怎么没{n}早点想到呢？）"
+char erlenmeyer
+"它们就是我逃离{n}那头哲学耗牛的办法。"
+char apollo hide
+"那，呃……你为什么要{n}躲那头，嗯，耗牛呢？"
+char erlenmeyer e=sad
+"他在训斥我，就像因为{n}图钉那件事一样……但这次真的{n}不是我干的……." #MC: Note to self - Use more MC's.
+char apollo hide
+"{c099}（又来了？天哪……）"
+goto top
+
+#PRESENT BLOOD
+label bloodupdated
+fg detentionfg loops=0 nowait
+char erlenmeyer
+"这景象……真熟悉。"
+char Rhea hide
+"{sfx\Shock.ogg}{s}血、血迹？是你受害者的吗？"
+char erlenmeyer e=sad
+"我的血……就像破裂的铅管里{n}喷出的细细{n}水流……"
+"……那一笔，划破了空气。"
+char Rhea hide
+"他吓得我发毛，小王……{n}你干嘛给他看那个啊？！"
+goto top
+
+#PRESENT FISHER
+label fisher$
+fg detentionfg loops=0 nowait
+char erlenmeyer
+"……那是……我兄弟……他让我{n}逃了出来，可是……我觉得他{n}不是为了我才这么做的。"
+"{erage}他……从来没喜欢过我。"
+char apollo hide
+"{c099}（不管是不是为了钱，他{n}终究是冒着生命危险{n}把你从监狱里救了出来……）"
+"{c099}（我觉得他不会为了一个{n}自己不在乎的人做这种事。）"
+goto top
+
+#PRESENT ERLENMEYER
+label erlenmeyerupdated$
+fg detentionfg loops=0 nowait
+char erlenmeyer e=squinting
+"他们说……我是杀人犯。"
+char Rhea hide
+"呃，可你自己认罪了啊！"
+char erlenmeyer
+"……我原本以为是这样。{n}现在……我也不确定了。"
+char apollo hide
+"这话可真让人安心……"
+char erlenmeyer e=rage
+"{sfx\Shock.ogg}我并不是恶人！"
+"{enormal}只是……灾祸的预兆……"
+char apollo hide
+"预——{c900}预兆{c}？"
+char erlenmeyer e=sad
+"我走到哪儿，坏事就跟到哪儿{n}……有人失踪……{n}{f}然后就再也没回来……"
+char Rhea hide
+"{sfx\Smack.ogg}得了吧，我可不觉得那些{n}都是意外！"
+char erlenmeyer e=squinting
+"{delay2}……"
+char apollo hide
+"{c099}（他、他说的是实话吗？他看起来{n}不像个杀手……{n}他的意志似乎太薄弱了。）"
+char Rhea hide
+"这只是现在，小王。谁{n}知道他要是生了气，或者突然{n}起了杀心，会做出什么事来呢。"
+goto top
+
+label none
+fg detentionfg loops=0 nowait
+char erlenmeyer
+"我希望……"
+char apollo hide
+"嗯……？"
+char erlenmeyer e=squinting
+"我希望我希望我是一条鱼。"
+char apollo hide
+"……还有别的事吗？"
+char erlenmeyer
+"黄油吐司也不错。"
+char apollo hide
+"{c099}（……这根本没用啊。）"
+goto top

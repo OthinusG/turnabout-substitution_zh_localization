@@ -1,0 +1,39 @@
+================================================================================
+# 文件：scene71.examine.txt（中英对照，共 9 条）
+================================================================================
+
+[scene71.examine.txt:13] <对话>
+[原文] "...Snow... A few years ago,{n}when I was in school, this{n}would be the event of the day,"
+[译文] "……下大雪……几年前我上学的时候，{n}这绝对是当天的大事件，"
+
+[scene71.examine.txt:14] <对话>
+[原文] "maybe even the week. But now,{n}with this case and everything{n}...I just don't seem to care..."
+[译文] "甚至可能是整周的大新闻。{n}但现在，摊上这个案子……{n}我好像完全不在乎了……"
+
+[scene71.examine.txt:19] <对话>
+[原文] "What a neat brick building."
+[译文] "这砖砌建筑真整齐啊。"
+
+[scene71.examine.txt:20] <对话>
+[原文] "...Nothing like my high{n}school, which looked like it{n}could collapse at any moment."
+[译文] "……跟我高中完全不一样，{n}那学校看起来随时都会塌。"
+
+[scene71.examine.txt:25] <对话>
+[原文] "It reads, 'Larry Butz High{n}School.' W-Wait, {s}{c900}Larry Butz{c}?"
+[译文] "上面写着"矢张政志高校"。等等，{s}{c900}{n}矢张政志{c}？"
+
+[scene71.examine.txt:26] <对话>
+[原文] "It couldn't be that guy Mr.{n}Wright warned me about, could{n}it? ...On this plaque it says,"
+[译文] "不可能就是成步堂先生{n}警告过我的那个人吧？……{n}牌匾上写着，"
+
+[scene71.examine.txt:27] <对话>
+[原文] "'In Honor of Larry Butz,{n}founder of post-existentialist{n}anti-phenomenology..."
+[译文] ""谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。""
+
+[scene71.examine.txt:28] <对话>
+[原文] "of {c900}hot chick dating{c}.'{n}Yeah, definitely him."
+[译文] "……{n}肯定是他没跑了。"
+
+[scene71.examine.txt:33] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

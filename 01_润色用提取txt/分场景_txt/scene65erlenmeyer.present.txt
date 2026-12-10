@@ -1,0 +1,139 @@
+================================================================================
+# 文件：scene65erlenmeyer.present.txt（中英对照，共 34 条）
+================================================================================
+
+[scene65erlenmeyer.present.txt:12] <对话>
+[原文] "My magic hat... and my magic{n}mask. With both I am Robert{n}Erlenmeyer... with neither"
+[译文] "我的魔术帽……还有我的{n}魔术面具。两样都戴上，{n}我就是绍平罪幸……两样都没有，"
+
+[scene65erlenmeyer.present.txt:13] <对话>
+[原文] "I am Shawn Fisher.{n}With one, I am nobody."
+[译文] "我就是茗柏寺。{n}只戴一样，我什么都不是。"
+
+[scene65erlenmeyer.present.txt:15] <对话>
+[原文] "{c099}{sfx\Ding.ogg}(Ah...! Why didn't I{n}realize that sooner?)"
+[译文] "{c099}{sfx\Ding.ogg}（啊……！我怎么没{n}早点想到呢？）"
+
+[scene65erlenmeyer.present.txt:17] <对话>
+[原文] "They are how I escaped from{n}the philosophical yak."
+[译文] "它们就是我逃离{n}那头哲学耗牛的办法。"
+
+[scene65erlenmeyer.present.txt:19] <对话>
+[原文] "So, uh... why did you want{n}to get away from{n}the, um, yak?"
+[译文] "那，呃……你为什么要{n}躲那头，嗯，耗牛呢？"
+
+[scene65erlenmeyer.present.txt:21] <对话>
+[原文] "He was scolding me, like for{n}the tack... But I didn't do{n}it... this time." #MC: Note to self - Use more MC's.
+[译文] "他在训斥我，就像因为{n}图钉那件事一样……但这次真的{n}不是我干的……" #MC: Note to self - Use more MC's.
+
+[scene65erlenmeyer.present.txt:23] <对话>
+[原文] "{c099}(This time? Oh boy...)"
+[译文] "{c099}（又来了？天哪……）"
+
+[scene65erlenmeyer.present.txt:31] <对话>
+[原文] "A familiar sight..."
+[译文] "这景象……真熟悉。"
+
+[scene65erlenmeyer.present.txt:33] <对话>
+[原文] "{sfx\Shock.ogg}{s}B-Blood? From your victims?"
+[译文] "{sfx\Shock.ogg}{s}血、血迹？是你受害者的吗？"
+
+[scene65erlenmeyer.present.txt:35] <对话>
+[原文] "My blood... Not unlike when a{n}lead pipe is damaged, and{n}a thin stream of water spurts out..."
+[译文] "我的血……就像破裂的铅管里{n}喷出的细细{n}水流……"
+
+[scene65erlenmeyer.present.txt:36] <对话>
+[原文] "...breaking the air with strokes."
+[译文] "……那一笔，划破了空气。"
+
+[scene65erlenmeyer.present.txt:38] <对话>
+[原文] "He's freaking me out, Polly.... Why'd{n}you have to show him that?!"
+[译文] "他吓得我发毛，小王……{n}你干嘛给他看那个啊？！"
+
+[scene65erlenmeyer.present.txt:46] <对话>
+[原文] "...That's... my brother... He let me{n}escape Pinky, but... I don't think he{n}did it for me."
+[译文] "……那是……我兄弟……他让我{n}逃了出来，可是……我觉得他{n}不是为了我才这么做的。"
+
+[scene65erlenmeyer.present.txt:47] <对话>
+[原文] "{erage}He... never liked me."
+[译文] "{erage}他……从来没喜欢过我。"
+
+[scene65erlenmeyer.present.txt:49] <对话>
+[原文] "{c099}(Motivated by money or not, he{n}still risked his life to{n}break you out of prison...)"
+[译文] "{c099}（不管是不是为了钱，他{n}终究是冒着生命危险{n}把你从监狱里救了出来……）"
+
+[scene65erlenmeyer.present.txt:50] <对话>
+[原文] "{c099}(I don't think he would do that for{n}someone he didn't care about.)"
+[译文] "{c099}（我觉得他不会为了一个{n}自己不在乎的人做这种事。）"
+
+[scene65erlenmeyer.present.txt:58] <对话>
+[原文] "They say... I'm a killer."
+[译文] "他们说……我是杀人犯。"
+
+[scene65erlenmeyer.present.txt:60] <对话>
+[原文] "Well, you confessed!"
+[译文] "呃，可你自己认罪了啊！"
+
+[scene65erlenmeyer.present.txt:62] <对话>
+[原文] "...I thought I was.{n}I think I don't know now."
+[译文] "……我原本以为是这样。{n}现在……我也不确定了。"
+
+[scene65erlenmeyer.present.txt:64] <对话>
+[原文] "This is very reassuring..."
+[译文] "这话可真让人安心……"
+
+[scene65erlenmeyer.present.txt:66] <对话>
+[原文] "{sfx\Shock.ogg}I'm not evil!"
+[译文] "{sfx\Shock.ogg}我并不是恶人！"
+
+[scene65erlenmeyer.present.txt:67] <对话>
+[原文] "{enormal}Just... a harbinger of calamity..."
+[译文] "{enormal}只是……灾祸的预兆……"
+
+[scene65erlenmeyer.present.txt:69] <对话>
+[原文] "H-{c900}Harbinger{c}?"
+[译文] "预——{c900}预兆{c}？"
+
+[scene65erlenmeyer.present.txt:71] <对话>
+[原文] "Everywhere I go, bad things{n}happen... people disappear...{n}{f}forever..."
+[译文] "我走到哪儿，坏事就跟到哪儿{n}……有人失踪……{n}{f}然后就再也没回来……"
+
+[scene65erlenmeyer.present.txt:73] <对话>
+[原文] "{sfx\Smack.ogg}Well, I don't see how those{n}could be accidents!"
+[译文] "{sfx\Smack.ogg}得了吧，我可不觉得那些{n}都是意外！"
+
+[scene65erlenmeyer.present.txt:75] <对话>
+[原文] "{delay2}..."
+[译文] "{delay2}……"
+
+[scene65erlenmeyer.present.txt:77] <对话>
+[原文] "{c099}(I-Is he telling the truth? He doesn't{n}seem like a killer...{n}his mind seems too weak.)"
+[译文] "{c099}（他、他说的是实话吗？他看起来{n}不像个杀手……{n}他的意志似乎太薄弱了。）"
+
+[scene65erlenmeyer.present.txt:79] <对话>
+[原文] "That's only right now, Polly. Who{n}knows how he'd act if he gets angry,{n}or a sudden urge to kill."
+[译文] "这只是现在，小王。谁{n}知道他要是生了气，或者突然{n}起了杀心，会做出什么事来呢。"
+
+[scene65erlenmeyer.present.txt:87] <对话>
+[原文] "I wish..."
+[译文] "我希望……"
+
+[scene65erlenmeyer.present.txt:89] <对话>
+[原文] "Yes...?"
+[译文] "嗯……？"
+
+[scene65erlenmeyer.present.txt:91] <对话>
+[原文] "I wish I wish I was a fish."
+[译文] "我希望我希望我是一条鱼。"
+
+[scene65erlenmeyer.present.txt:93] <对话>
+[原文] "...Anything else?"
+[译文] "……还有别的事吗？"
+
+[scene65erlenmeyer.present.txt:95] <对话>
+[原文] "Buttered toast would be nice."
+[译文] "黄油吐司也不错。"
+
+[scene65erlenmeyer.present.txt:97] <对话>
+[原文] "{c099}(...This isn't going anywhere.)"
+[译文] "{c099}（……这根本没用啊。）"

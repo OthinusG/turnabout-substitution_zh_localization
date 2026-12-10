@@ -1,0 +1,247 @@
+================================================================================
+# 文件：scene53.script.txt（中英对照，共 61 条）
+================================================================================
+
+[scene53.script.txt:7] <对话>
+[原文] "{c090}{center}{type}December 27, 4:17 PM{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
+[译文] "{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番 政实的办公室"
+
+[scene53.script.txt:12] <对话>
+[原文] "Well, that was easier than I thought,{n}Apollo."
+[译文] "哎呀，比我想的还容易嘛，{n}法介。"
+
+[scene53.script.txt:13] <对话>
+[原文] "It almost seems anticlimatic,{n}to win such a major case in a single{n}day. I think we ought to celebrate."
+[译文] "一天之内就赢了这么大一个案子，{n}感觉都有点虎头蛇尾了。{n}我觉得我们应该庆祝一下。"
+
+[scene53.script.txt:15] <对话>
+[原文] "Um...yeah.{c099} (To be honest, I thought{n}it felt a bit weird too.)"
+[译文] "嗯……是啊。{c099}（说实话，我也觉得{n}有点不对劲。）"
+
+[scene53.script.txt:18] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene53.script.txt:20] <对话>
+[原文] "Oh, just a minute. I've got a call.{sfx /bip.wav}{n}Hello!"
+[译文] "噢，等一下。我接个电话。{sfx /bip.wav}{n}喂！"
+
+[scene53.script.txt:22] <对话>
+[原文] "{c090}Is this the office of a Mr. Lady{n}Justice?"
+[译文] "{c090}请问是王泥喜女士的{n}办公室吗？"
+
+[scene53.script.txt:24] <对话>
+[原文] "{c099}(Lady Justice? I know only one{n}person who'd greet me like that.)"
+[译文] "{c099}（女士？我认识的人里，{n}会这么称呼我的只有一个。）"
+
+[scene53.script.txt:25] <对话>
+[原文] "This is Apollo Justice, attorney{n}at law."
+[译文] "我是王泥喜法介，{n}律师。"
+
+[scene53.script.txt:27] <对话>
+[原文] "{c090}I thought so. This is Jessica Poole.{n}You know, the Prosecutor in the{n}Chambers case."
+[译文] "{c090}果然是你。我是直秤秀。{n}述之案的公诉检察官，你应该有印象吧。"
+
+[scene53.script.txt:28] <对话>
+[原文] "{c090}I have something important that I{n}must speak with you about."
+[译文] "{c090}有件要紧事，必须跟你当面谈。"
+
+[scene53.script.txt:30] <对话>
+[原文] "{c099}(Great, it's Deadpoole. But wait,{n}what could she have to talk to me{n}about?)
+[译文] "{c099}(不错，是直秤 秀。{n}不过等等，她能有什么要跟我谈的)
+
+[scene53.script.txt:32] <对话>
+[原文] "{c090}Please meet me at the courthouse, in{n}the lobby. We can speak there."
+[译文] "{c090}来法院大厅见我。{n}就在那儿谈。"
+
+[scene53.script.txt:35] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene53.script.txt:38] <对话>
+[原文] "She didn't even ask if I wanted to{n}meet her or not. Oh well..."
+[译文] "她连我想不想见她都没问。{n}唉，算了……"
+
+[scene53.script.txt:40] <对话>
+[原文] "Apollo, I'm still here. It's fine to talk{n}to yourself, as long as other people{n}aren't around. Then it's just weird."
+[译文] "法介，我还在这儿呢。旁边没外人的话，{n}你自言自语倒也无所谓。{n}有人的话就太怪了。"
+
+[scene53.script.txt:43] <对话>
+[原文] "Oh, sorry! I forgot all about you."
+[译文] "噢，抱歉！把你给忘了。"
+
+[scene53.script.txt:47] <对话>
+[原文] "...Anyway, I was saying that we{n}should celebrate. Do you want to{n}go out?"
+[译文] "……总之，我刚说该庆祝一下。{n}要不要一起出去？"
+
+[scene53.script.txt:50] <对话>
+[原文] "G-go out!? As in, on a date?{n}{c099}(Didn't see that coming.)
+[译文] "一起!? 意思是，去约会?{n}{c099}(这我倒是没想到。)
+
+[scene53.script.txt:52] <对话>
+[原文] "No, I meant the other thing that{n}people usually mean when they say{n}"go out." {esmiling1}Yes, on a date."
+[译文] "不，我是说人们平常讲“出去”的{n}那个意思。{n}{esmiling1}没错，就是约会。"
+
+[scene53.script.txt:54] <对话>
+[原文] "Oh, uh... that's kind of sudden.{n}I mean...
+[译文] "哦，呃……这有点突然。{n}我是说……
+
+[scene53.script.txt:57] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene53.script.txt:60] <对话>
+[原文] "{c090}beep{p30}"
+[译文] "{c090}*哔*{p30}"
+
+[scene53.script.txt:62] <对话>
+[原文] "{c099}(Another call? At least I'll be able{n}to calmly gather my thoughts while{n}appearing to be engaged"
+[译文] "{c099}（又来电话？正好，我可以装作在忙，{n}顺便冷静理理思路——"
+
+[scene53.script.txt:63] <对话>
+[原文] "{c099}in a regular conversation.)"
+[译文] "{c099}总算是个正常的电话了。）"
+
+[scene53.script.txt:68] <对话>
+[原文] "{s}{f}{c090}HEY APOLLO, WHERE YOU BEEN!?"
+[译文] "{s}{f}{c090}喂，法介！你跑哪去了！？"
+
+[scene53.script.txt:71] <对话>
+[原文] "{s}{f}NONE OF YOUR BUSINESS, OLD{n}MAN!"
+[译文] "{s}{f}喂，法介，你跑哪去了！？"
+
+[scene53.script.txt:73] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene53.script.txt:75] <对话>
+[原文] "{c090}So, how's the trial going?{n}Did you lose yet?"
+[译文] "{c090}话说回来，审判进行得怎么样了？{n}你没输吧？"
+
+[scene53.script.txt:77] <对话>
+[原文] "{c099}(He's probably expecting me over in{n}Borginia. I need to think of an excuse{n}not to go see him.)"
+[译文] "{c099}（他八成还在波鲁吉尼亚等着我呢。{n}我得找个借口不去见他。）"
+
+[scene53.script.txt:78] <对话>
+[原文] "Oh, uh...n-no, I still have{n}a lot of work to do on it."
+[译文] "噢，呃……没、没输，{n}我这儿还有一大堆活儿要干呢。"
+
+[scene53.script.txt:79] <对话>
+[原文] "Sorry, but I won't be done until{n}tomorrow at the earliest."
+[译文] "抱歉，我最早也得忙到明天。"
+
+[scene53.script.txt:81] <对话>
+[原文] "{c090}Oh, that's too bad. I was hoping{n}you'd be here with Trucy and me by{n}now. You sure the trial's going okay?"
+[译文] "{c090}哦，那可真不巧。我还指望你{n}现在能跟美贯和我待一块儿呢。{n}你确定审判一切顺利？"
+
+[scene53.script.txt:82] <对话>
+[原文] "{c090}Didn't hit a soft spot, did I?"
+[译文] "{c090}我没戳到你的痛处吧？"
+
+[scene53.script.txt:85] <对话>
+[原文] "It's going {sfx/Bwaaah.ogg}FINE!{sfx/bip.wav} Phew."
+[译文] "顺利得{sfx/Bwaaah.ogg}很！{sfx/bip.wav}呼。"
+
+[scene53.script.txt:89] <对话>
+[原文] "So, how about it Apollo?"
+[译文] "所以，怎么样，法介？"
+
+[scene53.script.txt:91] <对话>
+[原文] "Ah yes, the date. I, uh, that is ...I{n}might be interested. Y-you know,{n}maybe. Theoretically."
+[译文] "哎对，约会。我，呃，那个……我{n}可能有点兴趣。你、你知道的，{n}或许吧。理论上来说。"
+
+[scene53.script.txt:93] <对话>
+[原文] "All right, so that's a yes."
+[译文] "好，那就当你答应了。"
+
+[scene53.script.txt:95] <对话>
+[原文] "No, no, it's a maybe. Maybe doesn't{n}necessarily mean-{next}"
+[译文] "不，不是，是“或许”。或许不代表{n}一定就——{next}"
+
+[scene53.script.txt:98] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene53.script.txt:101] <对话>
+[原文] "{c090}beep{p30}"
+[译文] "{c090}*哔*{p30}"
+
+[scene53.script.txt:103] <对话>
+[原文] "{s 10 10}{sfx/Bwaaah.ogg}WHAT IS IT? WHY WON'T YOU{n}PEOPLE JUST LEAVE ME ALONE?"
+[译文] "{s 10 10}{sfx/Bwaaah.ogg}搞什么？你们{n}就不能让我清静一会儿吗？"
+
+[scene53.script.txt:105] <对话>
+[原文] "{c090}Well that's not very nice.{n}Scientifically speaking."
+[译文] "{c090}你这态度可不太友好。{n}从科学角度来说。"
+
+[scene53.script.txt:108] <对话>
+[原文] "{c099}(I really need to cut down on{n}these loud outbursts.)"
+[译文] "{c099}（我真得少这么大吼大叫了。）"
+
+[scene53.script.txt:109] <对话>
+[原文] "Sorry Ema, I thought you{n}were someone else."
+[译文] "抱歉宝月警官，我还以为是别人呢。"
+
+[scene53.script.txt:111] <对话>
+[原文] "{c090}That's why science invented{n}something called "caller ID.""
+[译文] "{c090}所以说，科学才发明了{n}“来电显示”啊。"
+
+[scene53.script.txt:112] <对话>
+[原文] "Anyway, we've got bigger problems."
+[译文] "总之，出大事了。"
+
+[scene53.script.txt:113] <对话>
+[原文] "{c090}Robert Erlenmeyer has just escaped{n}from the Supreme Court Building!"
+[译文] "{c090}罪幸绍平刚从{n}最高法院大楼跑了！"
+
+[scene53.script.txt:118] <对话>
+[原文] "WHAAAAAAAAAAT!?{c099} (Darn, that{n}makes three.)"
+[译文] "什————么！？{c099}（可恶，这{n}已经是第三次了。）"
+
+[scene53.script.txt:119] <对话>
+[原文] "How... how is that possible? There's{n}no way he knew you were coming!"
+[译文] "怎……怎么可能？他怎么会{n}知道你们要来！"
+
+[scene53.script.txt:121] <对话>
+[原文] "{c090}We suspect that Strings already{n}knew, and he probably warned{n}Erlenmeyer, giving him time to escape."
+[译文] "{c090}我们怀疑高旋草早就知情，{n}是他给罪幸通风报信，{n}才让他有时间逃跑。"
+
+[scene53.script.txt:123] <对话>
+[原文] "That's REALLY bad news!"
+[译文] "这消息可太糟了！"
+
+[scene53.script.txt:125] <对话>
+[原文] "What is it? What's going on?"
+[译文] "怎么了？出什么事了？"
+
+[scene53.script.txt:127] <对话>
+[原文] "Erlenmeyer has escaped!"
+[译文] "罪幸跑了！"
+
+[scene53.script.txt:129] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene53.script.txt:130] <对话>
+[原文] "You mean...{p90}he's on the {f}loose!?"
+[译文] "你是说……{p90}他{f}畏罪潜逃了！？"
+
+[scene53.script.txt:132] <对话>
+[原文] "{c099}(And he's a serial killer! He{n}might come after us...)"
+[译文] "{c099}（而且他还是个连环杀手！{n}说不定会找上我们……）"
+
+[scene53.script.txt:134] <对话>
+[原文] "{c090}The police have initiated a search,{n}but so far we haven't been able to{n}find him anywhere."
+[译文] "{c090}警方已经展开搜捕，{n}但到现在还哪儿都没找到他。"
+
+[scene53.script.txt:135] <对话>
+[原文] "{c090}I'm placing Strings under arrest."
+[译文] "{c090}我要逮捕高旋草。"
+
+[scene53.script.txt:138] <对话>
+[原文] "{c090}beep{p30}"
+[译文] "{c090}*哔*{p30}"
+
+[scene53.script.txt:140] <对话>
+[原文] "We need to head down to the{n}Supreme Court Building, right{n}now! We can talk about this later."
+[译文] "我们得马上赶去{n}最高法院大楼！{n}这事回头再说。"

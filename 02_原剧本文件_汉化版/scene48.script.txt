@@ -1,0 +1,219 @@
+set _list_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+witness
+pause 60 script
+judge
+"好了，茗柏寺先生。{n}王泥喜律师的推论{n}已经向你说明了。"
+witness
+"……"
+judge
+"是真的吗？{n}还是假的？"
+defense
+emo handsondesk name=dc
+set _speaking dc
+"{c099}（来啊！{n}你倒是说是假的啊！{n}有本事证明我错了啊！）"
+scrollwitness
+"……"
+"……是{sfx/Key.ogg}{f}真的。"
+delev fisher$
+addev fisherupdated$
+defense
+emo normal name=dc
+set _speaking dc
+"{c099}（……当然，这样一来{n}就轻松多了。）"
+judge
+"{sfx/Shock.ogg}{s 15 15}什么？！"
+prosecutor
+"{sfx/Slash.ogg}{s 20 20}不可能！！"
+witness
+"……不过，这个计划{sfx/Ding.ogg}{f}并不是{n}我想出来的。"
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"但罪幸是你的双胞胎兄弟！{n}你有着完美的动机！"
+scrollwitness
+"所以我才{n}同意了这个计划。"
+"你得相信我，小伙子，我{n}自己绝对想不出{n}这么聪明的计划。"
+"不，是{sfx/Key.ogg}{f}{c900}某个大有来头的人{c}{n}雇我去做的。"
+judge
+emo shocked name=jc
+"是谁？"
+mus
+witness
+"……"
+"……{sfx/Key.ogg}{f}检察官女士。"
+scrollprosecutor
+"什么事？"
+scrollwitness
+"我跟你做笔交易吧。"
+"我告诉你们幕后黑手是谁，{n}你们就别追究小喽啰了。"
+scrollprosecutor
+emo serious name=pc
+"{sfx/Ding.ogg}{f}很抱歉，但你确实把一个{n}连环杀手从监狱里救出来了。"
+"不过，你要是现在向法庭坦白，{n}刑罚会大大减轻。"
+"这件事，我亲自去办。"
+scrollwitness
+"……{p30}{f}好吧。"
+defense
+set _speaking dc
+"{c099}（气氛好紧张……）"
+witness
+"{delay8}幕后黑手是……"
+defense
+emo handsondesk name=dc
+sfx /Awe.ogg
+pause 60 script
+judge
+sfx /Awe.ogg
+pause 60 script
+prosecutor
+sfx /Awe.ogg
+pause 60 script
+helper
+emo aide name=hc
+sfx /Awe.ogg
+pause 120 script
+witness
+"{delay10}{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+judge
+emo shocked name=jc
+"{sfx/Slash.ogg}{f}{s 35 35}什、什什什{sfx/Owned.ogg}{f}{s 35 35}什么？！"
+witness
+"罪幸现在就在高旋草的办公室里，{n}安然无恙。"
+judge
+emo serious name=jc
+"{sfx/Shock.ogg}{s 30 30}不可能！我父亲{n}{sfx/Smack.ogg}{s 25 25}绝对不会做这种事！"
+witness
+"哎，他就是做了。"
+judge
+emo serious name=jc
+"{sfx/Bwaaah.ogg}{s 30 40}不！！！我不相信你！！{n}你会为此被判{sfx/Owned.ogg}{s 20 30}{n}无期徒刑的！！"
+witness
+"{sfx/Smack.ogg}{s 10 10}闭嘴吧，小鬼。"
+defense
+set _speaking dc
+"{c099}（该抓狂的人那么冷静，{n}该冷静的人却在抓狂……）"
+witness
+emo complaining name=wc
+"我有证据证明是你父亲干的。{n}对你们这些法律界的人来说，{n}这不就是最重要的吗？"
+judge
+emo serious name=jc
+"呜呃……"
+witness
+"你看，我给你老爹{n}打过电话。"
+"看看我{n}最后拨打的号码吧。"
+scrollprosecutor
+"……最后拨出的号码是……{sfx/Key.ogg}{f}{c900}480{c}。"
+judge
+emo serious name=jc
+"{sfx/Ding.ogg}{f}480？我知道我父亲的{n}电话号码，绝对不是480。"
+"事实上，这根本{n}连电话号码都不是！"
+defense
+set _speaking dc
+"{c099}（茗柏寺给高旋草宗先打了电话！）"
+"其实，我有头绪了。{n}我知道那是哪部手机……"
+judge
+emo serious name=jc
+"王泥喜律师，希望你这次{n}不是在虚张声势。"
+"要是被我发现你果然在虚张声势，{n}等着你的可不是一次，{n}而是{sfx/Bwaaah.ogg}{s 20 20}{c900}两次{c}惩罚！"
+label stringsphone
+defense
+emo pointing name=dc
+"这是你父亲的{n}手机，没错吧……！"
+set _cr_back_button false
+present
+
+label bust
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+defense
+emo normal name=dc
+sfx /evidenceshoop.wav
+ev bust name=bust x=185
+"高旋草宗先的办公室里{n}摆着这座斯巴达国王{n}列奥尼达的半身像。"
+emo objects name=dc
+"{sfx/Shing.ogg}{f}{s 15 15}可这座半身像，{epointing}同时也是一部电话！"
+delete name=bust
+scrollprosecutor
+"我问一句，{n}你是怎么知道这件事的？"
+defense
+emo sheepish name=dc
+"{sfx/Key.ogg}{f}{s 5 5}呃……我{s 5 5}碰巧在查看他的{n}办公室，正好那时电话响了……"
+judge
+emo sarcastic name=jc
+"也就是说，你发现这个……{n}是在进行{sfx/Key.ogg}{f}{s 5 5}{c900}非法搜查{c}的时候。"
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（这下糟了……）"
+judge
+emo serious name=jc
+"我不但要{f}对你采取{s 10 10}法律{n}手段……而且那个{f}电话{n}号码{s 15 15}也未必就是480！"
+script scene49
+
+label none
+set _cr_back_button true
+judge
+emo serious name=jc
+"那不是手机，王泥喜律师。"
+"还有，{sfx/Slash.ogg}{s 25 25}别想证明我{n}父亲是罪犯！"
+sfx /Bwaaah.ogg
+penalty -50
+is penalty 0 gameover
+helper
+emo aide name=hc
+"他叫你给他看{n}一部手机，法介。"
+set _speaking dc
+"我听见了。"
+helper
+emo aideserious name=hc
+"那就{sfx/Ding.ogg}{f}把手机拿给他看啊！"
+goto stringsphone
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

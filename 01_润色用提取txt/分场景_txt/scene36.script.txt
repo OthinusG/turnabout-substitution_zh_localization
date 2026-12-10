@@ -1,0 +1,15 @@
+================================================================================
+# 文件：scene36.script.txt（中英对照，共 3 条）
+================================================================================
+
+[scene36.script.txt:6] <对话>
+[原文] "{c099}(Fisher was there at the moment of{n}the crime, so I figured his{n}testimony might be useful.)"
+[译文] "{c099}（犯罪发生时茗柏寺在场，{n}所以我想他的证言{n}可能会有用。）"
+
+[scene36.script.txt:7] <对话>
+[原文] "{c099}(I got a copy of it{n}for my records.)"
+[译文] "{c099}（我拿了一份副本{n}作为记录。）"
+
+[scene36.script.txt:10] <对话>
+[原文] "{sfx/evidence.wav}{c099}Fisher's Testimony added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}茗柏寺的证言已添加{n}至法庭档案。"

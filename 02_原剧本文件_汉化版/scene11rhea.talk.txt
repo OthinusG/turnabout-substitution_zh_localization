@@ -1,0 +1,32 @@
+#-version-1
+label top
+bg aj/wrightanything
+
+list scene11rheatalk1
+li 接下来该做什么
+li 有什么想法吗？
+showlist
+menu scene11rhea
+
+label 接下来该做什么
+char rhea
+char apollo hide
+"那么，接下来怎么办？"
+char Rhea
+"等犯罪{n}现场调查完，我建议我们去{n}审问一下那个神秘的{c900}目击者"
+"就是他们一直在说的那个人。"
+char apollo hide
+"如果不介意的话，我还想问{n}述之审判长几个问题。"
+"今天早上我们都没机会{n}好好聊聊……"
+char nothing
+goto top
+
+label 有什么想法吗?
+char rhea
+char Rhea
+"还有很多问题{n}没弄清楚，比如：犯人到底{n}是怎么处理尸体的？"
+char apollo hide
+"要是能自己找到{n}答案，就有希望{n}抢在检方前头。"
+"{c099}（想想，法介，快想想！一定有办法{n}让这个案子{n}出现转机……）"
+char nothing 
+goto top

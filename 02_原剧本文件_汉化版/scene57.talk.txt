@@ -1,0 +1,66 @@
+#-version-1
+label top
+set _show_back_button true
+set _show_back_button true
+bg ts/1deekayandcooffice fade
+
+list scene57talk
+li 接下来该做什么？
+li 有什么想法吗？
+showlist
+menu scene57
+
+label 接下来该做什么?
+char Rhea fade e=normal
+char apollo hide
+"好吧，那我们现在该做什么？"
+char Rhea e=normal
+"我们显然需要找到能帮我们{n}逮捕罪幸的情报。{n}高旋草 宗先可能知道些什么……"
+char apollo hide
+"而且直秤也想跟我{n}谈谈……{p40}说不定也是{n}案子的事。"
+char Rhea e=normal
+"当然，别忘了{n}我们的{c900}约会！"
+char apollo hide
+"{c099}(对了，还有约会。)
+"{c099}（看来我还是太{n}钻这个案子了，{n}连放松一下都忘了。）"
+"{c099}（说到底，我不是{n}在休假吗？）"
+char nothing
+goto top
+
+label 有什么想法吗?
+char Rhea fade
+char apollo hide
+"你能想到什么可能{n}找到罪幸的线索吗？"
+char Rhea e=normal
+"不好说。明摆着，{n}他藏身很有一套。"
+"就我个人而言，我一直觉得{n}他那副疯样是装出来的。"
+"杀了这么多人，却一直{n}没被抓，连被怀疑{n}都没有过……"
+"他的脑子绝对{n}不可能正常。"
+char apollo hide
+"嗯，这个问题上，世界上{n}最顶尖的心理学家们似乎不这么想。"
+"不过我觉得你说得也有道理。"
+char Rhea e=normal
+"不管怎样，我们必须{n}假设他完全清楚{n}自己在做什么。"
+"换作我是凶手，我才不会{n}留在这儿。我早跑得越远{n}越好了，"
+"而且我会不停{n}换装改扮，一刻不停地{n}转移地方。"
+"所以光靠我们自己，大概是{n}找不到他的。我觉得眼下抓他{n}最好的机会，"
+"就是让知情的公众{n}帮忙留意他的下落。"
+"依我看，我们不该再为{n}控制不了的事操心了。"
+"毕竟，对于那些注定要{n}失去的东西，我们也无能为力……"
+char apollo hide
+"这不是一句歌词吗？"
+char Rhea e=normal
+"什么？不，我觉得不是。{n}法介，你总是说些{n}莫名其妙的话。"
+char apollo hide
+"但我敢发誓，那绝对是{n}某首歌里的词。"
+char Rhea e=normal
+"随便啦。总之对我来说，{n}这些谋杀案我已经受够了。"
+"控制不了的事就别{n}瞎操心了，趁现在还能玩，{n}找点乐子吧。"
+char apollo hide
+"{c099}（她说的{c900}控制不了的事{n}{c099}是什么意思？"
+"{c099}（而且不管她怎么说，{n}那绝对是一句歌词！）"
+"{c099}（可恶，歌名是什么来着？）"
+char nothing
+goto top
+
+

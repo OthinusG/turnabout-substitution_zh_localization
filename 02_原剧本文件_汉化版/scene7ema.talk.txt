@@ -1,0 +1,22 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumcell
+
+list scene7ematalk
+li 调查情况
+showlist
+menu scene7ema
+
+label 调查情况
+char Ema e=hair
+"我们找到被告的时候，{n}他正躺在地上，{n}手里握着枪。"
+char apollo hide
+"嗯，我们的委托人跟我们说了。"
+char Ema 
+"{sfx/Key.ogg}但还不止这些。{n}他旁边还躺着个{c900}狱警{c}。"
+"原来他目击了整个过程。"
+"可惜对你来说，{n}他的证词和证据{n}完全吻合。"
+char Ema e=smirks
+"不过你很快{n}就能亲眼见识到了。"
+char nothing
+goto top

@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg records
+
+list scene59move
+li 成步堂万能事务所
+showlist
+menu scene59
+
+label 成步堂万能事务所
+script scene55menu

@@ -1,0 +1,225 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+defense
+"{ehandsondesk-nobrac}这真的{n}不用多想。"
+"还有哪儿比{f}{s 10 10}别人的坟墓{n}更适合藏尸呢？"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}安挞番，你之前特意强调{n}自己是{f}葬礼策划人……"
+"墓园的{s 8 8}布局你肯定了如指掌，{n}埋尸体该怎么{sfx/Dunnn.ogg}{f}{s 10 10}动手，你也门儿清！"
+witness
+"法介，我是个{sfx/Ding.ogg}{f}生意人，{n}不是挖坟的。"
+"我的工作是安排葬礼，{n}帮助{f}家属们面对{n}失去亲人的悲痛。"
+defense
+"{sfx /Ding.ogg}{f}可你还有份副业，{n}那就是{s 8 8}制造悲痛！"
+"尸体要是被发现，{n}对你可没半点好处。"
+"大家一直纳闷，{n}半身像连环杀人案的{n}受害者都去哪儿了……"
+"我敢打赌，只要查一查{n}森骨墓园，"
+"就能找到12具{n}之前失踪的尸体……{p30} {sfx/Shing.ogg}{f}{s 10 10}也就是{n}那起连环杀人案的受害者！"
+witness
+"{esweating}{sfx /Ding.ogg}{f}！！"
+"你{sfx/Smack.ogg}{s 10 10}不能就这么把一堆{n}尸体挖出来！"
+"那些人的亲属{n}会{s 10 10}悲痛欲绝的！"
+defense
+"只要有法院的命令，{n}就完全可能。"
+"特别是在有{sfx/Key.ogg}{f}充分{n}证据的情况下，而我相信{n}我很快就会有证据了。"
+witness
+"{s 8 8}你……{p30} {s 8 8}不能……"
+defense
+"{f}{s 8 8}我们继续！"
+"你到达墓园，{n}把{f}罪幸从后备箱里{n}拖了出来。"
+"然而，你注意到那里还有{f}另一辆车{n}，并且撞见了不是别人，{n}正是{sfx/Ding.ogg}{f}述之审判长"
+"他正在祭拜他的兄弟。"
+"我不知道你当时{n}究竟在想什么，{n}但我敢肯定有一点"
+"是明确的："
+clear
+bg black
+"{sound /null}{f}{center}{c180}{f}他知道得{f}太多{f}了。{p90}{next}"
+clear
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+defense
+"你用{n}{f}赤手空拳{n}和他搏斗……{p30}尽管{n}你戴着{sfx/Key.ogg}{f}手套。"
+"在搏斗中，两块{n}口香糖从你的口袋里{s 8 8}掉了{n}出来，"
+"虽然你没有注意到{n}它们，但它们很快就{n}被{f}雪覆盖了。"
+"你最终{sfx/sfx-thud4.wav}{s 8 8}打晕{n}了他，但在此过程中触发了{n}{s 8 8}警报。"
+"{sfx /Ding.ogg}{f}然而你想到了一个主意：你{n}{f}偷了述之审判长的钥匙，{n}然后用他自己的车{s 8 8}{sfx/aj/sfx-tirescreech.wav}碾了过去。"
+sfx /evidenceshoop.wav
+ev carinterior name=picture x=185
+"接着你将{f}罪幸的{n}指纹印在了{n}方向盘和钥匙上，"
+delete name=picture
+ev judge name=chambers x=185
+sfx /evidenceshoop.wav
+"然后{f}把他留在了{n}述之审判长的血泊中。"
+delete name=chambers
+sfx /evidenceshoop.wav
+"可惜啊，你{sfx/Ding.ogg}{f}偏偏忘了{n}在{n}述之审判长的长袍上留下指纹。"
+"你向来{n}{s 8 8}喜欢掌控一切，{n}而且会"
+"提前把罪行的{f}每一个{n}细节都计划得滴水不漏。"
+"可一旦碰上{s 10 10}意料之外{n}的状况，你就只能{n}临场发挥……"
+"……{p30}结果{sfx/Owned.ogg}{f}一败涂地。"
+"而{sfx/Dunnn.ogg}{f}{s 10 10}这，审判长，{n}就是本案唯一的{n}真相！"
+"我保证你挑不出{n}半点矛盾，安挞番！"
+witness
+"……{p20}{esmiling1}{sfx /Key.ogg}{f}矛盾？"
+"也许确实没有。"
+"可{s 8 8}牵强附会的说辞{n}和逻辑跳跃呢？"
+"这些够我写满一{sfx/Smack.ogg}{s 10 10}整本书{n}了！"
+defense
+"说来听听。"
+witness
+"{sfx/Ding.ogg}{f}先说动机。"
+"我对你的人品已经{n}不抱希望了，所以我就不评价{n}你那{s 8 8}卑劣又龌龊的……"
+"说我是什么{s 8 8}神秘半身像杀手的指控，{n}简直{s 8 8}荒唐透顶。"
+"不过我们姑且{n}假设我{f}真是{n}那个连环杀手。"
+"那唯一一个{n}{f}{sfx/Key.ogg}{c900}不会{c}成为受害者的{n}人，不就是罪幸吗，"
+"那个替我{n}顶罪坐牢的人？"
+"杀了他岂不是{n}相当{s 8 8}愚蠢，{sfx /Key.ogg}{f}你{n}不觉得吗？"
+defense
+"{enormal-nobrac}省省吧{f}，别{n}白费口舌了，安挞番。"
+"咱俩都清楚，那是个{c900}{sfx /Key.ogg}{f}绝妙{c}的主意。"
+"是的，如果你{n}把受害者的尸体留在原地，{n}那确实很蠢，但你{f}{s 10 10}{c900}把他们藏起来了{c}！"
+"罪幸在{n}监狱里的时候，你{f}根本不可能{n}杀害任何人。"
+"否则当局{n}就会发现罪幸{n}不是凶手。"
+"{ehandsondesk-nobrac}{sfx /Key.ogg}{f}可要是罪幸越狱了，然后{n}被秘密杀害……{p40}"
+"你就可以{sfx/Slash.ogg}{f}{s 10 10}随心所欲地{n}杀人了，"
+"而警方{n}将永远在{sfx/Shing.ogg}{f}{s 10 10}搜寻一个{n}他们永远也抓不到的人！"
+"这本该是一场{sfx/Key.ogg}{f}{c900}完美的{n}犯罪{c}……{p70}要不是述之审判长{n}意外出现。"
+witness
+"{esad}哇……{p60} {sfx /Ding.ogg}{f}你——{p20}{s 8 8}你说得对！{p20}{n}我从来没想过这一点……"
+"我从不知道你竟有如此{n}{s 8 8}堕落、{s 8 8}罪恶的头脑，{n}法介。"
+"{enormal}{f}{s 5 5}总之，那只是{n}我的开场白罢了！"
+"……{p30}也是你的{sfx/Ding.ogg}{f}墓志铭。"
+"你难道忘了，{n}那些谋杀案的{s 5 5}受害者中，{n}{s 5 5}有一位可是{sfx /Key.ogg}{f}{c900}我亲爱的哥哥{c}啊？"
+"你也见过我{n}提起他时的样子。"
+"{esad}他的{n}{sfx/Smack.ogg}{s 10 10}死看起来让我很高兴吗？"
+defense
+"{enormal-nobrac}{f}鳄鱼的眼泪罢了，安挞番。"
+witness
+"{s 5 5}你……{p30}你这个{s 8 8}麻木不仁、{s 8 8}邪恶、{n}{s 8 8}冷酷无情……{p80} {sfx /Bwaaah.ogg}{s 15 15}大坏蛋！"
+"你{s 8 8}真的在暗示{n}我不仅不爱我的{n}哥哥，甚至还{sfx/Slash.ogg}{f}{s 10 10}杀了他吗？！"
+defense
+"{sfx /Key.ogg}{f}我怀疑你根本{n}不懂什么是爱。"
+"但{f}{s 8 8}就算你懂，那份{n}爱对你来说也{n}毫无意义！"
+"毕竟，你有一个{f}非常{n}充分的理由杀死{n}安挞番 宾飞……"
+
+label question5p1
+set _cr_back_button false
+timer 8400 outoftime
+show_timer
+present
+
+label ht5files2
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{emad}难道你每次被逼到绝境{sfx/Smack.ogg}{s 10 10}，{n}都要把那玩意儿{n}挥来挥去吗？"
+"你说的那个{f}所谓的理由{n}，在哪一页？"
+goto question6
+
+label none
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{emad}{sfx /Smack.ogg}{s}你给我闭嘴，法介！"
+"你太过分了！"
+"{esad}我……{p50}我爱着宾飞！"
+"现在你却说{n}是我{s 8 8}杀了他？"
+judge
+"逝者为大啊，{n}王泥喜律师。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+char apollo hide
+"{c099}（可我说的是{f}{c900}政实{c}啊！）"
+"{c099}（总之，再{n}试一次……）"
+goto question 5p1
+
+label question6
+set _list_back_button false
+list thepageis
+li 案件概要
+li 被害人资料
+li 庭审资料
+li 嫌疑人资料
+showlist
+scene107
+
+label 案件概要
+witness
+"我在这里可没看到{n}任何那样的内容。"
+judge
+"我也没看到。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"你确定就在{n}这里吗，王泥喜律师？"
+defense
+"{sfx /Ding.ogg}{f}{s 5 5}是的！我想是……{p50}{n}{s 5 5}在另一页？"
+"是在……{p80}{s 5 5}{f}这一页！"
+goto question6
+
+label 被害人资料
+witness
+"我在这里可没看到{n}任何那样的内容。"
+judge
+"我也没看到。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"你确定就在{n}这里吗，王泥喜律师？"
+defense
+"{sfx /Ding.ogg}{f}{s 5 5}是的！我想是……{p50}{n}{s 5 5}在另一页？"
+"是在……{p80}{s 5 5}{f}这一页！"
+goto question6
+
+label 嫌疑人资料
+witness
+"我在这里可没看到{n}任何那样的内容。"
+judge
+"我也没看到。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"你确定就在{n}这里吗，王泥喜律师？"
+defense
+"{sfx /Ding.ogg}{f}{s 5 5}是的！我想是……{p50}{n}{s 5 5}在另一页？"
+"是在……{p80}{s 5 5}{f}这一页！"
+goto question6
+
+label 庭审资料
+script scene108
+
+label gameover
+script gameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

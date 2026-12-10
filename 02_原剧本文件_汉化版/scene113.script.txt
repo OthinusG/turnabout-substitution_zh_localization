@@ -1,0 +1,116 @@
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+judge
+"那么，王泥喜律师，{f}你说的{n}关键证据是哪一个？"
+
+label final present
+set _list_back_button false
+timer 7200 outoftime
+show_timer
+list whichofthethree
+li 手镯
+li 药物
+li 文件
+showlist
+scene113
+
+label 手镯
+mus
+defense
+"就是这个手镯！{p30}{n}这个手镯是……{p20}{next}"
+label who1
+set _list_back_button false
+list whatguy
+li 我的!
+li 你的!
+li 罪幸绍平的！
+showlist
+scene113
+
+label 我的!
+setflag chosebraceletme
+script scene114bracelet
+
+label 你的!
+setflag chosebraceletyou
+script scene114bracelet
+
+label 罪幸绍平的!
+setflag chosebraceleterlenmeyer
+script scene114bracelet
+
+
+label 药物
+mus
+defense
+"{epointing-nobrac}是这些{f}药物！{p30}{n}你用这些药对……{p20}{next}"
+label who2
+set _list_back_button false
+list whatdrugvictim
+li 罪幸绍平
+li 术之审判长
+li 你杀害的被害人
+showlist
+scene113
+
+label 罪幸绍平
+script scene115
+
+label 述之审判长
+setflag chosedrugchambers
+script scene114drug
+
+label 你杀害的其他人
+setflag chosedrugyourothervictims
+script scene114drug
+
+label 文件
+mus
+defense
+"是这份电脑文件！{p30}{n}安达番，这份电脑文件{n}是你研究……的一部分……{p20}{next}"
+label who3
+set _list_back_button false
+list whatresearch
+li 你杀害的被害人？
+li 罪幸绍平？
+li 术之审判长?
+showlist
+scene113
+
+label 你杀害的被害人?
+setflag chosefileyourvictims
+script scene114file
+
+label 罪幸绍平?
+setflag chosefileerlenmeyer
+script scene114file
+
+label 述之审判长?
+setflag chosefilechambers
+script scene114file
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

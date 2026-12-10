@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene3.script.txt（中英对照，共 10 条）
+================================================================================
+
+[scene3.script.txt:4] <对话>
+[原文] "{c090}{center}{type}December 26, 9:02 AM{n}Detention Center{n}Visitor's Room"
+[译文] "{c090}{center}{type}12月26日 上午9:02{n}看守所{n}会面室"
+
+[scene3.script.txt:10] <对话>
+[原文] "{c099}(This... can't be...!!)"
+[译文] "{c099}（这……怎么可能……！！）"
+
+[scene3.script.txt:14] <对话>
+[原文] "And so, on the charges of murder,{n}{c900}I{c} am hereby declared...{p30}{next}"
+[译文] "因此，关于谋杀的指控，{n}本庭在此宣布对{c900}我本人{c}的判决……{p30}{next}"
+
+[scene3.script.txt:18] <对话>
+[原文] "Mr. Justice..."
+[译文] "王泥喜律师……"
+
+[scene3.script.txt:19] <对话>
+[原文] "Is there something wrong?"
+[译文] "有什么不对劲吗？"
+
+[scene3.script.txt:27] <对话>
+[原文] "N...no... nothing. I'm fine.{n}I mean, I'm sorry."
+[译文] "没……没……没什么。我很好。{n}我是说，对不起。"
+
+[scene3.script.txt:28] <对话>
+[原文] "So, what did you call me here for,{n}Your Honor?"
+[译文] "那、那……您叫我来这里是为了什么，{n}审判长？"
+
+[scene3.script.txt:30] <对话>
+[原文] "{f}{sfx/Awe.ogg}I didn't do nuddin!{sfx/Smack.ogg} I swear!"
+[译文] "{f}{sfx/Awe.ogg}我什么都没干！{sfx/Smack.ogg}我发誓！"
+
+[scene3.script.txt:33] <对话>
+[原文] "...By the way, my name is{n}Judge Chambers. But you{n}can call me Judge."
+[译文] "……顺便说一下，我的名字是{n}述之  审判长。不过你叫我{n}审判长就好。"
+
+[scene3.script.txt:35] <对话>
+[原文] "Ok... Judge... Let's start{n}with a few questions then."
+[译文] "好吧……审判长……那咱们{n}先从几个问题开始。"

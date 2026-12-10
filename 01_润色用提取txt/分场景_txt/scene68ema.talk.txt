@@ -1,0 +1,143 @@
+================================================================================
+# 文件：scene68ema.talk.txt（中英对照，共 35 条）
+================================================================================
+
+[scene68ema.talk.txt:7] <选项·无result同步原标签>
+[原文] li Facts of the Case
+[译文] li 案件基本情况
+
+[scene68ema.talk.txt:8] <选项·无result同步原标签>
+[原文] li Evidence?
+[译文] li 证据?
+
+[scene68ema.talk.txt:17] <对话>
+[原文] "For starters, the murder occured{n}this morning at 1 AM."
+[译文] "先说结论，凶案发生在{n}今天凌晨1点。"
+
+[scene68ema.talk.txt:19] <对话>
+[原文] "{sfx\Ding.ogg}{c099}(That's the {f}same time Erlenmeyer's{n}prison break happened!)"
+[译文] "{sfx\Ding.ogg}{c099}(那不就是{f}罪幸越狱的{n}同一时间吗！)"
+
+[scene68ema.talk.txt:21] <对话>
+[原文] "Chambers was run over by{n}his own car."
+[译文] "述之是被他自己的车{n}碾死的。"
+
+[scene68ema.talk.txt:23] <对话>
+[原文] "Really? Why was he killed in{n}such a strange way?"
+[译文] "真的？{n}为什么会用这么奇怪的方式杀人？"
+
+[scene68ema.talk.txt:25] <对话>
+[原文] "It seems that Chambers and{n}Erlenmeyer struggled..."
+[译文] "看起来述之和{n}罪幸发生了扭打……"
+
+[scene68ema.talk.txt:26] <对话>
+[原文] "...since the car's alarm system was{n}set off and contacted{n}the police."
+[译文] "……因为车子的警报系统被触发，{n}并自动联系了警方。"
+
+[scene68ema.talk.txt:27] <对话>
+[原文] "Erlenmeyer was pressed for time as{n}a result, and so he killed Chambers{n}with the car."
+[译文] "结果罪幸时间紧迫，{n}所以就开车把述之{n}碾死了。"
+
+[scene68ema.talk.txt:29] <对话>
+[原文] "The car alarm contacted you?"
+[译文] "车子的警报系统会联系你们？"
+
+[scene68ema.talk.txt:31] <对话>
+[原文] "Yeah. It's a new device that{n}automatically contacts the police{n}and gives us the car's location..."
+[译文] "对。那是新设备，{n}会自动联系警方，{n}并把车辆位置发给我们……"
+
+[scene68ema.talk.txt:32] <对话>
+[原文] "...whenever it's set off."
+[译文] "……只要它被触发就会这样。"
+
+[scene68ema.talk.txt:38] <对话>
+[原文] "{c099}{sfx\evidence.wav}Car Alarm added to Court Record."
+[译文] "{c099}{sfx\evidence.wav}“车辆警报系统”已加入法庭记录。"
+
+[scene68ema.talk.txt:45] <对话>
+[原文] "Once Chambers was unconscious,{n}Erlenmeyer took the keys and ran{n}him over, forwards and backwards."
+[译文] "等述之昏过去之后，{n}罪幸拿上车钥匙，{n}开车来回碾压他。"
+
+[scene68ema.talk.txt:46] <对话>
+[原文] "...several times to make{n}sure he was dead."
+[译文] "……反反复复好几趟，{n}直到确认他断了气。"
+
+[scene68ema.talk.txt:48] <对话>
+[原文] "That's... That's horrible!"
+[译文] "这……这也太狠了！"
+
+[scene68ema.talk.txt:51] <对话>
+[原文] "I know. ...Here's the autopsy report."
+[译文] "我知道。……这是尸检报告。"
+
+[scene68ema.talk.txt:56] <对话>
+[原文] "{c099}{sfx\evidence.wav}Chambers' Autopsy Report added{n}to Court Record." #FIRST TIME ONLY
+[译文] "{c099}{sfx\evidence.wav}述之的尸检报告{n}已添加到法庭记录中。"
+
+[scene68ema.talk.txt:63] <对话>
+[原文] "Anyway, we found Erlenmeyer{n}unconscious in a pool of Chambers'{n}blood. We had to arrest him..."
+[译文] "总之，我们发现{n}罪幸昏倒在述之的血泊里。{n}只能先把他抓起来……"
+
+[scene68ema.talk.txt:64] <对话>
+[原文] "{ehair}For killing Chambers, not{n}just because he was{n}an escaped convict." #MC: Sounds familiar. :P
+[译文] "{ehair}因为他杀了述之审判长，{n}而不仅仅因为他是个越狱逃犯。"
+
+[scene68ema.talk.txt:74] <对话>
+[原文] "Were there any witnesses?"
+[译文] "有目击证人吗？"
+
+[scene68ema.talk.txt:76] <对话>
+[原文] "Not that we know of."
+[译文] "据我们所知，没有。"
+
+[scene68ema.talk.txt:78] <对话>
+[原文] "...Which means that only{n}Erlenmeyer and Chambers{n}were there."
+[译文] "……也就是说，当时现场{n}只有罪幸和述之{n}两个人。"
+
+[scene68ema.talk.txt:80] <对话>
+[原文] "Yep. Suicide is impossible{n}considering the cause of death,{n}which means you're out of luck..."
+[译文] "没错。从死因来看，{n}自杀根本不可能成立，{n}也就是说你这边没戏了……"
+
+[scene68ema.talk.txt:81] <对话>
+[原文] "...unless you plan on{n}accusing a zombie."
+[译文] "……除非你打算{n}告一只僵尸。"
+
+[scene68ema.talk.txt:83] <对话>
+[原文] "{c099}(She's right! He can't{n}be innocent under{n}circumstances like this...)"
+[译文] "{c099}（她说得对！{n}这种情况下，他根本不可能{n}被判无罪……）"
+
+[scene68ema.talk.txt:84] <对话>
+[原文] "Do you have any{n}decisive evidence?"
+[译文] "你们手上有{n}决定性证据吗？"
+
+[scene68ema.talk.txt:86] <对话>
+[原文] "...Sorry, I can't reveal{n}everything up our sleeve."
+[译文] "……抱歉，我们手里的牌{n}不能全亮给你看。"
+
+[scene68ema.talk.txt:97] <对话>
+[原文] "So, I'm guessing you want{n}to investigate the crime{n}scene yourself?"
+[译文] "所以，我猜你是想亲自去{n}案发现场查一查？"
+
+[scene68ema.talk.txt:99] <对话>
+[原文] "Yeah. {c099}(But for some reason, I don't{n}think I'll like what I'm going to see.)"
+[译文] "对。{c099}（但不知为什么，{n}我有种不太想看到接下来那些东西的预感。）"
+
+[scene68ema.talk.txt:101] <对话>
+[原文] "I'll mark it on a map of the cemetery{n}for you. Investigate to your heart's{n}desire."
+[译文] "我会在墓地地图上给你标出来。{n}想怎么查就怎么查。"
+
+[scene68ema.talk.txt:103] <对话>
+[原文] "Thanks, Ema."
+[译文] "谢了，茜小姐。"
+
+[scene68ema.talk.txt:105] <对话>
+[原文] "...Well, our initial investigation has{n}been pretty much wrapped up.{n}{ehair}I'm going back to the precinct."
+[译文] "……总之，我们的初步调查{n}差不多结束了。{n}{ehair}我也该回警察局了。"
+
+[scene68ema.talk.txt:106] <对话>
+[原文] "{ehiya}Come tell me if you find{n}any interesting evidence!" #MC: Best mood I've ever seen her in. Is she the killer? o.O
+[译文] "{ehiya}要是发现什么有趣的证据，{n}记得来告诉我！"
+
+[scene68ema.talk.txt:108] <对话>
+[原文] "Will do. Thanks for the info, Ema."
+[译文] "好。谢谢你的情报，茜小姐。"

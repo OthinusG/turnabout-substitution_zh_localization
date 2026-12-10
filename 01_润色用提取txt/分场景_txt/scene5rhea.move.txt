@@ -1,0 +1,15 @@
+================================================================================
+# 文件：scene5rhea.move.txt（中英对照，共 3 条）
+================================================================================
+
+[scene5rhea.move.txt:6] <选项·无result同步原标签>
+[原文] li Detention Center
+[译文] li 看守所
+
+[scene5rhea.move.txt:7] <选项·无result同步原标签>
+[原文] li Clooney Prison's Asylum
+[译文] li 剑域凤芝监狱 精神病区
+
+[scene5rhea.move.txt:17] <对话>
+[原文] "{c099}(Whoops! I'll come back later.)"
+[译文] "{c099}（哎呀！还是晚点再来吧。）"

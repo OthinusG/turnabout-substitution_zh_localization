@@ -1,0 +1,259 @@
+================================================================================
+# 文件：scene78erlenmeyer.present.txt（中英对照，共 64 条）
+================================================================================
+
+[scene78erlenmeyer.present.txt:13] <对话>
+[原文] "This car belonged to Judge, the{n}victim... It was used to run him{n}over, and your fingerprints"
+[译文] "这辆车是审判长的，也就是被害人的……{n}凶手就是用它撞死了他，{n}而方向盘上查出了你的指纹。"
+
+[scene78erlenmeyer.present.txt:14] <对话>
+[原文] "were found on the steering wheel.{n}Do you know how they got there?"
+[译文] "你知道指纹是怎么留在上面的吗？"
+
+[scene78erlenmeyer.present.txt:17] <对话>
+[原文] "...No...{n}But I wouldn't murder{n}with a car..."
+[译文] "……不知道……{n}但我不会用车杀人……"
+
+[scene78erlenmeyer.present.txt:20] <对话>
+[原文] "{sfx/Bwaaah.ogg}W-Why is that?"
+[译文] "{sfx/Bwaaah.ogg}为、为什么这么说？"
+
+[scene78erlenmeyer.present.txt:23] <对话>
+[原文] "I prefer the {sfx/Key.ogg}{c900}subway{c}."
+[译文] "我更喜欢{sfx/Key.ogg}{c900}坐地铁{c}。"
+
+[scene78erlenmeyer.present.txt:26] <对话>
+[原文] "At least he's picking the more{n}environmentally-friendly choice."
+[译文] "至少他选的出行方式还挺环保。"
+
+[scene78erlenmeyer.present.txt:33] <对话>
+[原文] "That is an interesting picture...{n}of a broom."
+[译文] "这张照片挺有意思……{n}是扫帚的照片。"
+
+[scene78erlenmeyer.present.txt:36] <对话>
+[原文] "{c099}with the hair...)"
+[译文] "{c099}（可、可这照片上的人是你自己啊！……当然，{n}看发型确实有点像……）"
+
+[scene78erlenmeyer.present.txt:39] <对话>
+[原文] "It must be cold...{n}without clothes."
+[译文] "一定很冷……{n}连衣服都没穿。"
+
+[scene78erlenmeyer.present.txt:42] <对话>
+[原文] "Y-Yeah...{n}{c099}(...Why would a broom need{n}clothes? Well, it doesn't seem"
+[译文] "是、是啊……{n}{c099}（……扫帚穿什么衣服啊？{n}算了，他看起来对这些照片）"
+
+[scene78erlenmeyer.present.txt:43] <对话>
+[原文] "{c099}like he knows anything about{n}these...)"
+[译文] "{c099}完全摸不着头脑……）"
+
+[scene78erlenmeyer.present.txt:52] <对话>
+[原文] "What can you tell me about this{n}sheet of music?"
+[译文] "关于这张乐谱，您能告诉我些什么？"
+
+[scene78erlenmeyer.present.txt:55] <对话>
+[原文] "...The melody goes like...{n}la, la - la, la, - la la la la la,{n}la la la la la la la la."
+[译文] "……旋律是这样的……{n}啦，啦——啦，啦，——啦啦啦啦啦，{n}啦啦啦啦啦啦啦啦。"
+
+[scene78erlenmeyer.present.txt:58] <对话>
+[原文] "...That was... disturbing."
+[译文] "……这……听着有点瘆人。"
+
+[scene78erlenmeyer.present.txt:61] <对话>
+[原文] "Though it would fit well as{n}his theme song, I think."
+[译文] "不过我觉得这旋律挺适合{n}当他的主题曲的。"
+
+[scene78erlenmeyer.present.txt:70] <对话>
+[原文] "Mr. Erlenmeyer, we found a few{n}mice like this in your{n}classroom..."
+[译文] "罪幸绍平先生，我们在您的{n}教室里发现了这样几只小白鼠……"
+
+[scene78erlenmeyer.present.txt:71] <对话>
+[原文] "Do you know anything about them?"
+[译文] "您了解它们吗？"
+
+[scene78erlenmeyer.present.txt:74] <对话>
+[原文] "I know... the muffin man."
+[译文] "我知道……松饼人。"
+
+[scene78erlenmeyer.present.txt:77] <对话>
+[原文] "Uh... They were tested, and they{n}have the MLJ5 virus. It makes{n}them yellow and paralyzes them."
+[译文] "呃……检测结果显示，它们携带{n}五号病毒。这种病毒会让{n}它们变黄并麻痹。"
+
+[scene78erlenmeyer.present.txt:78] <对话>
+[原文] "Does that ring any bells?"
+[译文] "您有印象吗？"
+
+[scene78erlenmeyer.present.txt:81] <对话>
+[原文] "I can hear the bells...{n}Some day I will be with{n}my beloved Link..."
+[译文] "我能听见钟声……{n}总有一天我会和{n}我心爱的林克在一起……"
+
+[scene78erlenmeyer.present.txt:85] <对话>
+[原文] "...You're not getting through{n}to him. But how do you expect{n}to speak with this lunatic?"
+[译文] "……你根本没法跟他沟通。{n}这种疯子，你还能指望怎么跟他说话？"
+
+[scene78erlenmeyer.present.txt:86] <对话>
+[原文] "It's like he's not even speaking{n}the same language!"
+[译文] "他简直像在说另一种语言！"
+
+[scene78erlenmeyer.present.txt:89] <对话>
+[原文] "{c099}(I've already been through that.{n}...This is at least twenty times{n}worse.)"
+[译文] "{c099}（我早就领教过了。{n}……这回至少比上次糟上二十倍。）"
+
+[scene78erlenmeyer.present.txt:90] <对话>
+[原文] "...Y'know, I've been thinking...{n}the big issue with Erlenmeyer's{n}trial was with the forged"
+[译文] "……说起来，我一直在琢磨……{n}罪幸绍平那场审判，最大的问题{n}就出在那份伪造的"
+
+[scene78erlenmeyer.present.txt:91] <对话>
+[原文] "psychological profile. However,{n}despite all the buzz... we never{n}got his real profile."
+[译文] "心理评估报告上。可奇怪的是，{n}事情闹得这么大……我们{n}却从没见过他真正的评估报告。"
+
+[scene78erlenmeyer.present.txt:92] <对话>
+[原文] "If we could read it, maybe there{n}would be something that would{n}let us speak with him..."
+[译文] "要是能读到那份报告，说不定{n}就能找到跟他沟通的办法……"
+
+[scene78erlenmeyer.present.txt:95] <对话>
+[原文] "Hm... They probably have copies{n}at Clooney's Asylum."
+[译文] "嗯……凤芝精神病区{n}应该会留一份副本。"
+
+[scene78erlenmeyer.present.txt:96] <对话>
+[原文] "Anyone who tried to treat him{n}would need to read it, right?"
+[译文] "想给他治疗的人，{n}总得先看那份报告吧？"
+
+[scene78erlenmeyer.present.txt:99] <对话>
+[原文] "Well, it's as good a place as{n}ever to check. Let's go."
+[译文] "嗯，去那儿查查总没错。{n}走吧。"
+
+[scene78erlenmeyer.present.txt:108] <对话>
+[原文] "My magic hat... and my magic{n}mask. With both I am Robert{n}Erlenmeyer... with neither"
+[译文] "我的魔术帽……还有我的{n}魔术面具。戴上这两样，{n}我就是罪幸绍平……要是都没有，"
+
+[scene78erlenmeyer.present.txt:109] <对话>
+[原文] "I am Shawn Fisher.{n}With one, I am nobody."
+[译文] "我就是茗柏寺。{n}只戴一样，我什么都不是。"
+
+[scene78erlenmeyer.present.txt:111] <对话>
+[原文] "{c099}{sfx\Ding.ogg}(Ah...! Why didn't I{n}realize that sooner?)"
+[译文] "{c099}{sfx\Ding.ogg}（啊……！我怎么没{n}早点想到呢？）"
+
+[scene78erlenmeyer.present.txt:113] <对话>
+[原文] "They are how I escaped from{n}the philosophical yak."
+[译文] "它们就是我逃离{n}那头哲学耗牛的办法。"
+
+[scene78erlenmeyer.present.txt:115] <对话>
+[原文] "So, uh... why did you want{n}to get away from{n}the, um, yak?"
+[译文] "那，呃……你为什么要{n}躲那头，嗯，耗牛呢？"
+
+[scene78erlenmeyer.present.txt:117] <对话>
+[原文] "He was scolding me, like for{n}the tack... But I didn't do{n}it... this time." #MC: Note to self - Use more MC's.
+[译文] "他在训斥我，就像因为{n}图钉那件事一样……但这次真的{n}不是我干的……." #MC: Note to self - Use more MC's.
+
+[scene78erlenmeyer.present.txt:119] <对话>
+[原文] "{c099}(This time? Oh boy...)"
+[译文] "{c099}（又来了？天哪……）"
+
+[scene78erlenmeyer.present.txt:126] <对话>
+[原文] "A familiar sight..."
+[译文] "这景象……真熟悉。"
+
+[scene78erlenmeyer.present.txt:128] <对话>
+[原文] "{sfx\Shock.ogg}{s}B-Blood? From your victims?"
+[译文] "{sfx\Shock.ogg}{s}血、血迹？是你受害者的吗？"
+
+[scene78erlenmeyer.present.txt:130] <对话>
+[原文] "My blood... Not unlike when a{n}lead pipe is damaged, and{n}a thin stream of water spurts out..."
+[译文] "我的血……就像破裂的铅管里{n}喷出的细细{n}水流……"
+
+[scene78erlenmeyer.present.txt:131] <对话>
+[原文] "...breaking the air with strokes."
+[译文] "……那一笔，划破了空气。"
+
+[scene78erlenmeyer.present.txt:133] <对话>
+[原文] "He's freaking me out, Polly.... Why'd{n}you have to show him that?!"
+[译文] "他吓得我发毛，小王……{n}你干嘛给他看那个啊？！"
+
+[scene78erlenmeyer.present.txt:140] <对话>
+[原文] "...That's... my brother... He let me{n}escape Pinky, but... I don't think he{n}did it for me."
+[译文] "……那是……我兄弟……他让我{n}逃了出来，可是……我觉得他{n}不是为了我才这么做的。"
+
+[scene78erlenmeyer.present.txt:141] <对话>
+[原文] "{erage}He... never liked me."
+[译文] "{erage}他……从来没喜欢过我。"
+
+[scene78erlenmeyer.present.txt:143] <对话>
+[原文] "{c099}(Motivated by money or not, he{n}still risked his life to{n}break you out of prison...)"
+[译文] "{c099}（不管是不是为了钱，他{n}终究是冒着生命危险{n}把你从监狱里救了出来……）"
+
+[scene78erlenmeyer.present.txt:144] <对话>
+[原文] "{c099}(I don't think he would do that for{n}someone he didn't care about.)"
+[译文] "{c099}（我觉得他不会为了一个{n}自己不在乎的人做这种事。）"
+
+[scene78erlenmeyer.present.txt:151] <对话>
+[原文] "They say... I'm a killer."
+[译文] "他们说……我是杀人犯。"
+
+[scene78erlenmeyer.present.txt:153] <对话>
+[原文] "Well, you confessed!"
+[译文] "呃，可你自己认罪了啊！"
+
+[scene78erlenmeyer.present.txt:155] <对话>
+[原文] "...I thought I was.{n}I think I don't know now."
+[译文] "……我原本以为是这样。{n}现在……我也不确定了。"
+
+[scene78erlenmeyer.present.txt:157] <对话>
+[原文] "This is very reassuring..."
+[译文] "这话可真让人安心……"
+
+[scene78erlenmeyer.present.txt:159] <对话>
+[原文] "{sfx\Shock.ogg}I'm not evil!"
+[译文] "{sfx\Shock.ogg}我并不是恶人！"
+
+[scene78erlenmeyer.present.txt:160] <对话>
+[原文] "{enormal}Just... a harbinger of calamity..."
+[译文] "{enormal}只是……灾祸的预兆……"
+
+[scene78erlenmeyer.present.txt:162] <对话>
+[原文] "H-{c900}Harbinger{c}?"
+[译文] "预——{c900}预兆{c}？"
+
+[scene78erlenmeyer.present.txt:164] <对话>
+[原文] "Everywhere I go, bad things{n}happen... people disappear...{n}{f}forever..."
+[译文] "我走到哪儿，坏事就跟到哪儿{n}……有人失踪……{n}{f}然后就再也没回来……"
+
+[scene78erlenmeyer.present.txt:166] <对话>
+[原文] "{sfx\Smack.ogg}Well, I don't see how those{n}could be accidents!"
+[译文] "{sfx\Smack.ogg}得了吧，我可不觉得那些{n}都是意外！"
+
+[scene78erlenmeyer.present.txt:168] <对话>
+[原文] "{delay2}..."
+[译文] "{delay2}……"
+
+[scene78erlenmeyer.present.txt:170] <对话>
+[原文] "{c099}(I-Is he telling the truth? He doesn't{n}seem like a killer...{n}his mind seems too weak.)"
+[译文] "{c099}（他、他说的是实话吗？他看起来{n}不像个杀手……{n}他的意志似乎太薄弱了。）"
+
+[scene78erlenmeyer.present.txt:172] <对话>
+[原文] "That's only right now, Polly. Who{n}knows how he'd act if he gets angry,{n}or a sudden urge to kill."
+[译文] "这只是现在，小王。谁{n}知道他要是生了气，或者突然{n}起了杀心，会做出什么事来呢。"
+
+[scene78erlenmeyer.present.txt:178] <对话>
+[原文] "I wish..."
+[译文] "我希望……"
+
+[scene78erlenmeyer.present.txt:180] <对话>
+[原文] "Yes...?"
+[译文] "嗯……？"
+
+[scene78erlenmeyer.present.txt:182] <对话>
+[原文] "I wish I wish I was a fish."
+[译文] "我希望我希望我是一条鱼。"
+
+[scene78erlenmeyer.present.txt:184] <对话>
+[原文] "...Anything else?"
+[译文] "……还有别的事吗？"
+
+[scene78erlenmeyer.present.txt:186] <对话>
+[原文] "Buttered toast would be nice."
+[译文] "黄油吐司也不错。"
+
+[scene78erlenmeyer.present.txt:188] <对话>
+[原文] "{c099}(...This isn't going anywhere.)"
+[译文] "{c099}（……这根本没用啊。）"

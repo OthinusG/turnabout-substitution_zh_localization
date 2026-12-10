@@ -1,0 +1,55 @@
+#-version-1
+pause 60 script
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+judge
+"搞定。"
+helper
+emo aide name=hc
+"现在，关于那个金盘子……"
+"完整的信息是："
+"{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+pause 60 script
+"它是普雷斯塔库斯的字母异位词{n}（Pleistarchus）{n}他正是列奥尼达斯的儿子。"
+pause 60 script
+"但这还不是全部：列奥尼达斯的半身像{n}被打造成了与高旋草宗先{n}完全一样的模样。"
+"{sfx/Ding.ogg}{f}您还不明白吗？"
+pause 60 script
+"那个盘子上的信息……"
+pause 30 script
+"您还没明白吗？{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
+judge
+"是的，我已经知道了。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+helper
+emo aideserious name=hc
+"{sfx/Key.ogg}{f}没错。"
+"也就是说，您{f}知道{n}电话号码是480。"
+"这也就是说，您刚才{sfx/Dunnn.ogg}{f}{s 20 20}{c900}一直在包庇{n}您的父亲{c}！"
+"您看起来是个聪明、{n}想象力丰富的年轻人。"
+"您能想象媒体对这个{n}劲爆猛料会有什么反应吗？"
+"您能想象这对您的职业生涯{n}意味着什么吗？"
+judge
+emo embarrassed name=jc
+"……"
+helper
+emo aideserious name=hc
+"所以您要这么做："
+"撤销对法介搜查的指控。"
+"签发逮捕高旋草宗先的搜查令，{n}再派搜索队去找罪幸绍平。"
+mus
+judge
+emo embarrassed name=jc
+"……"
+"……{p30}{sfx/Ding.ogg}{f}很好。"
+"把摄像机重新打开吧……"
+delete
+script scene51

@@ -1,0 +1,39 @@
+================================================================================
+# 文件：scene51.script.txt（中英对照，共 9 条）
+================================================================================
+
+[scene51.script.txt:15] <对话>
+[原文] "Now then, if there are no objections,{n}I believe it is time for the{n}jury to make their verdict."
+[译文] "那么，如果没有异议，{n}我想是时候让陪审团{n}做出裁决了。"
+
+[scene51.script.txt:16] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene51.script.txt:17] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene51.script.txt:20] <对话>
+[原文] "{sfx/Ding.ogg}{f}Don't. Just... don't."
+[译文] "{sfx/Ding.ogg}{f}别。就……别这样。"
+
+[scene51.script.txt:22] <对话>
+[原文] "Alright, you may now retire{n}to deliberate."
+[译文] "好了，你们现在可以退庭{n}去进行审议了。"
+
+[scene51.script.txt:27] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene51.script.txt:30] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene51.script.txt:31] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene51.script.txt:36] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

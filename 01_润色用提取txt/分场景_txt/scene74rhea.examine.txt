@@ -1,0 +1,47 @@
+================================================================================
+# 文件：scene74rhea.examine.txt（中英对照，共 11 条）
+================================================================================
+
+[scene74rhea.examine.txt:13] <对话>
+[原文] "I didn't know you were{n}good with computers."
+[译文] "我还不知道你{n}这么懂电脑呢。"
+
+[scene74rhea.examine.txt:15] <对话>
+[原文] "Really, Apollo. That's like{n}saying: I didn't know you{n}were good at shoe lacing."
+[译文] "真的，法介。你这话就跟说{n}“我都不知道你{n}居然会系鞋带”一样。"
+
+[scene74rhea.examine.txt:17] <对话>
+[原文] "{c099}(What's the big deal{n}with shoe lacing?)"
+[译文] "{c099}（系鞋带有什么了不起的吗？）"
+
+[scene74rhea.examine.txt:18] <对话>
+[原文] "So, what do you like to{n}do on your computer?"
+[译文] "那你平时喜欢用电脑{n}做些什么呢？"
+
+[scene74rhea.examine.txt:20] <对话>
+[原文] "Oh, you know, the usual stuff."
+[译文] "哦，你知道的，就那些日常。"
+
+[scene74rhea.examine.txt:21] <对话>
+[原文] "Chatting on the Internet, creating{n}scuba diving simulators, hacking{n}into Pentagon servers..."
+[译文] "在网上聊天，{n}做水肺潜水模拟器，{n}黑进五角大楼的服务器……"
+
+[scene74rhea.examine.txt:22] <对话>
+[原文] "...That sort of thing."
+[译文] "……诸如此类。"
+
+[scene74rhea.examine.txt:24] <对话>
+[原文] "{c099}(Liar! There's no way she knows{n}how to chat on the Internet.)"
+[译文] "{c099}（骗人！她绝对不可能{n}知道怎么在网上聊天。）"
+
+[scene74rhea.examine.txt:30] <对话>
+[原文] "{c099}(Nathan Wits...{n}To me, he's only one victim."
+[译文] "{c099}（安挞番·宾飞……{n}对我来说，他只是其中一个受害者。"
+
+[scene74rhea.examine.txt:31] <对话>
+[原文] "{c099}To Rhea, he's the{n}only victim that mattered.)"
+[译文] "{c099}但对安挞番来说，{n}他却是唯一的受害者。）"
+
+[scene74rhea.examine.txt:36] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

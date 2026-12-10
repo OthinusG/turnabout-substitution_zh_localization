@@ -1,0 +1,195 @@
+#-version-1
+present
+label top
+bg ts/1stringsoffice
+menu scene54Ema
+
+label erlenmeyer$
+char Ema fade e=mu
+"我们完全低估了{n}罪幸。他比我们想的{n}还要危险得多。"
+char apollo hide
+"怎么说？"
+char Ema e=normal
+"法介，你想想。{n}罪幸是个彻头彻尾的疯子，所以我们原本以为{n}他的行为"
+"毫无逻辑，完全失去理智。"
+"可他不但能{n}理解高旋草的计划，甚至还能付诸实施，{n}而且还成功地"
+"就在我们眼皮子底下{n}跑了。"
+char Rhea fade e=normal
+"也许罪幸只是{n}在装疯，就像法庭上{n}他们说的那样。他可能一直"
+"都在伪装，就为了逃跑时{n}让警察低估{n}他。"
+char apollo hide
+"不管他是不是真疯，{n}他都是个连环杀手。再不快点抓住他，{n}还会有人死。"
+char Ema fade e=normal
+"说起来，我一直在想{n}罪幸到底把被害人的尸体{n}藏哪儿去了。"
+"一具尸体都没找到，{n}你不觉得奇怪吗？"
+char apollo hide 
+"不知道。可能{n}扔进河里了吧？"
+char Ema e=mu
+"可那样的话，最后总会被冲到{n}某处的岸上吧？然而{n}到现在一具都没出现。"
+char apollo hide
+"我倒没怎么往深处想。"
+char Rhea fade e=normal
+"不管他是怎么处理的，你都得{n}承认，他这手法里有一种疯狂的{n}天才。"
+"这够让你背脊发凉了吧，{n}对吧，法介？想想看，{n}要是他杀了你，你的尸体"
+"就再也找不到了。"
+char apollo hide
+"天哪，安挞番，我自己已经够害怕了，{n}别再吓我了行不行。{n}你干嘛老这样？"
+char Rhea e=sad
+"噢，抱歉。大概就是{n}一点坏习惯吧。"
+char nothing
+goto top
+
+label pstrings$
+char Ema fade e=mu
+char apollo hide
+"我想不通的是，高旋草为什么要冒着毁掉{n}最高法院法官生涯的风险，{n}去把一个"
+"连环杀手从监狱里弄出来？"
+"我是说，我明白他为了儿子{n}想嫁祸给述之，{n}但为什么要"
+"做到这种地步？{n}这根本说不通啊。"
+char Ema e=mu
+"呃，他说他这么做是为了{c900}正义{c}。{n}也许他觉得罪幸是{n}无辜的。"
+"又或者，他想亲自{n}审问罪幸。"
+char Rhea e=normal
+"他要是真无辜，那{n}跑什么跑？说不定真正疯掉的是{n}高旋草。"
+char nothing
+goto top
+
+label fisherupdated$
+char Rhea fade e=normal
+"说起来，罪幸摘了假发{n}和胡子，跟茗柏寺{n}长得真像。"
+"你这么一说，我们{n}第一次见面的时候{n}就该注意到的。"
+"我是说，我们已经知道{n}罪幸长什么样，而且我们{n}还找到了那顶假发……"
+sfx /swoop.wav
+mus
+bg policehq
+char fisherfade e=normal
+"我啊，就是个弱势群体。"
+"你知道吧，小时候{n}总有个你特别想干的{n}工作？"
+char apollo hide
+"{c099}（那就是：律师，就像{c900}{n}达米安·沙德一样！）"
+bg ts/1stringsoffice
+sfx /swoop.wav
+char Rhea fade e=normal
+"我觉得事情不是那样的。"
+char apollo hide
+"噢。那个，还记得在那儿工作的{n}那个刑警吗，就是打游戏{n}的那位？"
+sfx /swoop.wav
+bg policehq
+char apollo hide
+"为了这起案子，这些刑警{n}肯定有一堆活儿要忙。"
+char Rhea fade e=normal
+"这位在打电子游戏呢。"
+char apollo hide
+"{c900}达米安·沙德：逆转裁判？{c} 真是个{n}蠢名字！"
+bg ts/1stringsoffice
+sfx /swoop.wav
+char Rhea fade e=mad
+"事情根本不是那样的！{n}你的记忆一定出什么问题了，{n}法介！"
+mus 138 - Apollo Justice - Investigation Core.ogg
+set _music_loop 138 - Apollo Justice - Investigation Coreloop.ogg
+char apollo hide
+sfx /sfx general/sfx-whoops.wav
+"抱歉！我都不知道自己{n}是怎么了。{p100}咱们刚才说到哪儿了？"
+char Rhea e=normal
+"我们在说茗柏寺和罪幸{n}摘掉假发和胡子后{n}长得有多像。"
+char apollo hide
+sfx /ding.ogg
+"噢，对了！你说，他们有没有可能……{n}{p40}{n}{c900}互换了身份？"
+char Ema fade e=smirks
+"茗柏寺已经被我们逮捕{n}并羁押了。"
+"眼下这种情况，{n}他们根本不可能{n}互换身份。"
+char apollo hide
+"哦……{p50} {c099}(我到底还要{n}被驳倒多少次啊！？)
+char nothing
+goto top
+
+label wigupdated
+char Rhea fade e=normal
+"说起来，罪幸摘了假发{n}和胡子，跟茗柏寺{n}长得真像。"
+"你这么一说，我们{n}第一次见面的时候{n}就该注意到的。"
+"我是说，我们已经知道{n}罪幸长什么样，而且我们{n}还找到了那顶假发……"
+sfx /swoop.wav
+bg policehq
+char fisherfade e=normal
+"我啊，就是个弱势群体。"
+"你知道吧，小时候{n}总有个你特别想干的{n}工作？"
+char apollo hide
+"{c099}（那就是：律师，就像{c900}{n}达米安·沙德一样！）"
+bg ts/1stringsoffice
+sfx /swoop.wav
+char Rhea fade e=normal
+"我觉得事情不是那样的。"
+char apollo hide
+"噢。那个，还记得在那儿工作的{n}那个刑警吗，就是打游戏{n}的那位？"
+sfx /swoop.wav
+bg policehq
+char apollo hide
+"为了这起案子，这些刑警{n}肯定有一堆活儿要忙。"
+char Rhea fade e=normal
+"这位在打电子游戏呢。"
+char apollo hide
+"{c900}达米安·沙德：逆转裁判？{c} 真是个{n}蠢名字！"
+bg ts/1stringsoffice
+sfx /swoop.wav
+char Rhea fade e=mad
+"事情根本不是那样的！{n}你的记忆一定出什么问题了，{n}法介！"
+char apollo hide
+sfx /sfx general/sfx-whoops.wav
+"抱歉！我都不知道自己{n}是怎么了。{p100}咱们刚才说到哪儿了？"
+char Rhea e=normal
+"我们在说茗柏寺和罪幸{n}摘掉假发和胡子后{n}长得有多像。"
+char apollo hide
+sfx /ding.ogg
+"哦对！话说，你觉得他们有没可能……{p40}{n}互换了身份？"
+char Ema fade e=smirks
+"茗柏寺已经被我们逮捕{n}并羁押了。"
+"眼下这种情况，{n}他们根本不可能{n}互换身份。"
+char apollo hide
+"哦……{p50} {c099}(我到底还要{n}被驳倒多少次啊！？)
+mus 138 - Apollo Justice - Investigation Core.ogg
+set _music_loop 138 - Apollo Justice - Investigation Coreloop.ogg
+char nothing
+goto top
+
+label bust
+char Ema fade
+char apollo hide
+"你们查过电话了吗？呃……{p40}{n}那个半身像？说不定有人{n}给罪幸打过电话警告他"
+"告诉他得赶紧跑。"
+"说不定还在电话里{n}留了言！"
+char Ema fade e=profile
+"查是查了，不过……{p40} 我们还没搞明白{n}这玩意儿{n}该怎么用。"
+char apollo hide
+sfx /sfx general/sfx-shock2.wav
+"什么？你是说，你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
+"科学搜查官……大人。"
+char Ema e=profile
+"嗯，我们还没搞明白{n}怎么查最后拨出的号码。"
+"也许压根就查不了。{n}总之，得先审问高旋草{n}才能弄清楚。"
+char apollo hide
+"不好说。高旋草好像很不配合。{n}你们恐怕得动用{c900}{sfx/sfx general/sfx-realization.wav}强化审讯了。"
+char Ema e=mu
+"……一点都不好笑，法介！"
+char Rhea fade e=mad
+"呵。是啊，法介！只有病态、{n}扭曲、邪恶的人才会觉得这种{n}没心没肺的笑话好笑！"
+"你怎么能拿那些饱受折磨、{n}苦难被掩盖在公众视线之外的{n}无辜受害者开玩笑！"
+"从公众视线之外！"
+char apollo hide
+sfx /sfx general/sfx-shock2.wav
+"{c099}（可明明笑的人是你啊！）"
+char nothing
+goto top
+
+
+label none
+char Ema fade e=mu
+"那是什么？那东西{n}能帮我们{n}找到罪幸吗？"
+char apollo hide
+"呃，不能。这就只是个……东西。"
+char Ema e=mu
+sfx /sfx general/sfx-stab.wav
+"那你走开吧，{n}带上你的东西。我得{n}专心追踪罪幸的下落。"
+char Rhea e=mad
+"是啊，法介。你怎么能{n}这么不顾别人的感受？"
+char nothing
+goto top

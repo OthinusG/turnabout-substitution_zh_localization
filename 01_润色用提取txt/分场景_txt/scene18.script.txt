@@ -1,0 +1,79 @@
+================================================================================
+# 文件：scene18.script.txt（中英对照，共 19 条）
+================================================================================
+
+[scene18.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 27, 10:00 AM{n}District Court{n}Courtroom No. 3"
+[译文] "{c090}{center}{type}12月27日，上午10:00{n}地方法院{n}第3法庭"
+
+[scene18.script.txt:20] <对话>
+[原文] "Court is now in session{n}for the trial of Judge Chambers."
+[译文] "现在开庭，{n}审理述之审判长一案。"
+
+[scene18.script.txt:22] <对话>
+[原文] "Are the defense and{n}prosecution ready?"
+[译文] "辩方与{n}检方准备好了吗？"
+
+[scene18.script.txt:26] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene18.script.txt:30] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene18.script.txt:32] <对话>
+[原文] "{sfx/Ding.ogg}{f}{c900}The prosecution is{n}ready, Your Honor!
+[译文] "{sfx/Ding.ogg}{f}{c900}控方已准备就绪，{n}法官阁下!
+
+[scene18.script.txt:35] <对话>
+[原文] "{c099}The defense is{n}ready, Your Honor."
+[译文] "{c099}辩方准备就绪，{n}审判长。"
+
+[scene18.script.txt:38] <对话>
+[原文] "Very well, but...{n}why are you invisible?"
+[译文] "很好，不过……{n}你们为什么是隐形的？"
+
+[scene18.script.txt:41] <对话>
+[原文] "{c900}Perhaps we are visible, and{n}you only perceive us as invisible."
+[译文] "{c900}也许我们本来就是可见的，只是{n}您把我们感知成了隐形。"
+
+[scene18.script.txt:46] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}{c099}There is nothing wrong with{n}the judge's eyesight!"
+[译文] "{sfx/Dunnn.ogg}{s}{c099}审判长的视力{n}没有任何问题！"
+
+[scene18.script.txt:47] <对话>
+[原文] "{c099}He would only perceive{n}us as invisible if{n}we actually are."
+[译文] "{c099}只有我们真的是隐形的，{n}他才会把我们{n}感知成隐形。"
+
+[scene18.script.txt:50] <对话>
+[原文] "{c900}Then what's your{n}explanation for it?"
+[译文] "{c900}那你{n}又怎么解释？"
+
+[scene18.script.txt:53] <对话>
+[原文] "{c099}{f}{sfx/Key.ogg}Er..."
+[译文] "{c099}{f}{sfx/Key.ogg}呃……"
+
+[scene18.script.txt:55] <对话>
+[原文] "Now now, I don't think{n}this is that important."
+[译文] "行了行了，我看{n}这事没那么要紧。"
+
+[scene18.script.txt:58] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}{c900}Quiet, you!"
+[译文] "{sfx/Dunnn.ogg}{s}{c900}你给我闭嘴！"
+
+[scene18.script.txt:60] <对话>
+[原文] "{sfx/Shing.ogg}{f}Meep!"
+[译文] "{sfx/Shing.ogg}{f}咪！"
+
+[scene18.script.txt:63] <对话>
+[原文] "{c900}This is a personal matter now!"
+[译文] "{c900}这已经是私人恩怨了！"
+
+[scene18.script.txt:66] <对话>
+[原文] "{c099}Perhaps a black hole opened{n}up, absorbing the light--{p10}{next}"
+[译文] "{c099}也许是冒出了个黑洞，{n}把光全吸走了——{p10}{next}"
+
+[scene18.script.txt:71] <对话>
+[原文] "{c900}Heh. Don't you know anything{n}about astrophysics? You see...{p30}{next}"
+[译文] "{c900}呵呵。你对天体物理学{n}一窍不通吧？是这样的……{p30}{next}"

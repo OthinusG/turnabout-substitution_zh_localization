@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+list scene80erlenmeyer
+li 成步堂万能事务所
+showlist
+menu scene80erlenmeyer
+
+label 成步堂万能事务所
+script scene66menu

@@ -1,0 +1,147 @@
+#-version-1
+set _cr_button true
+set nophoneincourt 0
+setflag phone2
+mus
+nt
+"{c090}{center}{type}12月27日 下午4:17{n}迪凯殡葬公司{n}安挞番 政实的办公室"
+bg ts/1deekayandcooffice fade
+mus 141 - Turnabout Substitution - Rhea Wits - Under Six Feet.ogg
+set _music_loop 141 - Turnabout Substitution - Rhea Wits - Under Six Feetloop.ogg
+char Rhea e=normal
+"哎呀，比我想的还容易嘛，{n}法介。"
+"一天之内就赢了这么大一个案子，{n}感觉都有点虎头蛇尾了。{n}我觉得我们应该庆祝一下。"
+char apollo hide
+"嗯……是啊。{c099}（说实话，我也觉得{n}有点不对劲。）"
+mus
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+char apollo hide
+"噢，等一下。我接个电话。{sfx /bip.wav}{n}喂！"
+char poole hide nametag=???
+"{c090}请问是王泥喜女士的{n}办公室吗？"
+char apollo hide
+"{c099}（女士？我认识的人里，{n}会这么称呼我的只有一个。）"
+"我是王泥喜法介，{n}律师。"
+char poole hide
+"{c090}果然是你。我是直秤秀。{n}述之案的公诉检察官，你应该有印象吧。"
+"{c090}有件要紧事，必须跟你当面谈。"
+char apollo hide
+"{c099}(不错，是直秤 秀。{n}不过等等，她能有什么要跟我谈的)
+char poole hide
+"{c090}来法院大厅见我。{n}就在那儿谈。"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+char apollo hide
+sfx /sfx general/sfx-whoops.wav
+"她连我想不想见她都没问。{n}唉，算了……"
+char Rhea e=mad
+"法介，我还在这儿呢。旁边没外人的话，{n}你自言自语倒也无所谓。{n}有人的话就太怪了。"
+char apollo hide
+sfx /sfx general/sfx-whoops.wav
+"噢，抱歉！把你给忘了。"
+mus 141 - Turnabout Substitution - Rhea Wits - Under Six Feet.ogg
+set _music_loop 141 - Turnabout Substitution - Rhea Wits - Under Six Feetloop.ogg
+char Rhea e=normal
+"……总之，我刚说该庆祝一下。{n}要不要一起出去？"
+char apollo hide
+sfx /sfx general/sfx-shock2.wav
+"一起!? 意思是，去约会?{n}{c099}(这我倒是没想到。)
+char Rhea e=mad
+"不，我是说人们平常讲“出去”的{n}那个意思。{n}{esmiling1}没错，就是约会。"
+char apollo hide
+"哦，呃……这有点突然。{n}我是说……
+mus
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}"
+char apollo hide
+"{c099}（又来电话？正好，我可以装作在忙，{n}顺便冷静理理思路——"
+"{c099}总算是个正常的电话了。）"
+mus 06 - Phoenix Wright - Objection! 2001.ogg
+set _music_loop 06 - Phoenix Wright - Objection! 2001loop.ogg
+char Phoenix hide
+sfx /sfx general/sfx-damage2.wav
+"{s}{f}{c090}喂，法介！你跑哪去了！？"
+sfx /sfx general/sfx-objection.wav
+char apollo hide
+"{s}{f}喂，法介，你跑哪去了！？"
+char Rhea e=normal
+"……"
+char Phoenix hide
+"{c090}话说回来，审判进行得怎么样了？{n}你没输吧？"
+char apollo hide
+"{c099}（他八成还在波鲁吉尼亚等着我呢。{n}我得找个借口不去见他。）"
+"噢，呃……没、没输，{n}我这儿还有一大堆活儿要干呢。"
+"抱歉，我最早也得忙到明天。"
+char Phoenix hide
+"{c090}哦，那可真不巧。我还指望你{n}现在能跟美贯和我待一块儿呢。{n}你确定审判一切顺利？"
+"{c090}我没戳到你的痛处吧？"
+mus
+char apollo hide
+"顺利得{sfx/Bwaaah.ogg}很！{sfx/bip.wav}呼。"
+mus 141 - Turnabout Substitution - Rhea Wits - Under Six Feet.ogg
+set _music_loop 141 - Turnabout Substitution - Rhea Wits - Under Six Feetloop.ogg
+char Rhea e=normal
+"所以，怎么样，法介？"
+char apollo hide
+"哎对，约会。我，呃，那个……我{n}可能有点兴趣。你、你知道的，{n}或许吧。理论上来说。"
+char Rhea e=smiling1
+"好，那就当你答应了。"
+char apollo hide
+"不，不是，是“或许”。或许不代表{n}一定就——{next}"
+mus
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}"
+char apollo hide
+"{s 10 10}{sfx/Bwaaah.ogg}搞什么？你们{n}就不能让我清静一会儿吗？"
+char Ema hide
+"{c090}你这态度可不太友好。{n}从科学角度来说。"
+sfx /sfx general/sfx-whoops.wav
+char apollo hide
+"{c099}（我真得少这么大吼大叫了。）"
+"抱歉宝月警官，我还以为是别人呢。"
+char Ema hide
+"{c090}所以说，科学才发明了{n}“来电显示”啊。"
+"总之，出大事了。"
+"{c090}罪幸绍平刚从{n}最高法院大楼跑了！"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+char apollo hide
+sfx /sfx general/sfx-shock2.wav
+"什————么！？{c099}（可恶，这{n}已经是第三次了。）"
+"怎……怎么可能？他怎么会{n}知道你们要来！"
+char Ema hide
+"{c090}我们怀疑高旋草早就知情，{n}是他给罪幸通风报信，{n}才让他有时间逃跑。"
+char apollo hide
+"这消息可太糟了！"
+char Rhea e=sweating
+"怎么了？出什么事了？"
+char apollo hide
+"罪幸跑了！"
+char Rhea e=sweating
+"……"
+"你是说……{p90}他{f}畏罪潜逃了！？"
+char apollo hide
+"{c099}（而且他还是个连环杀手！{n}说不定会找上我们……）"
+char Ema hide
+"{c090}警方已经展开搜捕，{n}但到现在还哪儿都没找到他。"
+"{c090}我要逮捕高旋草。"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}"
+char apollo hide
+"我们得马上赶去{n}最高法院大楼！{n}这事回头再说。"
+
+
+script scene54
+
+
+
+

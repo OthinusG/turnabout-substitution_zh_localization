@@ -1,0 +1,54 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumcell
+
+examine
+region 192 96 16 16 bullethole
+region 154 114 48 39 blood
+region 174 92 17 20 bloodyhandprint
+region 120 170 28 22 gun
+menu scene9
+
+label bullethole
+char apollo hide
+"一个弹孔。"
+"看来罪幸绍平{n}当时头部中了枪……"
+char rhea e=smiling2
+"{sfx/Ding.ogg}清晰。简洁。精准。{n}犯罪现场就该是这个样子。"
+char nothing
+goto top
+
+label blood
+char apollo hide
+"墙上……有血……{n}地上也是。"
+"只是红色的污渍，对吧？……对吧？"
+char rhea
+"嗯。{n}不过，这一处总让我{n}有点在意……"
+char nothing
+goto top
+
+label bloodyhandprint
+char apollo hide
+"墙上……有血……{n}地上也是。"
+"只是红色的污渍，对吧？……对吧？"
+char rhea
+"嗯。{n}不过，这一处总让我{n}有点在意……"
+char nothing
+goto top
+
+label gun
+char apollo hide
+"一把枪……{sfx/Shock.ogg}凶器！"
+char rhea
+"{sfx/Ding.ogg}多谢您指点迷津。{n}真是英明神武的推理。"
+char apollo hide
+"枪还能拿来干嘛？{n}{sfx/Smack.ogg}打蘑菇吗？"
+char rhea e=smiling1
+"哈哈，逗你玩的。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

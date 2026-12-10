@@ -1,0 +1,66 @@
+#-version-1
+label top
+bg policehq
+
+examine
+region 15 60 10 50 detective
+region 120 50 10 25 captain
+region 160 50 15 17 bluebadger
+menu scene58
+
+label detective
+char apollo hide
+"这帮刑警肯定为这案子{n}忙得团团转。"
+char Rhea fade e=normal
+"……{sfx/Key.ogg}这位在打游戏。"
+char apollo hide
+"{sfx/Shock.ogg}{s}{c900}《逆转裁判4》{c}？{n}我超爱那游戏的！{n}主角帅呆了！"
+char Rhea e=mad
+"啥？{c900}换成另一个人{c}当主角的那些游戏{n}可好玩多了好吗。"
+char apollo hide
+"你在开玩笑吧。没错，{n}老主角是有高光时刻，但新英雄{n}在最后真的大放异彩啊。"
+char Rhea e=smiling1
+"拜托。想看这个系列里{n}优秀的衍生作，就去看看那部{n}由那个"
+"梦幻检察官主演的新游戏吧。"
+char apollo hide
+"呸！你一定是在逗我！{n}里面连个法庭戏都没有！"
+"到底为什么那么多女人{n}觉得那家伙有魅力啊？"
+char Rhea e=smiling2
+"老实说，法介。这就好像在问{n}为什么重力是把东西往下拉{n}而不是往上推——这就是真理。"
+char nothing
+goto top
+
+label captain
+char apollo hide
+"嘿，科长，我们可以去{n}证物室吗？"
+char apollo hide nametag=Captain
+"行啊，孩子们。哦，还有，{n}要小心点。"
+"我听过一些传闻，有人进了{n}那个证物室后，{n}就再也没出来过。"
+char apollo hide
+"那……{p40}{sfx/shock.ogg} 是什么意思！？"
+char apollo hide nametag=Captain
+"小心点{c900}疯狂的连环杀手{c}……{p40}{n}还有{c900}僵尸{c}……{p40}{n}以及{c900}带电击枪的老头{c}。"
+char apollo hide
+"好……吧。我先走了。"
+char nothing
+goto top
+
+label bluebadger
+char apollo hide
+"逮捕君，警察局的吉祥物，{n}真相与正义的守护者。"
+"这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+char rhea
+"{sfx/Ding.ogg}你知道逮捕君在其他国家被当成獾吗？{n}最好笑的一点是什么？{n}獾的视力很差。"
+char apollo hide
+"难怪这只獾{n}怎么看都不像獾。"
+char Rhea
+"话说回来，獾可是出了名的{n}勇敢又凶猛。"
+char apollo hide
+"{c099}（这怎么还播起动物纪录片了？）"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

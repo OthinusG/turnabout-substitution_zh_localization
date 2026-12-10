@@ -1,0 +1,17 @@
+#-version-1
+present
+label top
+bg policehq
+menu scene14fisher
+
+label none
+char fisher 
+"{sfx/Smack.ogg}不用了，谢谢！我跟你说，我可{n}没那么容易被收买。"
+char apollo hide
+"{sfx/oops.wav}{c099}（我压根就没想过{n}要给你！）"
+char fisher e=boastful
+"你看，昨天同事想溜出去偷懒，塞了我五十块钱封口费。"
+"嗯，不管你信不信，{n}我收下之前可是{sfx/Smack.ogg}狠狠{n}犹豫了一下！"
+char apollo hide
+"{c099}（……这好像没什么{n}值得骄傲的吧。）"
+goto top

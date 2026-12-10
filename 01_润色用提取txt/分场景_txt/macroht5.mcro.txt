@@ -1,0 +1,27 @@
+================================================================================
+# 文件：macroht5.mcro（中英对照，共 6 条）
+================================================================================
+
+[macroht5.mcro:3] <按钮>
+[原文] gui Button {page2B} x=115 y=200 Next
+[译文] gui Button {page2B} x=115 y=200 下一页
+
+[macroht5.mcro:8] <按钮>
+[原文] gui Button {page3} x=115 y=200 Next
+[译文] gui Button {page3} x=115 y=200 下一页
+
+[macroht5.mcro:13] <按钮>
+[原文] gui Button {page4} x=115 y=200 Next
+[译文] gui Button {page4} x=115 y=200 下一页
+
+[macroht5.mcro:18] <按钮>
+[原文] gui Button {page5} x=115 y=200 Next
+[译文] gui Button {page5} x=115 y=200 下一页
+
+[macroht5.mcro:23] <按钮>
+[原文] gui Button {page6} x=115 y=200 Next
+[译文] gui Button {page6} x=115 y=200 下一页
+
+[macroht5.mcro:28] <按钮>
+[原文] gui Button {page7} x=115 y=200 Next
+[译文] gui Button {page7} x=115 y=200 下一页

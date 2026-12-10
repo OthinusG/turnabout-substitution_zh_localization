@@ -1,0 +1,191 @@
+================================================================================
+# 文件：scene95.script.txt（中英对照，共 47 条）
+================================================================================
+
+[scene95.script.txt:10] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Key.ogg}{f}It's the motive."
+[译文] "{enormal-nobrac}{sfx /Key.ogg}{f}是动机。"
+
+[scene95.script.txt:11] <对话>
+[原文] "This means Erlenmeyer didn't{n}specifically plan to meet and{n}kill Chambers."
+[译文] "也就是说，罪幸绍平并不是{n}早就计划好要杀害述之的。"
+
+[scene95.script.txt:12] <对话>
+[原文] "{f}Why would Erlenmeyer do so{n}once he got to the cemetery?"
+[译文] "{f}那罪幸绍平到了墓地之后，{n}为什么又动手了呢？"
+
+[scene95.script.txt:15] <对话>
+[原文] "{prosecutor}He's a {sfx/Smack.ogg}{s 8 8}serial killer: he{n}doesn't need a motive to{n}kill anyone."
+[译文] "他是个{sfx/Smack.ogg}{s 8 8}连环杀手：{n}杀谁都不需要动机。"
+
+[scene95.script.txt:16] <对话>
+[原文] "Of course, if there is {sfx/Key.ogg}{f}anyone{n}Robert Erlenmeyer has a motive to{n}kill, it's Judge Chambers."
+[译文] "当然，要说{sfx/Key.ogg}{f}罪幸绍平{n}有动机杀的人，{n}那非述之审判长莫属。"
+
+[scene95.script.txt:19] <对话>
+[原文] "{judge}{enormal}Yes, that explanation{n}works quite nicely."
+[译文] "{enormal}嗯，这个解释{n}非常合理。"
+
+[scene95.script.txt:22] <对话>
+[原文] "{defense}{ehandsondesk-nobrac(blink)}{c099}(Erlenmeyer killed Judge because{n}he sentenced him to prison...)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（罪幸绍平杀害法官，是因为{n}法官判他入狱……）"
+
+[scene95.script.txt:23] <对话>
+[原文] "{enormal-nobrac}{c099}(That's the motive we've all assumed{n}this time, but does it really work?)"
+[译文] "{enormal-nobrac}{c099}（这次我们都默认了这个动机，{n}可它真的站得住脚吗？）"
+
+[scene95.script.txt:25] <选项·无result同步原标签>
+[原文] li It Works
+[译文] li 说得通
+
+[scene95.script.txt:26] <选项·无result同步原标签>
+[原文] li It Doesn't Work
+[译文] li 说不通
+
+[scene95.script.txt:32] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Ding.ogg}{f}Y-Yeah, I guess it{n}works..."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}是、是啊，这么说{n}也讲得通……"
+
+[scene95.script.txt:33] <对话>
+[原文] "... I thought there was something{n}wrong with the prosecution's{n}theory, but I guess there wasn't..."
+[译文] "……我还以为检方的推论有什么问题，{n}看来并没有……"
+
+[scene95.script.txt:36] <对话>
+[原文] "{helper}{sfx /Smack.ogg}{s}Polly, you're agreeing{n}with Poole?!"
+[译文] "{sfx /Smack.ogg}{s}法介，{n}你居然帮直秤说话？！"
+
+[scene95.script.txt:37] <对话>
+[原文] "Are you trying to lose{n}this trial?"
+[译文] "你是想输掉这场{n}审判吗？"
+
+[scene95.script.txt:38] <对话>
+[原文] "Object first, think later!"
+[译文] "先反对，再思考！"
+
+[scene95.script.txt:39] <对话>
+[原文] "{enormal}Isn't that how your mentor{n}used to do it?"
+[译文] "{enormal}你师父以前不就是{n}这么干的吗？"
+
+[scene95.script.txt:41] <对话>
+[原文] "{c099}{sfx /Ding.ogg}{f}(A-{p15}Ah, right!)"
+[译文] "{c099}{sfx /Ding.ogg}{f}（啊——{p15}啊，对了！）"
+
+[scene95.script.txt:44] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{s 8 8}Sorry, Your Honor, but I meant to{n}say that there is {sfx/Shing.ogg}{f}=something{n}wrong with the prosecution's theory!"
+[译文] "{ehandsondesk-nobrac}{s 8 8}抱歉，法官大人，我想说的是{n}检方的推论{sfx/Shing.ogg}{f}=确实有问题！"
+
+[scene95.script.txt:45] <对话>
+[原文] "Something {s 8 8}very wrong!"
+[译文] "而且问题{s 8 8}大得很！"
+
+[scene95.script.txt:48] <对话>
+[原文] "{judge}{eserious}Please make up your mind{n}before you speak, Mr. Justice."
+[译文] "{eserious}正义小弟，开口之前{n}先想清楚。"
+
+[scene95.script.txt:52] <对话>
+[原文] "So, what's wrong with Mrs.{n}Poole's scenario?"
+[译文] "那么，直秤女士的推论{n}究竟哪里有问题？"
+
+[scene95.script.txt:57] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Ding.ogg}{f}No...{p30} That motive might seem logical{n}at first glance, but upon closer{n}inspection it {f}{s 10 10}doesn't work at all!"
+[译文] "{ethinking-nobrac}{sfx /Ding.ogg}{f}不……{p30}那个动机乍一看{n}也许合乎逻辑，但仔细推敲{n}就会发现它{f}{s 10 10}根本站不住脚！"
+
+[scene95.script.txt:63] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}The idea that Erlenmeyer wished{n}to kill Judge Chambers in an act{n}of revenge..."
+[译文] "{ehandsondesk-nobrac}罪幸绍平想杀害{n}述之审判长，是出于报复……"
+
+[scene95.script.txt:64] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}It contradicts an event that{n}happened at a certain {f}{s 8 8}{c900}time {c}and {f}{s 8 8}{c900}place!"
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}这种说法，和某个特定{f}{s 8 8}{c900}时间{c}、{f}{s 8 8}{c900}地点{c}{n}发生的事件对不上！"
+
+[scene95.script.txt:67] <对话>
+[原文] "{judge}{enormal}{sfx /Ding.ogg}{f}What event are you{n}talking about?"
+[译文] "{enormal}{sfx /Ding.ogg}{f}你说的是{n}哪起事件？"
+
+[scene95.script.txt:71] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}This event occurred at..."
+[译文] "{ehandsondesk-nobrac}这件事发生在……"
+
+[scene95.script.txt:93] <对话>
+[原文] "{judge}{enormal}I see...{p40}{n}When did this event occur?"
+[译文] "{enormal}原来如此……{p40}{n}那这件事发生在什么时候？"
+
+[scene95.script.txt:117] <对话>
+[原文] "{judge}{enormal}I see...{p40}{n}When did this event occur?"
+[译文] "{enormal}原来如此……{p40}{n}那这件事发生在什么时候？"
+
+[scene95.script.txt:138] <对话>
+[原文] "{judge}{enormal}What happened at that place and{n}that time...{p90}{n}{eserious}{sfx /Smack.ogg}{s}is completely fine."
+[译文] "{enormal}在那个时间、那个地点{n}发生的事……{p90}{n}{eserious}{sfx /Smack.ogg}{s}完全没问题。"
+
+[scene95.script.txt:141] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}{s 10 10}E-Eh?!"
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}{s 10 10}诶、诶？！"
+
+[scene95.script.txt:144] <对话>
+[原文] "{prosecutor}It doesn't contradict{n}that motive at all."
+[译文] "根本没法否定{n}那个动机。"
+
+[scene95.script.txt:147] <对话>
+[原文] "Bluffing doesn't help your{n}case, Mr. Justice."
+[译文] "虚张声势救不了您的案子，{n}正义小弟。"
+
+[scene95.script.txt:151] <对话>
+[原文] "{eserious}Are you sure this event{n}really occurred?"
+[译文] "{eserious}您确定这件事{n}真的发生过？"
+
+[scene95.script.txt:154] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Ding.ogg}{f}Yes, Your Honor!{n}Just give me one more chance!"
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}是，法官大人！{n}请再给我一次机会！"
+
+[scene95.script.txt:157] <对话>
+[原文] "{judge}{eserious}{p90}...Very well."
+[译文] "{eserious}{p90}……好吧。"
+
+[scene95.script.txt:160] <对话>
+[原文] "{defense}{ehandsondesk-nobrac(blink)}{c099}(C'mon, {s 5 5}think! What event shows{n}Erlenmeyer didn't want to{n}kill Judge?)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（拜托了，{s 5 5}快想！有什么事件能证明{n}罪幸绍平不想杀害法官？）"
+
+[scene95.script.txt:171] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene95.script.txt:172] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene95.script.txt:173] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene95.script.txt:177] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene95.script.txt:180] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene95.script.txt:184] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene95.script.txt:187] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene95.script.txt:188] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene95.script.txt:190] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene95.script.txt:191] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene95.script.txt:192] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

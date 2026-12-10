@@ -1,0 +1,187 @@
+================================================================================
+# 文件：scene2.script.txt（中英对照，共 46 条）
+================================================================================
+
+[scene2.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 26, 4:28 AM{n}Wright Anything Agency{n}Apollo's Bedroom"
+[译文] "{c090}{center}{type}12月26日，凌晨4:28{n}成步堂万能事务所{n}王泥喜的卧室"
+
+[scene2.script.txt:8] <对话>
+[原文] "Home sweet home..."
+[译文] "甜蜜的家啊……"
+
+[scene2.script.txt:10] <对话>
+[原文] "Hey voice? How do you do?{n}It's nice to see you again."
+[译文] "嘿，脑子里的声音？你好啊？{n}很高兴又见到你了。"
+
+[scene2.script.txt:12] <对话>
+[原文] "...Now is my chance to finally{n}{s 5 5} *hic* let it all out."
+[译文] "……现在终于有机会{n}{s 5 5}*嗝* 把话都说出来了。"
+
+[scene2.script.txt:13] <对话>
+[原文] "{f}{sfx/Bwaaah.ogg}This birthday party was even worse {n}than I thought it would be!"
+[译文] "{f}{sfx/Bwaaah.ogg}这个圣诞派对比我想象的{n}还要糟糕！"
+
+[scene2.script.txt:14] <对话>
+[原文] "Everyone talking behind poor Mark's{n}back... Amy getting {s 5 5}*hic* completely{n}drunk and not realizing it..."
+[译文] "大家{s 5 5}*嗝* 连自己喝得烂醉都不知道……"
+
+[scene2.script.txt:16] <对话>
+[原文] "Even the music was about as good as{n}{s 5 5}*hic* Mr.Wright's piano playing!"
+[译文] "就连音乐也跟{n}{s 5 5}*嗝* 成步堂先生弹的钢琴一样烂！"
+
+[scene2.script.txt:18] <对话>
+[原文] "...My phone IS off, isn't it?"
+[译文] "……我的手机是关着的，对吧？"
+
+[scene2.script.txt:20] <对话>
+[原文] "...And to think this is why I missed{n}a plane to Borginia."
+[译文] "……当然关着。我就是因为这个{n}才错过了去波鲁吉尼亚的飞机。"
+
+[scene2.script.txt:21] <对话>
+[原文] "I mean, there must be plenty of{n}other reasons not to go to some{n}dreary country in Northern Europe{p10}{next}"
+[译文] "我是说，那个奇怪的北欧{n}国家不去也罢……"
+
+[scene2.script.txt:22] <对话>
+[原文] "with a magic freak and{n}a disbarred lawyer who{n}cheats at poker, right?"
+[译文] "更别说还要跟着一个魔术捣蛋鬼和{n}扑克牌出老千的前律师一起去。"
+
+[scene2.script.txt:24] <对话>
+[原文] "Better start packing{n}my stuff, though."
+[译文] "算了，还是先收拾{n}东西吧。"
+
+[scene2.script.txt:26] <对话>
+[原文] "...On second thought, I think{n}I'll just wait until tomorrow."
+[译文] "……转念一想，还是{n}明天再说吧。"
+
+[scene2.script.txt:28] <对话>
+[原文] "I could really use some sleep...{n}{s 5 5}*hic*"
+[译文] "我真的得睡一觉了……{n}{s 5 5}*嗝*"
+
+[scene2.script.txt:30] <对话>
+[原文] "Now, let's put on some good music{n}and go to bed."
+[译文] "好，放点好听的音乐，{n}然后上床睡觉。"
+
+[scene2.script.txt:34] <对话>
+[原文] "{c099}(It's still weird to think of them as{n}my family.){p60}{next}"
+[译文] "{c099}(把他们当成我的家人，{n}感觉还是有点怪。){p60}{next}"
+
+[scene2.script.txt:35] <对话>
+[原文] "{c099}(Must be weird for{n}them too, actually.){p60}{next}"
+[译文] "{c099}(说真的，对他们来说{n}肯定也很怪吧。){p60}{next}"
+
+[scene2.script.txt:36] <对话>
+[原文] "{c099}(I mean, I'd rather be a witness to a{n}murder than a mother to someone{n}like me, that's for sure.){p120}{next}"
+[译文] "{c099}(我是说，摊上我这样的儿子，{n}大概还不如去当一桩谋杀案的{n}目击证人，这点是肯定的。){p120}{next}"
+
+[scene2.script.txt:37] <对话>
+[原文] "{c099}(Mr.Wright sure knows how to{n}properly announce important news.){p60}{next}"
+[译文] "{c099}(成步堂先生还真是分得清{n}轻重缓急啊。){p60}{next}"
+
+[scene2.script.txt:38] <对话>
+[原文] "{c099}(Merry Christmas Apollo! I couldn't{n}buy you a new shirt, but I found you{n}a mother instead!){next}"
+[译文] "{c099}("圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈"){p120}{next}"
+
+[scene2.script.txt:39] <对话>
+[原文] "{c099}(Oh, and by the way, this is your{n}sister. Happy?,end quote.){p120}{next}"
+[译文] "{c099}(哦，顺便一提，这是你的{n}亲妹妹。开心吗？{n}……他说完了。){p120}{next}"
+
+[scene2.script.txt:40] <对话>
+[原文] "{c099}(What a stingy old fool.){p120}{next}"
+[译文] "{c099}(真是个抠门的老糊涂。){p120}{next}"
+
+[scene2.script.txt:41] <对话>
+[原文] "{c099}(I'm thinking. Shouldn't be thinking.{n}Should be sleeping.){p60}{next}"
+[译文] "{c099}(我在想事情。不，别想了。{n}该睡了。){p60}{next}"
+
+[scene2.script.txt:42] <对话>
+[原文] "{c099}(Still thinking.){p30}{next}"
+[译文] "{c099}(……还在想。){p30}{next}"
+
+[scene2.script.txt:43] <对话>
+[原文] "{c099}(Come on, sandman, what are{n}you waiting for?){p30}{next}"
+[译文] "{c099}(快点啊，睡神，你还{n}等什么呢？){p30}{next}"
+
+[scene2.script.txt:45] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene2.script.txt:47] <对话>
+[原文] "{c099}(Wish everybody would leave{n}me alone...They're always calling{n}on my telephone...){p30}{next}"
+[译文] "{c099}(……唉，真希望现在没人来打搅我……{n}我的电话就没消停过……){p30}{next}"
+
+[scene2.script.txt:51] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene2.script.txt:53] <对话>
+[原文] "{s}{sfx/Shock.ogg}{c900}{center}HEEEEEELP!!!!"
+[译文] "{s}{sfx/Shock.ogg}{c900}{center}救命啊！！！！"
+
+[scene2.script.txt:56] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene2.script.txt:58] <对话>
+[原文] "{c099}(What the...?){p60}{next}"
+[译文] "{c099}(搞什么……？){p60}{next}"
+
+[scene2.script.txt:60] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene2.script.txt:62] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene2.script.txt:64] <对话>
+[原文] "{f}Sorry, I was trying to put it on{n}speaker!"
+[译文] "{f}抱歉，我刚才想按{n}免提来着！"
+
+[scene2.script.txt:65] <对话>
+[原文] "My hearing isn't quite what{n}it used to be..."
+[译文] "我耳朵不太好使了，{n}大不如前了……"
+
+[scene2.script.txt:66] <对话>
+[原文] "{sfx/Dunnn.ogg}Anyway! You absolutely need{n}to go to the detention center!{sfx/Dunnn.ogg} Now!"
+[译文] "{sfx/Dunnn.ogg}总之！你马上给我去{n}看守所！{sfx/Dunnn.ogg}立刻！"
+
+[scene2.script.txt:67] <对话>
+[原文] "Oh, and could you bring Mr.Wright{n}with you, please?"
+[译文] "哦，还有，能不能请你把成步堂先生{n}也一起带来？"
+
+[scene2.script.txt:69] <对话>
+[原文] "I'm afraid he's not here{n}at the moment."
+[译文] "恐怕他现在{n}不在这里。"
+
+[scene2.script.txt:70] <对话>
+[原文] "...{sfx/Key.ogg}Wait a minute! Isn't it a bit{n}early for visiting hours?"
+[译文] "……{sfx/Key.ogg}等等！现在去探视{n}是不是有点太早了？"
+
+[scene2.script.txt:72] <对话>
+[原文] "Visiting... towers? Sorry, but I don't{n}have the time for sightseeing."
+[译文] "去探险……太早了？抱歉，我可没工夫{n}去露营野游。"
+
+[scene2.script.txt:74] <对话>
+[原文] "{sfx/Smack.ogg}But it's 4 AM! Listen, can we{n}talk about this later?"
+[译文] "{sfx/Smack.ogg}可现在才凌晨4点啊！听我说，能不能{n}晚点再谈？"
+
+[scene2.script.txt:76] <对话>
+[原文] "{sfx/Smack.ogg}Wait, 4 AM already? ...Anyway, you{n}need to come as soon as you can.{n}Thank you!"
+[译文] "{sfx/Smack.ogg}等等，已经凌晨4点了？……总之，{n}你赶紧过来。{n}谢谢你！"
+
+[scene2.script.txt:79] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene2.script.txt:81] <对话>
+[原文] "{c099}(Thank you for ruining my sleep...){p30}{next}"
+[译文] "{c099}（谢谢你毁了我的睡眠……）{p30}{next}"
+
+[scene2.script.txt:82] <对话>
+[原文] "{c099}(Well, so much for cheap hotels.){p60}{next}"
+[译文] "{c099}(唉，算了。){p60}{next}"
+
+[scene2.script.txt:83] <对话>
+[原文] "{c099}(His voice was kinda familiar...{n}I wonder if we already met?){p60}{next}"
+[译文] "{c099}(这声音有点耳熟……{n}我们是不是在哪见过？){p60}{next}"

@@ -1,0 +1,12 @@
+#-version-1
+clear
+clearcourt
+pause 60 script
+char apollo hide
+"{c099}（犯罪发生时茗柏寺在场，{n}所以我想他的证言{n}可能会有用。）"
+"{c099}（我拿了一份副本{n}作为记录。）"
+nt 
+addev fisherstestimony
+"{sfx/evidence.wav}{c099}茗柏寺的证言已添加{n}至法庭档案。"
+pause 60 script
+script scene37

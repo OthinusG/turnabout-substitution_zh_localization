@@ -1,0 +1,255 @@
+================================================================================
+# 文件：scene7ema.present.txt（中英对照，共 63 条）
+================================================================================
+
+[scene7ema.present.txt:12] <对话>
+[原文] "This blood..."
+[译文] "这血迹……"
+
+[scene7ema.present.txt:14] <对话>
+[原文] "...is the victim's blood, yes."
+[译文] "……是受害者的血，没错。"
+
+[scene7ema.present.txt:15] <对话>
+[原文] "This was confirmed{n}by DNA analysis."
+[译文] "这是通过{n}脱氧核糖核酸分析确认的。"
+
+[scene7ema.present.txt:19] <对话>
+[原文] "And yet the police{n}couldn't find the body."
+[译文] "可警方还是{n}没找到尸体。"
+
+[scene7ema.present.txt:21] <对话>
+[原文] "Which means the killer must have{n}disposed of it in some way."
+[译文] "也就是说，凶手一定用某种方式{n}处理掉了尸体。"
+
+[scene7ema.present.txt:23] <对话>
+[原文] "But how did he do it?"
+[译文] "那他到底是怎么做到的？"
+
+[scene7ema.present.txt:25] <对话>
+[原文] "I think there's a more{n}important question to ask:"
+[译文] "我觉得有个更关键的{n}问题得先问清楚："
+
+[scene7ema.present.txt:26] <对话>
+[原文] "{sfx/Ding.ogg}why are there no traces of{n}blood outside the cell?"
+[译文] "{sfx/Ding.ogg}可牢房外面{n}怎么一点血迹都没有？"
+
+[scene7ema.present.txt:28] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene7ema.present.txt:30] <对话>
+[原文] "{sfx/oops.wav}Hmph. I have no idea...{n}scientifically speaking."
+[译文] "{sfx/oops.wav}哼，这个嘛……{n}从科学角度来说，我也说不清。"
+
+[scene7ema.present.txt:35] <对话>
+[原文] "{sfx/evidence.wav}{c099}Blood updated in the Court Record."
+[译文] "{sfx/evidence.wav}{c099}法庭档案中的“血迹”已更新。"
+
+[scene7ema.present.txt:45] <对话>
+[原文] "About this gun..."
+[译文] "至于这把枪……"
+
+[scene7ema.present.txt:47] <对话>
+[原文] "{sfx/Ding.ogg}Oh, you found it? {esmirks}Sherlock Holmes{n}would have been proud of you."
+[译文] "{sfx/Ding.ogg}哦，你发现了？{esmirks}福尔摩斯{n}都会为你骄傲的。"
+
+[scene7ema.present.txt:51] <对话>
+[原文] "Alright, here's some information{n}for you."
+[译文] "行吧，给你透露点信息。"
+
+[scene7ema.present.txt:52] <对话>
+[原文] "The gun has Judge Chambers's{n}{c900}fingerprints{c} on it."
+[译文] "枪上有述之审判长的{n}{c900}指纹{c}。"
+
+[scene7ema.present.txt:53] <对话>
+[原文] "The single bullet we found{n}matches the gun perfectly,{n}making it the {sfx/Dunnn.ogg}{c900}murder weapon{c}."
+[译文] "找到的那颗子弹和这把枪{n}完全吻合，{n}可以断定它就是{sfx/Dunnn.ogg}{c900}凶器{c}。"
+
+[scene7ema.present.txt:55] <对话>
+[原文] "But according to Chambers,{n}the weapon was fired {sfx/Key.ogg}{c900}twice{c}..."
+[译文] "可据述之说，{n}凶器一共开了{sfx/Key.ogg}{c900}两枪{c}……"
+
+[scene7ema.present.txt:57] <对话>
+[原文] "{sfx/Ding.ogg}Absolutely. One bullet{n}missed - the other is still{n}in Erlenmeyer's body."
+[译文] "{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在绍平体内。"
+
+[scene7ema.present.txt:59] <对话>
+[原文] "How could he miss at{n}such close range?"
+[译文] "这么近的距离，怎么会打偏？"
+
+[scene7ema.present.txt:61] <对话>
+[原文] "Well, your client certainly doesn't{n}look like the sharpest sniper around."
+[译文] "嗯，你的委托人看起来{n}确实不像什么神枪手。"
+
+[scene7ema.present.txt:62] <对话>
+[原文] "It may have been his first{n}time using a gun."
+[译文] "也许他是第一次用枪。"
+
+[scene7ema.present.txt:64] <对话>
+[原文] "Why was a judge carrying a{n}gun in the first place?"
+[译文] "一个审判长为什么{n}会随身带枪？"
+
+[scene7ema.present.txt:66] <对话>
+[原文] "{c099}(Because it's more effective{n}than a {sfx/Gavel.ogg}gavel?)"
+[译文] "{c099}（因为比{sfx/Gavel.ogg}法槌{n}更有威慑力？）"
+
+[scene7ema.present.txt:68] <对话>
+[原文] "As you probably know, guns{n}aren't that easy to{n}come by these days."
+[译文] "你大概也知道，现在{n}在这个国家搞到枪可没那么容易。"
+
+[scene7ema.present.txt:70] <对话>
+[原文] "Hmph. Yes, I do know that."
+[译文] "哼，是啊，我知道。"
+
+[scene7ema.present.txt:72] <对话>
+[原文] "I'm sorry Apollo, I...{n}I can't reveal that information.{n}Not yet."
+[译文] "抱歉，王泥喜，我……{n}我现在还不能透露{n}那条信息。"
+
+[scene7ema.present.txt:77] <对话>
+[原文] "{sfx/evidence.wav}{c099}Gun updated in the Court Record."
+[译文] "{sfx/evidence.wav}{c099}法庭档案中的“枪”已更新。"
+
+[scene7ema.present.txt:89] <对话>
+[原文] "Well, judging by the evidence,{n}it looks like your client{n}is guilty this time."
+[译文] "嗯，从证据来看，{n}这回你的委托人{n}看着是有罪啊。"
+
+[scene7ema.present.txt:90] <对话>
+[原文] "There really is no other solution.{n}Are you still going to defend him?"
+[译文] "真的没有别的解释了。{n}你还要替他辩护吗？"
+
+[scene7ema.present.txt:93] <对话>
+[原文] "I don't know. I... I don't{n}know what to think anymore."
+[译文] "我不知道。我……我{n}不知道该怎么想了。"
+
+[scene7ema.present.txt:95] <对话>
+[原文] "But you know how you {sfx/Key.ogg}{c900}feel{c}, Apollo.{n}You know Chambers."
+[译文] "可你清楚自己的{sfx/Key.ogg}{c900}感觉{c}，法介。{n}你了解述之。"
+
+[scene7ema.present.txt:96] <对话>
+[原文] "He's fickle.{n}He's afraid of responsibilities."
+[译文] "他反复无常。{n}他不敢承担责任。"
+
+[scene7ema.present.txt:97] <对话>
+[原文] "Murder...{p30} is an irreparable{n}decision - much like a {f}verdict."
+[译文] "杀人……{p30}是个无法挽回的{n}决定——就像{f}判决一样。"
+
+[scene7ema.present.txt:98] <对话>
+[原文] "Chambers just doesn't{n}have what it takes."
+[译文] "述之没那个魄力。"
+
+[scene7ema.present.txt:100] <对话>
+[原文] "But what if it's all a facade?"
+[译文] "可万一这一切都是假象呢？"
+
+[scene7ema.present.txt:102] <对话>
+[原文] "{sfx/Ding.ogg}Interesting. So you intend{n}to prove your case{n}based on barroom psychology?"
+[译文] "{sfx/Ding.ogg}有意思。所以你打算{n}靠酒吧心理学{n}来证明你的案子？"
+
+[scene7ema.present.txt:103] <对话>
+[原文] "I wish you good luck then."
+[译文] "那就祝你好运了。"
+
+[scene7ema.present.txt:105] <对话>
+[原文] "{c099}(Better interrupt them...)"
+[译文] "{c099}（还是打断他们吧……）"
+
+[scene7ema.present.txt:106] <对话>
+[原文] "Er, {sfx/Smack.ogg}thanks for everything, Ema."
+[译文] "呃，{sfx/Smack.ogg}谢了，宝月。"
+
+[scene7ema.present.txt:108] <对话>
+[原文] "{sfx/Shock.ogg}{s 8 8}Thanks for what?{n}Thanks for being a{n}good-for-nothing detective?"
+[译文] "{sfx/Shock.ogg}{s 8 8}谢什么？{n}谢我是个{n}没用的刑警？"
+
+[scene7ema.present.txt:110] <对话>
+[原文] "But!{p10}{next}"
+[译文] "可是！{p10}{next}"
+
+[scene7ema.present.txt:112] <对话>
+[原文] "Scientifically speaking,{n}the investigation didn't{n}reveal anything new."
+[译文] "从科学角度来说，{n}这次调查什么都没查出来。"
+
+[scene7ema.present.txt:113] <对话>
+[原文] "A {sfx/Smack.ogg}{s 10 10}patrolman could have{n}solved this case!"
+[译文] "随便来个{sfx/Smack.ogg}{s 10 10}胡子拉碴的邋遢大叔都能{n}把这案子破了！"
+
+[scene7ema.present.txt:115] <对话>
+[原文] "But!!{p10}{next}"
+[译文] "可是！！{p10}{next}"
+
+[scene7ema.present.txt:117] <对话>
+[原文] "This is even more depressing{n}than an empty bag of {sfx/Whaaa.ogg}snackoos!"
+[译文] "这比拆开一包{sfx/Whaaa.ogg}空零食{n}还让人窝火！"
+
+[scene7ema.present.txt:119] <对话>
+[原文] "Oh, and that reminds me."
+[译文] "哦，对了。"
+
+[scene7ema.present.txt:121] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH{n}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓{n}{sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓"
+
+[scene7ema.present.txt:123] <对话>
+[原文] "Right, we'd better{p10}{next}"
+[译文] "好了，我们最好{p10}{next}"
+
+[scene7ema.present.txt:126] <对话>
+[原文] "{c090}{sfx/snackood.wav}ka-tonk {sfx/snackood.wav}ka-tonk"
+[译文] "{c090}{sfx/snackood.wav}咔哒 {sfx/snackood.wav}咔哒"
+
+[scene7ema.present.txt:128] <对话>
+[原文] "Never min{p10}{next}"
+[译文] "别管了{p10}{next}"
+
+[scene7ema.present.txt:130] <对话>
+[原文] "{c090}{sfx/snackood.wav}ka-tonk {sfx/snackood.wav}ka-tonk"
+[译文] "{c090}{sfx/snackood.wav}咔哒 {sfx/snackood.wav}咔哒"
+
+[scene7ema.present.txt:132] <对话>
+[原文] "{c099}(Chocolate rain... some stay dry{n}and others feel the pain...)"
+[译文] "{c099}（巧克力雨……有人干爽有人淋湿……）"
+
+[scene7ema.present.txt:134] <对话>
+[原文] "You can talk now.{n}...But I won't be listening."
+[译文] "你现在可以说话了。{n}……不过我不会听的。"
+
+[scene7ema.present.txt:136] <对话>
+[原文] "I'm going to the precinct.{n}Feel free to drop by anytime."
+[译文] "我回警局了。{n}随时过来。"
+
+[scene7ema.present.txt:138] <对话>
+[原文] "Okay. See y{p10}{next}"
+[译文] "好。回头{p10}{next}"
+
+[scene7ema.present.txt:143] <对话>
+[原文] "{c099}(There she goes...)"
+[译文] "{c099}（她走了……）"
+
+[scene7ema.present.txt:146] <对话>
+[原文] "A simple case, huh?"
+[译文] "简单的案子，哈？"
+
+[scene7ema.present.txt:148] <对话>
+[原文] "Almost {c900}too{c} simple."
+[译文] "几乎{c900}太{c}简单了。"
+
+[scene7ema.present.txt:150] <对话>
+[原文] "Almost... like a {sfx/Key.ogg}{c900}setup{c}.
+[译文] "几乎……像是个{sfx/Key.ogg}{c900}圈套{c}。"
+
+[scene7ema.present.txt:156] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene7ema.present.txt:158] <对话>
+[原文] "You know, I'm not actually{n}munching. I'm just pretending{n}because I don't want to talk to you."
+[译文] "你知道吗，我其实不是在嚼东西。{n}我只是装装样子，因为我不想跟你说话。"
+
+[scene7ema.present.txt:159] <对话>
+[原文] "...About this."
+[译文] "……关于这个。"
+
+[scene7ema.present.txt:161] <对话>
+[原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
+[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"

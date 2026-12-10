@@ -1,0 +1,215 @@
+================================================================================
+# 文件：scene5.script.txt（中英对照，共 53 条）
+================================================================================
+
+[scene5.script.txt:5] <对话>
+[原文] "Killer office."
+[译文] "这办公室可真漂亮啊。"
+
+[scene5.script.txt:12] <对话>
+[原文] "{sfx/Ding.ogg}Hi, Apollo!{n}You don't mind me calling{n}you Apollo, do you?"
+[译文] "{sfx/Ding.ogg}嗨，法介！{n}我叫你法介，{n}你不介意吧？"
+
+[scene5.script.txt:13] <对话>
+[原文] "I'm Rhea Wits.{n}But you can call me Rhea."
+[译文] "我叫安挞番  政实。{n}叫我安挞番就行。"
+
+[scene5.script.txt:15] <对话>
+[原文] "Er, {s 5 5}{sfx/Smack.ogg}hi!{n}{c099}(When exactly did I{n}become a star?)"
+[译文] "呃，{s 5 5}{sfx/Smack.ogg}嗨！{n}{c099}（我的名字已经{n}这么出名了吗……）"
+
+[scene5.script.txt:17] <对话>
+[原文] "Love the hair, by the way."
+[译文] "对了，你这发型挺不错。"
+
+[scene5.script.txt:19] <对话>
+[原文] "Really?"
+[译文] "真的吗？"
+
+[scene5.script.txt:21] <对话>
+[原文] "Yes, it is eccentric yet classy.{n}You're definitely not as{n}boring as the others."
+[译文] "真的呀，古怪里透着优雅。{n}你肯定不像别人{n}那么没劲。"
+
+[scene5.script.txt:22] <对话>
+[原文] "Anyway, I'm here to apply for the{n}position of legal aide, as advertised{n}in today's paper, etc."
+[译文] "话说回来，我是来应聘{n}法律助手的，看到你们{n}报纸上登了招聘启事。"
+
+[scene5.script.txt:24] <对话>
+[原文] "Are you a lawyer? {sfx/Key.ogg}{c099}({c900}As advertised?{c}{n}{c099}Why do I not remember about this?{n}It wasn't Phoenix, was it?)"
+[译文] "你是律师吗？{n}{sfx/Key.ogg}{c099}（{c900}招人？{c}{c099}我怎么没听说过？{n}难道是成步堂先生擅自登的？）"
+
+[scene5.script.txt:26] <对话>
+[原文] "I'm a {f}{sfx/Ding.ogg}funeral director, actually. But it{n}hasn't stopped you before, has it?"
+[译文] "其实，我是干{f}{sfx/Ding.ogg}殡葬的。不过{n}你应该不介意吧？"
+
+[scene5.script.txt:28] <对话>
+[原文] "{c099}(A{sfx/Shock.ogg} funeral director? I didn't know{n}Minnie Mouse was a {s 5 5}{sfx/Smack.ogg} gravedigger!)"
+[译文] "{c099}（{sfx/Shock.ogg}殡葬的？{n}米妮原来是{s 5 5}{sfx/Smack.ogg}盗墓贼吗！）"
+
+[scene5.script.txt:30] <对话>
+[原文] "Plus, I do know a bit about law.{n}And my mind's in pretty good shape.{n} Did I mention I'm a hard worker?"
+[译文] "再说了，法律我也懂一点。{n}脑子也清楚。{n}而且我很能干的！"
+
+[scene5.script.txt:32] <对话>
+[原文] "Well, er, I{next}"
+[译文] "那个，呃，我{next}"
+
+[scene5.script.txt:34] <对话>
+[原文] "Here's my business card."
+[译文] "这是我的名片。"
+
+[scene5.script.txt:38] <对话>
+[原文] "{sfx/evidence.wav}{c099}Rhea's Business Card{n}added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}安挞番的名片{n}已收入法庭纪录。"
+
+[scene5.script.txt:40] <对话>
+[原文] "So, {f}{sfx/Ding.ogg}will you hire me?"
+[译文] "那么，{f}{sfx/Ding.ogg}我是现在就能直接{n}上岗，还是……？"
+
+[scene5.script.txt:42] <对话>
+[原文] "{c099}(Gosh, that was quick!)"
+[译文] "{c099}（天啊，这也太快了吧！）"
+
+[scene5.script.txt:43] <对话>
+[原文] "So why exactly do you want{n}to be my assistant so much?{n}Is this about the{sfx/Key.ogg} case?"
+[译文] "那你到底为什么{n}这么想当我的助手？{n}是为了那个{sfx/Key.ogg}案子吗？"
+
+[scene5.script.txt:47] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene5.script.txt:48] <对话>
+[原文] "{sfx/Ding.ogg}Hey. You are as good as they say.{n}Yes, it is about {sfx/Key.ogg}{c900}that{c} case."
+[译文] "{sfx/Ding.ogg}果然名不虚传。{n}没错，就是为了{sfx/Key.ogg}{c900}那个{c}案子。"
+
+[scene5.script.txt:50] <对话>
+[原文] "Chambers. He didn't do it."
+[译文] "述之。他没干那种事。"
+
+[scene5.script.txt:51] <对话>
+[原文] "I know it's all over the news, but I{n}won't buy it. He wouldn't murder{n} anyone, I just know it."
+[译文] "我知道这事现在满城风雨，但{n}我不信。他干不出杀人这种事，{n}我最清楚不过了。"
+
+[scene5.script.txt:54] <对话>
+[原文] "...You sound like you{n}know him personally."
+[译文] "……看来你{n}私底下认识他。"
+
+[scene5.script.txt:57] <对话>
+[原文] "I do.{n}{esad}I was involved in the{n} {sfx/Key.ogg}Erlenmeyer trial."
+[译文] "认识。{n}{esad}我以前被卷进过{n}{sfx/Key.ogg}罪幸的案子。"
+
+[scene5.script.txt:59] <对话>
+[原文] "{sfx/Shock.ogg}{s}WHAAAAAT?!{next}"
+[译文] "{sfx/Shock.ogg}{s}什、什什什么？！{next}"
+
+[scene5.script.txt:63] <对话>
+[原文] "Robert Erlenmeyer...{n}he killed my{sfx/Dunnn.ogg}{c900} brother{c}."
+[译文] "罪幸  绍平……{n}我的{sfx/Dunnn.ogg}{c900}哥哥{c}就是死在他手里的。"
+
+[scene5.script.txt:66] <对话>
+[原文] "I am terribly sorr{p5}{next}"
+[译文] "十分抱{p5}{next}"
+
+[scene5.script.txt:68] <对话>
+[原文] "I...I don't want to{n}talk about it."
+[译文] "我……我不想{n}提这个。"
+
+[scene5.script.txt:69] <对话>
+[原文] "Words can't describe how{n}devastated I was."
+[译文] "那时候我有多崩溃，{n}根本没法用语言形容。"
+
+[scene5.script.txt:70] <对话>
+[原文] "But life goes on.{n}I won't let his death ruin my life."
+[译文] "可日子还得过。{n}我不能让他的死毁了我的人生。"
+
+[scene5.script.txt:71] <对话>
+[原文] "I think that's what he{n}would have wanted..."
+[译文] "我想他{n}在天之灵也是这么盼的吧……"
+
+[scene5.script.txt:72] <对话>
+[原文] "That's why I'm trying to live{n}normally. But I also have to fight{n}for him, you know?"
+[译文] "所以我在努力过{n}正常的日子。可我也得{n}为他讨个公道，你懂吗？"
+
+[scene5.script.txt:74] <对话>
+[原文] "I hated Erlenmeyer.{n}I just loathed that deranged animal."
+[译文] "我讨厌罪幸。{n}我恨透了那个疯子。"
+
+[scene5.script.txt:75] <对话>
+[原文] "And yes, I was a witness{n}for the prosecution."
+[译文] "没错，我是{n}控方的证人。"
+
+[scene5.script.txt:77] <对话>
+[原文] "But I also believe in  justice.{n}Chambers is innocent."
+[译文] "但我也相信正义。{n}述之是无辜的。"
+
+[scene5.script.txt:78] <对话>
+[原文] "I know because he helped{n}me a lot back then, when{n}all hope seemed gone..."
+[译文] "我知道，因为当初{n}所有希望都像破灭了一样的时候，{n}是他拉了我一把……"
+
+[scene5.script.txt:80] <对话>
+[原文] "He was a saint in a trial of corrupt,{n}self-righteous fascist...{n}{sfx/Owned.ogg}nincompoops!"
+[译文] "这场审判里全是腐朽、自以为是……{n}{sfx/Owned.ogg}还有一群蠢货，他简直就是圣人！"
+
+[scene5.script.txt:81] <对话>
+[原文] "That's why I have to get to{n}the bottom of this... no matter{n}what it takes."
+[译文] "所以我必须查清{n}真相……不管付出什么代价。"
+
+[scene5.script.txt:84] <对话>
+[原文] "Sorry. I was just thinking aloud."
+[译文] "抱歉，我在自言自语。"
+
+[scene5.script.txt:86] <对话>
+[原文] "Averyloud."
+[译文] "这自言自语可真够大声的。"
+
+[scene5.script.txt:90] <对话>
+[原文] "{sfx/Smack.ogg}Look who's talking!"
+[译文] "{sfx/Smack.ogg}你还好意思说我！"
+
+[scene5.script.txt:92] <对话>
+[原文] "Haha.{p30} Except it's not funny at all."
+[译文] "哈哈。{p30}一点都不好笑。"
+
+[scene5.script.txt:94] <对话>
+[原文] "Okay. I've got a good one{n}for you then:"
+[译文] "行吧。那我给你讲个{n}好笑的："
+
+[scene5.script.txt:95] <对话>
+[原文] "why does everyone cry{n}when they eat Mexican pizza?"
+[译文] "你知道为什么大家喝了{n}咖啡之后都不爱去上学吗？"
+
+[scene5.script.txt:98] <对话>
+[原文] "Because they're in the{n}{sfx/Ding.ogg}Cafe Teary Eye!"
+[译文] "因为他们喝的是{n}{sfx/Ding.ogg}喜罢课！"
+
+[scene5.script.txt:103] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene5.script.txt:104] <对话>
+[原文] "You know, Phoenix Wright{n}once knew this clown{p5}{next}"
+[译文] "你知道吗，成步堂先生{n}以前认识一个小丑，就特别{n}擅长{p5}{next}"
+
+[scene5.script.txt:106] <对话>
+[原文] "{sfx/Smack.ogg}Hu-hum."
+[译文] "{sfx/Smack.ogg}怎么样。"
+
+[scene5.script.txt:108] <对话>
+[原文] "Okay, my turn.{n}Have you met my procto{p5}{next}"
+[译文] "好了，轮到我了。{n}你见过我的直{p5}{next}"
+
+[scene5.script.txt:110] <对话>
+[原文] "...{sfx/Key.ogg}Apollo."
+[译文] "……{sfx/Key.ogg}法介。"
+
+[scene5.script.txt:111] <对话>
+[原文] "As much as I'd like not to laugh{n}at your lawyer jokes, we'd better{n}get going with the investigation."
+[译文] "虽然我不太想笑你那个{n}律师笑话，但咱们最好还是{n}赶紧去调查吧。"
+
+[scene5.script.txt:113] <对话>
+[原文] "{s 5 5}{sfx/Smack.ogg}You're right! {sfx/Smack.ogg}Of course!"
+[译文] "{s 5 5}{sfx/Smack.ogg}你说得对！{sfx/Smack.ogg}那是当然！"
+
+[scene5.script.txt:115] <对话>
+[原文] "Well, I guess it's time to{n}check out the crime scene."
+[译文] "好吧，我想是时候{n}去案发现场看看了。"

@@ -1,0 +1,50 @@
+#-version-1
+mus
+bg aj/detentioncenter fade
+pause 60
+char Udgey fade y=22
+pause 30 script
+char Udgey e=surprised y=22 nametag=Judge
+"{sfx/Ding.ogg}安挞番！真是稀客！"
+char Udgey y=22
+char rhea e=sad
+"{sfx/Smack.ogg}审判长！"
+char Udgey e=surprised y=22 nametag=Judge
+"你们能来看我，真是太好了！{n}都还好吧？"
+char rhea e=sad
+pause 60 script
+char rhea e=mad
+"这可不是周末度假，{n}审判长~哟。我们可不是{n}来打桥牌的。"
+"……瞧瞧你。现在身陷囹圄——{n}至少是隔着一面玻璃墙。"
+"我自己怎么样都无所谓。"
+pause 60 script
+char rhea e=sad
+"……我们一定会把你救出来的，审判长。{n}我{sfx/Dunnn.ogg}保证。"
+char Udgey e=surprised y=22 nametag=Judge
+"哦，你真是太好了。可是……"
+"{sfx/Key.ogg}别、别担心我，{n}我、我没事的。"
+char Udgey e=thinking y=22 nametag=Judge
+char apollo hide
+"{c099}（如果真是这样，那他为什么{n}看起来一副快要哭出来的样子？）"
+"……审判长？"
+char Udgey y=22 nametag=Judge
+"{sfx/Ding.ogg}啊，王泥喜律师。"
+"你大概在想{n}这到底是怎么回事吧。"
+"安挞番……是我的一个朋友。{n}我们是在法庭上认识的。"
+"当时我背痛得很厉害，{n}她人很好，"
+"每天晚上{n}都开车送我回家。"
+"{sfx/Ding.ogg}你们俩能相识，我真是太高兴了！{p30}{n}……啊，这让我想起了我年轻的时候……"
+char apollo hide
+"{sfx/Smack.ogg}可惜，现在可不是{n}叙旧的时候。"
+char Udgey e=thinking y=22 nametag=Judge
+"嗯……"
+char Udgey y=22 nametag=Judge
+"是啊，你说得或许没错。"
+char apollo hide
+"不过，关于这次的事件，{n}我们确实有些问题想问。"
+char Udgey y=22 nametag=Judge
+"……"
+char Udgey e=warning y=22 nametag=Judge
+"问吧。什么都可以问我。"
+setflag judgerheaconversation
+script scene12menu

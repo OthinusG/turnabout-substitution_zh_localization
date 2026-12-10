@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene15.script.txt（中英对照，共 25 条）
+================================================================================
+
+[scene15.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 26{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
+[译文] "{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番 政实的办公室"
+
+[scene15.script.txt:8] <对话>
+[原文] "{sfx/Ding.ogg}Tadaaa! Behold - my office!"
+[译文] "{sfx/Ding.ogg}当当当！请看——我的办公室！"
+
+[scene15.script.txt:10] <对话>
+[原文] "I think you meant to{n}say "living room"."
+[译文] "我觉得你的意思是{n}“客厅”吧。"
+
+[scene15.script.txt:12] <对话>
+[原文] "Yeah, well, I kinda live here, so..."
+[译文] "是啊，那个，我算是住在这儿，所以……"
+
+[scene15.script.txt:14] <对话>
+[原文] "...{sfx/Ding.ogg}Anyway. That's not what{n}we came here for."
+[译文] "……{sfx/Ding.ogg}总之。{n}我们不是为这事来的。"
+
+[scene15.script.txt:15] <对话>
+[原文] "...Just {sfx/Key.ogg}hang on a{n}second, will you?"
+[译文] "……你{sfx/Key.ogg}稍等一下，好吗？"
+
+[scene15.script.txt:19] <对话>
+[原文] "{sfx/Ding.ogg}There. Take a good, hard{n}look at this newspaper clip."
+[译文] "{sfx/Ding.ogg}好了。你来仔仔细细{n}看看这张剪报。"
+
+[scene15.script.txt:20] <对话>
+[原文] "Notice anything familiar?"
+[译文] "有没有发现什么眼熟的东西？"
+
+[scene15.script.txt:26] <对话>
+[原文] "That's... a picture of{n}Robert Erlenmeyer, isn't it?"
+[译文] "这是……罪幸 绍平的照片，对吧？"
+
+[scene15.script.txt:27] <对话>
+[原文] "Talk about a creepy{n}looking sociopath."
+[译文] "真不愧是长了一张{n}反社会人格的脸，看着就毛骨悚然。"
+
+[scene15.script.txt:29] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene15.script.txt:30] <对话>
+[原文] "{sfx/Shing.ogg}{f}Aaaaaaaaaaaaaaaaaaaaaaah!!"
+[译文] "{sfx/Shing.ogg}{f}啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！！"
+
+[scene15.script.txt:31] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Hair!{n}{sfx/Dunnn.ogg}{s}Forehead!"
+[译文] "{sfx/Dunnn.ogg}{s}头发！{n}{sfx/Dunnn.ogg}{s}额头！"
+
+[scene15.script.txt:35] <对话>
+[原文] "Aha, so you figured it out then."
+[译文] "啊哈，看来你终于想明白了。"
+
+[scene15.script.txt:36] <对话>
+[原文] "You're right - it was {sfx/Key.ogg}Erlenmeyer{n}who dropped his wig{n}near the crime scene."
+[译文] "没错——是{sfx/Key.ogg}罪幸{n}把他的假发掉在了案发现场附近的。"
+
+[scene15.script.txt:37] <对话>
+[原文] "The question now is: what{n}does it mean? To be{n}frank, I have no idea."
+[译文] "那么问题来了：{n}这到底意味着什么？{n}说实话，我也没头绪。"
+
+[scene15.script.txt:39] <对话>
+[原文] "Me neither."
+[译文] "我也没头绪。"
+
+[scene15.script.txt:43] <对话>
+[原文] "{sfx/evidence.wav}{c099}Wig updated in the Court Record."
+[译文] "{sfx/evidence.wav}{c099}法庭档案中的“假发”已更新。"
+
+[scene15.script.txt:46] <对话>
+[原文] "...Every time I'm feeling{n}blue I read this article."
+[译文] "……每次我心情{n}低落的时候，都会读这篇文章。"
+
+[scene15.script.txt:48] <对话>
+[原文] "{c099}(So you can feel bluer?)"
+[译文] "{c099}（为了让自己更低落吗？）"
+
+[scene15.script.txt:50] <对话>
+[原文] "It reminds me that there{n}are worse things in life than{n}being fed up with work."
+[译文] "它让我想起，人生中还有{n}比厌倦工作更糟糕的{n}事。"
+
+[scene15.script.txt:51] <对话>
+[原文] "Our world is depressing{n}enough as it is, Apollo."
+[译文] "我们这个世界已经够{n}让人沮丧的了，法介。"
+
+[scene15.script.txt:53] <对话>
+[原文] "I should be the one{n}to fill these dark souls{n}with light, don't you think?"
+[译文] "该由我来{n}给这些黑暗的灵魂{n}注入光明才对，你不觉得吗？"
+
+[scene15.script.txt:55] <对话>
+[原文] "...{sfx/Ding.ogg}Anyway. Since you're here, I{n}might as well show you around."
+[译文] "……{sfx/Ding.ogg}总之，既然你都来了，{n}我就顺便带你四处看看吧。"
+
+[scene15.script.txt:57] <对话>
+[原文] "Sure. We certainly deserved{n}a little break."
+[译文] "好啊。我们也确实该{n}稍微歇口气了。"

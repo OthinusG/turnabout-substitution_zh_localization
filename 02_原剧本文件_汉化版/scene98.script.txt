@@ -1,0 +1,85 @@
+mus
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+
+# PRESENT EVIDENCE OF KILLER'S IDENTITY
+defense
+emo handsondesk-nobrac name=dc
+"{c089}（还有证据……）"
+setvar _cr_back_button false
+setvar _allow_present_profiles false
+setvar _allow_present_evidence true
+present fail=MovingOn
+
+# PLAYER CHOOSES GUM
+label gum
+setflag ItsTheGum
+goto MovingOn
+
+# AFTER PRESENTING
+label MovingOn
+setvar _cr_back_button true
+helper
+emo aide name=hc
+"……法——{p15}{sfx/Ding.ogg}{f}{s 5 5}法介？你——{p15}{sfx/Smack.ogg}{s 8 8}你在干什么？"
+prosecutor
+"……{p30}{f}哼。{p30}想指控你自己的{f}{c900}助手{c}，{n}就为了拖延时间？"
+"我从没见过哪个辩护律师{n}堕落到这种地步。"
+defense
+emo normal-nobrac name=dc
+"不——{p15}{s 8 8}不！我——{p15}{s 8 8}我……"
+judge
+"正义小弟，你是认真的吗？{n}"
+scrolldefense
+"{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}是的！"
+judge
+"……既然您这么认真……{n}那您为什么要出示那份{n}毫无意义的证据？"
+"{sfx/Bwaaah.ogg}{s 10 10}这证明不了任何事！"
+defense
+emo sweats-nobrac name=dc
+"呃——{p20}{f}呃……"
+helper
+emo aideserious name=hc
+"我之前在法庭上{f}帮过你！"
+"我甚至放下了罪幸绍平{s 10 10}杀我哥哥的事，{n}今天还{f}帮你！"
+"你想想，今天我一共{f}催过你多少次。{n}{p30} 如果我是凶手，我还会这么做吗？"
+"我——{p15}{s 5 5}{f}我……{p30} 我{sfx/Dunnn.ogg}{f}{s 10 10}真不敢相信你竟然{n}做出这种事！"
+"你就不能开口之前{n}稍微动动脑子吗？"
+"{delay2}王泥喜法介，我……"
+bg helper
+char Rhea e=aideserious
+"{sfx/Owned.ogg}{s 20 20}我恨你！！"
+sfx /swoop.wav
+char nothing fade
+pause 120 script
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Erlenmeyer
+startcourt
+defense
+emo normal-nobrac name=dc
+"{sfx/Smack.ogg}{s 10 10}政实，等等！！"
+judge
+"{s 8 8}正义小弟，{n}您的私人恩怨可以等审判结束后{s 8 8}再解决……"
+"我相信那很快就会结束了。"
+
+# WHAT EVIDENCE DID THE PLAYER CHOOSE?
+flag ItsTheGum Psych fail=YouLose
+
+# IF THE PLAYER CHOSE GUM
+label Psych
+script scene99
+
+# IF THE PLAYER CHOSE ANYTHING BUT GUM
+label YouLose
+script gameover

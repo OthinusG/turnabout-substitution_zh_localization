@@ -1,0 +1,124 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+
+flag chosebraceletme braceletme
+flag chosebraceletyou braceletyou
+flag chosebraceleterlenmeyer braceleterlenmeyer
+
+
+label braceletme
+defense
+"{epointing-nobrac}是{sfx/Dunnn.ogg}{f}{s}我的手镯！"
+goto endbracelet
+
+label braceletyou
+defense
+"{econfident-nobrac}这个手镯是{sfx/Key.ogg}{f}{c900}你的{c}，安挞番。"
+witness
+"你的意思是……要送给我吗？"
+defense
+"{ethinking-nobrac}诶——{p20}{sfx/Ding.ogg}{f}诶？"
+witness
+"我知道那是你的手镯。{p30}{n}前几天在法庭上{n}你还戴着呢。"
+"我猜就是同一个，{n}因为你今天没戴。"
+prosecutor
+"前几天在法庭上我也注意到了。"
+judge
+"我也是。"
+defense
+"{esheepish-nobrac}哦……{p30} {s 10 10}{sfx/oops.wav}对啦。{p30}{n}是我的手镯！"
+goto endbracelet
+
+label braceleterlenmeyer
+defense
+"{epointing-nobrac}这个手镯是{sfx/Dunnn.ogg}{f}{s}{c900}罪幸的{c}！"
+witness
+"……{p30}老实说，你前面说了{n}那么多，{s 10 10}{sfx/Smack.ogg}结果就编出{n}这么个谎话来？"
+"前几天在法庭上，我看见你戴着那个手镯{n}到处炫耀呢。"
+prosecutor
+"我也是。"
+judge
+"我也是。"
+witness
+"大家都知道那是她的手镯，{n}你为什么要否认呢？"
+defense
+"{esheepish-nobrac}对——{p20}{s 10 10}{sfx/oops.wav}对啦。{p30}{n}是我的手镯！"
+goto endbracelet
+
+label endbracelet
+defense
+"{econfident-nobrac}那它为什么会{n}在{sfx/Key.ogg}{f}{c900}你的{c}办公室里？"
+witness
+"……{sfx/Ding.ogg}{f}！"
+defense
+"{epointing-nobrac}你{s 5 5}从我这偷走了它，{n}是怕我用它来揭穿你吧！"
+prosecutor
+"揭穿她……{p30}用一个{f}手镯？"
+defense
+"{ethinking-nobrac}……{p20}说来话长。{n}但不管怎么说，这足以{n}定罪了，不是吗？"
+witness
+"不不不……{p30}{n}你完全搞错了……{p30} {sfx/Key.ogg}{f}法介。"
+"{f}{s 5 5}{c900}是你{c}自己摘下来的，然后{f}{s 5 5}{c900}你{c}把它忘在了{n}我的办公室，就在我们{n}共度良宵的那一晚。"
+"我当时还以为你{n}是喝得有点多了……"
+defense
+"{econfident-nobrac}呵，是吗。"
+witness
+emo sad name=wc
+"我本来是打算{f}还给{n}你的，{p20}真的！"
+"……只是我忘了，毕竟{n}你也知道，那天晚上我差点{n}{s 10 10}{sfx/Smack.ogg}被杀了啊。"
+judge
+emo serious name=jc
+"我明白了。{p20}王泥喜律师，我看不出这手镯{n}跟本案有什么关系，{n}不管是你落下的，还是她偷的。"
+defense
+"{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+judge
+"这回又出什么事了？"
+defense
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+witness
+emo sweating name=wc
+"什——{p20}{s}{sfx/Shock.ogg}什么？！"
+defense
+"{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+set _speaking dc
+"{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+defense
+"{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"
+
+label exposedornot1
+timer 5400 outoftime
+show_timer
+set set _cr_back_button false
+present
+script specialendgameover
+
+label virus
+script specialendgameover
+
+label none
+script specialendgameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

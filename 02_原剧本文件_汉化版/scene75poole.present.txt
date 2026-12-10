@@ -1,0 +1,91 @@
+#-version-1
+present
+label top
+bg ts/2cemeterycrimescenewithoutcar
+menu scene75poole
+
+label poole$
+char poole e=normal-outofcourt
+char apollo hide
+"……"
+char poole e=normal-outofcourt
+"……什么事？"
+char apollo hide
+"没、没什么！"
+"{c099}（我本来想问昨晚她在做什么，{n}但现在应该隐藏我的意图……）"
+goto top
+
+label Strange Defense Request
+goto IceCream
+
+label Car Alarm
+goto IceCream
+
+label Chambers' Autopsy Report
+goto IceCream
+
+label Chambers' Car
+goto IceCream
+
+label Pieces of Gum
+goto IceCream
+
+label Weather Report
+goto IceCream
+
+label Car Interior Photo
+goto IceCream
+
+label sheetmusic
+goto IceCream
+
+label erlenmeyerphotos
+goto IceCream
+
+label mice
+goto IceCream
+
+
+label IceCream
+char poole e=normal-outofcourt
+
+char apollo hide
+"其实，直秤女士，我{n}想问一下……！{n}呃，不，没什么，别问了……"
+
+char poole e=normal-outofcourt
+"有事吗？"
+
+char apollo hide
+"不、不是，我是在……{n}自言自语。"
+
+char poole e=sarcastic-outofcourt
+"所以你自称『直秤女士』？"
+
+char apollo hide
+"{sfx/Smack.ogg}！{n}我是在自言自语……{n}正想跟你说话……"
+"不是在跟你说话……{p30}{n}算了。"
+
+char poole e=normal-outofcourt
+"我认识一位很不错的精神科医生，{n}我相信她一定能帮到你，不过在那之前，我"
+"有个小小的请求：{n}说话之前，先动动脑子。"
+
+char apollo hide
+"{c099}（笨蛋！我为什么要给她看{n}我找到的证据？）"
+
+char Rhea
+"走吧，小王！{n}这简直就像把冰淇淋{n}送去回收站一样。"
+
+char apollo hide
+"是、是的，抱歉。{c099}（……等等，什么？！）"
+goto top
+
+
+label none
+char poole e=normal-outofcourt
+char apollo hide
+"直秤女士，{n}您觉得这个怎么样？"
+char poole e=normal-outofcourt
+"我觉得不怎么样，天线头。{n}{eserious-outofcourt}别拿些不相干的东西浪费我时间。"
+char apollo hide
+"抱歉！{c099}（那个直秤女士{n}绝对回来了。）"
+goto top

@@ -1,0 +1,21 @@
+#-version-1
+label top
+mus
+bg policehq fade
+
+flag scene77repeat skipEma
+
+char apollo hide
+nt
+"{c090}{center}{type}12月28日{n}警察局"
+
+char Ema e=hiya
+char apollo hide
+"{c099}（茜小姐正等着我们，就像她说的那样。{n}也许我们终于要……"
+"{c099}揭开这个谜团的真相了……）"
+
+setflag scene77repeat
+script scene77menu
+
+label skipEma
+script scene77menu

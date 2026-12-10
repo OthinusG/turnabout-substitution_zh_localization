@@ -1,0 +1,401 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+defense
+"{enormal-nobrac}法官阁下，我想传唤一位证人……{n}{p30}{next}"
+set _allow_present_evidence false
+set _cr_back_button false
+present
+
+label apollo$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"……首先，我觉得{n}你的证词可能有点……{p40}{n}{f}偏颇。"
+"其次，我怀疑你对这个案子{n}的了解，未必{n}有什么新东西。"
+judge
+"{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label rhea$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"……首先，我觉得{n}她的证词可能有点……{p40}{n}{f}偏颇。"
+"其次，我怀疑她对这案子的{n}了解，未必{n}有什么新东西。"
+judge
+"{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label jake$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"{sfx /Smack.ogg}{s}他刚才已经作过证了！"
+"再说，你之前都没能挑出{n}他证词里的毛病，"
+"{sfx /Key.ogg}{f}凭什么觉得这回就会{n}不一样？"
+defense
+"{enormal-nobrac}呃……{p60}{esweats-nobrac}{sfx /Ding.ogg}{f}凭直觉？"
+judge
+"{eserious}这理由不充分。"
+"本庭同意检方的意见，{n}让罪门刑警再次作证{n}毫无意义。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label ema$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"{s 8 8}你想想，要是能{n}让她来作证，她{s 8 8}不早就来了吗？"
+"而且，我怀疑她的证词{n}跟罪门刑警的{n}也差不了多少。"
+defense
+"{enormal-nobrac}{sfx /Smack.ogg}{s}可她才是这起案子的{n}主要负责刑警，罪门刑警{n}不过是临时复职的！"
+"{epointing-nobrac}她的证词里说不定有{n}新线索！"
+judge
+"{eserious}抱歉，但罪门刑警的{n}证词已经足够了，{n}本庭没有理由相信"
+"宝月刑警会掌握什么{n}罪门刑警没有的{n}关键信息。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个像样点的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label judgeupdated$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label nathan$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label achambers$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label poole$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"我很乐意作证。"
+"当然，我只谈{sfX/Key.ogg}{f}绍平{n}有罪的部分！"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}你搞砸了，法介。{n}你到底在想什么？"
+judge
+"{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+"总之，我相信我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+
+label erlenmeyerupdated$
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+script scene87
+
+label none
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_evidence true
+set _cr_back_button true
+prosecutor
+"{sfx /Smack.ogg}{s}那个人{f}没有资格{n}在本法庭作证，{n}天线小姐！"
+judge
+"{eserious}我同意。{n}那个人没有理由{n}作证。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

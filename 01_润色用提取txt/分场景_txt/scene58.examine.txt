@@ -1,0 +1,95 @@
+================================================================================
+# 文件：scene58.examine.txt（中英对照，共 23 条）
+================================================================================
+
+[scene58.examine.txt:13] <对话>
+[原文] "These detectives must have{n}a lot of work going{n}on with the case."
+[译文] "这帮刑警肯定为这案子{n}忙得团团转。"
+
+[scene58.examine.txt:15] <对话>
+[原文] "...{sfx/Key.ogg}This one's playing video games."
+[译文] "……{sfx/Key.ogg}这位在打游戏。"
+
+[scene58.examine.txt:17] <对话>
+[原文] "{sfx/Shock.ogg}{s}{c900}Apollo Justice: Ace Attorney{c}?{n}I love that game! The protagonist{n}is so cool!"
+[译文] "{sfx/Shock.ogg}{s}{c900}《逆转裁判4》{c}？{n}我超爱那游戏的！{n}主角帅呆了！"
+
+[scene58.examine.txt:19] <对话>
+[原文] "What? The games starring {c900}that other{n}guy{c} were much better."
+[译文] "啥？{c900}换成另一个人{c}当主角的那些游戏{n}可好玩多了好吗。"
+
+[scene58.examine.txt:21] <对话>
+[原文] "You've got to be kidding me. Sure,{n}the old guy had his moments, but the{n}new hero really shines in the end."
+[译文] "你在开玩笑吧。没错，{n}老主角是有高光时刻，但新英雄{n}在最后真的大放异彩啊。"
+
+[scene58.examine.txt:23] <对话>
+[原文] "Please. If you want to see a good{n}spinoff in this series, check out that{n}new game starring that"
+[译文] "拜托。想看这个系列里{n}优秀的衍生作，就去看看那部{n}由那个"
+
+[scene58.examine.txt:24] <对话>
+[原文] "dreamy prosecutor."
+[译文] "梦幻检察官主演的新游戏吧。"
+
+[scene58.examine.txt:26] <对话>
+[原文] "Bah! You've gotta be kidding me!{n}There aren't even any court scenes!"
+[译文] "呸！你一定是在逗我！{n}里面连个法庭戏都没有！"
+
+[scene58.examine.txt:27] <对话>
+[原文] "Why do so many women find that{n}guy attractive anyway?"
+[译文] "到底为什么那么多女人{n}觉得那家伙有魅力啊？"
+
+[scene58.examine.txt:29] <对话>
+[原文] "Honestly, Apollo. That's like asking{n}why gravity pulls things down and{n}not up- it just does."
+[译文] "老实说，法介。这就好像在问{n}为什么重力是把东西往下拉{n}而不是往上推——这就是真理。"
+
+[scene58.examine.txt:35] <对话>
+[原文] "Hey captain, can we go to{n}the evidence room?"
+[译文] "嘿，科长，我们可以去{n}证物室吗？"
+
+[scene58.examine.txt:37] <对话>
+[原文] "All right, kiddos. Oh, and be{n}careful."
+[译文] "行啊，孩子们。哦，还有，{n}要小心点。"
+
+[scene58.examine.txt:38] <对话>
+[原文] "I've heard stories about people{n}who go into that evidence room and{n}never come back out."
+[译文] "我听过一些传闻，有人进了{n}那个证物室后，{n}就再也没出来过。"
+
+[scene58.examine.txt:40] <对话>
+[原文] "What...{p40}{sfx/shock.ogg} do you mean by that!?"
+[译文] "那……{p40}{sfx/shock.ogg} 是什么意思！？"
+
+[scene58.examine.txt:42] <对话>
+[原文] "Just watch out for {c900}crazy serial{n}killers{c}...{p40} and {c900}zombies{c}...{p40} and{n}{c900}elderly men with tazers."
+[译文] "小心点{c900}疯狂的连环杀手{c}……{p40}{n}还有{c900}僵尸{c}……{p40}{n}以及{c900}带电击枪的老头{c}。"
+
+[scene58.examine.txt:44] <对话>
+[原文] "Oh... kay. I'll be going now."
+[译文] "好……吧。我先走了。"
+
+[scene58.examine.txt:50] <对话>
+[原文] "The Blue Badger, police mascot,{n}defender of truth and justice."
+[译文] "逮捕君，警察局的吉祥物，{n}真相与正义的守护者。"
+
+[scene58.examine.txt:51] <对话>
+[原文] "Now that's unfair competition.{n}Normally I'm the one{n}badgering witnesses."
+[译文] "这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+
+[scene58.examine.txt:53] <对话>
+[原文] "{sfx/Ding.ogg}You know what's funny with a{n}badger as a police mascot?{n}Badgers have poor vision."
+[译文] "{sfx/Ding.ogg}你知道逮捕君在其他国家被当成獾吗？{n}最好笑的一点是什么？{n}獾的视力很差。"
+
+[scene58.examine.txt:55] <对话>
+[原文] "Which is probably why this badger{n}doesn't look like a badger at all."
+[译文] "难怪这只獾{n}怎么看都不像獾。"
+
+[scene58.examine.txt:57] <对话>
+[原文] "On the other hand, badgers are{n}renowned for their{n}bravery and ferocity."
+[译文] "话说回来，獾可是出了名的{n}勇敢又凶猛。"
+
+[scene58.examine.txt:59] <对话>
+[原文] "{c099}(What's this, some kind{n}of animal documentary?)"
+[译文] "{c099}（这怎么还播起动物纪录片了？）"
+
+[scene58.examine.txt:65] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

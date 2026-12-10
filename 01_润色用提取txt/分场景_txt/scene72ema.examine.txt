@@ -1,0 +1,159 @@
+================================================================================
+# 文件：scene72ema.examine.txt（中英对照，共 39 条）
+================================================================================
+
+[scene72ema.examine.txt:16] <对话>
+[原文] "Here it is... the sheet of{n}music signed 'Charles Darwin.'"
+[译文] "找到了……这份签有{n}「查尔斯·达尔文」的乐谱。"
+
+[scene72ema.examine.txt:19] <对话>
+[原文] "Let me see. Hmm... It seems{n}exactly the same as the others,"
+[译文] "让我看看……嗯……{n}看起来和其他的一模一样，"
+
+[scene72ema.examine.txt:20] <对话>
+[原文] "which would mean this{n}crime scene is the real deal."
+[译文] "那这个犯罪现场{n}就是真的了。"
+
+[scene72ema.examine.txt:27] <对话>
+[原文] "{sfx/evidence.wav}{c099}Sheet Music added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}乐谱已加入{n}法庭档案。"
+
+[scene72ema.examine.txt:36] <对话>
+[原文] "Ugh, these fake naked{n}pictures... No wonder they weren't{n}disclosed to the public!"
+[译文] "呃，这些假的裸照……{n}难怪没有公开！"
+
+[scene72ema.examine.txt:37] <对话>
+[原文] "Ugh, I don't really want to..!{n}W-Wait, these aren't pictures{n}of Judge..."
+[译文] "呃，我真不想看……！{n}等、等一下，这些不是法官的……"
+
+[scene72ema.examine.txt:40] <对话>
+[原文] "{sfx/Smack.ogg}{s}What?! {emu}Let me see!"
+[译文] "{sfx/Smack.ogg}{s}什么？！{emu}让我看看！"
+
+[scene72ema.examine.txt:43] <对话>
+[原文] "These are pictures of {sfx/Owned.ogg}{f}Erlenmeyer!"
+[译文] "这些是{sfx/Owned.ogg}{f}罪幸的照片！"
+
+[scene72ema.examine.txt:48] <对话>
+[原文] "Impossible! They're supposed{n}to be pictures of the victim!"
+[译文] "不可能！这些明明应该是{n}受害者的照片！"
+
+[scene72ema.examine.txt:51] <对话>
+[原文] "What does this mean?"
+[译文] "这是什么意思？"
+
+[scene72ema.examine.txt:54] <对话>
+[原文] "...I can think of two explanations.{n}One, Erlenmeyer planned to kill{n}himself, or two, this was set up"
+[译文] "……我能想到两种解释。{n}一是罪幸打算自杀，{n}二是有人故意布置成这样。"
+
+[scene72ema.examine.txt:55] <对话>
+[原文] "by an imposter... {emu}at an extremely{n}unfortunate time."
+[译文] "……是冒名顶替者干的……{n}{emu}而且时机糟得不能再糟了。"
+
+[scene72ema.examine.txt:58] <对话>
+[原文] "{c099}(Or three, Erlenmeyer is innocent!{n}I think this is the confirmation{n}I've been looking for!"
+[译文] "{c099}（或者第三种可能——罪幸是无辜的！{n}我想这就是我一直在等的{n}决定性证据！）"
+
+[scene72ema.examine.txt:59] <对话>
+[原文] "{c099}It's good to know I was right{n}to trust my gut feeling...)"
+[译文] "{c099}（幸好我当初{n}相信了自己的直觉……）"
+
+[scene72ema.examine.txt:66] <对话>
+[原文] "...I'm going to guess that{n}this was an imposter."
+[译文] "……我猜是冒名顶替者干的。"
+
+[scene72ema.examine.txt:69] <对话>
+[原文] "{c099}(I should play along with that{n}for now...)"
+[译文] "{c099}（先顺着这个说法来吧……）"
+
+[scene72ema.examine.txt:70] <对话>
+[原文] "But then how do they know all{n}the details of the crime scene?"
+[译文] "那他们是怎么知道{n}犯罪现场所有细节的？"
+
+[scene72ema.examine.txt:71] <对话>
+[原文] "The imposter would need to{n}work in law enforcement."
+[译文] "冒名顶替者得在{n}执法部门里工作才行。"
+
+[scene72ema.examine.txt:74] <对话>
+[原文] "{sfx/Shock.ogg}!{p30}{n}{ehair}...We'll deal with the identity{n}of the imposter later."
+[译文] "{sfx/Shock.ogg}！{p30}{ehair}……{n}冒名顶替者的身份{n}之后再处理。"
+
+[scene72ema.examine.txt:75] <对话>
+[原文] "{enormal}If we can confirm that this was{n}the work of an imposter, then it{n}will be irrelevant to the crime,"
+[译文] "{enormal}只要能确认这是{n}冒名顶替者所为，那这和本案{n}就没有关系了，"
+
+[scene72ema.examine.txt:76] <对话>
+[原文] "and we won't need to know who{n}exactly did this."
+[译文] "也不需要知道到底是{n}谁干的了。"
+
+[scene72ema.examine.txt:84] <对话>
+[原文] "{sfx/evidence.wav}{c099}Photos of Erlenmeyer added to{n}the Court Record (face-down)."
+[译文] "{sfx/evidence.wav}{c099}罪幸的照片已加入{n}法庭档案（正面朝下）。"
+
+[scene72ema.examine.txt:92] <对话>
+[原文] "Hey, what's with these mice?{n}They're not doing anything,{n}and look kinda... yellow."
+[译文] "哎，这些小白鼠怎么回事？{n}它们什么都不做，{n}而且看起来有点……发黄。"
+
+[scene72ema.examine.txt:93] <对话>
+[原文] "Maybe they haven't been{n}taking care of them properly?"
+[译文] "是不是没好好{n}照顾它们？"
+
+[scene72ema.examine.txt:96] <对话>
+[原文] "N-No, it's got to be more than{n}that... I've never seen anything{n}like this!"
+[译文] "不、不，肯定不只是{n}那样……我从来没见过{n}这种情况！"
+
+[scene72ema.examine.txt:97] <对话>
+[原文] "{eprofile}It looks like they're{n}sick with something..."
+[译文] "{eprofile}看起来它们像是{n}得了什么病……"
+
+[scene72ema.examine.txt:100] <对话>
+[原文] "...Do you think they are{n}related to the case?"
+[译文] "……你觉得它们和{n}案子有关吗？"
+
+[scene72ema.examine.txt:103] <对话>
+[原文] "I don't know.{n}But I might as well take one{n}down to the lab to be sure."
+[译文] "不知道。{n}不过我可以带一只{n}回实验室检查一下。"
+
+[scene72ema.examine.txt:110] <对话>
+[原文] "{sfx/evidence.wav}{c099}Laboratory Mice added to{n}the Court Record."
+[译文] "{sfx/evidence.wav}{c099}实验用小白鼠已加入{n}法庭档案。"
+
+[scene72ema.examine.txt:118] <对话>
+[原文] "{c099}(It must have been hard to{n}arrange these pictures into{n}the shape of a bust with all"
+[译文] "{c099}(把这些照片{n}摆成半身像的形状，一定很费劲吧……)"
+
+[scene72ema.examine.txt:119] <对话>
+[原文] "{c099}the tables in the way...{n}Of course, that didn't stop...{n}whoever did this.)"
+[译文] "{c099}……{n}当然，这也没能难倒……{n}摆出这形状的人。)"
+
+[scene72ema.examine.txt:124] <对话>
+[原文] "{c099}(That blackboard, every student's{n}nightmare... or at least mine.{n}Even when someone else went up"
+[译文] "{c099}(那块黑板，简直是每个学生的{n}噩梦……至少对我来说是。{n}就算换别人上去写"
+
+[scene72ema.examine.txt:125] <对话>
+[原文] "{c099}there I would get nervous!{n}I guess that was the{n}Gramarye blood at work...)"
+[译文] "{c099}我也会跟着紧张！{n}这大概就是{n}布英该家的血统在作祟吧……)"
+
+[scene72ema.examine.txt:130] <对话>
+[原文] "Well, I think I've found{n}everything I'm going to find.{n}I'm going back to the station..."
+[译文] "嗯，能找的地方{n}我都找过了。我要回警局了……"
+
+[scene72ema.examine.txt:131] <对话>
+[原文] "I'll let you know if I find{n}anything interesting about this{n}evidence, Apollo."
+[译文] "要是发现什么有趣的{n}证据，我会告诉你的，法介。"
+
+[scene72ema.examine.txt:132] <对话>
+[原文] "Thanks for helping me investigate."
+[译文] "谢谢你过来协助我调查。"
+
+[scene72ema.examine.txt:134] <对话>
+[原文] "No problem! See you later, Ema."
+[译文] "不客气！回头见，宝月。"
+
+[scene72ema.examine.txt:135] <对话>
+[原文] "{c099}(Hm... I don't think I'm going to{n}find anything else here, either.)"
+[译文] "{c099}（嗯……我觉得这里也{n}找不到别的东西了。）"
+
+[scene72ema.examine.txt:141] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

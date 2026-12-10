@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg policehq
+
+list scene70
+li 成步堂万能事务所
+showlist
+menu scene70
+
+label 成步堂万能事务所
+script scene66menu

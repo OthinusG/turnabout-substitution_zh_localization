@@ -1,0 +1,16 @@
+#-version-1
+present
+label top
+bg ts/1stringsoffice
+menu scene16strings
+
+label none
+char Strings
+char apollo hide
+"审判长！关于这份证据，{n}您知道些什么？
+char Strings
+"至于我嘛，苏格拉底有句话：{n}“我唯一知道的，{n}就是我一无所知……”"
+char apollo hide
+"{c099}（是啊，他要不是那么“一无所知”，{n}说不定就不会被判死刑了。）"
+char nothing
+goto top

@@ -1,0 +1,43 @@
+================================================================================
+# 文件：specialendgameover.txt（中英对照，共 10 条）
+================================================================================
+
+[specialendgameover.txt:16] <对话>
+[原文] "...{p30}I'm sorry, but I still see no{n}connection between the case, what{n}Ms. Wits just said..."
+[译文] "……{p30}抱歉，但我还是看不出{n}这个案子跟政实女士刚才说的话……"
+
+[specialendgameover.txt:17] <对话>
+[原文] "...and {f}{s 5 5}that evidence."
+[译文] "……以及{f}{s 5 5}那份证据之间有什么关联。"
+
+[specialendgameover.txt:19] <对话>
+[原文] "Oh well.{p20} {sfx/Ding.ogg}{f}Better luck next time, eh?"
+[译文] "哦，好吧。{p20}{sfx/Ding.ogg}{f}下次运气好点，嗯？"
+
+[specialendgameover.txt:21] <对话>
+[原文] "...{p20}None of the jurors have been{n}convinced, either.{p20} Their vote stands."
+[译文] "……{p20}陪审团成员们也{n}没被说服。{p20}投票结果不变。"
+
+[specialendgameover.txt:24] <对话>
+[原文] "{eohshit-nobrac}{c099}(No...{p30} {f}{s 15 15}{sfx/Dunnn.ogg}Nooooooooooo!!)"
+[译文] "{eohshit-nobrac}{c099}（不……{p30} {f}{s 15 15}{sfx/Dunnn.ogg}不——！！）"
+
+[specialendgameover.txt:26] <对话>
+[原文] "Now then, I will render the verdict."
+[译文] "那么，现在本庭宣布判决。"
+
+[specialendgameover.txt:27] <对话>
+[原文] "This court finds the defendant,{n}Robert Erlenmeyer...{p20}{next}"
+[译文] "本庭认定被告，{n}罪幸 绍平……{p20}{next}"
+
+[specialendgameover.txt:29] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[specialendgameover.txt:30] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[specialendgameover.txt:31] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

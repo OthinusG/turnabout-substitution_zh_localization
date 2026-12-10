@@ -1,0 +1,163 @@
+#-version-1
+present
+label top
+bg ts/1clooneyprisonasylumcell
+menu scene7ema
+
+label blood
+char Ema e=profile
+char apollo hide
+sfx /evidenceshoop.wav
+ev blood name=blood x=185
+"这血迹……"
+char Ema e=profile
+"……是受害者的血，没错。"
+"这是通过{n}脱氧核糖核酸分析确认的。"
+sfx /evidenceshoop.wav
+delete name=blood
+char apollo hide
+"可警方还是{n}没找到尸体。"
+char rhea
+"也就是说，凶手一定用某种方式{n}处理掉了尸体。"
+char apollo hide
+"那他到底是怎么做到的？"
+char rhea
+"我觉得有个更关键的{n}问题得先问清楚："
+"{sfx/Ding.ogg}可牢房外面{n}怎么一点血迹都没有？"
+char Ema e=hair
+"……"
+char Ema e=mu
+"{sfx/oops.wav}哼，这个嘛……{n}从科学角度来说，我也说不清。"
+char game hide
+nt 
+delev blood
+addev bloodupdated
+"{sfx/evidence.wav}{c099}法庭档案中的“血迹”已更新。"
+setflag halfinvestigation1
+noflag halfinvestigation1 AND halfinvestigation2 continueinvestigation
+flag halfinvestigation1 AND halfinvestigation2 endinvestigation
+
+label gun
+char Ema e=uninterested
+char apollo hide
+sfx /evidenceshoop.wav
+ev gun name=gun x=185
+"至于这把枪……"
+char Ema e=whoa
+"{sfx/Ding.ogg}哦，你发现了？{esmirks}福尔摩斯{n}都会为你骄傲的。"
+sfx /evidenceshoop.wav
+delete name=gun
+char Ema
+"行吧，给你透露点信息。"
+"枪上有述之审判长的{n}{c900}指纹{c}。"
+"找到的那颗子弹和这把枪{n}完全吻合，{n}可以断定它就是{sfx/Dunnn.ogg}{c900}凶器{c}。"
+char apollo hide
+"可据述之说，{n}凶器一共开了{sfx/Key.ogg}{c900}两枪{c}……"
+char Ema 
+"{sfx/Ding.ogg}没错。一枪打偏了——{n}另一发还留在绍平体内。"
+char rhea e=surprised
+"这么近的距离，怎么会打偏？"
+char Ema e=uninterested
+"嗯，你的委托人看起来{n}确实不像什么神枪手。"
+"也许他是第一次用枪。"
+char rhea e=surprised
+"一个审判长为什么{n}会随身带枪？"
+char apollo hide
+"{c099}（因为比{sfx/Gavel.ogg}法槌{n}更有威慑力？）"
+char Rhea
+"你大概也知道，现在{n}在这个国家搞到枪可没那么容易。"
+char Ema e=mu
+"哼，是啊，我知道。"
+char Ema 
+"抱歉，王泥喜，我……{n}我现在还不能透露{n}那条信息。"
+char game hide
+nt 
+delev gun
+addev gunupdated
+"{sfx/evidence.wav}{c099}法庭档案中的“枪”已更新。"
+setflag halfinvestigation2
+noflag halfinvestigation1 AND halfinvestigation2 continueinvestigation
+flag halfinvestigation1 AND halfinvestigation2 endinvestigation
+
+label continueinvestigation
+char nothing
+goto top
+
+label endinvestigation
+mus 
+char Ema e=uninterested 
+"嗯，从证据来看，{n}这回你的委托人{n}看着是有罪啊。"
+"真的没有别的解释了。{n}你还要替他辩护吗？"
+pause 60 script
+char apollo hide
+"我不知道。我……我{n}不知道该怎么想了。"
+char rhea
+"可你清楚自己的{sfx/Key.ogg}{c900}感觉{c}，法介。{n}你了解述之。"
+"他反复无常。{n}他不敢承担责任。"
+"杀人……{p30}是个无法挽回的{n}决定——就像{f}判决一样。"
+"述之没那个魄力。"
+char apollo hide
+"可万一这一切都是假象呢？"
+char Ema e=hair
+"{sfx/Ding.ogg}有意思。所以你打算{n}靠酒吧心理学{n}来证明你的案子？"
+"那就祝你好运了。"
+char apollo hide
+"{c099}（还是打断他们吧……）"
+"呃，{sfx/Smack.ogg}谢了，宝月。"
+char Ema e=mu
+"{sfx/Shock.ogg}{s 8 8}谢什么？{n}谢我是个{n}没用的刑警？"
+char apollo hide
+"可是！{p10}{next}"
+char Ema e=mu
+"从科学角度来说，{n}这次调查什么都没查出来。"
+"随便来个{sfx/Smack.ogg}{s 10 10}胡子拉碴的邋遢大叔都能{n}把这案子破了！"
+char apollo hide
+"可是！！{p10}{next}"
+char Ema e=mu
+"这比拆开一包{sfx/Whaaa.ogg}空零食{n}还让人窝火！"
+char Ema e=hair
+"哦，对了。"
+char Ema e=snacks
+"{c090}{sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓{n}{sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓 {sfx/munch.wav}咔嚓"
+char apollo hide
+"好了，我们最好{p10}{next}"
+char Ema e=mu
+char Ema hide
+"{c090}{sfx/snackood.wav}咔哒 {sfx/snackood.wav}咔哒"
+char apollo hide
+"别管了{p10}{next}"
+char Ema hide
+"{c090}{sfx/snackood.wav}咔哒 {sfx/snackood.wav}咔哒"
+char apollo hide 
+"{c099}（巧克力雨……有人干爽有人淋湿……）"
+char Ema 
+"你现在可以说话了。{n}……不过我不会听的。"
+char Ema e=glasses
+"我回警局了。{n}随时过来。"
+char apollo hide
+"好。回头{p10}{next}"
+sfx /swoop.wav
+char nothing fade
+pause 60
+char apollo hide
+"{c099}（她走了……）"
+pause 30
+char rhea e=mad
+"简单的案子，哈？"
+char apollo hide
+"几乎{c900}太{c}简单了。"
+char Rhea e=mad
+"几乎……像是个{sfx/Key.ogg}{c900}圈套{c}。"
+char nothing
+script scene9menu
+
+label none
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char Ema e=won't-share
+"你知道吗，我其实不是在嚼东西。{n}我只是装装样子，因为我不想跟你说话。"
+"……关于这个。"
+char apollo hide
+"{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+char nothing
+goto top

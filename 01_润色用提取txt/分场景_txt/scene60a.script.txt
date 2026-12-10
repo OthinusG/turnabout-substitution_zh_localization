@@ -1,0 +1,371 @@
+================================================================================
+# 文件：scene60a.script.txt（中英对照，共 92 条）
+================================================================================
+
+[scene60a.script.txt:5] <对话>
+[原文] "I was the prosecuting attorney in{n}that case. Chambers, as you know,{n}was the judge."
+[译文] "那起案子，我是{n}主控检察官。而如你所知，{n}述之是法官。"
+
+[scene60a.script.txt:6] <对话>
+[原文] "The defense attorney: Vivian Snow,{n}a cold and ambitious woman."
+[译文] "辩护律师是雪见未实，{n}一个冷酷又野心勃勃的女人。"
+
+[scene60a.script.txt:10] <对话>
+[原文] "{c090}{center}{type}September 12, 10:00 AM{n}District Court{n}Courtroom No. 6"
+[译文] "{c090}{center}{type}9月12日 上午10:00{n}地方法院{n}第6法庭"
+
+[scene60a.script.txt:15] <对话>
+[原文] "Court is now in session for the{n}trial of Robert Erlenmeyer. Honorable{n}Judge Chambers presiding."
+[译文] "现在开庭审理{n}罪幸 绍平一案。{n}由述之审判长主持。"
+
+[scene60a.script.txt:19] <对话>
+[原文] "The prosecution is ready, Your{n}Honor."
+[译文] "检方准备就绪，{n}审判长。"
+
+[scene60a.script.txt:23] <对话>
+[原文] "The defense is more than ready,{n}Your Honor."
+[译文] "辩方早就准备好了，{n}审判长。"
+
+[scene60a.script.txt:27] <对话>
+[原文] "Very well. Now, considering the{n}circumstances, I must ask:{ewarning} what is{n}the defense's position?"
+[译文] "很好。那么，考虑到现在的状况，{n}我必须问一句：{n}{ewarning}辩方目前是什么立场？"
+
+[scene60a.script.txt:31] <对话>
+[原文] "Excuse me, Your Honor. Was that{n}intended to be some manner of{n}perverted joke?"
+[译文] "不好意思，审判长。{n}您刚才那句话，{n}是想开某种下流的玩笑吗？"
+
+[scene60a.script.txt:34] <对话>
+[原文] "{sfx/sfx general/sfx-shock2.wav}{s}What? Oh no, Miss Snow, I'm afraid{n}you have entirely the wrong{n}impression!"
+[译文] "{sfx/sfx general/sfx-shock2.wav}{s}什么？哦不，雪见律师，{n}您恐怕完全误会我的意思了！"
+
+[scene60a.script.txt:35] <对话>
+[原文] "I was merely asking whether{n}you would enter a plea of {c900}guilty{n}{c}or {c900}not guilty{c}!"
+[译文] "我只是想问，{n}您打算做{c900}有罪{c}还是{n}{c900}无罪{c}辩护！"
+
+[scene60a.script.txt:39] <对话>
+[原文] "I see. So Your Honor was, in the{n}typical view of a man, expecting{n}a young"
+[译文] "我明白了。所以审判长阁下您，{n}是带着典型的男性视角，{n}期待着一个年轻的"
+
+[scene60a.script.txt:40] <对话>
+[原文] "and innocent woman such as myself{n}to let out a plea of some sort?"
+[译文] "像我这样天真无邪的女人{n}发出某种恳求？"
+
+[scene60a.script.txt:44] <对话>
+[原文] "Just answer the question, Miss Snow."
+[译文] "请直接回答问题，雪见小姐。"
+
+[scene60a.script.txt:48] <对话>
+[原文] "Very well. The defense pleads...{p30} not{n}guilty.{sfx/Jury.ogg}"
+[译文] "很好。辩方主张……{p30}无罪。{sfx/Jury.ogg}"
+
+[scene60a.script.txt:51] <对话>
+[原文] "{sfx/Gavel.ogg}{s}Order in the court!{esurprised} Ms. Snow, are you{n}entirely certain? {ewarning}Your client has{n}already confessed to the police!"
+[译文] "{sfx/Gavel.ogg}{s}肃静！肃静！{esurprised}雪见小姐，您{n}完全确定吗？{ewarning}您的委托人{n}已经向警方认罪了！"
+
+[scene60a.script.txt:55] <对话>
+[原文] "My client, Your Honor, is not in his{n}right mind. His addled male brain likely{n}concocted this enormous"
+[译文] "审判长阁下，我的委托人神志{n}并不清醒。他那混乱的男性大脑，可能纯粹{n}出于幻想，"
+
+[scene60a.script.txt:56] <对话>
+[原文] "fabrication about being{n}the Mysterious Bust Killer{n}out of pure fantasy."
+[译文] "凭空捏造出了自己是{n}神秘半身像杀手的{n}弥天大谎。"
+
+[scene60a.script.txt:57] <对话>
+[原文] "And to prove to the court this{n}fact, I hereby call him to the{n}stand."
+[译文] "为了向法庭证明这一点，{n}我在此传唤他上台作证。"
+
+[scene60a.script.txt:68] <对话>
+[原文] "Please state your name and{n}occupation for the court."
+[译文] "请向法庭陈述你的姓名和职业。"
+
+[scene60a.script.txt:74] <对话>
+[原文] "Name...{p20} Robert, that's my name. I'm{n}a biology teacher...{p20} oh, and the{n}{c900}Mysterious Bust Killer{sfx/jury.ogg}."
+[译文] "名字……{p20}罪幸，我叫罪幸。我是{n}一名生物老师……{p20}哦，还有{n}{c900}神秘半身像杀手{sfx/jury.ogg}。"
+
+[scene60a.script.txt:75] <对话>
+[原文] "I think that counts...{p20} not sure..."
+[译文] "我想这算吧……{p20}不太确定……"
+
+[scene60a.script.txt:80] <对话>
+[原文] "Order! Order!"
+[译文] "肃静！肃静！"
+
+[scene60a.script.txt:84] <对话>
+[原文] "Can you provide evidence that you{n}committed those crimes, Mr.{n}Erlenmeyer?"
+[译文] "你能拿出证据，证明你犯了{n}那些罪行吗，罪幸先生？"
+
+[scene60a.script.txt:88] <对话>
+[原文] "Don't know...{p20} what you're talking{n}about...{p20} {c900}Charles..."
+[译文] "不知道……{p20}你在说{n}什么……{p20}{c900}查尔斯……"
+
+[scene60a.script.txt:92] <对话>
+[原文] "My name is Vivian Snow, Mr.{n}Erlenmeyer. I don't know{n}any Charles."
+[译文] "我叫未实 雪见，罪幸先生。{n}我不认识什么查尔斯。"
+
+[scene60a.script.txt:96] <对话>
+[原文] "No, not...{p20} person...{p20} tack...{p20} rrrrrr..."
+[译文] "不，不是……{p20}人……{n}{p20}滴答……{p20}呼呼呼……"
+
+[scene60a.script.txt:99] <对话>
+[原文] "Miss Snow, why is the witness{n}making sound effects?"
+[译文] "雪见小姐，证人为什么{n}一直在发出怪声？"
+
+[scene60a.script.txt:103] <对话>
+[原文] "Ignore that, Your Honor. Mr.{n}Erlenmeyer, how did you kill your{n}victims? What weapons did you use?"
+[译文] "请忽略这个，审判长阁下。{n}罪幸先生，你是如何杀害被害人的？{n}你使用了什么凶器？"
+
+[scene60a.script.txt:107] <对话>
+[原文] "I don't know...{p20} a lot of questions...{p20}{n}must've forgotten...{p25} rrrrrr..."
+[译文] "我不知道……{p20}好多问题……{p20}{n}一定忘记了……{p25}呼呼呼……"
+
+[scene60a.script.txt:111] <对话>
+[原文] "What did you do with the bodies{n}of the victims?"
+[译文] "你是怎么处理被害人尸体的？"
+
+[scene60a.script.txt:115] <对话>
+[原文] "Wait...{p20} couldn't tell you...{p25} tac..."
+[译文] "等等……{p20}不能告诉你……{n}{p25}滴……"
+
+[scene60a.script.txt:119] <对话>
+[原文] "And what about the busts left{n}at the crimes?"
+[译文] "那留在犯罪现场的{n}半身像呢？"
+
+[scene60a.script.txt:123] <对话>
+[原文] "What? Charles...{p20} I try to be good...{n}{p20}I don't do anything with busts..."
+[译文] "什么？查尔斯……{n}{p20}我会乖乖的……{n}{p20}半身像的事我什么都没干……"
+
+[scene60a.script.txt:129] <对话>
+[原文] "Hmph."
+[译文] "哼。"
+
+[scene60a.script.txt:130] <对话>
+[原文] "Your Honor, if Mr. Erlenmeyer is{n}truly the killer as he claims, he{n}should know how"
+[译文] "审判长阁下，如果罪幸先生{n}真是他说的凶手，{n}那他应该清楚"
+
+[scene60a.script.txt:131] <对话>
+[原文] "the crimes were committed."
+[译文] "罪行是怎么犯下的。"
+
+[scene60a.script.txt:132] <对话>
+[原文] "The fact that he is unable to{n}describe them proves that he is{n}no killer,"
+[译文] "他描述不出罪行，{n}这恰恰证明他不是凶手，"
+
+[scene60a.script.txt:133] <对话>
+[原文] "just an unsettled pathological liar{n}in need of attention."
+[译文] "只是一个情绪不稳、渴望关注的{n}病态说谎者。"
+
+[scene60a.script.txt:139] <对话>
+[原文] "Your Honor, the prosecution has{n}proof that only Erlenmeyer could{n}possibly be the serial killer."
+[译文] "审判长阁下，控方有证据表明{n}那个连环杀手只可能是罪幸。{n}"
+
+[scene60a.script.txt:140] <对话>
+[原文] "He was aware of specific details{n}that the police kept secret during{n}that investigation."
+[译文] "他知道警方调查期间{n}秘而不宣的具体细节。"
+
+[scene60a.script.txt:141] <对话>
+[原文] "Mr. Erlenmeyer, how many photos{n}were left at the scenes?"
+[译文] "罪幸先生，现场留下了{n}几张照片？"
+
+[scene60a.script.txt:142] <对话>
+[原文] "How many staves were on the{n}music sheets?"
+[译文] "乐谱上有多少条五线谱？"
+
+[scene60a.script.txt:146] <对话>
+[原文] "Each one...{p20} there were thirteen...{n}{p20}seven..."
+[译文] "每个……{p20}有十三张……{n}{p20}七条……"
+
+[scene60a.script.txt:150] <对话>
+[原文] "There were thirteen pictures left{n}at each crime scene. Seven staves{n}on each sheet of music."
+[译文] "每个犯罪现场留下十三张照片。{n}每张乐谱上有七条五线谱。"
+
+[scene60a.script.txt:151] <对话>
+[原文] "Do you see what I mean, Your{n}Honor?"
+[译文] "您明白我的意思了吧，{n}审判长阁下？"
+
+[scene60a.script.txt:154] <对话>
+[原文] "Yes, that is certainly admissible."
+[译文] "嗯，这确实可以采信。"
+
+[scene60a.script.txt:158] <对话>
+[原文] "Now, about your last victim, Nathan{n}Wits. What can you tell us about him,{n}Mr. Erlenmeyer?"
+[译文] "那么，说说你最后一位受害者，{n}宾飞。关于他，你能告诉我们什么，{n}罪幸先生？"
+
+[scene60a.script.txt:162] <对话>
+[原文] "On the back...{p20} an armadillo, hiding...{n}{p20}{esad-witness}Charles wasn't there..."
+[译文] "在后面……{p20}一只犰狳，藏着……{n}{p20}{esad-witness}查尔斯不在那儿……"
+
+[scene60a.script.txt:165] <对话>
+[原文] "More nonsense. I'm sorry, but I{n}can't see how this would relate{n}to..."
+[译文] "又在胡言乱语了。抱歉，我{n}实在看不出这和……本案有什么关系。"
+
+[scene60a.script.txt:172] <对话>
+[原文] "Your Honor, I will show you how{n}that armadillo is related to the{n}case."
+[译文] "审判长阁下，我这就向您说明{n}那只犰狳与本案的关联。"
+
+[scene60a.script.txt:173] <对话>
+[原文] "Thank you for your cooperation,{n}Mr. Erlenmeyer."
+[译文] "感谢你的配合，{n}罪幸先生。"
+
+[scene60a.script.txt:175] <对话>
+[原文] "Now the prosecution would like{n}to call a witness that will remove{n}all doubt from this case."
+[译文] "现在控方要传唤一名证人，{n}她将扫清本案的{n}所有疑点。"
+
+[scene60a.script.txt:179] <对话>
+[原文] "I'm sorry...{p20} I've been a bad boy...{p20}{n}but there's no need to send me{n}away...{p20} I'll punish myself...{p25} I promise,"
+[译文] "对不起……{p20}我是坏孩子……{p20}{n}可别把我送走……{p20}{n}我会自己惩罚自己的……{p25}我发誓，"
+
+[scene60a.script.txt:180] <对话>
+[原文] "I'll pay for everything...{p20} as{n}soon as I'm out of here...{p20}"
+[译文] "我会把一切还清的……{p20}等我{n}出去以后……{p20}"
+
+[scene60a.script.txt:181] <对话>
+[原文] "Mice...{p20} they can be your friends...{p20}{n}or your enemies just the same..."
+[译文] "小白鼠……{p20}它们能当你的朋友……{p20}{n}也能当你的敌人……"
+
+[scene60a.script.txt:182] <对话>
+[原文] "You shouldn't worry about me...{p20} you{n}should worry about them... they get{n}lonely in their cages...{p25} you know?"
+[译文] "你们不该担心我……{p20}你们{n}该担心的是它们……关在笼子里，它们会{n}寂寞的……{p25}你们懂吗？"
+
+[scene60a.script.txt:186] <对话>
+[原文] "The prosecution calls Rhea Wits, the{n}sister of Erlenmeyer's last victim,{n}to the stand."
+[译文] "控方传唤罪幸最后一位受害者的妹妹，{n}安挞番 政实，{n}出庭作证。"
+
+[scene60a.script.txt:196] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene60a.script.txt:200] <对话>
+[原文] "Please state your name and{n}occupation for the court."
+[译文] "请向法庭陈述你的姓名和职业。"
+
+[scene60a.script.txt:204] <对话>
+[原文] "My name is Rhea Wits. I work at the{n}funeral home."
+[译文] "我叫安挞番 政实。在{n}殡仪馆工作。"
+
+[scene60a.script.txt:208] <对话>
+[原文] "I understand that these{n}last few days have{n}been hard for you..."
+[译文] "我知道这几天{n}对你来说很难熬……"
+
+[scene60a.script.txt:209] <对话>
+[原文] "But I need you to tell us about the{n}crime, so that we can put your{n}brother's murderer where he belongs."
+[译文] "但我需要你把案子的情况告诉我们，{n}这样我们才能让杀害你哥哥的凶手{n}受到应有的惩罚。"
+
+[scene60a.script.txt:215] <对话>
+[原文] "Your Honor, the word {c900}he{c} implies that{n}the murderer is male, based on the{n}sexist stereotype that"
+[译文] "审判长，{c900}“他”{c}这个字暗示{n}凶手是男性，这是基于{n}性别歧视的刻板印象，认为"
+
+[scene60a.script.txt:216] <对话>
+[原文] "only men can be murderers."
+[译文] "只有男人才会杀人。"
+
+[scene60a.script.txt:217] <对话>
+[原文] "Therefore, it indirectly{n}implicates that my client is the{n}killer."
+[译文] "所以，这等于间接{n}暗示我的当事人就是{n}凶手。"
+
+[scene60a.script.txt:218] <对话>
+[原文] "I want that statement stricken{n}from the record."
+[译文] "我要求把这句话{n}从记录中删除。"
+
+[scene60a.script.txt:221] <对话>
+[原文] "Overruled. The defense is merely{n}arguing semantics."
+[译文] "反对无效。辩方不过是在{n}咬文嚼字罢了。"
+
+[scene60a.script.txt:225] <对话>
+[原文] "Thank you, Your Honor. {eserious}Now, Rhea,{n}please tell us what you know about{n}the crime."
+[译文] "谢谢审判长。{eserious}那么，安挞番，{n}请告诉我们你对这起案件{n}了解多少。"
+
+[scene60a.script.txt:230] <对话>
+[原文] "It's really hard for me- I keep{n}having to remember Nathan now that{n}he's gone."
+[译文] "这对我来说真的很难——{n}他已经不在了，{n}可我却总忍不住想起宾飞。"
+
+[scene60a.script.txt:231] <对话>
+[原文] "But I'll try my best. I want{n}justice to be served."
+[译文] "但我会尽力的。希望{n}正义能得到伸张。"
+
+[scene60a.script.txt:235] <对话>
+[原文] "Well, Rhea, did your brother{n}have any identifying marks or{n}other traits that we"
+[译文] "那么，安挞番，你哥哥{n}身上有没有什么好认的印记，{n}或者别的特征……"
+
+[scene60a.script.txt:236] <对话>
+[原文] "could use to identify his body,{n}if necessary?"
+[译文] "需要的话，{n}能用来确认他的遗体？"
+
+[scene60a.script.txt:240] <对话>
+[原文] "Well...{p30} I know he had a {sfx/sfx general/sfx-realization.wav}{c900}tattoo{n}of an armadillo{c} on his back."
+[译文] "这个嘛……{p30}我知道他背上有个{n}{sfx/sfx general/sfx-realization.wav}{c900}犰狳的纹身{c}。"
+
+[scene60a.script.txt:244] <对话>
+[原文] "And how many people knew that he{n}had this tattoo?"
+[译文] "那有多少人知道{n}他有这个纹身？"
+
+[scene60a.script.txt:248] <对话>
+[原文] "Well, not many. Only me, and{n}maybe our parents did..."
+[译文] "呃，没几个。只有我，{n}可能还有我父母知道……"
+
+[scene60a.script.txt:254] <对话>
+[原文] "Precisely."
+[译文] "完全正确。"
+
+[scene60a.script.txt:255] <对话>
+[原文] "Your Honor, only the victim's{n}closest friends and relatives knew{n}about the armadillo on his back."
+[译文] "审判长，被害人背上有犰狳纹身这件事，{n}只有他最亲近的亲友才知道。{n}"
+
+[scene60a.script.txt:256] <对话>
+[原文] "And yet, just a few minutes{n}ago, what did Erlenmeyer{n}describe for us,"
+[译文] "可就在几分钟前，{n}罪幸向我们描述了什么呢？"
+
+[scene60a.script.txt:257] <对话>
+[原文] "but {c900}an armadillo, on the back?"
+[译文] "不正是{c900}他背上的犰狳吗？"
+
+[scene60a.script.txt:264] <对话>
+[原文] "{s}What!?"
+[译文] "{s}什么！？"
+
+[scene60a.script.txt:268] <对话>
+[原文] "The only person, other than{n}Nathan's loved ones, who could have{n}known about the tattoo"
+[译文] "除了宾飞的亲友，{n}唯一可能知道这个纹身的人……"
+
+[scene60a.script.txt:269] <对话>
+[原文] "was the killer himself, who would{n}be none other than Robert{n}{sfx/sfx general/sfx-shouting.wav}Erlenmeyer!"
+[译文] "就是凶手本人——{n}除了绍平  {sfx/sfx general/sfx-shouting.wav}罪幸，别无他人！"
+
+[scene60a.script.txt:270] <对话>
+[原文] "The victim would have to be shirtless{n}for the killer to take the photos, and{n}yet the photos do not show his back."
+[译文] "凶手拍照时，被害人肯定是光着膀子的，{n}可照片上并没有拍到他的背部。"
+
+[scene60a.script.txt:271] <对话>
+[原文] "Because there is absolutely no{n}connection between Erlenmeyer and{n}Nathan,"
+[译文] "因为罪幸和宾飞之间，{n}根本没有任何交集。"
+
+[scene60a.script.txt:272] <对话>
+[原文] "the only logical conclusion is{n}that he must be the killer!"
+[译文] "所以唯一合理的结论就是——{n}他一定就是凶手！"
+
+[scene60a.script.txt:275] <对话>
+[原文] "That is...{p40} quite conclusive. At{n}this point, I believe I can safely{n}render a verdict."
+[译文] "那可真是……{p40}相当确凿了。事已至此，{n}我想我可以放心地{n}下达判决了。"
+
+[scene60a.script.txt:276] <对话>
+[原文] "{enormal}This court hereby finds the{n}defendant, Mr. Robert Erlenmeyer...{p25}{next}"
+[译文] "{enormal}本庭在此宣判，{n}被告人罪幸绍平先生……{p25}{next}"
+
+[scene60a.script.txt:283] <对话>
+[原文] "Your Honor! The defense would like{n}to change its plea from {c900}not guilty{c}{n}to {c900}insanity{c}."
+[译文] "审判长！辩方请求{n}将诉讼主张从{c900}无罪{c}{n}更改为{c900}精神失常{c}。"
+
+[scene60a.script.txt:287] <对话>
+[原文] "That should have been the defense's{n}plea to begin with."
+[译文] "这本来就该是辩方{n}一开始的主张吧。"
+
+[scene60a.script.txt:291] <对话>
+[原文] "Your Honor, the defense will need{n}a full day to prepare its case with{n}this plea."
+[译文] "审判长，辩方需要{n}一整天的时间来准备{n}基于这一主张的辩护。"
+
+[scene60a.script.txt:295] <对话>
+[原文] "{enormal}Very well. In that case, the{n}defense has twenty-four hours to{n}prepare its plea of insanity."
+[译文] "{enormal}很好。既然如此，本庭给辩方{n}二十四小时的时间，{n}准备精神失常的辩护。"
+
+[scene60a.script.txt:297] <对话>
+[原文] "That is all. The court{n}is adjourned!"
+[译文] "就到这里。本庭{n}闭庭！"

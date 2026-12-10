@@ -1,0 +1,148 @@
+mus
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+defense
+char apollo
+"{ehandsondesk-nobrac}只要本庭翻到案情概要页，{n}就会发现每处案发现场都{n}留有被害人的照片。"
+"可教室里的照片却是{sfx /Key.ogg}{f}{c900}罪幸绍平{c}——{n}{c900}也就是所谓凶手{c}本人的照片！"
+prosecutor
+char poole
+"按逻辑推下来，{n}这只能是模仿犯干的，{n}你自己不也这么说嘛！"
+defense
+char apollo
+"{enormal-nobrac}没错，我一开始也{n}是这么想的。"
+"可当时我并不知道，{n}罪幸绍平那晚其实{n}就在那间教室里。"
+"{ehandsondesk-nobrac}可一旦承认这个事实，{n}模仿犯这套说法就{s 8 8}{f}彻底站不住脚了！"
+"罪幸绍平既然在场，{n}又是凶手，{sfx/Shing.ogg}{f}{s 10 10}他真会找个模仿犯{n}来替他动手吗？"
+"而且还干得那么烂。"
+prosecutor
+char poole
+"他这么做，显然是为了把{n}调查方向引偏。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{c099}（他真的会干{n}那种事吗？）"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}嘿，法介。"
+"你知道我在五金店{n}买东西的时候，为什么总戴着耳机吗？"
+char apollo hide
+"呃……{p80}{n}{sfx /Ding.ogg}{f}因为你喜欢{n}听音乐？"
+helper
+char Rhea e=aideserious
+"因为我不想听他们{n}推销时说的那些鬼话……"
+"{eaide}{sfx /Ding.ogg}{f}这不就{n}对上了嘛！"
+"法介，该戴上你的{n}思考耳机了。"
+char apollo hide
+"嗯……{p80}{n}很高兴咱们想到一块儿去了。"
+defense
+char apollo
+"{ehandsondesk}直秤女士！"
+"抱歉，不过这些照片，{n}还有个更合理的解释。"
+"罪幸绍平……"
+list thereason
+li 想要自杀
+li 会是下一个受害者
+li 拿错了照片
+showlist 
+scene13
+label 想要自杀
+mus
+defense
+char apollo
+"{enormal-nobrac}罪幸绍平当晚原本打算{sfx/Dunnn.ogg}{f}{s 10 10}{c900}自杀{c}！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}……那他怎么现在还活着？"
+defense
+char apollo
+"{enormal-nobrac}呃，那个……{n}{esweats-nobrac}您这话是什么意思？"
+prosecutor
+char poole
+"如果他打算自杀，{n}教室也都布置好了……"
+"{sfx /Key.ogg}{f}那是什么让他{n}没自杀成？"
+"他又有什么理由跑去墓地{n}杀害述之？"
+defense
+char apollo
+"{esweats-nobrac}{f}呃……{p30}这个……"
+prosecutor
+char poole
+"相信我，我巴不得那个恶魔{n}自我了断，早点从这世上消失……"
+"但我很怀疑那{n}根本不是他的本意。"
+judge
+char G.Strings
+"{eserious}没错，如果罪幸绍平真打算自杀，{n}这起谋杀案就说不通了。"
+"开口之前先动动脑子，{n}正义小弟。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那你来解释解释，那些照片为什么{n}会出现在教室里——这次给我一个{n}像样的理由。"
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+goto thereason
+label 带错了照片
+mus
+defense
+char apollo
+"{epointing-nobrac}{sfx /Shing.ogg}{f}罪幸绍平只是犯了个错，{n}拿错照片了。"
+prosecutor
+char poole
+"得了吧，天线头。你真觉得他{n}杀了十几个人之后，现在{n}还会犯这种低级错误？"
+"再说了，他刚越狱，{n}根本不可能弄到{n}这些照片。"
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}呃——{p20}这个……"
+prosecutor
+char poole
+"还有，你要说他是{n}不小心带上的，{n}那就得先证明他确实带了。"
+judge
+char G.Strings
+"{enormal}下次动脑子之前，先想清楚，{n}正义小弟。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"现在请解释一下，为什么教室里{n}会有罪幸绍平的照片。"
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+goto thereason
+label  会是下一个受害者
+script scene94
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

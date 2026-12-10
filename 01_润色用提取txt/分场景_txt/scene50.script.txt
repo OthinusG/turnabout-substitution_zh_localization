@@ -1,0 +1,95 @@
+================================================================================
+# 文件：scene50.script.txt（中英对照，共 23 条）
+================================================================================
+
+[scene50.script.txt:13] <对话>
+[原文] "Done."
+[译文] "搞定。"
+
+[scene50.script.txt:16] <对话>
+[原文] "Now, about that golden plate..."
+[译文] "现在，关于那个金盘子……"
+
+[scene50.script.txt:17] <对话>
+[原文] "The complete message is:"
+[译文] "完整的信息是："
+
+[scene50.script.txt:18] <对话>
+[原文] "{sfx/Dunnn.ogg}{c090}{center}480 is real putsch! Hes a culprits!"
+[译文] "{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+
+[scene50.script.txt:20] <对话>
+[原文] "It is an anagram for Pleistarchus,{n}who was Leonidas's son."
+[译文] "它是普雷斯塔库斯的字母异位词{n}（Pleistarchus）{n}他正是列奥尼达斯的儿子。"
+
+[scene50.script.txt:22] <对话>
+[原文] "But that's not all: the bust{n}of Leonidas was fashioned to look{n}exactly like Paul Strings."
+[译文] "但这还不是全部：列奥尼达斯的半身像{n}被打造成了与高旋草宗先{n}完全一样的模样。"
+
+[scene50.script.txt:23] <对话>
+[原文] "{sfx/Ding.ogg}{f}Don't you see?"
+[译文] "{sfx/Ding.ogg}{f}您还不明白吗？"
+
+[scene50.script.txt:25] <对话>
+[原文] "The message on that plate..."
+[译文] "那个盘子上的信息……"
+
+[scene50.script.txt:27] <对话>
+[原文] "It refers to {sfx/Key.ogg}{f}{c900}you{c}, Your Honor."
+[译文] "您还没明白吗？{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
+
+[scene50.script.txt:29] <对话>
+[原文] "Yes, I was already aware of that."
+[译文] "是的，我已经知道了。"
+
+[scene50.script.txt:34] <对话>
+[原文] "{sfx/Key.ogg}{f}Precisely."
+[译文] "{sfx/Key.ogg}{f}没错。"
+
+[scene50.script.txt:35] <对话>
+[原文] "That means you {f}knew the{n}phone number was 480."
+[译文] "也就是说，您{f}知道{n}电话号码是480。"
+
+[scene50.script.txt:36] <对话>
+[原文] "And that means you were {sfx/Dunnn.ogg}{f}{s 20 20}{c900}covering{n}for your father{c} just now!"
+[译文] "这也就是说，您刚才{sfx/Dunnn.ogg}{f}{s 20 20}{c900}一直在包庇{n}您的父亲{c}！"
+
+[scene50.script.txt:37] <对话>
+[原文] "You seem like a bright young{n}man with a good imagination."
+[译文] "您看起来是个聪明、{n}想象力丰富的年轻人。"
+
+[scene50.script.txt:38] <对话>
+[原文] "Can you imagine how the media{n}would react to that juicy tidbit?"
+[译文] "您能想象媒体对这个{n}劲爆猛料会有什么反应吗？"
+
+[scene50.script.txt:39] <对话>
+[原文] "Can you imagine what that{n}would mean for your career?"
+[译文] "您能想象这对您的职业生涯{n}意味着什么吗？"
+
+[scene50.script.txt:42] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene50.script.txt:45] <对话>
+[原文] "So here's what you'll do:"
+[译文] "所以您要这么做："
+
+[scene50.script.txt:46] <对话>
+[原文] "You'll drop the charges{n}against Apollo for the search."
+[译文] "撤销对法介搜查的指控。"
+
+[scene50.script.txt:47] <对话>
+[原文] "You'll issue an arrest warrant{n}for Paul Strings and a search{n}team for Robert Erlenmeyer."
+[译文] "签发逮捕高旋草宗先的搜查令，{n}再派搜索队去找罪幸绍平。"
+
+[scene50.script.txt:51] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene50.script.txt:52] <对话>
+[原文] "...{p30}{sfx/Ding.ogg}{f}Very well."
+[译文] "……{p30}{sfx/Ding.ogg}{f}很好。"
+
+[scene50.script.txt:53] <对话>
+[原文] "Let's turn the cameras back on..."
+[译文] "把摄像机重新打开吧……"

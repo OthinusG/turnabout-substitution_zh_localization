@@ -1,0 +1,71 @@
+#-version-1
+label top
+bg ts/1stringsoffice
+
+list scene16stringstalk
+li 术之审判长
+li 关于检察官
+showlist
+menu scene16strings
+
+label 述之审判长
+char strings
+"述之的案子已经{n}交给一位新手法官了。"
+"不过，别被外表骗了。{n}他才华横溢——甚至可以说{n}是个天才。"
+"凭着那股求知欲，{n}他一定会让陪审员们{n}把案情吃透，"
+"再把犯人送进监狱。{n}……{p30}{ethinking}说起来，他倒让我想起了{n}你的委托人。"
+char Strings e=laughing
+pause 60 script
+char Strings
+char apollo hide
+"{c099}（述之审判长，是个天才？）"
+char Strings
+"王泥喜先生，我从你眼里看到了怀疑，{n}但我说的是事实。"
+"述之先生从前睿智而冲动，{n}如今聪慧却健忘，{n}他几乎都快认不出镜中的自己了。"
+"万物皆流，{n}无物常住，{n}赫拉克利特曾经这么说过。"
+char Strings e=laughing
+pause 60 script
+char Strings
+"……可你救不了他，{n}王泥喜先生。你也没法{n}让他免于定罪。"
+"我说过了，这个案子{n}你赢不了。"
+char apollo hide
+"{c099}（真是太谢谢你了，首席法官先生。{n}你的消极态度现在可真是{n}帮了我大忙了。）"
+setflag thejudge
+flag thejudge AND theprosecutor enddayone
+char nothing
+goto top
+
+label 关于检察官
+char strings
+"明天庭审上你的对手{n}将是直秤 秀。{n}……检察界的传奇人物。"
+"她现年67岁，拥有两百岁橡树般的{n}普世智慧，以及一颗如喷发中火山般{n}热情的心。"
+"虽然她旅居海外多年，{n}但她仍被认为是她那一代人中{n}最优秀的律师。"
+"哪怕一个微小的失误，{n}不仅会让你输掉官司，{n}还会玷污你未来多年的名声。"
+"无论你多么有才华，{n}在她面前都毫无胜算。"
+"谦逊是所有其他美德的基础，{n}圣奥古斯丁曾经这么说过。"
+"……所以我强烈建议你{n}不要接这个案子。"
+"你不会赢得任何东西，{n}却会输掉一切。"
+char rhea
+"他确实警告过我们了，法介。"
+char apollo hide
+"{c099}（管他呢。我还是要放手一搏。{n}毕竟，我知道审判长是无辜的。）"
+"{c099}（……明天的庭审，{n}只能背水一战了！）"
+setflag theprosecutor
+flag thejudge AND theprosecutor enddayone
+char nothing
+goto top
+
+label enddayone
+mus
+char rhea
+"{sfx/Key.ogg}嗯，今天能查到的线索，{n}差不多也就这些了。"
+char apollo hide
+"是啊……虽然还有不少谜团没解开，{n}但调查总算有点进展了。"
+clear
+"{c099}（……说实话，今天真是{n}够乱的。）"
+"{c099}（明天是我唯一的机会，{n}一定要让他们看看我的真本事！）"
+clear
+pause 60 script
+fg tobecontinued fade x=60 y=85
+pause 300 script
+script scene17

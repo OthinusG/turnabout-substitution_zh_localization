@@ -1,0 +1,68 @@
+delev bracelet
+mus
+bg ts/2restaurant
+nt
+"{c090}{center}{type}12月27日{n}尚波拿巴餐厅"
+mus 146 - Turnabout Substitution - Where Have I Heard That One Before.ogg
+set _music_loop 146 - Turnabout Substitution - Where Have I Heard That One Beforeloop.ogg
+char Rhea e=surprised
+"{sfx/Shock.ogg}真的吗？然后{n}呢？"
+char apollo hide
+"呃、嗯，我跟那个小男孩玛奇说，{n}无论如何都得作证……"
+char Rhea
+"是啊……如果他是{n}受我们这边的法律体系审判，{n}而不是波鲁吉尼亚的，事情会好办得多。"
+char apollo hide
+"没错……"
+char Rhea
+"那大庵什么反应？"
+char apollo hide
+"噢……他简直{f}气疯了！！{n}你真该看看他那副样子。"
+char Rhea
+"我也想看看啊。{sfx/Ding.ogg}嘿，服务员！{n}再来一杯！"
+char apollo hide
+"真、真的吗？你……{n}你那杯几乎没动过啊。"
+char Rhea e=smiling1
+"给你点的啦，傻瓜。"
+char apollo hide
+"我想我喝够了。"
+char Rhea e=mad
+"可你就像个英雄一样，小王！{n}这是你应得的！"
+char apollo hide
+"那都是……呃，半年前的事了……"
+char Rhea
+"我是说，{n}看在你今天做的这件事的份上.
+"{esmiling1}{sfx/Shing.ogg}{s}你替一位好心的{n}老爷爷洗清了冤屈，{next}"
+"{esurprised}{sfx/Shock.ogg}{s}还揭穿了连环杀手的{n}越狱，{next}"
+"{emad}{sfx/Smack.ogg}{s}还把那个腐败的{f}高旋草法官{n}送进了{f}监狱！"
+char apollo hide
+"嘿……是啊……"
+char rhea
+"你太……帅了，小王。{n}{emad}王泥喜律师，{n}{f}为伟大的正义而战！"
+char apollo hide
+"{c900}为伟大的正义？{c}这话……{n}听着好耳熟啊。"
+char rhea e=sweating #MC: I'M NOT SURE IF THAT SHOULD BE THERE. WHAT DOES THE SWEAT LOOK LIKE?
+"啊……说来有点不好意思，{n}我小时候超级迷{n}将军超人系列。"
+char apollo hide
+"噢。成步堂先生好像有……{n}全套影碟什么的。"
+char Rhea e=surprised
+"{sfx/Shock.ogg}真的吗？！"
+char apollo hide
+"是、是啊……他朋友可爱看了，{n}而且他还给{n}荷星先生辩护过……"
+"你想来看看吗
+char Rhea e=surprised
+"你真的愿意让我看！？"
+char apollo hide
+"当然了。"
+char Rhea
+"谢谢你！我很乐意！……{esmiling1}不过，{n}我想我会喜欢那儿的，{n}仅仅是因为能和你在一起。"
+char apollo hide
+"噢……嘿嘿……"
+char Rhea
+"不过在去你家之前，{n}我得先回一趟我的办公室。{n}好吗？"
+char apollo hide
+"没、没问题……"
+char Rhea
+"哦，你的饮料来了，小王。{esmiling1}请慢用！"
+char Rhea e=wink
+pause 40 script
+script scene64

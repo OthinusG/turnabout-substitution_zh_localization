@@ -1,0 +1,27 @@
+================================================================================
+# 文件：scene55.move.txt（中英对照，共 6 条）
+================================================================================
+
+[scene55.move.txt:5] <选项·无result同步原标签>
+[原文] li Dee Kay and Co
+[译文] li 迪凯丧葬服务公司
+
+[scene55.move.txt:6] <选项·无result同步原标签>
+[原文] li Supreme Court Building
+[译文] li 最高法院大楼
+
+[scene55.move.txt:7] <选项·无result同步原标签>
+[原文] li Detention Center
+[译文] li 看守所
+
+[scene55.move.txt:19] <选项·无result同步原标签>
+[原文] li Police Station
+[译文] li 警察局
+
+[scene55.move.txt:23] <选项·无result同步原标签>
+[原文] li Courtroom
+[译文] li 法庭
+
+[scene55.move.txt:45] <对话>
+[原文] "{c099}(They're still questioning the{n}Chief Justice... I'll come{n}back later.)"
+[译文] "{c099}（他们还在审问{n}首席法官……我{n}晚点再来吧。）"

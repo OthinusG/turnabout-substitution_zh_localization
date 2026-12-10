@@ -1,0 +1,100 @@
+#-version-1
+label top
+bg ts/biologyclassroom
+
+# TALK MENU
+list scene72ematalk1
+li 真正的案发现场？
+
+flag CaseSolved CaseSolved
+label scene72ematalk2
+
+flag photosAdded Imposter
+label scene72ematalk3
+
+showlist
+menu scene72ema
+
+label CaseSolved
+li 案件解决了？
+goto scene72ematalk2
+
+label Imposter
+li 冒牌货？
+goto scene72ematalk3
+# END MENU
+
+# THE REAL CRIME SCENE?
+label 真正的案发现场?
+char Ema
+char apollo hide
+"那么，你觉得这里是{n}真正的案发现场吗？"
+
+char Ema
+"不是。述之肯定是在墓地{n}被车撞的，我没找到任何血迹"
+"或者打斗痕迹。当然，这次谋杀{n}大部分都与罪幸有关"
+"惯用手法不符……我猜他本来想按{n}自己的惯用手法来"
+"但中途出了什么岔子。"
+
+char apollo hide
+"这样我们就能弄清罪犯的{n}确切作案手法！{n}凶手与受害者见面，{n}让他失去知觉"
+"然后在现场留下{n}他们见面的痕迹。{n}接着他会去墓地，"
+"杀害受害者，{n}处理尸体！听起来很简单……{n}但很合理！"
+
+char Ema
+"这次受害者醒了过来，{n}所以罪幸不得不用车{n}来处理掉他！"
+
+setflag CaseSolved
+goto top
+
+# CASE SOLVED?
+label 案件解决了?
+char Ema
+char apollo hide
+"……但有几个问题。{n}神秘半身像犯罪现场{n}通常会在受害者的"
+"家里，但这次是在{n}这间生物教室里。"
+
+char Ema e=hair
+"嗯，这间教室可能是{n}罪幸唯一的藏身处。"
+
+char apollo hide
+"我猜也是，但另一个矛盾更关键……{n}述之自己的车就停在"
+"他弟弟的坟墓附近，后备箱里还有花。{n}很明显他是自愿去的"
+"……所以罪幸不可能{n}把他带去那里处理掉！{n}而且，如果他是打算"
+"在那里杀害述之，{n}难道不该有刀或武器吗？"
+
+char Ema e=uninterested
+"……这只是猜测。我之后{n}可以推敲出更细节的部分。"
+"{enormal}要是用{eadjusts}科学的眼光{n}重新审视证据，{enormal}我肯定{n}能找到答案！"
+
+setflag talked2
+flag musicAdded AND miceAdded AND talked2 AND talked3 EmaLeaves
+goto top
+
+# AN IMPOSTER?
+label 一个冒牌货?
+char Ema
+"我猜这是有人冒充的……不是非常{n}奇怪的巧合，就是"
+"{emu}罪幸的同伙故意扰乱了{n}调查方向。"
+
+char apollo hide
+"也许……"
+"{c099}（随便你想多少冒名顶替的{n}理论都行！这样一来，{n}没人会想到"
+"{c099}明天在法庭上我利用这些照片{n}为罪幸脱罪的时候！）"
+
+setflag talked3
+flag musicAdded AND miceAdded AND talked2 AND talked3 EmaLeaves
+goto top
+
+# EMALEAVES
+label EmaLeaves
+char Ema
+"嗯，能找的地方{n}我都找过了。我要回警局了……"
+"要是发现什么有趣的{n}证据，我会告诉你的，法介。"
+"谢谢你过来协助我调查。"
+char apollo hide
+"不客气！回头见，宝月。"
+delete Ema
+"{c099}（嗯……我觉得这里也找不到其他东西了。）"
+setflag EmaGone
+menu scene72

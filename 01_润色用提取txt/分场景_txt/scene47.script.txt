@@ -1,0 +1,35 @@
+================================================================================
+# 文件：scene47.script.txt（中英对照，共 8 条）
+================================================================================
+
+[scene47.script.txt:11] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 15 15}Erlenmeyer knocked Fisher{n}unconscious!"
+[译文] "{sfx/Shing.ogg}{f}{s 15 15}是罪幸把茗柏寺{n}打晕的！"
+
+[scene47.script.txt:13] <对话>
+[原文] "Wearing gloves, he fired the{n}bullet into the wall."
+[译文] "他戴着手套，把子弹{n}射进了墙里。"
+
+[scene47.script.txt:14] <对话>
+[原文] "Still wearing gloves, he knocked{n}Fisher out with the gun as{n}part of their story."
+[译文] "他始终戴着手套，用枪把{n}茗柏寺打晕，这一切{n}都在他们的计划之中。"
+
+[scene47.script.txt:15] <对话>
+[原文] "He finally returned the gun{n}to Chambers and left."
+[译文] "最后他把枪还给了{n}述之，然后离开了。"
+
+[scene47.script.txt:18] <对话>
+[原文] "{f}Now, I {epointing}believe that explains{n}{f}everything, how two brothers {s 10 10}{n}plotted a prison break and tried"
+[译文] "{f}那么，我{epointing}相信这就解释了{n}{f}一切。两兄弟{s 10 10}{n}是如何策划越狱，并试图"
+
+[scene47.script.txt:19] <对话>
+[原文] "to pin it as a murder on our{n}innocent defendant. {econfident}Have I missed{n}anything, Mrs. Poole?"
+[译文] "将其伪装成谋杀案，嫁祸给我们{n}无辜的被告的。{econfident}我还有漏掉什么吗，{n}直秤女士？"
+
+[scene47.script.txt:21] <对话>
+[原文] "{sfx/Slash.ogg}{f}{s 30 30}GRAAAAAAAA{sfx/Owned.ogg}{s 30 30}AAARGGGGGH!"
+[译文] "{sfx/Slash.ogg}{f}{s 30 30}呃啊啊啊啊啊{sfx/Owned.ogg}{s 30 30}啊啊啊啊啊！"
+
+[scene47.script.txt:24] <对话>
+[原文] "...I believe we need to{n}hear from Mr. Fisher himself{n}at this point."
+[译文] "……我想我们现在{n}得听听茗柏寺先生本人{n}怎么说。"

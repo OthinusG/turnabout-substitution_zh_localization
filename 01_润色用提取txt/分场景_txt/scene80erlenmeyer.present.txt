@@ -1,0 +1,123 @@
+================================================================================
+# 文件：scene80erlenmeyer.present.txt（中英对照，共 30 条）
+================================================================================
+
+[scene80erlenmeyer.present.txt:11] <对话>
+[原文] "So, Mr. Erlenmeyer, we have{n}a copy of your psychological{n}profile..."
+[译文] "那个，罪幸绍平先生，我们{n}拿到了您的心理鉴定报告副本……"
+
+[scene80erlenmeyer.present.txt:13] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene80erlenmeyer.present.txt:15] <对话>
+[原文] "It's just a piece of paper, Polly.{n}You need to show him something{n}that really has meaning to him."
+[译文] "那不过是一张纸，法介。{n}你得给他看点{n}真正有意义的东西。"
+
+[scene80erlenmeyer.present.txt:23] <对话>
+[原文] "Mr. Erlenmeyer... Robert, I know{n}what happened to your cat,{n}Charles..."
+[译文] "罪幸绍平先生……{n}您那只猫{n}查尔斯的事，我听说了……"
+
+[scene80erlenmeyer.present.txt:27] <对话>
+[原文] "{sfx/Key.ogg}!"
+[译文] "{sfx/Key.ogg}!"
+
+[scene80erlenmeyer.present.txt:30] <对话>
+[原文] "What happened to him was terrible,{n}but you can't blame yourself! It{n}{c900}wasn't you{c}, it was the person who"
+[译文] "它遭遇的事确实很惨，{n}但您别自责！{c900}那不是您的错{c}"
+
+[scene80erlenmeyer.present.txt:31] <对话>
+[原文] "drove that car! You're an innocent{n}man! You have been, even when you{n}thought you killed Charles, or"
+[译文] "是开车那人的错！您是无辜的！{n}从头到尾都是，不管您以为{n}是自己害死了查尔斯，还是"
+
+[scene80erlenmeyer.present.txt:32] <对话>
+[原文] "confessed to the Mysterious Bust{n}killings! Please, talk to me...{n}Please, tell me you understand!"
+[译文] "承认了神秘半身像连环杀人案！{n}您倒是说句话啊……{n}告诉我，您明白了！"
+
+[scene80erlenmeyer.present.txt:35] <对话>
+[原文] "...{n}...{n}..."
+[译文] "……{n}……{n}……"
+
+[scene80erlenmeyer.present.txt:36] <对话>
+[原文] "...{n}...{n}..."
+[译文] "……{n}……{n}……"
+
+[scene80erlenmeyer.present.txt:37] <对话>
+[原文] "...{n}...{n}..."
+[译文] "……{n}……{n}……"
+
+[scene80erlenmeyer.present.txt:38] <对话>
+[原文] "...of...course..."
+[译文] "……当然……我明白……"
+
+[scene80erlenmeyer.present.txt:41] <对话>
+[原文] "...Eh?"
+[译文] "……诶？"
+
+[scene80erlenmeyer.present.txt:46] <对话>
+[原文] "Of course I'm innocent! I've{n}been {s}{sfx/Smack.ogg}trying to tell you that{n}this entire time!"
+[译文] "我当然是无辜的！我{s}{sfx/Smack.ogg}一直都想{n}告诉你这一点！"
+
+[scene80erlenmeyer.present.txt:49] <对话>
+[原文] "{s}{sfx/Bwaaah.ogg}Aaaaah!!{n}You're completely back to normal!"
+[译文] "{s}{sfx/Bwaaah.ogg}啊啊啊！！{n}您完全恢复正常了！"
+
+[scene80erlenmeyer.present.txt:52] <对话>
+[原文] "Yes, thanks to you."
+[译文] "是的，多亏了你。"
+
+[scene80erlenmeyer.present.txt:55] <对话>
+[原文] "There's no time for that!{n}Do you know who the killer is?"
+[译文] "现在没时间说这个！{n}您知道凶手是谁吗？"
+
+[scene80erlenmeyer.present.txt:58] <对话>
+[原文] "...Yes. I know who killed Judge."
+[译文] "……知道。我知道是谁{n}杀了审判长。"
+
+[scene80erlenmeyer.present.txt:61] <对话>
+[原文] "R-Really?"
+[译文] "真、真的吗？"
+
+[scene80erlenmeyer.present.txt:64] <对话>
+[原文] "Please, tell us!"
+[译文] "请告诉我们！"
+
+[scene80erlenmeyer.present.txt:67] <对话>
+[原文] "!{p30}{n}The killer...{p30}{n}Th-The killer is...{p30}"
+[译文] "！{p30}{n}凶手……{p30}{n}凶、凶手是……{p30}"
+
+[scene80erlenmeyer.present.txt:71] <对话>
+[原文] "...Mr. Erlenmeyer?"
+[译文] "……罪幸绍平先生？"
+
+[scene80erlenmeyer.present.txt:74] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene80erlenmeyer.present.txt:77] <对话>
+[原文] "M-Mr. Erlenmeyer!{n}...What's going on?!{n}...{s}{sfx/Bwaaah.ogg}R-ROBERT!!!"
+[译文] "罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、绍平！！！”
+
+[scene80erlenmeyer.present.txt:80] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene80erlenmeyer.present.txt:88] <对话>
+[原文] "He... {f}fainted."
+[译文] "他……{f}晕过去了。"
+
+[scene80erlenmeyer.present.txt:93] <对话>
+[原文] "Qu...{s}{sfx/Smack.ogg}Quick! {s}Call a doctor!"
+[译文] "快……{s}{sfx/Smack.ogg}快！{s}叫医生！"
+
+[scene80erlenmeyer.present.txt:99] <对话>
+[原文] "The doctor told us Erlenmeyer{n}would be fine... but he needed{n}to rest before we could"
+[译文] "医生说罪幸绍平{n}没事……但得先让他休息，{n}之后才能和他谈话。"
+
+[scene80erlenmeyer.present.txt:100] <对话>
+[原文] "talk to him. The answers to our{n}questions would have to wait...{n}until the {c900}trial{c} the next day..."
+[译文] "我们想要的答案{n}只能等到……{c900}第二天开庭{c}了……"
+
+[scene80erlenmeyer.present.txt:113] <对话>
+[原文] "{c099}(N-No! Visitng hours are almost{n}up... I need to show him what I{n}found out at Clooney's Asylum!)"
+[译文] "{c099}（不、不行！探视时间{n}快结束了……我得把在{n}剑域凤芝监狱查到的东西给他看！）"

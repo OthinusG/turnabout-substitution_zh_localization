@@ -1,0 +1,47 @@
+================================================================================
+# 文件：scene67.examine.txt（中英对照，共 11 条）
+================================================================================
+
+[scene67.examine.txt:12] <对话>
+[原文] "When I was here the other day, Rhea{n}bragged about all the stuff she{n}could do on the computer..."
+[译文] "前几天我来这里的时候，安挞番吹嘘她能在电脑上做这做那……"
+
+[scene67.examine.txt:13] <对话>
+[原文] "But it seemed kinda far-fetched."
+[译文] "但听起来有点离谱。"
+
+[scene67.examine.txt:14] <对话>
+[原文] "Maybe I should check it out?"
+[译文] "也许我该去看看？"
+
+[scene67.examine.txt:15] <对话>
+[原文] "...Nah, she'd probably kill me if{n}she found out I looked through{n}her stuff like that."
+[译文] "……算了，她要是发现我翻她东西，可能会杀了我。"
+
+[scene67.examine.txt:20] <对话>
+[原文] "Nathan Wits...{n}To me, he's only one victim."
+[译文] "安挞番 宾飞……对我来说，他只是一个受害者。"
+
+[scene67.examine.txt:21] <对话>
+[原文] "To Rhea, he's the only{n}victim that mattered."
+[译文] "对安挞番来说，只有这一个受害者才重要。"
+
+[scene67.examine.txt:22] <对话>
+[原文] "...Her reaction to me{n}defending Erlenmeyer was{n}perfectly understandable."
+[译文] "……她对我为罪幸辩护的反应完全可以理解。"
+
+[scene67.examine.txt:23] <对话>
+[原文] "But if Erlenmeyer is really innocent..."
+[译文] "但如果罪幸真的是无辜的……"
+
+[scene67.examine.txt:24] <对话>
+[原文] "That's my job, and I'll be able to{n}smooth things over with her if he{n}actually didn't do it."
+[译文] "这是我的工作。如果他没有犯罪，我就能和她化解矛盾。"
+
+[scene67.examine.txt:25] <对话>
+[原文] "I hope..."
+[译文] "希望如此……"
+
+[scene67.examine.txt:31] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

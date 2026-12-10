@@ -1,0 +1,75 @@
+bg black
+nt
+"{c090}{center}{type}12月29日 上午10:00{n}地方法院{n}第四法庭"
+fg ani-judge-gavel
+pause 50 script
+clear
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+judge
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+"现在开庭审理{n}罪幸绍平一案！"
+"辩方与检方都准备好了吗？"
+defense
+"{enormal-nobrac}辩方准备就绪，法官大人。"
+prosecutor
+"如果您说的“准备好”是指{n}{sfx/Key.ogg}{f}输掉，{n}那我同意。"
+judge
+"直秤女士，{n}开场程序走完再侮辱辩方也不迟。"
+prosecutor
+"{p30}……自从卓佳被谋杀以来，{n}我等的{n}就是这一刻……"
+"这就是我回到这个国家、{n}重启职业生涯的原因。"
+"之前，把那个怪物{n}罪幸绍平关进监狱的机会{n}曾从我手中溜走过……{p40}"
+"这可是{sfx/Dunnn.ogg}{f}{s 10 10}最后的审判，{n}你居然问我有没有准备好？{n}{sfx /Smack.ogg}{f}这简直是在侮辱我！"
+judge
+"我、我就当你已经准备好了。{p30}"
+"那么，如果你愿意进行开——{p20}{next}"  
+prosecutor
+mus
+"{sfx /Smack.ogg}{f}{s 8 8}各位陪审员！{n}一个疯子谋杀了十多名{n}无辜的受害者，甚至更多，"
+"却在一间舒适的精神病院里{n}享受着重点病人的待遇。"
+defense
+"{esweats-nobrac}{c099}（我可不会这么形容{n}剑域凤芝监狱，不过……）"
+prosecutor
+"然而，他越狱了，{n}把警方耍得团团转，{n}而且就在第二天，"
+"又谋杀了另一个人。"
+"一位慈爱的老头，{n}一位亲爱的挚友，{n}还是将被告送入监狱的{sfx/Shing.ogg}{f}{s 10 10}审判长！"
+"正如他向我们展示的那样，{n}罪幸绍平这种人，{n}是不会悔改的。"
+"获释还不到一周，{n}他就又作案了！"
+"他是一台杀人机器，除非把他停下，{n}否则他会{s 8 8}一次又一次地杀人！{n}{p90}……永远地停下。"
+defense
+"{epointing-nobrac}{sfx /Shock.ogg}{s 8 8}嘿！你这口气，简直像已经认定我的{n}当事人有罪了，{n}可你手上根本没有任何证据！"
+"{esweats-nobrac(blink)}{c099}（她想要的哪只是有罪判决，{n}分明是要他的命啊！）"
+helper
+emo aide name=hc
+"这案子对她这么重要，{n}我相信她肯定早有准备。"
+prosecutor
+"我相信我的第一位证人{n}能让你改改主意，{n}正义小弟。"
+"检方传唤{n}刑警宝月茜出庭作证！"
+clear
+pause 90 script
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+"那么，请证人{delay3}……{p60}呃……"
+prosecutor
+"{sfx /Awe.ogg}{f}什——{p15}{s 8 8}这{n}是什么意思？！"
+helper
+emo aide name=hc
+"嘿，法介，证人不过迟到一会儿{n}就让直秤气成这样……"
+"想想看，要是咱们能在她的{n}理论里找出破绽，{n}她得{f}气成什么样。"
+endcourt
+script scene83

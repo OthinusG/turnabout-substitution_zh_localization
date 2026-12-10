@@ -1,0 +1,54 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+defense
+"{ehandsondesk-nobrac}我想出示证据，{n}法官阁下……{p30}{next}"
+set _allow_present_profiles false
+set _cr_back_button false
+present
+
+label none
+mus
+fg TakeThatAnimApollo
+pause 5 script
+set _allow_present_profiles true
+set _cr_back_button true
+"{ehandsondesk-nobrac}{f}{s 5 5}法官阁下，这就是我要出示的证据！"
+judge
+"{eserious}{p40}……看来这个案子{n}已经没什么好审的了。"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+prosecutor
+"我知道你根本拿不出{n}什么证据……"
+"可你至少也该{n}拿个像样点的{n}东西出来吧？"
+judge
+"{eserious}总之，本庭认为{n}结论已经很清楚了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,32 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice
+
+examine
+region 250 110 5 10 computer
+region 35 101 10 10 picture
+menu scene67
+
+#EXAMINE COMPY
+label computer
+"前几天我来这里的时候，安挞番吹嘘她能在电脑上做这做那……"
+"但听起来有点离谱。"
+"也许我该去看看？"
+"……算了，她要是发现我翻她东西，可能会杀了我。"
+goto top
+
+#EXAMINE PICTURE
+label picture
+"安挞番 宾飞……对我来说，他只是一个受害者。"
+"对安挞番来说，只有这一个受害者才重要。"
+"……她对我为罪幸辩护的反应完全可以理解。"
+"但如果罪幸真的是无辜的……"
+"这是我的工作。如果他没有犯罪，我就能和她化解矛盾。"
+"希望如此……"
+goto top
+
+#EXAMINE NOTHING
+label none
+char apollo hide
+"这里没有线索。"
+goto top

@@ -1,0 +1,11 @@
+================================================================================
+# 文件：scene67.script.txt（中英对照，共 2 条）
+================================================================================
+
+[scene67.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 28{n}Dee Kay & Co. Funeral Directors{n}Rhea Wits's Office"
+[译文] "{c090}{center}{type}12月28日{n}迪凯丧葬服务公司{n}安挞番 政实办公室"
+
+[scene67.script.txt:7] <对话>
+[原文] "Darn... I guess Rhea didn't{n}come back here. I should{n}probably just leave..."
+[译文] "糟糕……看来安挞番没回来。我该走了……"

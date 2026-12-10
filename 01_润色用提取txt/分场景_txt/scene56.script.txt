@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene56.script.txt（中英对照，共 25 条）
+================================================================================
+
+[scene56.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 27{n}Detention Center{n}Visitor's Room"
+[译文] "{c090}{center}{type}12月27日{n}看守所{n}会面室"
+
+[scene56.script.txt:10] <对话>
+[原文] "Ah, yes. Mr. Justice."
+[译文] "哎，是啊。王泥喜律师。"
+
+[scene56.script.txt:12] <对话>
+[原文] "Chief Justice Strings."
+[译文] "高旋草首席法官。"
+
+[scene56.script.txt:14] <对话>
+[原文] "Well now, I don't think I'll be{n}Chief Justice Strings for much longer,{n}considering what's occured."
+[译文] "唉，出了这种事，{n}我这个高旋草首席法官{n}怕是也当不久了。"
+
+[scene56.script.txt:15] <对话>
+[原文] "If you've come here to interrogate{n}me about where Erlenmeyer{n}has escaped to,"
+[译文] "你要是来审问我{n}罪幸逃到哪儿去了，"
+
+[scene56.script.txt:16] <对话>
+[原文] "I would advise against{n}wasting your breath."
+[译文] "那我劝你{n}还是省省吧。"
+
+[scene56.script.txt:17] <对话>
+[原文] "The police have already made{n}attempts to that end without{n}success. Frankly, I do not know"
+[译文] "警方早就试过了，{n}一点进展都没有。{n}说实话，我也不知道"
+
+[scene56.script.txt:18] <对话>
+[原文] "where he is, and even if I was privy to{n}that information, I would not share{n}it with you."
+[译文] "他在哪里。就算我知晓{n}这个情报，我也不会{n}告诉你的。"
+
+[scene56.script.txt:20] <对话>
+[原文] "But why? Why would you sacrifice{n}yourself for a convicted murderer?"
+[译文] "可这是为什么？你为什么要为一个{n}定了罪的杀人犯牺牲自己？"
+
+[scene56.script.txt:22] <对话>
+[原文] "Well, Mr. Justice, I feel that I am{n}morally obligated to do just that."
+[译文] "嗯，王泥喜律师，我觉得{n}从道义上讲，我必须这么做。"
+
+[scene56.script.txt:23] <对话>
+[原文] "Every man is guilty of all the{n}good he did not do, Voltaire once said."
+[译文] "伏尔泰说过，雪崩的时候，{n}没有一片雪花是无辜的……{n}不对，是“人皆有罪，因其未行之善”。"
+
+[scene56.script.txt:25] <对话>
+[原文] "How can you think that you are{n}doing good by allowing a serial killer{n}to run amok?"
+[译文] "放任一个连环杀手{n}逍遥法外，你怎么会觉得这是行善？"
+
+[scene56.script.txt:27] <对话>
+[原文] "Erlenmeyer had every right to{n}freedom, as do all innocent men."
+[译文] "罪幸完全有权利重获自由，{n}就像所有无辜的人一样。"
+
+[scene56.script.txt:28] <对话>
+[原文] "It is quite a shame that{n}you are solely interested in{n}that poor man's location."
+[译文] "真遗憾，{n}你居然只关心那个可怜人{n}的下落。"
+
+[scene56.script.txt:29] <对话>
+[原文] "After all, I know other things about{n}this case that you might find far{n}more interesting."
+[译文] "毕竟，{n}关于这个案子，我还知道些别的事，{n}你可能会觉得有意思得多。"
+
+[scene56.script.txt:32] <对话>
+[原文] "!"
+[译文] "！"
+
+[scene56.script.txt:34] <对话>
+[原文] "What do you mean by that?"
+[译文] "你这话是什么意思？"
+
+[scene56.script.txt:36] <对话>
+[原文] "I suspected that you{n}would be intrigued."
+[译文] "我就知道{n}你会感兴趣。"
+
+[scene56.script.txt:37] <对话>
+[原文] "They all think that I'm{n}delusional, but in reality it is{n}they who cannot see the truth!"
+[译文] "他们都觉得我{n}有妄想症，可实际上，{n}是他们看不清真相！"
+
+[scene56.script.txt:38] <对话>
+[原文] "But from speaking with you, Mr.{n}Justice, I receive the notion that you{n}are different."
+[译文] "不过跟您一谈，王泥喜律师，{n}我就感觉到您{n}与众不同。"
+
+[scene56.script.txt:39] <对话>
+[原文] "You are a man who cares about{n}the truth- that much is evident in{n}your eyes."
+[译文] "您是个在乎真相的人——{n}从您的眼神里{n}就看得出来。"
+
+[scene56.script.txt:40] <对话>
+[原文] "And yet I wonder, are you ready to{n}face it?"
+[译文] "不过我很好奇，您准备好去{n}面对它了吗？"
+
+[scene56.script.txt:42] <对话>
+[原文] "Yes, of course! Just tell us{n}what you know already!"
+[译文] "那当然！别卖关子了，{n}快把你知道的都告诉我们！"
+
+[scene56.script.txt:44] <对话>
+[原文] "I'm not entirely sure that{n}you are, Mr. Justice. But, ask me{n}whatever you want."
+[译文] "我可不敢打包票说您真准备好了，{n}王泥喜律师。不过嘛，您想问什么{n}尽管问。"
+
+[scene56.script.txt:45] <对话>
+[原文] "After all, it's not as{n}if I have anything{n}better to do."
+[译文] "反正我也没{n}别的事可做。"

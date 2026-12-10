@@ -1,0 +1,35 @@
+================================================================================
+# 文件：scene20.script.txt（中英对照，共 8 条）
+================================================================================
+
+[scene20.script.txt:11] <对话>
+[原文] "And how do you know{n}this is the right one?"
+[译文] "那你怎么知道{n}这里就是对的法庭呢？"
+
+[scene20.script.txt:13] <对话>
+[原文] "Th-This is Courtroom 4, right...?"
+[译文] "这、这里是第四法庭，没错吧……？"
+
+[scene20.script.txt:15] <对话>
+[原文] "{sfx/Ding.ogg}{f}Is it?"
+[译文] "{sfx/Ding.ogg}{f}是吗？"
+
+[scene20.script.txt:27] <对话>
+[原文] "Yes, it is!"
+[译文] "是的，没错！"
+
+[scene20.script.txt:30] <对话>
+[原文] "{sfx/Ding.ogg}{f}Are you sure that the sign{n}you read corresponded{n}to this courtroom?"
+[译文] "{sfx/Ding.ogg}{f}你确定你看到的指示牌{n}对应的就是{n}这个法庭吗？"
+
+[scene20.script.txt:41] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene20.script.txt:44] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene20.script.txt:51] <对话>
+[原文] "Yes, I am!"
+[译文] "是的，我确定！"

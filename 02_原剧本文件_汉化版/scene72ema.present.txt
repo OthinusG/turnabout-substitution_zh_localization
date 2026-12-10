@@ -1,0 +1,33 @@
+#-version-1
+present
+label top
+bg ts/biologyclassroom
+menu scene72ema
+
+label sheetmusic
+char Ema e=profile
+"这份乐谱签的是{n}「查尔斯·达尔文」……他一定觉得自己{n}是在帮助自然选择"
+"……杀掉受害者……{emu}但这在科学上{n}简直荒谬！他不仅是个{n}该受谴责的人，"
+"还是个{emu}{s}{c900}糟糕透顶的生物学家！{c}"
+
+char apollo hide
+"{c099}（听起来她对后半句更来气……）"
+
+char Ema e=smirks
+"……我想这可以成为你{n}辩护的一个论点，{n}毕竟罪幸懂生物学。"
+goto top
+
+label mice
+char Ema e=profile
+"我年轻的时候想当一名{n}科学调查员，可那时候我{n}特别怕小白鼠。"
+"{euninterested}不过现在我已经克服恐惧了，{n}正在考虑要不要辞掉{n}侦探的工作……"
+
+char apollo hide
+"{c099}（说到工资，{n}我觉得辞不辞都没什么区别……）"
+goto top
+
+label none
+char Ema e=uninterested
+"拜托，法介！我正努力{n}集中精力调查这个现场，"
+"所以别拿无关的事情来烦我……{s}{emu}{sfx/Smack.ogg}要用科学的方式！"
+goto top

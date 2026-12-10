@@ -1,0 +1,10 @@
+#-version-1
+label top
+
+list scene4move
+li 看守所
+showlist
+menu scene4
+
+label 看守所
+script scene3menu

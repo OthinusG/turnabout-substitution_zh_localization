@@ -1,0 +1,97 @@
+#-version-1
+label top
+bg policehq
+
+list scene14fishertalk
+li 茗柏寺 栽户人
+li 你亲眼目睹的事情
+showlist
+menu scene14fisher
+
+label 茗柏寺 栽户人
+char fisher
+"我？我就是个小人物。"
+"你知道吧，小时候，{n}总有那么一份工作{n}是你梦寐以求的？"
+char apollo hide
+"{c099}（那就是：律师，{n}{c900}像成步堂龙一那样的{c}！）"
+char fisher
+"但也总有那么一份工作，你早就知道{n}就算给你一万亿美元{n}你也不会去做。"
+"嗯，我就是干那种活儿的人。"
+"我什么活儿都干过——{n}收垃圾的、扫大街的、{n}刷厕所的，你能想到的都有。"
+"{sfx/Dunnn.ogg}{s}我就是烂活儿界的扛把子！"
+"可活儿{sfx/Smack.ogg}烂，不代表你也得{sfx/Smack.ogg}干得烂！"
+"你得{sfx/Smack.ogg}卖力干，才能{n}对得起自己，{sfx/Smack.ogg}挺得起腰杆！"
+"别抱怨。我总这么跟年轻人说。"
+char fisher e=complaining
+"……不过话说回来，{n}这活儿比别的所有活儿{n}加一块儿还糟。"
+"我干这行当然专业，可这职业{n}净是些{sfx/Dunnn.ogg}{f}糟心事！"
+"{sfx/Bwaaah.ogg}{s}工资是个问题！{n}{sfx/Bwaaah.ogg}{s}环境也是个问题！{n}{sfx/Bwaaah.ogg}{s}还有原灰！"
+"{sfx/Owned.ogg}{s}我可没在抱怨！"
+char apollo hide
+"{c099}（我才没有在逃避现实！）"
+char fisher
+"只是……{n}自从我{sfx/Key.ogg}老婆走了以后……{n}日子就……不好过。"
+char apollo hide
+"{c099}（哦，天哪。{n}最好还是换个话题吧。）"
+setflag shawnofisher
+flag shawnofisher AND whatyouwitnessed wigrevealed
+char nothing
+goto top
+
+label 你亲眼目睹的事情
+char fisher
+"我昨晚值班。{n}负责看守{n}罪幸，你懂吧。"
+char fisher e=boastful
+"我当然知道他是个连环{n}杀手什么的，可守{n}他那间牢房简直是小菜一碟。"
+"因为他几乎一动不动。{n}老是杵在那儿{n}盯着那该死的天花板。"
+"所以我挺放松的，{n}喝喝啤酒，{n}干点儿这种事……"
+char fisher e=complaining
+"……然后原灰就来了。{n}那个该死的原灰。{n}我{sfx/Smack.ogg}跟你说，那小子就是个麻烦！"
+"他身后就是述之，{n}穿着狱警制服，一眼就能看出来。"
+"原灰那个{sfx/Bwaaah.ogg}{s}蠢货告诉我，我们的上司，{n}另一个{sfx/Bwaaah.ogg}{s}蠢货，{n}命令述之，又一个{sfx/Bwaaah.ogg}{s}蠢货，亲自来检查牢房，"
+"所以我只好放他进去，{n}忍气吞声听他叽里呱啦，你懂的。"
+char rhea
+"{sfx/Ding.ogg}你有没有注意到被告{n}有什么可疑的地方？"
+char fisher
+"我当然也起过疑心，{n}但谁能想到那老家伙会开枪呢？"
+"那怪胎死了可不关我的事，{n}这点我清楚得很。"
+"{sfx/Shing.ogg}{f}突然之间，述之拿武器指着罪幸，{n}然后一枪打中了他的额头！{n}{sfx/gunshot.wav}{s}砰！"
+"{sfx/Shing.ogg}{f}然后我还没来得及喊{n}“别拿枪砸我头”，"
+"他就用枪砸了我的头！{n}{sfx/Slash.ogg}{s}砰！"
+"至于后面发生了什么，{n}你只能去问昏迷的我了。"
+"早班警卫报的警，{n}后面的事你们都知道了。"
+char apollo hide
+"所以……就这些了？"
+char fisher
+"{sfx/Bwaaah.ogg}{s}当然不止这些！{n}我可是检方的人，你以为呢？"
+char fisher e=laughing
+pause 100 script
+char fisher
+char apollo hide
+"{c099}（为什么我每次提问都要被教训啊？）"
+setflag whatyouwitnessed
+flag shawnofisher AND whatyouwitnessed wigrevealed
+char nothing
+goto top
+
+label wigrevealed
+noflag deekayandcooffice wigfinallyrevealed
+flag deekayandcooffice wigalreadyrevealed
+label wigfinallyrevealed
+mus
+char apollo hide
+"{c099}（……我看从他嘴里也问不出更多东西了。）"
+char rhea e=surprised
+char rhea hide
+"{sfx/Shing.ogg}{f}啊啊啊啊啊啊啊啊啊啊啊啊啊难道！！！"
+pause 60 script
+char apollo hide
+"呃……{sfx/Ding.ogg}你再说一遍？"
+char Rhea
+"{sfx/Shing.ogg}{f}法介！还记得我们在疯人院{n}地板上找到的那顶假发吗？"
+"我……我想我{sfx/Dunnn.ogg}{f}知道{c900}我在哪儿见过它了{c}！"
+"……{p30}跟我来。"
+script scene15
+label wigalreadyrevealed
+char nothing
+goto top

@@ -1,0 +1,141 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrancewithoutwig
+
+list scene79clooneytalk
+li 心理鉴定报告
+showlist
+menu scene79clooney
+
+
+label 心理鉴定报告
+char hotti
+
+char Rhea
+"剑域凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
+"我们正在调查一桩谋杀案，{n}这份报告至关重要。{n}我们需要罪幸绍平的……"
+"您应该听说过他吧。"
+
+char hotti nametag=Clooney
+"是的是的……这儿来了个{n}小可爱。真可口……嗯，是的……"
+
+char apollo hide
+"请直接回答问题。"
+
+char hotti nametag=Clooney
+"嗯……是的，你们两个很走运……{n}那份报告我正好带在身上。{n}走运，你们两个……通常我只"
+"保留……女性患者的报告。{n}这能帮我……了解她们的问题，{n}而她们也……"
+"向我吐露心声。嗯，是的，{n}我喜欢她们用甜美的嗓音说话……"
+"{epervert}有时候她们会让我……{n}摸——"
+
+{s}
+fg HoldItAnimApollo
+delete
+
+char hotti
+
+char apollo hide
+"{c099}（恶……恶心。）"
+"这些我们很乐意……稍后再听，{n}但现在能把罪幸绍平{n}的报告给我们吗？"
+
+char hotti nametag=Clooney
+"嗯，他啊……唔，唔。算不上{n}‘帅哥’，但我‘发现’他的{n}报告时就立刻知道……"
+"它会……价值连城。{n}嗯，是的……呃呵呵……我可以把它{n}给你们，作为交换……一个吻。"
+
+mus
+char Rhea e=surprised
+"{s}{sfx/Smack.ogg}什么？！"
+
+char apollo hide
+"你、你在开玩笑吧！"
+
+char hotti nametag=Clooney
+"嗯，是的……当然是认真的。{n}{epervert}来吧，小甜心……"
+
+char Rhea e=mad
+"你给我听好了，{n}你这变态鸭嘴兽呕吐物！{n}我知道你根本不是什么‘院长’！"
+"就连这儿的疯子都不会信你！"
+
+char hotti nametag=Clooney
+"是的……嗯，我想我与其说是‘院长’，{n}不如说更像是个……{n}‘病人’。"
+
+char Rhea e=mad
+"废话。总之，你刚才{n}亲口承认偷了女性患者的档案。"
+"你现在没资格谈条件。{n}把报告交出来，不然你就{n}在这儿烂一辈子吧。"
+
+char apollo hide
+"{c099}（政实还真够狠的……{n}不过这家伙确实活该。）"
+
+char hotti nametag=Clooney
+"哦哦……你生气的样子……{n}真带劲。"
+
+char Rhea e=mad
+"我说到做到。你想跟{n}弗莱迪·克鲁格住一间牢房，{n}还是跟杰森·瓦赫住？"
+
+mus 126 - Apollo Justice - Eccentric.ogg
+char hotti nametag=Clooney
+"呃，不不……唔。这就是他的报告。{n}虽然不是我的菜……{n}不过各有所好嘛，唔，唔……"
+"慢慢看吧……我回牢房去了。{n}跟你们聊着聊着……{n}我都兴奋起来了……呃呵呵……"
+
+addev psychprofile
+ev psychprofile name=psychprofile x=185
+char game hide
+nt
+"{sfx/evidence.wav}{c099}心理鉴定报告已收录{n}至法庭档案。"
+delete name=psychprofile
+
+mus
+char nothing fade
+
+char Rhea e=mad
+"……创伤点数+50。"
+
+char apollo hide
+"我受够这帮疯子了。{n}从今往后我只接{n}神志正常的当事人。"
+"总之，我们终于拿到了他真实的{n}心理鉴定报告……看看上面{n}写了什么。……嗯……哦！"
+"这里有东西……"
+mus 148 - Reminiscences.ogg
+set _music_loop 148 - Reminiscences.ogg
+bg bpsart1 fade
+"{sound}{c090}“据其母亲所述，患者的{n}父母曾为他买了一只猫，{n}名叫查尔斯，他对此猫尤为喜爱。”"
+"{sound}{c090}“在一个冬天的周六傍晚，{n}患者带着他的猫过马路时，{n}突然遇到一辆逆行而来的黑色汽车。”"
+bg bpsart2 fade
+"{sound}{c090}“奇怪的是，患者动作迅速{n}避开了车辆，而那只猫却被{n}撞到，没能活下来。”"
+bg bpsart3 fade
+"{sound}{c090}“他的母亲记得曾因他独自{n}带猫出门散步而斥责了他。{n}她还说，当她和丈夫”"
+bg bpsart4 fade
+"{sound}{c090}“在花园里埋葬查尔斯时，{n}她的儿子意外地从卧室{n}目睹了这一幕。”"
+bg bpsart5 fade
+"{sound}{c090}“此事发生后的数日里，{n}患者卧床不起，几乎{n}不与家人说话。”"
+char apollo hide
+"等、等等，所以他提到的{n}“查尔斯”是指……他的猫？"
+
+bg ts/1clooneyprisonasylumentrancewithoutwig
+
+addev charles$
+ev charles$ name=charles x=185
+char game hide
+nt
+"{sfx/evidence.wav}{c099}查尔斯已添加{n}至法庭记录。"
+delete name=charles
+
+char apollo hide
+"总之，这说不定正是{n}我们要找的！"
+
+char Rhea
+"……我不太确定。你看{n}报告结尾那段："
+"“{c090}然而，截至目前，{n}向患者提及此事并未引发预期的反应。{c}”"
+"我们不是第一个试这招的……"
+
+char apollo hide
+"也许吧……可他们当时是想{n}查清他杀人的动机。{n}我们大概是头一个拿这事"
+"来证明他没杀人的……{n}试试也无妨，对吧？"
+
+char Rhea
+"……嗯，说得也是。"
+
+char apollo hide
+"该踏进罪幸绍平的{n}疯狂世界了……"
+
+setflag openScene80
+menu scene79

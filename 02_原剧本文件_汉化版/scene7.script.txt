@@ -1,0 +1,24 @@
+#-version-1
+bg nothing
+mus 
+nt
+"{c090}{center}{type}12月26日{n}剑域凤芝监狱 精神病区{n}罪幸的牢房"
+bg ts/1clooneyprisonasylumcell fade
+pause 60
+char apollo hide
+"{c099}（呃，这地方真瘆人。）"
+"{c099}（其他人运气好点……）"
+sfx /swoop.wav 
+bg aj/kristophcell fade 
+pause 60
+sfx /swoop.wav
+bg ts/1clooneyprisonasylumcell fade
+pause 60
+mus 122 - Apollo Justice - Ema.ogg
+char Ema 
+"好了，舞台交给你们了。"
+"调查我可不帮忙，{n}不过要是发现什么有意思的东西，{n}记得告诉我。"
+char apollo hide
+"{c099}（好，开始吧。）"
+setflag firstclooneyprisonasylum
+script scene7menu

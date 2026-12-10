@@ -1,0 +1,87 @@
+================================================================================
+# 文件：scene7ema.examine.txt（中英对照，共 21 条）
+================================================================================
+
+[scene7ema.examine.txt:14] <对话>
+[原文] "A bullet hole."
+[译文] "一个弹孔。"
+
+[scene7ema.examine.txt:15] <对话>
+[原文] "Looks like Erlenmeyer{n}was shot in the head..."
+[译文] "看来绍平是{n}头部中弹的……"
+
+[scene7ema.examine.txt:17] <对话>
+[原文] "{sfx/Ding.ogg}Clear. Simple. Precise.{n}That's how crime scenes should be."
+[译文] "{sfx/Ding.ogg}干净、利落、精准。{n}犯罪现场就该这样。"
+
+[scene7ema.examine.txt:23] <对话>
+[原文] "Blood... on the wall...{n}and on the prison bed."
+[译文] "血……墙上也有……{n}监狱的床上也是。"
+
+[scene7ema.examine.txt:24] <对话>
+[原文] "There's also a bloody{n}handprint - probably the victim's."
+[译文] "还有一个血手印——{n}大概是受害者留下的。"
+
+[scene7ema.examine.txt:26] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene7ema.examine.txt:27] <对话>
+[原文] "Just a red stain, right? ...Right?"
+[译文] "不就是一摊红色的污渍嘛。……对吧？"
+
+[scene7ema.examine.txt:29] <对话>
+[原文] "Yep.{n}Still, there's something bothering{n}me about this one..."
+[译文] "没错。{n}不过，这处血迹{n}让我有点在意……"
+
+[scene7ema.examine.txt:36] <对话>
+[原文] "{sfx/evidence.wav}{c099}Blood added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}血迹已记入法庭档案。"
+
+[scene7ema.examine.txt:46] <对话>
+[原文] "Blood... on the wall...{n}and on the prison bed."
+[译文] "血……墙上也有……{n}监狱的床上也是。"
+
+[scene7ema.examine.txt:47] <对话>
+[原文] "There's also a bloody{n}handprint - probably the victim's."
+[译文] "还有一个血手印——{n}大概是受害者留下的。"
+
+[scene7ema.examine.txt:49] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene7ema.examine.txt:50] <对话>
+[原文] "Just a red stain, right? ...Right?"
+[译文] "不就是一摊红色的污渍嘛。……对吧？"
+
+[scene7ema.examine.txt:52] <对话>
+[原文] "Yep.{n}Still, there's something bothering{n}me about this one..."
+[译文] "没错。{n}不过，这处血迹{n}让我有点在意……"
+
+[scene7ema.examine.txt:59] <对话>
+[原文] "{sfx/evidence.wav}{c099}Blood added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}血迹已记入法庭档案。"
+
+[scene7ema.examine.txt:69] <对话>
+[原文] "A gun...{sfx/Shock.ogg}The murder weapon!"
+[译文] "一把枪……{sfx/Shock.ogg}是凶器！"
+
+[scene7ema.examine.txt:71] <对话>
+[原文] "{sfx/Ding.ogg}Thank you, Captain Obvious.{n}Brilliant deduction as always."
+[译文] "{sfx/Ding.ogg}多谢提醒啊，福尔摩斯。{n}推理一如既往地精彩。"
+
+[scene7ema.examine.txt:73] <对话>
+[原文] "What else would you use{n}a gun for?{sfx/Smack.ogg} Mushroom hunting?"
+[译文] "枪还能拿来干嘛？{sfx/Smack.ogg}打蘑菇吗？"
+
+[scene7ema.examine.txt:75] <对话>
+[原文] "Haha. Just teasing."
+[译文] "哈哈，开个玩笑。"
+
+[scene7ema.examine.txt:82] <对话>
+[原文] "{sfx/evidence.wav}{c099}Gun added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}手枪已记入法庭档案。"
+
+[scene7ema.examine.txt:92] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

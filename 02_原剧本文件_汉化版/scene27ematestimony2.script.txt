@@ -1,0 +1,316 @@
+#-version-1
+set _list_back_button false
+set wrongevidence 1
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Ema
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+witness
+emo hair name=wc
+"被告人潜入监狱去杀害{n}一名囚犯，肯定{n}有充分的理由。"
+emo mu name=wc
+"还有什么理由比复仇{n}更充分？被害人{n}杀害了他的弟弟。"
+emo uninterested name=wc
+"可罪幸的判决结果{n}比预想的要轻，{n}而且当时述之还是主审法官。"
+emo glasses name=wc
+"所以，他对判决心怀不满，{n}决定亲手{n}执行自己的裁决。"
+mus
+judge
+"你可以开始{n}询问了。"
+witness
+fg Cross-ExaminationAnim fade
+nt
+"{n}{c900}{center}—— 述之的动机 ——"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+label start
+startcourt
+cross ematestimony2
+
+statement ema2A
+witness
+emo hair name=wc
+"被告人潜入监狱去杀害{n}一名囚犯，肯定{n}有充分的理由。"
+
+statement ema2B
+witness
+emo mu name=wc
+"还有什么理由比复仇{n}更充分？被害人{n}杀害了他的弟弟。"
+
+statement ema2C
+witness
+emo uninterested name=wc
+"可罪幸的判决结果{n}比预想的要轻，{n}而且当时述之还是主审法官。"
+
+statement ema2D
+witness
+emo glasses name=wc
+"所以，他对判决心怀不满，{n}决定亲手{n}执行自己的裁决。"
+endcross
+
+label comments
+helper
+emo aide name=hc
+"这么说，罪幸的旧账{n}又找上法官了。"
+set _speaking dc
+"动机倒是说得通。"
+helper
+emo aideserious name=hc
+"但这根本不是真正的动机！"
+set _speaking dc
+"没错。"
+helper
+emo aide name=hc
+"而且他跑去监狱的{n}真正动机，咱们已经查清楚了！"
+"那就赶紧{n}出示吧！"
+goto start
+
+label press ema2A
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"可我们并不知道他{n}就是真凶啊！"
+scrollwitness
+"没错，但他毕竟潜入了{n}监狱。这个事实{n}本身就说明了一切。"
+"再说了，要不然他干嘛要{n}偷偷溜进监狱？"
+scrolldefense
+emo normal name=dc
+"这个嘛……"
+prosecutor
+"除非你有证据撑腰，{n}否则这个问题想都别想回答{n}。"
+resume
+
+label press ema2B
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+"被告的弟弟就是{n}卓佳·述之，对吧？"
+scrollwitness
+emo normal name=wc
+"是的。"
+scrollprosecutor
+"我私下里认识他，请允许我{n}说一句：表面上{n}审判长和卓佳经常吵架，"
+"可他们感情很深，{n}关系非常好。"
+judge
+"兄弟姐妹大多都是这样。"
+prosecutor
+emo serious name=pc
+"弟弟被谋杀，被告{n}悲痛欲绝。他为此寄给我的信，我{n}还留着。"
+judge
+emo thinking name=jc
+"我明白了……"
+prosecutor
+emo serious name=pc
+"{sfx/Key.ogg}{f}我们谈这件事的{n}内容，我也全都记下来了。"
+helper
+emo aide name=hc
+"她是不是有点神经质啊？"
+prosecutor
+"{sfx/Key.ogg}{f}另外，我还录下了电话{n}录音，他在里面说{n}要是这世上没有"
+"罪幸这个人，{n}世界会更美好。"
+defense
+emo sweats name=dc
+"我想大家都听明白了！"
+set _speaking dc
+"{c099}（……感觉她好像早就知道会有这场审判，{n}而且为此准备了{n}一辈子似的。）"
+judge
+"我相信任何一个哥哥姐姐{n}处在被告的境地，{n}都会有同样的感受。"
+witness
+emo uninterested name=wc
+"可被告是一名法官，{n}情况就大不一样了。"
+resume
+
+label press ema2C
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo normal name=dc
+"为什么被害人{n}只被判了轻罪？"
+scrollwitness
+emo profile name=wc
+"嗯，因为辩护律师{n}证明了他{sfx/Key.ogg}{f}精神错乱。"
+scrolldefense
+"所以问题就变成了：我们该{n}因为他的精神障碍{n}就杀了他吗？"
+scrollprosecutor
+"这可能是你或者普通人{n}会有的想法，但{n}述之和被害人关系亲近。"
+emo serious name=pc
+"如果有人在你眼前{n}谋杀了你的家人……"
+"真有人那么做了，难道你{n}不会不惜一切代价{n}想要复仇吗？"
+scrolldefense
+emo handsondesk name=dc
+"{sfx/Ding.ogg}{f}！"
+set _speaking dc
+"{c099}（难道这就是她认为{n}述之有罪的原因吗？）"
+"{c099}（现在那不重要。）"
+"{c099}（重要的是，{n}无论如何，审判长都绝不会{n}夺走他人的生命！）"
+"{c099}（……{p30}现在我只要证明这一点就行了。）"
+resume
+
+label press ema2D
+fg HoldItAnimApollo
+pause 5 script
+scrolldefense
+emo thinking name=dc
+"像被告这样的老人，{n}为什么会突然决定{n}当起义警英雄来呢？"
+scrollprosecutor
+"你是在暗示被告的年龄{n}意味着他不太可能{n}是罪犯，"
+"但事实恰恰相反！正因为他{n}年纪大了，就算被抓也{n}没什么可失去的。"
+emo serious name=pc
+"再说了，他也不是突然{n}自发地改变的。"
+"像失去挚爱这种{n}情感创伤，{n}是会改变一个人的……"
+defense
+set _speaking dc
+"{c099}（她把心理学都扯进来了，{n}这方面我可说不过她。）"
+"{c099}（但我能用来打败她的{n}是……证据。）"
+resume
+
+label letter ema2A
+mus
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"被告进凤芝监狱确实有{n}正当理由……{n}{f}但{f}那{sfx/Shing.ogg}{f}绝不是为了杀人！"
+set _speaking dc
+"{c099}（这是唯一的办法了……{n}我必须这么做！）"
+"{c099}（直秤会把我的论点{n}撕得粉碎，但陪审团{n}说不定会相信我……）"
+scrollwitness
+emo glasses name=wc
+"那他另一个动机是什么？"
+scrolldefense
+emo normal name=dc
+"昨天我和述之谈话时，{n}他告诉了我一件非常{n}有意思的事……"
+delete
+script scene28
+
+label none
+is wrongevidence 1 wrongevidence1
+is wrongevidence 2 wrongevidence2
+is wrongevidence 3 wrongevidence3
+
+label wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo objects name=dc
+"{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+judge
+emo shocked name=jc
+"……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+"……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+"像这种事……在本法庭上{n}简直前所未闻！"
+"你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+defense
+emo confident name=dc
+"对吧？对吧？"
+judge
+emo sarcastic name=jc
+"……{sfx/oops.wav}那当然是不可能的。"
+"在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我的自尊心……好痛……）"
+is penalty 0 gameover
+set wrongevidence 2
+clear
+goto start
+
+label wrongevidence2
+fg ObjectionAnimApollo
+pause 5 script
+judge
+emo serious name=jc
+"{sfx/Dunnn.ogg}{s}惩罚！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo objects name=dc
+"{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+judge
+"但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+defense
+set _speaking dc
+"{c099}（实际上……还真被他说中了……）"
+judge
+emo sarcastic name=jc
+"所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+"你该感谢我才对。"
+defense
+emo sheepish name=dc
+"谢谢您，审判长。"
+set _speaking dc
+"{c099}（虽然我现在就已经够尴尬的了……）"
+is penalty 0 gameover
+set wrongevidence 3
+clear
+goto start
+
+label wrongevidence3
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+"……"
+emo sheepish name=dc
+"{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+judge
+"……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+is penalty 0 gameover
+set wrongevidence 1
+clear
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

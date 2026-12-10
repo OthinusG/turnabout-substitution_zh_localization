@@ -1,0 +1,39 @@
+================================================================================
+# 文件：scene41.script.txt（中英对照，共 9 条）
+================================================================================
+
+[scene41.script.txt:19] <对话>
+[原文] "If there was one Fisher doing{n}one thing, and one Fisher{n}doing another thing..."
+[译文] "如果一个茗柏寺在做{n}一件事，而另一个茗柏寺{n}在做另一件事……"
+
+[scene41.script.txt:24] <对话>
+[原文] "...Then there {epointing}had to be{n}{sfx/Dunnn.ogg}{f}{s 20 20}{c900}two Fishers{c} that night !!"
+[译文] "……那那天晚上{epointing}就必然有{n}{sfx/Dunnn.ogg}{f}{s 20 20}{c900}两个茗柏寺{c}！！"
+
+[scene41.script.txt:28] <对话>
+[原文] "That's {sfx/Bwaaah.ogg}{s 15 15}impossible!{n}There is only one Shawn O. Fisher!"
+[译文] "那{sfx/Bwaaah.ogg}{s 15 15}不可能！{n}茗柏寺栽户人只有一个！"
+
+[scene41.script.txt:36] <对话>
+[原文] "It is the {s 5 5}only way for{n}{f}both testimonies to be true!"
+[译文] "这是{s 5 5}唯一的解释，{n}{f}只有这样，两份证词才都说得通！"
+
+[scene41.script.txt:39] <对话>
+[原文] "Fine. If you're so confident in this{n}little theory of yours, let's{n}see you prove it."
+[译文] "好吧。既然你对这个{n}小理论这么有信心，那就{n}让我看看你怎么证明。"
+
+[scene41.script.txt:40] <对话>
+[原文] "Tell us {f}{c900}who{c} the other Fisher was,{n}and give us {f}{c900}evidence{c} he{n}was there that night!"
+[译文] "告诉我们另一个茗柏寺{f}{c900}是谁{c}，{n}再拿出他那天晚上在场的{n}{f}{c900}证据{c}！"
+
+[scene41.script.txt:42] <对话>
+[原文] "First let's see that evidence...{n}What proves there were{n}two Fishers?"
+[译文] "先来看看证据……{n}什么能证明有{n}两个茗柏寺？"
+
+[scene41.script.txt:52] <对话>
+[原文] "All right, so who{n}was the person?"
+[译文] "那好，那个人{n}到底是谁？"
+
+[scene41.script.txt:58] <对话>
+[原文] "All right, so who{n}was the person?"
+[译文] "那好，那个人{n}到底是谁？"

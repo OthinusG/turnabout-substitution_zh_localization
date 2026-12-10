@@ -1,0 +1,41 @@
+#-version-1
+label top
+bg policehq
+
+examine
+region 15 60 10 50 detective
+region 120 50 10 25 captain
+region 160 50 15 17 bluebadger
+menu scene70
+
+label detective
+char apollo hide
+"这帮刑警肯定为这案子{n}忙得团团转。"
+"……{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
+char nothing
+goto top
+
+label captain
+char apollo hide
+"所以我在想，今天该不会{n}又是个假人吧……"
+char Chief hide
+"喂、喂！别戳我啊！"
+char apollo hide
+"啊、啊！抱歉，我还以为……{n}算了。那你不用那个假人了？"
+char Chief hide
+"呃，也不全是……{n}他正跟我岳母{n}吃早午餐呢！"
+char apollo hide
+"……{n}{c099}（人偶去吃早午餐了，{n}但笨蛋就在我眼前。）"
+goto top
+
+label bluebadger
+char apollo hide
+"逮捕君，警察局的吉祥物，{n}真相与正义的守护者。"
+"这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

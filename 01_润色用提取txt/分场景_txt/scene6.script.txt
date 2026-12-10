@@ -1,0 +1,107 @@
+================================================================================
+# 文件：scene6.script.txt（中英对照，共 26 条）
+================================================================================
+
+[scene6.script.txt:5] <对话>
+[原文] "{c090}{center}{type}December 26{n}Clooney Prison's Asylum"
+[译文] "{c090}{center}{type}12月26日{n}剑域凤芝监狱 精神病区"
+
+[scene6.script.txt:9] <对话>
+[原文] "Wow. This is an asylum alright."
+[译文] "哇。还真不愧是精神病区啊。"
+
+[scene6.script.txt:11] <对话>
+[原文] "Yeah..."
+[译文] "是啊……"
+
+[scene6.script.txt:13] <对话>
+[原文] "It's a prison...{n}scientifically speaking."
+[译文] "这里是监狱……{n}从科学角度来说。"
+
+[scene6.script.txt:14] <对话>
+[原文] "After all, these patients{n}are {sfx/Key.ogg}{c900}murderers{c}."
+[译文] "毕竟，这里的病人{n}个个都是{sfx/Key.ogg}{c900}杀人犯{c}。"
+
+[scene6.script.txt:18] <对话>
+[原文] "Hey, Ema."
+[译文] "嘿，宝月警官。"
+
+[scene6.script.txt:21] <对话>
+[原文] "Hey, kids."
+[译文] "哟，小鬼们。"
+
+[scene6.script.txt:23] <对话>
+[原文] "...Speaking of kids, {sfx/Key.ogg}where is Trucy?"
+[译文] "……说到小鬼，{sfx/Key.ogg}美贯人呢？"
+
+[scene6.script.txt:25] <对话>
+[原文] "She... she's not in the{n}country at the moment."
+[译文] "她……她现在不在国内。"
+
+[scene6.script.txt:27] <对话>
+[原文] "{sfx/Ding.ogg}Apollo, do you know this woman?"
+[译文] "{sfx/Ding.ogg}法介，你认识这位女士？"
+
+[scene6.script.txt:29] <对话>
+[原文] "Hmph. I see."
+[译文] "哼，我明白了。"
+
+[scene6.script.txt:30] <对话>
+[原文] "You might not want to bring your{n}girlfriend to a crime scene."
+[译文] "你最好别把女朋友{n}带到犯罪现场来。"
+
+[scene6.script.txt:32] <对话>
+[原文] "{sfx/Shock.ogg}{s}Girlfriend ?! {sfx/Smack.ogg}Nonononononono{p5}{next}"
+[译文] "{sfx/Shock.ogg}{s}女朋友？！{sfx/Smack.ogg}不不不不不不{p5}{next}"
+
+[scene6.script.txt:34] <对话>
+[原文] "It tends to be rather bloody,{n}and they're not that useful anyway."
+[译文] "这里通常血腥得很，{n}她们来了也帮不上什么忙。"
+
+[scene6.script.txt:36] <对话>
+[原文] "{sfx/Smack.ogg}But{p5}{next}"
+[译文] "{sfx/Smack.ogg}可是{p5}{next}"
+
+[scene6.script.txt:38] <对话>
+[原文] "{sfx/Ding.ogg}Apollo. Let me handle this."
+[译文] "{sfx/Ding.ogg}法介，让我来。"
+
+[scene6.script.txt:40] <对话>
+[原文] "I'll have you know, Miss... Ema..."
+[译文] "宝月……茜……小姐……"
+
+[scene6.script.txt:42] <对话>
+[原文] "{sfx/Smack.ogg}That's Miss Skye to you."
+[译文] "{sfx/Smack.ogg}请叫我宝月小姐。"
+
+[scene6.script.txt:44] <对话>
+[原文] "Miss Skye, that I'm a funeral{n}director. I even arranged the{n}burial of my own brother."
+[译文] "宝月小姐，我可是干殡葬的。{n}我亲兄弟的葬礼{n}都是我一手操办的。"
+
+[scene6.script.txt:46] <对话>
+[原文] "Death no longer scares me.{n}Blood?"
+[译文] "死亡早就吓不倒我了。{n}至于血？"
+
+[scene6.script.txt:48] <对话>
+[原文] "It's just a red stain."
+[译文] "不过是一摊红色的污渍罢了。"
+
+[scene6.script.txt:51] <对话>
+[原文] "But that's not very{n}scientific, is it?"
+[译文] "可这也太不{n}科学了吧？"
+
+[scene6.script.txt:53] <对话>
+[原文] "Yeah, about that..."
+[译文] "是啊，说到这个……"
+
+[scene6.script.txt:55] <对话>
+[原文] "You're his attorney?"
+[译文] "你就是他的律师？"
+
+[scene6.script.txt:57] <对话>
+[原文] "{sfx/Ding.ogg}Sure. Come with me."
+[译文] "{sfx/Ding.ogg}没错。跟我来。"
+
+[scene6.script.txt:58] <对话>
+[原文] "But you'd better lab coat up,{n}'cause this is gonna be legendary!"
+[译文] "不过你最好把白大褂穿上，{n}接下来可有得瞧了！"

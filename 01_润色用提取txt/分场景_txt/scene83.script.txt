@@ -1,0 +1,87 @@
+================================================================================
+# 文件：scene83.script.txt（中英对照，共 21 条）
+================================================================================
+
+[scene83.script.txt:8] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 8 8}I called Detective Ema Skye to{n}the stand!{p30} Where is she?!"
+[译文] "{sfx /Smack.ogg}{f}{s 8 8}我传唤了刑警宝月茜{n}出庭作证！{p30}她人呢？！"
+
+[scene83.script.txt:11] <对话>
+[原文] "{sfx /Ding.ogg}{f}Sorry, hombres,{scrollwitness}{enormal}{sfx /Ding.ogg}{f} but your{n}princesa is in another{n}castillo."
+[译文] "{sfx /Ding.ogg}{f}抱歉了，老兄，{enormal}{sfx /Ding.ogg}{f}你们的{n}公主殿下这会儿在另一座{n}城堡里呢。"
+
+[scene83.script.txt:15] <对话>
+[原文] "{sfx /Key.ogg}{f}Jake Marshall?"
+[译文] "{sfx /Key.ogg}{f}罪门恭介？"
+
+[scene83.script.txt:18] <对话>
+[原文] "{sfx /Ding.ogg}{ethinking-nobrac}{f}The former Chief of Police?"
+[译文] "{sfx /Ding.ogg}{ethinking-nobrac}{f}前警察局长？"
+
+[scene83.script.txt:21] <对话>
+[原文] "{witness}{enormal}It's {sfx /Key.ogg}{f}{c900}Deputy Marshall{c}...{n}{p60}at least for now."
+[译文] "{enormal}是{sfx /Key.ogg}{f}{c900}罪门副警长{c}……{n}{p60}至少目前是。"
+
+[scene83.script.txt:24] <对话>
+[原文] "{prosecutor}...Detective Marshall."
+[译文] "……罪门刑警。"
+
+[scene83.script.txt:27] <对话>
+[原文] "{witness}{enormal}I suppose that'll work, too."
+[译文] "{enormal}这么叫也行。"
+
+[scene83.script.txt:30] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}{f}So where's Detective Skye?"
+[译文] "{sfx /Ding.ogg}{f}那宝月刑警人呢？"
+
+[scene83.script.txt:33] <对话>
+[原文] "{witness}{enormal}Bambina is busy with some other work,{n}and all the other deputies are{n}tied up for the time being."
+[译文] "{enormal}小丫头忙着别的活呢，{n}其他副手眼下也都{n}抽不开身。"
+
+[scene83.script.txt:35] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}The ol' dogs came and wrangled{n}me back up, and stuck me in the middle{n}of this rodeo."
+[译文] "{emad}{sfx/gunshot2.wav}那帮老家伙把我{n}拽了回来，扔进这场{n}闹剧里了。"
+
+[scene83.script.txt:37] <对话>
+[原文] "{witness}{enormal}Not like I have much better to{n}do 'round these parts now.{n}{p30}Or 'round any parts."
+[译文] "{enormal}反正我眼下在附近{n}也找不到什么更好的差事。{n}{p30}到哪儿都一样。"
+
+[scene83.script.txt:40] <对话>
+[原文] "{prosecutor}Considering your past, I doubt{n}that they'd select you of{n}all people to fill in."
+[译文] "就凭你的过去，我怀疑{n}他们怎么挑也{n}轮不到你来顶替。"
+
+[scene83.script.txt:43] <对话>
+[原文] "{witness}{emad}Considering {f}your past, I doubt{n}they'd pick you to prospect{n}this mine,"
+[译文] "{emad}就凭{f}你的过去，我怀疑{n}他们也不会挑你来开采{n}这座矿，"
+
+[scene83.script.txt:44] <对话>
+[原文] "but you don't see me{n}makin' a big fuss of it."
+[译文] "可你也没见我{n}为这事大吵大闹吧。"
+
+[scene83.script.txt:47] <对话>
+[原文] "{prosecutor}{sfx /Shock.ogg}{f}{s 10 10}!!"
+[译文] "{sfx /Shock.ogg}{f}{s 10 10}!!"
+
+[scene83.script.txt:50] <对话>
+[原文] "{witness}{enormal}I know the case."
+[译文] "{enormal}这案子我清楚。"
+
+[scene83.script.txt:51] <对话>
+[原文] "I can guarantee at the end of the day {n}that desperado in the defendant's{n}chair will be riding into the sunset..."
+[译文] "我敢打包票，到最后被告席上那个{n}亡命之徒准会骑着马{n}消失在夕阳里……"
+
+[scene83.script.txt:54] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}{f}The last he'll ever see."
+[译文] "{emad}{sfx/gunshot2.wav}{f}那是他最后一次见到太阳。"
+
+[scene83.script.txt:57] <对话>
+[原文] "{prosecutor}...{p30}Fine.{n}Testify about why the defendant is{n}guilty!"
+[译文] "……{p30}好吧。{n}那就作证，说说被告为什么有罪！"
+
+[scene83.script.txt:60] <对话>
+[原文] "{witness}{enormal}You got it, Jessie."
+[译文] "{enormal}没问题，老姐。"
+
+[scene83.script.txt:66] <对话>
+[原文] "{n}{center}{c900}--It Had to be Him, Pardner--"
+[译文] "{n}{center}{c900}——肯定是他干的，老兄——"

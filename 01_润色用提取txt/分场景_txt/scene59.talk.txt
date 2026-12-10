@@ -1,0 +1,271 @@
+================================================================================
+# 文件：scene59.talk.txt（中英对照，共 67 条）
+================================================================================
+
+[scene59.talk.txt:6] <选项·无result同步原标签>
+[原文] li Erlenmeyer's location
+[译文] li 罪幸的下落
+
+[scene59.talk.txt:7] <选项·无result同步原标签>
+[原文] li Your first trial
+[译文] li 你的第一次审判
+
+[scene59.talk.txt:8] <选项·无result同步原标签>
+[原文] li Your father
+[译文] li 关于你的父亲
+
+[scene59.talk.txt:14] <对话>
+[原文] "Well, Miss Wits, you would be more{n}likely to know Erlenmeyer's location{n}than I:"
+[译文] "安挞番小姐，比起我，{n}你更有可能知道罪幸的下落吧？"
+
+[scene59.talk.txt:15] <对话>
+[原文] "after all, you were a witness in the{n}trial, were you not?"
+[译文] "安挞番小姐，比起我，{n}你更有可能知道罪幸的下落吧："
+
+[scene59.talk.txt:17] <对话>
+[原文] "Sadly, though, I have no idea.{n}If I did know, I would've told{n}the police,"
+[译文] "遗憾的是，我毫无头绪。{n}如果我知道的话，早就告诉{n}警察了。"
+
+[scene59.talk.txt:18] <对话>
+[原文] "but it isn't as if he ever{n}said in court where he would go{n}if he escaped from prison."
+[译文] "毕竟他在法庭上也没说过{n}越狱后会逃去哪里。"
+
+[scene59.talk.txt:19] <对话>
+[原文] "Really, he didn't really say{n}anything of use."
+[译文] "真的，他压根没说什么{n}有用的话。"
+
+[scene59.talk.txt:20] <对话>
+[原文] "And besides, I've tried to{n}forget that trial as{n}much as possible -"
+[译文] "再说，我也在尽量{n}忘掉那场审判——"
+
+[scene59.talk.txt:21] <对话>
+[原文] "it was far from the happiest{n}time of my life."
+[译文] "那绝对算不上我人生中{n}最开心的时光。"
+
+[scene59.talk.txt:23] <对话>
+[原文] "That is true, but I've{n}been wondering."
+[译文] "这倒也是，不过我一直{n}在想一件事。"
+
+[scene59.talk.txt:25] <对话>
+[原文] "What if he was trying to tell the{n}court something, but no one{n}understood what he was saying?"
+[译文] "如果他当时是想告诉法庭某件事，{n}只是没人听懂他在说什么呢？"
+
+[scene59.talk.txt:26] <对话>
+[原文] "Erlenmeyer is certainly a{n}fascinating case:"
+[译文] "罪幸无疑是个{n}极具吸引力的案例："
+
+[scene59.talk.txt:27] <对话>
+[原文] "His madness makes him obsess{n}over a few small details and ignore{n}what is readily apparent."
+[译文] "他的疯狂让他执着于{n}几个小细节，却忽视了{n}显而易见的事实。"
+
+[scene59.talk.txt:28] <对话>
+[原文] "Maybe those details are related{n}to his early life, somehow?"
+[译文] "也许这些细节和他早年的{n}生活有什么联系？"
+
+[scene59.talk.txt:29] <对话>
+[原文] "Looking at his statements, you{n}can see that he's repeating himself..."
+[译文] "看看他的证词，你就会{n}发现他一直在重复同样的话……"
+
+[scene59.talk.txt:30] <对话>
+[原文] "Even though whatever he's saying{n}is completely intelligible."
+[译文] "尽管他说的话完全{n}能让人听得懂。"
+
+[scene59.talk.txt:31] <对话>
+[原文] "If I had to offer my guess,{n}I'd say he knew exactly where{n}he wanted to go if he escaped."
+[译文] "依我看，{n}他肯定非常清楚{n}自己越狱后要去哪里。"
+
+[scene59.talk.txt:32] <对话>
+[原文] "And wherever that is, he'll{n}be there not because the police{n}won't be able to find him,"
+[译文] "不管那是什么地方，他去那里{n}并不是因为警察找不到他，"
+
+[scene59.talk.txt:33] <对话>
+[原文] "but because in his mind, he{n}couldn't possibly go anywhere else."
+[译文] "而是因为在他心里，{n}除了那里他别无去处。"
+
+[scene59.talk.txt:35] <对话>
+[原文] "But we already know he's very good{n}at hiding and keeping himself alive."
+[译文] "可我们都知道他很擅长{n}隐蔽和保命。"
+
+[scene59.talk.txt:36] <对话>
+[原文] "Don't you think he's probably{n}somewhere out in the countryside{n}by now?"
+[译文] "你不觉得他现在{n}很可能躲在乡下的{n}某个地方吗？"
+
+[scene59.talk.txt:38] <对话>
+[原文] "Well, yes, he easily could be.{n}It all depends on how you think{n}his mind works."
+[译文] "嗯，是啊，确实很容易这样想。{n}这完全取决于你怎么看待{n}他的思维方式。"
+
+[scene59.talk.txt:39] <对话>
+[原文] "Does he have the unrelenting{n}strength of the mindless animal..."
+[译文] "他到底是有着那种毫无理智的{n}野兽般不屈的韧性……"
+
+[scene59.talk.txt:40] <对话>
+[原文] "Or the complex weakness{n}of the human being?"
+[译文] "还是说，他也有身为人类{n}那复杂脆弱的一面？"
+
+[scene59.talk.txt:41] <对话>
+[原文] "That distinction could place{n}him in very different locations."
+[译文] "这两者的区别，会让他{n}藏身的地方截然不同。"
+
+[scene59.talk.txt:49] <对话>
+[原文] "Well, I certainly didn't expect{n}that my first trial would happen the{n}way it did."
+[译文] "唉，我哪想得到{n}我的第一次审判会是这样{n}收场的。"
+
+[scene59.talk.txt:50] <对话>
+[原文] "After all, I prepared for it{n}twenty-four hours a day,"
+[译文] "毕竟我一天二十四小时{n}都在为这一天做准备，"
+
+[scene59.talk.txt:51] <对话>
+[原文] "reading every detail about{n}the case and talking in{n}front of the mirror."
+[译文] "我读遍了案件的每一个细节，{n}还对着镜子{n}练习讲话。"
+
+[scene59.talk.txt:52] <对话>
+[原文] "I hate being unprepared for{n}situations like this, because I'm{n}expected to be"
+[译文] "我最怕的就是{n}毫无准备地上阵，毕竟大家都指望我"
+
+[scene59.talk.txt:53] <对话>
+[原文] "highly professional and good{n}at what I do."
+[译文] "拿出十足的专业水准，{n}把工作干得漂亮。"
+
+[scene59.talk.txt:55] <对话>
+[原文] "I know what you mean. I'm much{n}like that myself."
+[译文] "我懂你的意思。我自己{n}也是这样。"
+
+[scene59.talk.txt:57] <对话>
+[原文] "I wish I could be prepared,{n}but it always seems like I get{n}my cases the day"
+[译文] "我也想做好准备，{n}但好像我总是在开庭的{n}前一天才接到案子，"
+
+[scene59.talk.txt:58] <对话>
+[原文] "before they go to trial, and I{n}always end up winging it."
+[译文] "所以每次都只能{n}临场发挥。"
+
+[scene59.talk.txt:60] <对话>
+[原文] "But then, when I walked into{n}the wrong courtroom,{n}I felt a sudden rush."
+[译文] "可后来，当我走进{n}错误的法庭时，{n}我突然感到一阵冲动。"
+
+[scene59.talk.txt:62] <对话>
+[原文] "I wasn't sure what to do in that{n}unexpected situation, so I...{p40}{n}improvised."
+[译文] "碰上那种突发状况，{n}我实在不知道该怎么办，所以……{p40}{n}就即兴发挥了。"
+
+[scene59.talk.txt:63] <对话>
+[原文] "Once I was in the judge's chair, I{n}wasn't thinking ahead anymore- I{n}was just focused on the case at hand."
+[译文] "可后来，我走进{n}法庭时才发现走错了，{n}心里突然涌起一股冲动。"
+
+[scene59.talk.txt:64] <对话>
+[原文] "I might have made some mistakes,{n}but that's all behind me."
+[译文] "我可能犯了些错，{n}不过都过去了。"
+
+[scene59.talk.txt:66] <对话>
+[原文] "I have to admit, being a judge{n}is even harder than I thought."
+[译文] "我得承认，当法官{n}比我想象的难多了。"
+
+[scene59.talk.txt:67] <对话>
+[原文] "There are two or three people{n}shouting nonsense at each other,"
+[译文] "也许我犯了些错，{n}但都过去了。"
+
+[scene59.talk.txt:68] <对话>
+[原文] "and it's up to me to make{n}sure that they're actually making{n}progress on the case."
+[译文] "我得承认，当法官{n}比我想象的难多了。"
+
+[scene59.talk.txt:69] <对话>
+[原文] "Otherwise, the case degenerates{n}into hurling insults and before you{n}know it the defense and the"
+[译文] "不然案子就会变成{n}互相人身攻击，不知不觉间，{n}辩护方和"
+
+[scene59.talk.txt:70] <对话>
+[原文] "prosecution are just arguing over{n}who is a bimbo and who is a foolish{n}fool and nothing gets done."
+[译文] "检方只顾着吵{n}谁是草包、谁是蠢中之蠢，{n}正事一点没干。"
+
+[scene59.talk.txt:72] <对话>
+[原文] "I thought you did pretty well{n}for your first time, actually."
+[译文] "说真的，第一次能做到这样，{n}我觉得你表现相当不错了。"
+
+[scene59.talk.txt:74] <对话>
+[原文] "Well, er, thank you...{p25} I think you{n}did well too."
+[译文] "检方只顾着争{p25}谁是草包、谁是蠢货中的蠢货，{n}正事一点没干。"
+
+[scene59.talk.txt:76] <对话>
+[原文] "{sfx/oops.wav}But that wasn't my first trial..."
+[译文] "说真的，作为第一次，{sfx/oops.wav}我觉得你表现得相当不错了。"
+
+[scene59.talk.txt:84] <对话>
+[原文] "I don't suppose that you'll be{n}the one to judge the Chief Justice{n}for what he's done?"
+[译文] "我想，首席法官的案子，{n}应该不会交给你来审吧？"
+
+[scene59.talk.txt:86] <对话>
+[原文] "Certainly not. Now that he's been{n}arrested, his investigation has been{n}transferred to the"
+[译文] "当然不会。他既然已经被捕，{n}案件的调查权就已经移交给了"
+
+[scene59.talk.txt:87] <对话>
+[原文] "federal government, a sign{n}that they're looking closely into the{n}matter."
+[译文] "联邦政府。这也说明{n}他们正盯着这个案子不放。"
+
+[scene59.talk.txt:88] <对话>
+[原文] "I don't think it would slip by{n}if I was the one to rule in his{n}case,"
+[译文] "考虑到明显的利益冲突，{n}要是我来审他的案子，"
+
+[scene59.talk.txt:89] <对话>
+[原文] "considering the obvious conflict{n}of interest."
+[译文] "我想怎么也说不过去。"
+
+[scene59.talk.txt:91] <对话>
+[原文] "{sfx/shock.ogg}{s}But that isn't fair at all."
+[译文] "{sfx/shock.ogg}{s}但这根本就不公平。"
+
+[scene59.talk.txt:92] <对话>
+[原文] "Judge Chambers's brother was{n}killed by Erlenmeyer, and he{n}was allowed to judge his case!"
+[译文] "述之审判长的弟弟{n}死在罪幸手里，可他居然{n}还能审罪幸的案子！"
+
+[scene59.talk.txt:94] <对话>
+[原文] "You assume that our government{n}is much more altruistic than it{n}actually is."
+[译文] "你把我们的政府想得{n}太高尚了，事实可不是这样。"
+
+[scene59.talk.txt:95] <对话>
+[原文] "In that case, the government's goal{n}was to ensure that Erlenmeyer{n}received the maximum sentence."
+[译文] "那个案子里，政府的目标{n}就是确保罪幸{n}被判最高刑罚。"
+
+[scene59.talk.txt:96] <对话>
+[原文] "The interests of Chambers{n}and the federal government{n}were in complete harmony."
+[译文] "述之和联邦政府的{n}利益完全一致。"
+
+[scene59.talk.txt:97] <对话>
+[原文] "Plus, Chambers had sympathy from{n}the public, giving them even more{n}leeway to bend the rules."
+[译文] "再加上述之赢得了公众的同情，{n}他们破坏起规则来就更放得开了。"
+
+[scene59.talk.txt:98] <对话>
+[原文] "But here, they would fear that I{n}would tamper with evidence or direct{n}the trial in such a way"
+[译文] "可这个案子不一样。他们怕我{n}篡改证据、操控审判走向，"
+
+[scene59.talk.txt:99] <对话>
+[原文] "that it would get my father{n}out of trouble."
+[译文] "好让我父亲{n}脱罪。"
+
+[scene59.talk.txt:100] <对话>
+[原文] "Perhaps they're right-"
+[译文] "也许他们没想错——"
+
+[scene59.talk.txt:101] <对话>
+[原文] "I do really want my father to be{n}found innocent, and I would do{n}anything to make it happen."
+[译文] "我确实巴不得我父亲{n}被判无罪。为了这个，{n}我什么都愿意做。"
+
+[scene59.talk.txt:102] <对话>
+[原文] "He's the greatest man who ever{n}lived, and I can't imagine that he{n}would have broken the law."
+[译文] "他是世上最伟大的人，{n}我实在无法想象他{n}会去违法。"
+
+[scene59.talk.txt:104] <对话>
+[原文] "What about the evidence that was{n}presented in the trial? Surely{n}you can't doubt that."
+[译文] "那法庭上出示的{n}证据呢？这个你总没法{n}怀疑吧。"
+
+[scene59.talk.txt:106] <对话>
+[原文] "I suppose...{p30} I'm not really sure.{n}I realize that what he did was illegal,{n}but...{p30} I'm sure he did"
+[译文] "我想……{p30}我也说不准。{n}我知道他做的事违法，{n}可是……{p30}我敢肯定他这么做"
+
+[scene59.talk.txt:107] <对话>
+[原文] "it for the greater good!"
+[译文] "这都是为了更崇高的利益！"
+
+[scene59.talk.txt:108] <对话>
+[原文] "He sacrificed himself for the{n}cause of truth, just like Socrates."
+[译文] "他为真理的事业牺牲了自己，{n}就像苏格拉底一样。"
+
+[scene59.talk.txt:109] <对话>
+[原文] "It's the only explanation I can{n}come up with. No, it's the only one{n}that makes sense."
+[译文] "这是我能想到的{n}唯一解释。不，是唯一{n}说得通的解释。"

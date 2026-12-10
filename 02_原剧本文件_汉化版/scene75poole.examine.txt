@@ -1,0 +1,70 @@
+#-version-1
+label top
+bg ts/2cemeterycrimescenewithoutcar
+
+examine
+region 427 144 43 48 carTracks
+region 152 108 17 23 graveA
+region 322 68 74 56 graveB
+region 299 61 21 26 graveC
+region 294 89 33 47 ArthurGrave
+region 477 161 29 31 body
+menu scene75poole
+
+label carTracks
+char apollo hide
+"{c099}（雪地上的这些脚印一直延伸到{n}尸体旁边……我想毫无疑问他是"
+"{c099}这样死的。但脚印好多……{n}他反复碾压述之吗？……他一定是个"
+"{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+"{c099}……他为什么不移动尸体？{n}我想他是被警报催促，时间紧迫……）"
+goto top
+
+label graveA
+char apollo hide
+"「此处长眠达斯汀·杜威恩，{n}只因座位不够。」"
+char Rhea 
+"……好吧，确实如此。"
+goto top
+
+label graveB
+char apollo hide
+"哦，这个有首诗……"
+mus
+"{c090}解放你的身体与灵魂，{n}展开你有力的翅膀，{n}攀登最高的山峰，"
+"{c090}将你的双脚踢向空中。{n}你现在可以永生，{n}或者回到这片大地，"
+"{c090}除非你觉得{n}现在这地方挺不错！』"
+"……我还以为会是{n}什么又蠢又好笑的东西。"
+char Rhea
+"这个墓地总让我觉得{n}哪里不对劲，可我{n}一直说不清楚。"
+mus 145 - Turnabout Substitution - Jessica Poole - To the Bitter End.ogg
+set _music_loop 145 - Turnabout Substitution - Jessica Poole - To the Bitter Endloop.ogg
+goto top
+
+label graveC
+char apollo hide
+""述  复雷...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+"来世会更好。’"
+"{c099}（……自我提醒：确保我被埋的墓地{n}不是基于笑话的。）"
+char Rhea e=smiling2
+"小王，你要是知道搞笑墓碑{n}比普通墓碑贵多少，准得吓一跳。"
+goto top
+
+label ArthurGrave
+char apollo hide
+"{c099}（让我看看这块墓碑上的双关语……{n}『此处长眠……{sfx/Key.ogg}{c900}述之 卓佳{c}。』"
+"{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+"{c099}？如果是的话，{n}他为什么非得深更半夜来？"
+"{c099}越来越奇怪了……）"
+goto top
+
+label body
+char apollo hide
+"{c099}（审判长的人形轮廓，用粉笔画着。{n}我知道警方需要保护犯罪现场"
+"{c099}，他们不能就把尸体留在这儿，可还是……{n}我不喜欢这样。这不断提醒着他的死……"
+"{c099}就像他再次被杀了一样。）"
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

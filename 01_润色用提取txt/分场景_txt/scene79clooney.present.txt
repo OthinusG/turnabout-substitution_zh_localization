@@ -1,0 +1,54 @@
+================================================================================
+# 文件：scene79clooney.present.txt（无英文原版，仅汉化文本，共 17 条）
+================================================================================
+
+[scene79clooney.present.txt:10] <对话>
+[译文] "嗯……对……有意思的{n}眼镜……{n}她穿白大褂吗？"
+
+[scene79clooney.present.txt:13] <对话>
+[译文] "对、对啊！你怎么知道？"
+
+[scene79clooney.present.txt:16] <对话>
+[译文] "嗯……当然。科学家嘛，{n}科学家……科学家总是{n}很性感，没错……"
+
+[scene79clooney.present.txt:17] <对话>
+[译文] "我倒不介意她{epervert}在我身上{n}做点实验，没错……"
+
+[scene79clooney.present.txt:20] <对话>
+[译文] "……我就知道他疯了，{n}但还没疯到找死。"
+
+[scene79clooney.present.txt:26] <对话>
+[译文] "啊，这位……嗯，没错……{n}她几天前来过这儿，{n}没错……"
+
+[scene79clooney.present.txt:29] <对话>
+[译文] "毫无疑问，是为了{n}法官的审判。"
+
+[scene79clooney.present.txt:32] <对话>
+[译文] "这女人嘴皮子真厉害……{n}没错……我敢说{n}她{epervert}别的地方也很厉害。"
+
+[scene79clooney.present.txt:35] <对话>
+[译文] "呃——恶心……{n}{c099}（等等，什么？）"
+
+[scene79clooney.present.txt:41] <对话>
+[译文] "……不，从、从来没……{n}从来没找过那种……"
+
+[scene79clooney.present.txt:44] <对话>
+[译文] "{s}{sfx/Smack.ogg}什——什么？！”
+
+[scene79clooney.present.txt:47] <对话>
+[译文] "……好吧，也许吧……"
+
+[scene79clooney.present.txt:50] <对话>
+[译文] "……这还差不多。"
+
+[scene79clooney.present.txt:53] <对话>
+[译文] "嘘！咱俩私下说……{n}绝对没有。"
+
+[scene79clooney.present.txt:60] <对话>
+[译文] "你觉得这个怎么样？"
+
+[scene79clooney.present.txt:63] <对话>
+[译文] "嗯……我不喜欢，不……{n}我更喜欢{epervert}有女人味的类型，{n}{p30}{enormal}你懂我意思吧……"
+
+[scene79clooney.present.txt:66] <对话>
+[译文] "{s}{sfx/Smack.ogg}那根本不是女人！！！"

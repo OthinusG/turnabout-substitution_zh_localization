@@ -1,0 +1,49 @@
+#-version-1
+label top
+mus
+bg aj\detentioncenter
+
+flag repeatScene65 skipIntro
+nt
+"{c090}{center}{type}12月28日{n}看守所{n}会客室"
+char Guard hide
+"他来了。希望{n}你们带了{n}疯话翻译词典。"
+char apollo hide
+"谢谢……"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer fade e=squinting
+char apollo hide
+"{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸 绍平……）"
+nt
+"{center}……"
+"{center}…… …… ……"
+"{center}……"
+char erlenmeyer
+"{f}王泥喜……{f}法介。"
+char apollo hide
+"{p25}{delay3}是、是的……？"
+char erlenmeyer
+"你怎么把……你{n}{f}{sfx\oops.wav}奶奶也带来了？"
+char Rhea hide
+"他刚才是不是……嫌我老？"
+char apollo hide
+"{c099}（他、他在说什么啊？）"
+char Rhea hide
+"小王，快说我漂亮！"
+char apollo hide
+"呃，罪幸先生……"
+delete name=window
+char Rhea e=mad
+"{sfx\Smack.ogg}{s}快说我漂亮！"
+char apollo hide
+"好好好，你最漂亮了！！{n}现在让我和罪幸{n}单独谈一会儿……"
+"{c099}（记下来：回头查查安挞番{n}是不是反社会人格。）"
+setflag repeatScene65
+mus 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain So.ogg
+set _music_loop 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain Soloop.ogg
+menu scene65erlenmeyer
+
+label skipIntro
+mus 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain So.ogg
+set _music_loop 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain Soloop.ogg
+menu scene65erlenmeyer

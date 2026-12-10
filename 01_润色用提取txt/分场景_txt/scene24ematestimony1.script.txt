@@ -1,0 +1,735 @@
+================================================================================
+# 文件：scene24ematestimony1.script.txt（中英对照，共 183 条）
+================================================================================
+
+[scene24ematestimony1.script.txt:16] <对话>
+[原文] "We found the defendant{n}unconscious in the{n}victim's prison cell."
+[译文] "我们在被害者的牢房里{n}发现了昏迷不醒的被告。"
+
+[scene24ematestimony1.script.txt:17] <对话>
+[原文] "A gun was next to Chambers{n}when we found him."
+[译文] "我们发现述之时，{n}他旁边有一把枪。"
+
+[scene24ematestimony1.script.txt:19] <对话>
+[原文] "We later proved this gun{n}was the murder weapon."
+[译文] "之后我们证明了这把枪{n}就是凶器。"
+
+[scene24ematestimony1.script.txt:21] <对话>
+[原文] "We know Erlenmeyer is not alive,{n}even if we don't have his body."
+[译文] "虽然没找到罪幸的尸体，{n}但我们已经确认他死了。"
+
+[scene24ematestimony1.script.txt:23] <对话>
+[原文] "The bullet discovered at{n}the scene indicates he was{n}shot in the forehead."
+[译文] "现场发现的子弹{n}表明他是{n}额头中枪。"
+
+[scene24ematestimony1.script.txt:24] <对话>
+[原文] "We also found traces of blood{n}on both the wall and bed."
+[译文] "我们还在墙上和床上{n}都发现了血迹。"
+
+[scene24ematestimony1.script.txt:26] <对话>
+[原文] "Genetic testing established{n}that it was the victim's blood."
+[译文] "基因检测确认了{n}那是被害者的血液。"
+
+[scene24ematestimony1.script.txt:28] <对话>
+[原文] "The evidence and testimony{n}all pointed at Chambers,{n}so we had to arrest him."
+[译文] "证据和证词{n}都指向述之，{n}所以我们只好逮捕了他。"
+
+[scene24ematestimony1.script.txt:31] <对话>
+[原文] "Thank you. That testimony{n}was very informative."
+[译文] "谢谢。这份证词{n}信息量很大。"
+
+[scene24ematestimony1.script.txt:32] <对话>
+[原文] "Now, Mr. Justice, you may{n}begin your cross-examination."
+[译文] "那么，王泥喜律师，{n}你可以开始询问了。"
+
+[scene24ematestimony1.script.txt:36] <对话>
+[原文] "{n}{c900}{center}-- Why Arrest Chambers? --"
+[译文] "{n}{c900}{center}——为什么逮捕述之——"
+
+[scene24ematestimony1.script.txt:45] <对话>
+[原文] "We found the defendant{n}unconscious in the{n}victim's prison cell."
+[译文] "我们在被害者的牢房里{n}发现了昏迷不醒的被告。"
+
+[scene24ematestimony1.script.txt:49] <对话>
+[原文] "A gun was next to Chambers{n}when we found him."
+[译文] "我们发现述之时，{n}他旁边有一把枪。"
+
+[scene24ematestimony1.script.txt:54] <对话>
+[原文] "We later proved this gun{n}was the murder weapon."
+[译文] "之后我们证明了这把枪{n}就是凶器。"
+
+[scene24ematestimony1.script.txt:59] <对话>
+[原文] "We know Erlenmeyer is not alive,{n}even if we don't have his body."
+[译文] "虽然没找到罪幸的尸体，{n}但我们已经确认他死了。"
+
+[scene24ematestimony1.script.txt:64] <对话>
+[原文] "The bullet discovered at{n}the scene indicates he was{n}shot in the forehead."
+[译文] "现场发现的子弹{n}表明他是{n}额头中枪。"
+
+[scene24ematestimony1.script.txt:68] <对话>
+[原文] "We also found traces of blood{n}on both the wall and bed."
+[译文] "我们还在墙上和床上{n}都发现了血迹。"
+
+[scene24ematestimony1.script.txt:73] <对话>
+[原文] "Genetic testing established{n}that it was the victim's blood."
+[译文] "基因检测确认了{n}那是被害者的血液。"
+
+[scene24ematestimony1.script.txt:77] <对话>
+[原文] "The evidence and testimony{n}all pointed at Chambers,{n}so we had to arrest him."
+[译文] "证据和证词{n}都指向述之，{n}所以我们只好逮捕了他。"
+
+[scene24ematestimony1.script.txt:84] <对话>
+[原文] "There's so much evidence{n}against Chambers..."
+[译文] "对述之不利的证据{n}也太多了……"
+
+[scene24ematestimony1.script.txt:87] <对话>
+[原文] "It may be an uphill battle,{n}but it's worth it!"
+[译文] "这可能是一场硬仗，{n}但值得一打！"
+
+[scene24ematestimony1.script.txt:89] <对话>
+[原文] "Yeah, you're right."
+[译文] "嗯，你说得对。"
+
+[scene24ematestimony1.script.txt:92] <对话>
+[原文] "The testimony just lists the{n}bare evidence found. This is{n}the prosecutor's basic argument!"
+[译文] "这份证词只是罗列了{n}发现的现有证据。这就是{n}检方的基本论点！"
+
+[scene24ematestimony1.script.txt:93] <对话>
+[原文] "If you can't crack this,{n}we're already sunk!"
+[译文] "要是连这个都攻不破，{n}那我们就输定了！"
+
+[scene24ematestimony1.script.txt:95] <对话>
+[原文] "Ugh..."
+[译文] "唔……"
+
+[scene24ematestimony1.script.txt:98] <对话>
+[原文] "{sfx/Ding.ogg}{f}Oh, don't worry!{n}I'm sure you can do it.{n}Just try your best!"
+[译文] "{sfx/Ding.ogg}{f}哦，别担心！{n}我相信你一定行的。{n}尽力而为吧！"
+
+[scene24ematestimony1.script.txt:105] <对话>
+[原文] "Wasn't there someone{n}else, Mr. Fisher,{n}in that cell, too?"
+[译文] "茗柏寺先生，{n}那个牢房里不是{n}还有其他人吗？"
+
+[scene24ematestimony1.script.txt:109] <对话>
+[原文] "Are you trying to pin the blame{n}on him? You must be desperate{n}if you're doing that already."
+[译文] "你是想把罪名{n}推到他头上？这么快就急着嫁祸于人，{n}看来你是真走投无路了啊。"
+
+[scene24ematestimony1.script.txt:112] <对话>
+[原文] "Well..."
+[译文] "这个嘛……"
+
+[scene24ematestimony1.script.txt:114] <对话>
+[原文] "Either way, you're going to{n}need evidence if you{n}want to accuse someone."
+[译文] "总之，你要想{n}指控谁，{n}就得拿出证据来。"
+
+[scene24ematestimony1.script.txt:116] <对话>
+[原文] "Do you have evidence, Mr.Justice?"
+[译文] "你有证据吗，王泥喜先生？"
+
+[scene24ematestimony1.script.txt:119] <对话>
+[原文] "N-{sfx/oops.wav}No..."
+[译文] "没、{sfx/oops.wav}没有……"
+
+[scene24ematestimony1.script.txt:121] <对话>
+[原文] "Evidence is essential. You will{n}need to use it effectively{n}if you wish to advance."
+[译文] "证据可是关键。你要想让{n}审理继续下去，就得{n}把它用到位。"
+
+[scene24ematestimony1.script.txt:124] <对话>
+[原文] "I-I already know that..."
+[译文] "我、我当然知道……"
+
+[scene24ematestimony1.script.txt:127] <对话>
+[原文] "Well it sure didn't seem that way."
+[译文] "哼，一点都看不出来。"
+
+[scene24ematestimony1.script.txt:129] <对话>
+[原文] "In any case, the important{n}piece of information here is{n}that the defendant was"
+[译文] "总之，这里的关键{n}情报是——{n}被告人当时"
+
+[scene24ematestimony1.script.txt:130] <对话>
+[原文] "apprehended at the crime{n}scene. Ms. Skye, what else{n}did you find there?"
+[译文] "是在案发现场被捕的。{n}宝月小姐，你在那里{n}还发现了什么？"
+
+[scene24ematestimony1.script.txt:137] <对话>
+[原文] "Can anyone confirm this?"
+[译文] "有人能证实这一点吗？"
+
+[scene24ematestimony1.script.txt:140] <对话>
+[原文] "Just... {sfx/Ding.ogg}{f}the entire investigation team!"
+[译文] "还不就是……{sfx/Ding.ogg}{f}整个搜查小组嘛！"
+
+[scene24ematestimony1.script.txt:142] <对话>
+[原文] "...Oh. But what if someone planted{n}the gun to frame Chambers?"
+[译文] "……哦。可要是有人为了陷害述之，{n}把枪放在那儿栽赃呢？"
+
+[scene24ematestimony1.script.txt:147] <对话>
+[原文] "If you'd done your homework,{n}you'd know the defendant brought{n}the gun with him, Antennas!"
+[译文] "你要是做过功课，{n}就该知道那把枪是被告人自己带来的，{n}天线头！"
+
+[scene24ematestimony1.script.txt:148] <对话>
+[原文] "I have two witnesses to confirm this."
+[译文] "我有两名证人可以证实。"
+
+[scene24ematestimony1.script.txt:151] <对话>
+[原文] "Uh..."
+[译文] "呃……"
+
+[scene24ematestimony1.script.txt:154] <对话>
+[原文] "Oh, and {sfx/Ding.ogg}{f}thanks for letting me{n}bring that tidbit to light."
+[译文] "哦对了，{sfx/Ding.ogg}{f}还得谢谢你给我机会{n}把这个小细节公之于众啊。"
+
+[scene24ematestimony1.script.txt:157] <对话>
+[原文] "{sfx/oops.wav}..."
+[译文] "{sfx/oops.wav}……"
+
+[scene24ematestimony1.script.txt:160] <对话>
+[原文] "Hey, who would want to{n}frame Chambers anyway?"
+[译文] "话说回来，到底谁会想{n}陷害述之呢？"
+
+[scene24ematestimony1.script.txt:162] <对话>
+[原文] "Well, we don't know anyone{n}with a personal motive."
+[译文] "嗯，我们不知道有谁{n}有个人动机。"
+
+[scene24ematestimony1.script.txt:163] <对话>
+[原文] "In all likelihood, it would be a judge.{n}With Chambers out of the way--{p20}{next}"
+[译文] "十有八九，是个法官。{n}只要除掉了述之——{p20}{next}"
+
+[scene24ematestimony1.script.txt:166] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 30 30}GUILTY!"
+[译文] "{sfx/Bwaaah.ogg}{s 30 30}有罪！"
+
+[scene24ematestimony1.script.txt:169] <对话>
+[原文] "{sfx/Shock.ogg}{s 15 15}Wha--{p20}{next}"
+[译文] "{sfx/Shock.ogg}{s 15 15}什——{p20}{next}"
+
+[scene24ematestimony1.script.txt:172] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 30 30}Guilty! Guilty! {sfx/Gavel.ogg}{f}Guilty!{n}Guilty! {sfx/Owned.ogg}{f}Guilty!"
+[译文] "{sfx/Bwaaah.ogg}{s 30 30}有罪！有罪！{sfx/Gavel.ogg}{f}有罪！{n}有罪！{sfx/Owned.ogg}{f}有罪！"
+
+[scene24ematestimony1.script.txt:175] <对话>
+[原文] "{sfx/Shock.ogg}{s 15 15}Y-Your Honor!!{p20}{next}"
+[译文] "{sfx/Shock.ogg}{s 15 15}审、审判长！！{p20}{next}"
+
+[scene24ematestimony1.script.txt:177] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}I'm innocent! {sfx/Bwaaah.ogg}{s 30 30}INNOCENT!{n}{sfx/Smack.ogg}{s 10 10}Why doesn't anyone believe me?{n}{sfx/Bwaaah.ogg}{s 30 30}Innocent!"
+[译文] "{sfx/Smack.ogg}{s 10 10}我是无辜的！{sfx/Bwaaah.ogg}{s 30 30}无辜的！{n}{sfx/Smack.ogg}{s 10 10}为什么没人相信我？{n}{sfx/Bwaaah.ogg}{s 30 30}无辜的！"
+
+[scene24ematestimony1.script.txt:180] <对话>
+[原文] "Your Honor, it's okay!{n}I'm not accusing you!!"
+[译文] "审判长，冷静！{n}我不是在指控您！！"
+
+[scene24ematestimony1.script.txt:182] <对话>
+[原文] "...{sfx/oops.wav}Good. Never mind then."
+[译文] "……{sfx/oops.wav}很好。那就没事了。"
+
+[scene24ematestimony1.script.txt:185] <对话>
+[原文] "Well looking at judges, we{n}know Chambers is innocent, and{n}that guy obviously didn't do it."
+[译文] "嗯，法官里挨个看的话，{n}述之是无辜的，{n}而那位先生显然也不是凶手。"
+
+[scene24ematestimony1.script.txt:187] <对话>
+[原文] "But that only leaves..."
+[译文] "可这么一来，就只剩……"
+
+[scene24ematestimony1.script.txt:190] <对话>
+[原文] "{sfx/Key.ogg}{f}{c900}Paul Strings{c}."
+[译文] "{sfx/Key.ogg}{f}{c900}高旋草 宗先{c}。"
+
+[scene24ematestimony1.script.txt:192] <对话>
+[原文] "But he's the Chief Justice, meaning{n}it would help Chambers to{n}frame Strings, not the opposite..."
+[译文] "可他是首席法官啊。也就是说，{n}要帮述之脱罪，就得把高旋草拖下水，{n}而不是反过来……"
+
+[scene24ematestimony1.script.txt:193] <对话>
+[原文] "Let's just focus on this{n}testimony for now."
+[译文] "总之，先盯紧{n}这份证言吧。"
+
+[scene24ematestimony1.script.txt:200] <对话>
+[原文] "How did you come to this{n}conclusion... {esheepish}{sfx/Key.ogg}{f}scientifically?
+[译文] "你是如何得出这个结论的... {n}{esheepish}{sfx/Key.ogg}{f}从科学角度来说?
+
+[scene24ematestimony1.script.txt:203] <对话>
+[原文] "The gun was fired twice."
+[译文] "手枪开了两枪。"
+
+[scene24ematestimony1.script.txt:204] <对话>
+[原文] "Since the murderer missed the{n}first shot, we compared the bullet{n}found at the scene of the crime"
+[译文] "凶手第一枪打偏了，{n}所以我们把现场找到的子弹"
+
+[scene24ematestimony1.script.txt:205] <对话>
+[原文] "with a test shot from the gun.{n}Scientifically speaking...{n}{esmirks}{sfx/Ding.ogg}{f}it was a perfect match!"
+[译文] "和这把枪的试射子弹做了比对。{n}从科学上讲……{n}{esmirks}{sfx/Ding.ogg}{f}两者完全一致！"
+
+[scene24ematestimony1.script.txt:207] <对话>
+[原文] "Proving that gun is{n}indeed the murder weapon."
+[译文] "这就证明，那把枪{n}就是凶器。"
+
+[scene24ematestimony1.script.txt:210] <对话>
+[原文] "But how do you know the{n}victim was really shot that night?"
+[译文] "可你怎么确定{n}被害人真是那晚被枪杀的？"
+
+[scene24ematestimony1.script.txt:217] <对话>
+[原文] "How did the killer dispose{n}of the victim's body?"
+[译文] "凶手又是怎么处理{n}被害人尸体的？"
+
+[scene24ematestimony1.script.txt:221] <对话>
+[原文] "Weren't you listening?{n}{sfx/Dunnn.ogg}{s 10 10}We haven't found the corpse yet!{n}There's no way of knowing."
+[译文] "你没在听吗？{n}{sfx/Dunnn.ogg}{s 10 10}尸体都还没找到！{n}根本无从知晓。"
+
+[scene24ematestimony1.script.txt:224] <对话>
+[原文] "I was asking for Ms. Skye's {sfx/Key.ogg}{f}{c900}opinion{c}."
+[译文] "我是在问宝月小姐的{sfx/Key.ogg}{f}{c900}看法{c}。"
+
+[scene24ematestimony1.script.txt:226] <对话>
+[原文] "Objection overruled.{n}Please give your opinion{n}on this matter, Detective."
+[译文] "反对无效。{n}就此事说说你的看法，{n}刑警。"
+
+[scene24ematestimony1.script.txt:230] <对话>
+[原文] "Is there really any place{n}for conjecture and opinions{n}in a court of law?"
+[译文] "法庭之上，真的容得下{n}臆测和看法{n}吗？"
+
+[scene24ematestimony1.script.txt:233] <对话>
+[原文] "Actually, in this case, {sfx/Bwaaah.ogg}{s 20 20}there is!"
+[译文] "其实，本案之中，{sfx/Bwaaah.ogg}{s 20 20}容得下！"
+
+[scene24ematestimony1.script.txt:235] <对话>
+[原文] "{sfx/Shock.ogg}{s 20 20}!"
+[译文] "{sfx/Shock.ogg}{s 20 20}！"
+
+[scene24ematestimony1.script.txt:238] <对话>
+[原文] "... Uh... I mean... if you have{n}absolutely no idea where the body is,"
+[译文] "……呃……我是说……既然你们{n}连尸体在哪儿都完全不知道，"
+
+[scene24ematestimony1.script.txt:239] <对话>
+[原文] "you have a big hole in your {n}argument..."
+[译文] "你们的论证有一个{n}大漏洞……"
+
+[scene24ematestimony1.script.txt:243] <对话>
+[原文] "{c099}(I don't know which is more pathetic...{n}the fact that we were so surprised{n}that he enforced his authority,"
+[译文] "{c099}（真不知道哪边更可悲……{n}是我们对他行使权威{n}这件事如此惊讶，"
+
+[scene24ematestimony1.script.txt:244] <对话>
+[原文] "{c099}(or that he felt obligated{n}to justify it...)"
+[译文] "{c099}（还是他觉得有义务{n}为之辩解……）"
+
+[scene24ematestimony1.script.txt:247] <对话>
+[原文] "Well, Clooney Prison{n}isn't that big."
+[译文] "嗯，剑域凤芝{n}监狱并不大。"
+
+[scene24ematestimony1.script.txt:248] <对话>
+[原文] "If the body was kept there,{n}I'm sure we would've{n}found it by now."
+[译文] "如果尸体藏在那里，{n}我相信我们现在{n}早就找到了。"
+
+[scene24ematestimony1.script.txt:250] <对话>
+[原文] "However, the prison is surrounded{n}by a deep, dense forest."
+[译文] "不过，监狱周围是{n}一片幽深茂密的森林。"
+
+[scene24ematestimony1.script.txt:251] <对话>
+[原文] "It would be natural to{n}conceal a corpse there."
+[译文] "把尸体藏在那儿{n}是很自然的想法。"
+
+[scene24ematestimony1.script.txt:255] <对话>
+[原文] "{c099}(So the corpse is in the forest{n}surrounding Clooney Prison...{n}Does that make sense?)"
+[译文] "{c099}（所以尸体在剑域凤芝监狱{n}周围的森林里……{n}这合理吗？）"
+
+[scene24ematestimony1.script.txt:257] <选项·无result同步原标签>
+[原文] li Of course!
+[译文] li 当然!
+
+[scene24ematestimony1.script.txt:258] <选项·无result同步原标签>
+[原文] li Not really...
+[译文] li 不太可能……
+
+[scene24ematestimony1.script.txt:264] <对话>
+[原文] "{c099}(Yeah... it does seem{n}natural to do that.)"
+[译文] "{c099}（嗯……这么做{n}似乎确实很自然。）"
+
+[scene24ematestimony1.script.txt:269] <对话>
+[原文] "Actually, it may have been{n}natural to hide the{n}corpse in the forest."
+[译文] "实际上，把尸体藏在{n}森林里或许{n}是很自然的想法。"
+
+[scene24ematestimony1.script.txt:270] <对话>
+[原文] "However, if that were{n}the case, there would be a{n}big {f}{sfx/Key.ogg}{c900}contradiction{c}."
+[译文] "但是，如果真是那样，{n}就会产生一个{n}重大的{f}{sfx/Key.ogg}{c900}矛盾{c}。"
+
+[scene24ematestimony1.script.txt:272] <对话>
+[原文] "And just what does it contradict?"
+[译文] "那它又和什么矛盾呢？"
+
+[scene24ematestimony1.script.txt:274] <选项·无result同步原标签>
+[原文] li The evidence
+[译文] li 证据
+
+[scene24ematestimony1.script.txt:275] <选项·无result同步原标签>
+[原文] li Your testimony
+[译文] li 你的证词
+
+[scene24ematestimony1.script.txt:280] <对话>
+[原文] "The evidence! What else?"
+[译文] "证据！不然还能是什么？"
+
+[scene24ematestimony1.script.txt:283] <对话>
+[原文] "Oh really? Then may I{n}see this evidence?"
+[译文] "哦，是吗？那么我能{n}看看这份证据吗？"
+
+[scene24ematestimony1.script.txt:294] <对话>
+[原文] "The testimony! {edocument}You believe the{n}defendant disposed of the{n}victim's body in the"
+[译文] "证言！{edocument}你认为被告{n}将被害人的尸体{n}处理在了"
+
+[scene24ematestimony1.script.txt:295] <对话>
+[原文] "forest surrounding Clooney's{n}Prison, correct?"
+[译文] "剑域凤芝监狱周围的{n}森林里，对吗？"
+
+[scene24ematestimony1.script.txt:298] <对话>
+[原文] "She was clear enough."
+[译文] "她说得够清楚了。"
+
+[scene24ematestimony1.script.txt:301] <对话>
+[原文] "And where was the defendant found?"
+[译文] "那么被告又是在哪里被发现的？"
+
+[scene24ematestimony1.script.txt:304] <对话>
+[原文] "In the victim's prison cell."
+[译文] "在被害人的牢房里。"
+
+[scene24ematestimony1.script.txt:306] <对话>
+[原文] "{sfx/Shock.ogg}{s 20 20}!"
+[译文] "{sfx/Shock.ogg}{s 20 20}！"
+
+[scene24ematestimony1.script.txt:311] <对话>
+[原文] "Now, why would the murderer{n}{sfx/Dunnn.ogg}{s}{c900}return{c} to the scene of the{n}crime?! To get caught?"
+[译文] "那么，凶手为什么要{n}{sfx/Dunnn.ogg}{s}{c900}返回{c}犯罪现场？！{n}是想被抓吗？"
+
+[scene24ematestimony1.script.txt:314] <对话>
+[原文] "{sfx/Slash.ogg}{s 20 20}!!!"
+[译文] "{sfx/Slash.ogg}{s 20 20}！！！"
+
+[scene24ematestimony1.script.txt:317] <对话>
+[原文] "But that's not the only{n}contradiction, Ms. Skye."
+[译文] "但这还不是唯一的{n}矛盾，宝月小姐。"
+
+[scene24ematestimony1.script.txt:319] <对话>
+[原文] "What?!"
+[译文] "什么？！"
+
+[scene24ematestimony1.script.txt:322] <对话>
+[原文] "Seeing the defendant isn't exactly{n}the strongest man around, I think{n}it is safe to assume that"
+[译文] "考虑到被告并非身强力壮之人，{n}可以合理推断，"
+
+[scene24ematestimony1.script.txt:323] <对话>
+[原文] "if he were the murderer,{n}he would've dragged -- not{n}carried -- the victim away."
+[译文] "如果他是凶手，{n}他应该是把被害人拖走——而不是{n}抱走的。"
+
+[scene24ematestimony1.script.txt:326] <对话>
+[原文] "That seems reasonable.{n}But what's your point?"
+[译文] "听起来合情合理。{n}可你到底想说什么？"
+
+[scene24ematestimony1.script.txt:330] <对话>
+[原文] "It contradicts {sfx/Shing.ogg}{f}this{n}piece of evidence...!"
+[译文] "这和{sfx/Shing.ogg}{f}这份{n}证据相矛盾……！"
+
+[scene24ematestimony1.script.txt:341] <对话>
+[原文] "How can you know if the{n}victim's body is missing?"
+[译文] "既然受害人的尸体不见了，{n}你们又是怎么知道的？"
+
+[scene24ematestimony1.script.txt:343] <对话>
+[原文] "With the bullet's location."
+[译文] "关键在子弹的位置。"
+
+[scene24ematestimony1.script.txt:345] <对话>
+[原文] "Could you please clarify?"
+[译文] "能请你详细说明一下吗？"
+
+[scene24ematestimony1.script.txt:348] <对话>
+[原文] "Well, looking at the bullet's{n}location and assuming the victim{n}was standing at the time,"
+[译文] "嗯，根据子弹的位置，{n}再假设当时受害人{n}是站着的，"
+
+[scene24ematestimony1.script.txt:349] <对话>
+[原文] "Chambers had to be aiming{n}at his forehead when{n}he fired the gun."
+[译文] "述之开枪时，{n}瞄准的必然是{n}他的额头。"
+
+[scene24ematestimony1.script.txt:355] <对话>
+[原文] "But that bullet missed!{n}This is nothing but conjecture."
+[译文] "可那颗子弹打偏了！{n}这不过是推测而已。"
+
+[scene24ematestimony1.script.txt:357] <对话>
+[原文] "While we don't have the bullet{n}from the victim, this is the{n}only explanation that fits."
+[译文] "虽然我们没找到{n}受害人体内的子弹，但这已经是{n}唯一合理的解释了。"
+
+[scene24ematestimony1.script.txt:360] <对话>
+[原文] "But that's not even everything!"
+[译文] "但这还不是全部！"
+
+[scene24ematestimony1.script.txt:367] <对话>
+[原文] "What if the blood was{n}present before the murder?"
+[译文] "如果血迹在案发前{n}就已经存在了呢？"
+
+[scene24ematestimony1.script.txt:369] <对话>
+[原文] "Scientifically speaking,{n}it couldn't have been."
+[译文] "从科学上讲，{n}那不可能。"
+
+[scene24ematestimony1.script.txt:370] <对话>
+[原文] "First of all, the guards{n}would've noticed it."
+[译文] "首先，警卫{n}肯定会注意到。"
+
+[scene24ematestimony1.script.txt:376] <对话>
+[原文] "You can't prove that!{n}Humans aren't perfect."
+[译文] "你证明不了的！{n}人又不是完美的。"
+
+[scene24ematestimony1.script.txt:379] <对话>
+[原文] "{sfx/Ding.ogg}{f}I wasn't finished. The other reason is{n}that the blood hadn't completely{n}dried yet when we got to the scene."
+[译文] "{sfx/Ding.ogg}{f}我还没说完。另一个原因是，{n}我们赶到现场时，{n}血迹还没有完全干透。"
+
+[scene24ematestimony1.script.txt:382] <对话>
+[原文] "...{sfx/oops.wav}Oh."
+[译文] "……{sfx/oops.wav}哦。"
+
+[scene24ematestimony1.script.txt:385] <对话>
+[原文] "Win by KO."
+[译文] "彻底击倒，完胜。"
+
+[scene24ematestimony1.script.txt:389] <对话>
+[原文] "{c099}(So much for that theory...)"
+[译文] "{c099}（看来那个理论是行不通了……）"
+
+[scene24ematestimony1.script.txt:397] <对话>
+[原文] "Genetic testing?"
+[译文] "基因检测？"
+
+[scene24ematestimony1.script.txt:400] <对话>
+[原文] "Yep. We had a sample{n}of Erlenmeyer's blood."
+[译文] "是的。我们有{n}罪幸的血样。"
+
+[scene24ematestimony1.script.txt:402] <对话>
+[原文] "We compared it with the{n}blood in the cell, and{n}it was a perfect match!"
+[译文] "我们把它和牢房里的血迹{n}做了比对，{n}结果完全一致！"
+
+[scene24ematestimony1.script.txt:404] <对话>
+[原文] "Even more proof of what{n}happened in that cell."
+[译文] "这进一步证明了{n}那间牢房里发生过什么。"
+
+[scene24ematestimony1.script.txt:407] <对话>
+[原文] "Taking everything into account..."
+[译文] "综合所有情况来看……"
+
+[scene24ematestimony1.script.txt:414] <对话>
+[原文] "Was the witness testimony{n}that big of a deal?"
+[译文] "目击证词真有{n}那么重要吗？"
+
+[scene24ematestimony1.script.txt:417] <对话>
+[原文] "Considering it's {sfx/Key.ogg}{f}{c900}conclusive{c}... Yes."
+[译文] "考虑到它是{sfx/Key.ogg}{f}{c900}决定性的{c}……是的。"
+
+[scene24ematestimony1.script.txt:420] <对话>
+[原文] "And the first thing that happened{n}when we arrived at Clooney's Prison{n}was the witness accusing Chambers!"
+[译文] "再说，我们一到凤芝监狱，{n}第一件事就是目击者{n}指控述之！"
+
+[scene24ematestimony1.script.txt:423] <对话>
+[原文] "What if the accusation influenced{n}the subsequent investigation?"
+[译文] "万一这项指控影响了{n}后续的调查呢？"
+
+[scene24ematestimony1.script.txt:425] <对话>
+[原文] "Apollo, we collected all{n}the evidence at the scene."
+[译文] "法介，现场的所有证据{n}我们都收集齐了。"
+
+[scene24ematestimony1.script.txt:426] <对话>
+[原文] "No matter how you look{n}at it, it points to the{n}defendant, doesn't it?"
+[译文] "不管你怎么看，{n}证据都指向{n}被告，不是吗？"
+
+[scene24ematestimony1.script.txt:430] <对话>
+[原文] "{c099}(I hate to admit it, but yes...)"
+[译文] "{c099}（虽然不想承认，但确实是这样……）"
+
+[scene24ematestimony1.script.txt:442] <对话>
+[原文] "Although there was blood inside{n}the victim's cell, there was{n}no blood in the hallway!"
+[译文] "被害人的牢房里明明有血迹，{n}走廊上却{n}一滴都没有！"
+
+[scene24ematestimony1.script.txt:444] <对话>
+[原文] "{sfx/Dunnn.ogg}{s 20 20}How do you explain that, Ms. Skye?"
+[译文] "{sfx/Dunnn.ogg}{s 20 20}这一点你作何解释，宝月小姐？"
+
+[scene24ematestimony1.script.txt:447] <对话>
+[原文] "Well... uh...{n}scientifically speaking..."
+[译文] "嗯……呃……{n}从科学上讲……"
+
+[scene24ematestimony1.script.txt:452] <对话>
+[原文] "Hmph. All you proved was that the{n}witness's assumption was wrong."
+[译文] "哼。你只不过证明了{n}目击者的推测是错的。"
+
+[scene24ematestimony1.script.txt:453] <对话>
+[原文] "There's still plenty of evidence{n}that points to the defendant!"
+[译文] "可仍然有大量证据{n}指向被告！"
+
+[scene24ematestimony1.script.txt:456] <对话>
+[原文] "{sfx/Ding.ogg}{f}Exactly!"
+[译文] "{sfx/Ding.ogg}{f}没错！"
+
+[scene24ematestimony1.script.txt:457] <对话>
+[原文] "Besides, how do you explain the{n}{sfx/Key.ogg}{c900}traces of blood{c} we found{n}on the {c900}defendant's robe?{c}"
+[译文] "而且，我们在{c900}被告的上{c}{n}发现的{sfx/Key.ogg}{c900}血迹{c}，你又怎么解释？"
+
+[scene24ematestimony1.script.txt:459] <对话>
+[原文] "Blood on the defendant's clothes?"
+[译文] "被告长袍上有血迹？"
+
+[scene24ematestimony1.script.txt:460] <对话>
+[原文] "You didn't mention that{n}before - please add this{n}to your testimony."
+[译文] "你之前可没提到这一点——{n}请将此项内容{n}加入证言。"
+
+[scene24ematestimony1.script.txt:463] <对话>
+[原文] "Of course, Your Honor."
+[译文] "当然，审判长。"
+
+[scene24ematestimony1.script.txt:476] <对话>
+[原文] "Hmph. The only thing this proves{n}is that you were bluffing."
+[译文] "哼。这只能证明{n}你是在虚张声势。"
+
+[scene24ematestimony1.script.txt:479] <对话>
+[原文] "What? I'm not bluffing!"
+[译文] "什么？我才没有虚张声势！"
+
+[scene24ematestimony1.script.txt:481] <对话>
+[原文] "...In that case, this evidence{n}proves you're an idiot."
+[译文] "……既然这样，这份证据{n}就证明了你是个白痴。"
+
+[scene24ematestimony1.script.txt:484] <对话>
+[原文] "Either way, it doesn't illustrate{n}your point, Mr. Justice."
+[译文] "不管怎么说，你的观点{n}都没能阐明，王泥喜律师。"
+
+[scene24ematestimony1.script.txt:490] <对话>
+[原文] "{c099}(I guess I should've thought{n}about that a little more...)"
+[译文] "{c099}（看来我应该再多考虑一下的……）"
+
+[scene24ematestimony1.script.txt:498] <对话>
+[原文] "...And here I thought you{n}were on to something."
+[译文] "……我还以为你{n}发现了什么了不起的东西呢。"
+
+[scene24ematestimony1.script.txt:504] <对话>
+[原文] "{f}{sfx/Ding.ogg}W-Wait! I am! I... {esheepish}just got{n}a little confused, that's all.{n}Let me try that again..."
+[译文] "{f}{sfx/Ding.ogg}等、等等！我真的发现了！我……{esheepish}只是稍微{n}搞混了一下而已。{n}让我再试一次……"
+
+[scene24ematestimony1.script.txt:517] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene24ematestimony1.script.txt:520] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene24ematestimony1.script.txt:521] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene24ematestimony1.script.txt:522] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene24ematestimony1.script.txt:523] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene24ematestimony1.script.txt:526] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene24ematestimony1.script.txt:529] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}当然不是。"
+
+[scene24ematestimony1.script.txt:530] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene24ematestimony1.script.txt:536] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene24ematestimony1.script.txt:547] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene24ematestimony1.script.txt:552] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene24ematestimony1.script.txt:554] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene24ematestimony1.script.txt:557] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene24ematestimony1.script.txt:560] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene24ematestimony1.script.txt:561] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene24ematestimony1.script.txt:564] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene24ematestimony1.script.txt:566] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene24ematestimony1.script.txt:576] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene24ematestimony1.script.txt:578] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene24ematestimony1.script.txt:580] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene24ematestimony1.script.txt:586] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+
+[scene24ematestimony1.script.txt:599] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene24ematestimony1.script.txt:600] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene24ematestimony1.script.txt:601] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene24ematestimony1.script.txt:605] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene24ematestimony1.script.txt:608] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene24ematestimony1.script.txt:612] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene24ematestimony1.script.txt:615] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene24ematestimony1.script.txt:616] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene24ematestimony1.script.txt:618] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene24ematestimony1.script.txt:619] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene24ematestimony1.script.txt:620] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

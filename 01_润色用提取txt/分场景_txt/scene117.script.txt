@@ -1,0 +1,495 @@
+================================================================================
+# 文件：scene117.script.txt（中英对照，共 123 条）
+================================================================================
+
+[scene117.script.txt:4] <对话>
+[原文] "{c090}{center}{type}December 29, 5:43 PM{n}District Court{n}Defendant Lobby No. 4"
+[译文] "{c090}{center}{type}12月29日 下午5点43分{n}地方法院{n}第4被告人休息室"
+
+[scene117.script.txt:8] <对话>
+[原文] "{c099}(This whole case is over for good!{p20}{n}This feels so great!)"
+[译文] "{c099}(这案子总算彻底结束了！{p20}{n}感觉真是太棒了！)"
+
+[scene117.script.txt:10] <对话>
+[原文] "Mr. Justice, {sfx/Ding.ogg}{f}{s 5 5}thank you...{p40}{n}for everything."
+[译文] "王泥喜律师，{sfx/Ding.ogg}{f}{s 5 5}谢谢你……{p40}{n}为我做了这么多。"
+
+[scene117.script.txt:12] <对话>
+[原文] "For my acquittal and...{p30} Hearing your{n}arguments of what really happened,{p15}{n}and why I'm not the killer..."
+[译文] "为我赢得了无罪判决，而且……{p30}听了你{n}关于真相的辩护，{p15}{n}知道了为什么我不是凶手……"
+
+[scene117.script.txt:13] <对话>
+[原文] "I feel like I'm starting{n}to {sfx/Key.ogg}{f}{c900}get better{c}."
+[译文] "我感觉自己{n}开始{sfx/Key.ogg}{f}{c900}好起来了{c}。"
+
+[scene117.script.txt:15] <对话>
+[原文] "R-{p20}{sfx/Ding.ogg}{f}Really?{p20} That's great news!"
+[译文] "真、{p20}{sfx/Ding.ogg}{f}真的吗？{p20}那真是太好了！"
+
+[scene117.script.txt:17] <对话>
+[原文] "And it's all thanks to you.{n}So,{p10} uh...{p30} {sfx/Key.ogg}{f}how is my brother?"
+[译文] "这都多亏了你。{n}所以，{p10}那个……{p30}{sfx/Key.ogg}{f}我兄弟他怎么样了？"
+
+[scene117.script.txt:19] <对话>
+[原文] "Um...{p30} He's currently in detention{n}for bailing you out of prison."
+[译文] "嗯……{p30}他因为帮你越狱，{n}现在正被拘留。"
+
+[scene117.script.txt:21] <对话>
+[原文] "I see...{p15}"
+[译文] "这样啊……{p15}"
+
+[scene117.script.txt:22] <对话>
+[原文] "We may not have been the{n}best of brothers,{p15} but there's no way"
+[译文] "我们也许算不上{n}多好的兄弟，{p15}但我绝不会"
+
+[scene117.script.txt:23] <对话>
+[原文] "I'm turning my back on him now,{p15}{n}like I did when I was younger."
+[译文] "像小时候那样，{p15}{n}现在又对他撒手不管。"
+
+[scene117.script.txt:25] <对话>
+[原文] "{sfx/Shock.ogg}{s 15 15}LADY.{p30} {sfx/Shock.ogg}{s 15 15}JUSTICE."
+[译文] "{sfx/Shock.ogg}{s 15 15}王！{p30} {sfx/Shock.ogg}{s 15 15}泥！{p30}喜！"
+
+[scene117.script.txt:27] <对话>
+[原文] "{c099}({s 5 5}Uh oh,{p10} that doesn't sound good.)"
+[译文] "{c099}({s 5 5}糟了，{p10}这声音听着可不妙啊。)"
+
+[scene117.script.txt:29] <对话>
+[原文] "I {sfx/Smack.ogg}{s 10 10}won't forgive you for this!"
+[译文] "我{sfx/Smack.ogg}{s 10 10}饶不了你！"
+
+[scene117.script.txt:31] <对话>
+[原文] "F-{p20}{sfx/Ding.ogg}{f}For what? {c099}(I thought she{n}didn't hate my anymore...{p30}{n}...{p20}In private, at least.)"
+[译文] "饶、{p20}{sfx/Ding.ogg}{f}饶不了我什么？ {c099}(我还以为她{n}已经不讨厌我了……{p30}{n}……{p20}至少私下里是这样。)"
+
+[scene117.script.txt:33] <对话>
+[原文] "The entire reason I've been{n}prosecuting was to{n}{sfx/Smack.ogg}{s 10 10}catch the Mysterious Bust killer!"
+[译文] "我之所以一直{n}当检控官，{n}就是为了{sfx/Smack.ogg}{s 10 10}抓住半身像连环杀人案的真凶！"
+
+[scene117.script.txt:34] <对话>
+[原文] "Now you went and caught her{n}{f}all by yourself, while {f}I{n}had nothing to do with it!"
+[译文] "结果你倒好，一个人把她{n}{f}抓住了，而{f}我{n}却什么忙都没帮上！"
+
+[scene117.script.txt:36] <对话>
+[原文] "...{p30}{sfx/Key.ogg}{f}What are you talking about?"
+[译文] "……{p30}{sfx/Key.ogg}{f}你在说什么啊？"
+
+[scene117.script.txt:38] <对话>
+[原文] "{sfx/Bwaaah.ogg}{f}{s 10 10}Don't play dumb with me!"
+[译文] "{sfx/Bwaaah.ogg}{f}{s 10 10}少跟我装傻！"
+
+[scene117.script.txt:40] <对话>
+[原文] "{f}No, I'm serious!{n}Mrs. Poole...{p30}{n}I {sfx/Key.ogg}{f}couldn't have done it without you!"
+[译文] "{f}不，我说的是真的！{n}直秤女士……{p30}{n}没有你，我{sfx/Key.ogg}{f}根本办不到！"
+
+[scene117.script.txt:42] <对话>
+[原文] "Empty words.{p20}{n}I want {s 8 8}proof, Antennas!"
+[译文] "空口无凭。{p20}{n}我要{s 8 8}证据，天线头！"
+
+[scene117.script.txt:44] <对话>
+[原文] "Evidence?{p15} Sure.{n}{c099}(The evidence that Poole{n}helped us is...{p20})"
+[译文] "证据？{p15}当然有。{n}{c099}(直秤{n}帮了我们的证据是……{p20})"
+
+[scene117.script.txt:49] <对话>
+[原文] "{sfx/Ding.ogg}{f}Judge's note?"
+[译文] "{sfx/Ding.ogg}{f}审判长写的字条？"
+
+[scene117.script.txt:51] <对话>
+[原文] "And his drugs.{p30} These are what let me{n}find out why Judge was actually killed,{p20}{n}and let me {f}figure everything out!"
+[译文] "还有他的药。{p30}正是这些东西{n}让我查明了审判长被杀的真正原因，{p20}{n}也让我{f}把一切串了起来！"
+
+[scene117.script.txt:52] <对话>
+[原文] "And I wouldn't have ever found{n}them if you never told me{n}where Judge's house was."
+[译文] "要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+
+[scene117.script.txt:54] <对话>
+[原文] "Hm...{p30} I suppose...{p20}"
+[译文] "嗯……{p30}说得也是……{p20}"
+
+[scene117.script.txt:56] <对话>
+[原文] "Also, if you hadn't pointed out{n}the holes in my theories..."
+[译文] "还有，要不是你指出了{n}我推理里的漏洞……"
+
+[scene117.script.txt:57] <对话>
+[原文] "...I wouldn't have been able to fill{n}them in and {f}convince the jurors!"
+[译文] "……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+
+[scene117.script.txt:59] <对话>
+[原文] "...I suppose I can't have{n}expected to do much,"
+[译文] "……我想，我也不能指望{n}做得更多了，"
+
+[scene117.script.txt:60] <对话>
+[原文] "since I was the prosecutor and the{n}real criminal was not the defendant."
+[译文] "毕竟我是检察官，而{n}真凶又不是被告。"
+
+[scene117.script.txt:61] <对话>
+[原文] "What I did was probably the{n}most I could have done,{p15}{n}considering my position..."
+[译文] "我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+
+[scene117.script.txt:62] <对话>
+[原文] "I'm glad this is finally all{n}over...{p30} that I can finally {sfx/Key.ogg}{f}{s 8 8}retire."
+[译文] "太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+
+[scene117.script.txt:64] <对话>
+[原文] "I wasn't nearly as tied up in{n}this as you,{p15} but I'm {f}glad, too."
+[译文] "我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+
+[scene117.script.txt:66] <对话>
+[原文] "I was wrong to let my personal{n}feelings interfere with justice..."
+[译文] "我不该让个人感情{n}干涉司法公正……"
+
+[scene117.script.txt:67] <对话>
+[原文] "I've decided to {sfx/Dunnn.ogg}{f}turn myself in for{n}submitting that forged psychological{n}profile in Erlenmeyer's first trial."
+[译文] "我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+
+[scene117.script.txt:69] <对话>
+[原文] "Wh-{p20}{sfx/Shock.ogg}{f}{s 10 10}What?!"
+[译文] "什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+
+[scene117.script.txt:71] <对话>
+[原文] "And even though I'm admitting I'm{n}guilty...{p40} I'd still like you to{n}be my {sfx/Key.ogg}{f}attorney."
+[译文] "还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+
+[scene117.script.txt:73] <对话>
+[原文] "{sfx/Shock.ogg}{f}{s 10 10}Double what?!"
+[译文] "{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+
+[scene117.script.txt:75] <对话>
+[原文] "I think you heard me clearly."
+[译文] "我想你听得很清楚。"
+
+[scene117.script.txt:77] <对话>
+[原文] "I...{p40} I need to {s 5 5}think about it."
+[译文] "我……{p40}我得{s 5 5}考虑一下。"
+
+[scene117.script.txt:79] <对话>
+[原文] "I eagerly await your decision."
+[译文] "我静候你的答复。"
+
+[scene117.script.txt:80] <对话>
+[原文] "{enormal-outofcourt}...{p30}I'm glad I met you.{p30}{n}And I'm glad you were the{n}attorney for this case...{p40} {sfx/Key.ogg}{f}Apollo."
+[译文] "{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+
+[scene117.script.txt:83] <对话>
+[原文] "That was...{p30} {s 5 5}weird."
+[译文] "真是……{p30}{s 5 5}太奇怪了。"
+
+[scene117.script.txt:89] <对话>
+[原文] "{sfx/Ding.ogg}{f}Judge's drugs?"
+[译文] "{sfx/Ding.ogg}{f}审判长的药？"
+
+[scene117.script.txt:91] <对话>
+[原文] "And his note.{p30} These are what let me{n}find out why Judge was actually killed,{p20}{n}and let me {f}figure everything out!"
+[译文] "还有他留的字条。{p30}就是靠这些东西，{n}我才查明了审判长遇害的真相，{p20}{n}才把一切{f}弄了个水落石出！"
+
+[scene117.script.txt:92] <对话>
+[原文] "And I wouldn't have ever found{n}them if you never told me{n}where Judge's house was."
+[译文] "要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+
+[scene117.script.txt:94] <对话>
+[原文] "Hm...{p30} I suppose...{p20}"
+[译文] "嗯……{p30}说得也是……{p20}"
+
+[scene117.script.txt:96] <对话>
+[原文] "Also, if you hadn't pointed out{n}the holes in my theories..."
+[译文] "还有，要不是你指出了{n}我推理里的漏洞……"
+
+[scene117.script.txt:97] <对话>
+[原文] "...I wouldn't have been able to fill{n}them in and {f}convince the jurors!"
+[译文] "……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+
+[scene117.script.txt:99] <对话>
+[原文] "...I suppose I can't have{n}expected to do much,"
+[译文] "……我想，我也不能指望{n}做得更多了，"
+
+[scene117.script.txt:100] <对话>
+[原文] "since I was the prosecutor and the{n}real criminal was not the defendant."
+[译文] "毕竟我是检察官，而{n}真凶又不是被告。"
+
+[scene117.script.txt:101] <对话>
+[原文] "What I did was probably the{n}most I could have done,{p15}{n}considering my position..."
+[译文] "我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+
+[scene117.script.txt:102] <对话>
+[原文] "I'm glad this is finally all{n}over...{p30} that I can finally {sfx/Key.ogg}{f}{s 8 8}retire."
+[译文] "太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+
+[scene117.script.txt:104] <对话>
+[原文] "I wasn't nearly as tied up in{n}this as you,{p15} but I'm {f}glad, too."
+[译文] "我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+
+[scene117.script.txt:106] <对话>
+[原文] "I was wrong to let my personal{n}feelings interfere with justice..."
+[译文] "我不该让个人感情{n}干涉司法公正……"
+
+[scene117.script.txt:107] <对话>
+[原文] "I've decided to {sfx/Dunnn.ogg}{f}turn myself in for{n}submitting that forged psychological{n}profile in Erlenmeyer's first trial."
+[译文] "我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+
+[scene117.script.txt:109] <对话>
+[原文] "Wh-{p20}{sfx/Shock.ogg}{f}{s 10 10}What?!"
+[译文] "什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+
+[scene117.script.txt:111] <对话>
+[原文] "And even though I'm admitting I'm{n}guilty...{p40} I'd still like you to{n}be my {sfx/Key.ogg}{f}attorney."
+[译文] "还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+
+[scene117.script.txt:113] <对话>
+[原文] "{sfx/Shock.ogg}{f}{s 10 10}Double what?!"
+[译文] "{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+
+[scene117.script.txt:115] <对话>
+[原文] "I think you heard me clearly."
+[译文] "我想你听得很清楚。"
+
+[scene117.script.txt:117] <对话>
+[原文] "I...{p40} I need to {s 5 5}think about it."
+[译文] "我……{p40}我得{s 5 5}考虑一下。"
+
+[scene117.script.txt:119] <对话>
+[原文] "I eagerly await your decision."
+[译文] "我静候你的答复。"
+
+[scene117.script.txt:120] <对话>
+[原文] "{enormal-outofcourt}...{p30}I'm glad I met you.{p30}{n}And I'm glad you were the{n}attorney for this case...{p40} {sfx/Key.ogg}{f}Apollo."
+[译文] "{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+
+[scene117.script.txt:123] <对话>
+[原文] "That was...{p30} {s 5 5}weird."
+[译文] "真是……{p30}{s 5 5}太奇怪了。"
+
+[scene117.script.txt:128] <对话>
+[原文] "{sfx/Ding.ogg}{f}Judge's drugs?"
+[译文] "{sfx/Ding.ogg}{f}审判长的药？"
+
+[scene117.script.txt:129] <对话>
+[原文] "And his note.{p30} These are what let me{n}find out why Judge was actually killed,{p20}{n}and let me {f}figure everything out!"
+[译文] "还有他留的字条。{p30}就是靠这些东西，{n}我才查明了审判长遇害的真相，{p20}{n}才把一切{f}弄了个水落石出！"
+
+[scene117.script.txt:130] <对话>
+[原文] "And I wouldn't have ever found{n}them if you never told me{n}where Judge's house was."
+[译文] "要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+
+[scene117.script.txt:132] <对话>
+[原文] "Hm...{p30} I suppose...{p20}"
+[译文] "嗯……{p30}说得也是……{p20}"
+
+[scene117.script.txt:134] <对话>
+[原文] "Also, if you hadn't pointed out{n}the holes in my theories..."
+[译文] "还有，要不是你指出了{n}我推理里的漏洞……"
+
+[scene117.script.txt:135] <对话>
+[原文] "...I wouldn't have been able to fill{n}them in and {f}convince the jurors!"
+[译文] "……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+
+[scene117.script.txt:137] <对话>
+[原文] "...I suppose I can't have{n}expected to do much,"
+[译文] "……我想，我也不能指望{n}做得更多了，"
+
+[scene117.script.txt:138] <对话>
+[原文] "since I was the prosecutor and the{n}real criminal was not the defendant."
+[译文] "毕竟我是检察官，而{n}真凶又不是被告。"
+
+[scene117.script.txt:139] <对话>
+[原文] "What I did was probably the{n}most I could have done,{p15}{n}considering my position..."
+[译文] "我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+
+[scene117.script.txt:140] <对话>
+[原文] "I'm glad this is finally all{n}over...{p30} that I can finally {sfx/Key.ogg}{f}{s 8 8}retire."
+[译文] "太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+
+[scene117.script.txt:142] <对话>
+[原文] "I wasn't nearly as tied up in{n}this as you,{p15} but I'm {f}glad, too."
+[译文] "我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+
+[scene117.script.txt:144] <对话>
+[原文] "I was wrong to let my personal{n}feelings interfere with justice..."
+[译文] "我不该让个人感情{n}干涉司法公正……"
+
+[scene117.script.txt:145] <对话>
+[原文] "I've decided to {sfx/Dunnn.ogg}{f}turn myself in for{n}submitting that forged psychological{n}profile in Erlenmeyer's first trial."
+[译文] "我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+
+[scene117.script.txt:147] <对话>
+[原文] "Wh-{p20}{sfx/Shock.ogg}{f}{s 10 10}What?!"
+[译文] "什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+
+[scene117.script.txt:149] <对话>
+[原文] "And even though I'm admitting I'm{n}guilty...{p40} I'd still like you to{n}be my {sfx/Key.ogg}{f}attorney."
+[译文] "还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+
+[scene117.script.txt:151] <对话>
+[原文] "{sfx/Shock.ogg}{f}{s 10 10}Double what?!"
+[译文] "{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+
+[scene117.script.txt:153] <对话>
+[原文] "I think you heard me clearly."
+[译文] "我想你听得很清楚。"
+
+[scene117.script.txt:155] <对话>
+[原文] "I...{p40} I need to {s 5 5}think about it."
+[译文] "我……{p40}我得{s 5 5}考虑一下。"
+
+[scene117.script.txt:157] <对话>
+[原文] "I eagerly await your decision."
+[译文] "我静候你的答复。"
+
+[scene117.script.txt:158] <对话>
+[原文] "{enormal-outofcourt}...{p30}I'm glad I met you.{p30}{n}And I'm glad you were the{n}attorney for this case...{p40} {sfx/Key.ogg}{f}Apollo."
+[译文] "{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+
+[scene117.script.txt:161] <对话>
+[原文] "That was...{p30} {s 5 5}weird."
+[译文] "真是……{p30}{s 5 5}太奇怪了。"
+
+[scene117.script.txt:166] <对话>
+[原文] "...{p30}Don't {sfx/Smack.ogg}{s 8 8}humor me,{n}Mr. Justice!"
+[译文] "……{p30}少{sfx/Smack.ogg}{s 8 8}来这套，{n}王泥喜律师！"
+
+[scene117.script.txt:168] <对话>
+[原文] "W-{p20}{sfx/Ding.ogg}{f}{s 5 5}What?{n}I was being serious!"
+[译文] "什——{p20}{sfx/Ding.ogg}{f}{s 5 5}什么？{n}我可是认真的！"
+
+[scene117.script.txt:170] <对话>
+[原文] "My only regret is already turning in{n}my {sfx/Key.ogg}{f}{s 8 8}letter of resignation!{p30} Otherwise I{n}would stay to {f}mop the floor with you."
+[译文] "我唯一的遗憾，就是{n}已经{sfx/Key.ogg}{f}{s 8 8}递了辞呈！{p30}不然我{n}肯定留下来，{f}把你打得落花流水。"
+
+[scene117.script.txt:172] <对话>
+[原文] "...{p30}That could have gone better."
+[译文] "……{p30}本来还能更好。"
+
+[scene117.script.txt:174] <对话>
+[原文] "Maybe...{p30} But I'm sure she's happy{n}on the inside that the Mysterious{n}Bust killer was caught,{p15} period."
+[译文] "也许吧……{p30}但我相信她内心深处{n}还是很高兴神秘半身像杀手被抓住了，{n}{p15}就这样。"
+
+[scene117.script.txt:179] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Salutations, Mr. Justice!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}你好啊，王泥喜律师！"
+
+[scene117.script.txt:181] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 10 10}Ah!{p15} Hi, Your Honor!"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}啊！{p15}您好，高旋草法官！"
+
+[scene117.script.txt:183] <对话>
+[原文] "Court isn't in session{n}anymore, Mr. Justice."
+[译文] "现在都闭庭了，{n}王泥喜律师。"
+
+[scene117.script.txt:185] <对话>
+[原文] "O-{p15}{sfx/oops.wav}{f}{s 5 5}Oh...{p20} sorry."
+[译文] "哦——{p15}{sfx/oops.wav}{f}{s 5 5}哦……{p20}抱歉。"
+
+[scene117.script.txt:187] <对话>
+[原文] "No need to apologize.{p15}{n}{s 5 5}{f}Congratulations, Mr. Erlenmeyer!"
+[译文] "不用道歉。{p15}{n}{s 5 5}{f}恭喜你，罪幸先生！"
+
+[scene117.script.txt:189] <对话>
+[原文] "...{p20} Thank you."
+[译文] "……{p20}谢谢。"
+
+[scene117.script.txt:191] <对话>
+[原文] "Besides...{p20} I won't be called{n}{sfx/Key.ogg}{f}"Your Honor" at all from now on."
+[译文] "而且……{p20}从今往后，{n}{sfx/Key.ogg}{f}再也不会有人叫我“法官”了。"
+
+[scene117.script.txt:193] <对话>
+[原文] "{sfx/Shock.ogg}{s 8 8}What?"
+[译文] "{sfx/Shock.ogg}{s 8 8}什么？"
+
+[scene117.script.txt:195] <对话>
+[原文] "I...{p30} I was a horrible{n}judge,{p10} I've realized."
+[译文] "我……{p30}我算是明白了，{n}我根本当不好法官。"
+
+[scene117.script.txt:196] <对话>
+[原文] "I changed the rules for you in the{n}middle of the trial,{p10} and was completely{n}biased...{p20} for the {sfx/Smack.ogg}{s 10 10}real killer, no less!"
+[译文] "庭审中途为你改规则，{n}{p10}还一味偏袒……{p20}偏袒的还是{sfx/Smack.ogg}{s 10 10}真凶！"
+
+[scene117.script.txt:197] <对话>
+[原文] "And this was only my {s 5 5}second trial!{n}I cannot remain a judge...{p20}{n}I must resign."
+[译文] "而且这还只是我{s 5 5}第二次开庭！{n}我不能再当法官了……{p20}{n}我必须辞职。"
+
+[scene117.script.txt:199] <对话>
+[原文] "N-{p10}{sfx/Ding.ogg}{f}{s 5 5}No!{p15} You may have gotten{n}a little...{p20} weird, but you{n}were {s 5 5}fine in the end!"
+[译文] "不—{p10}{sfx/Ding.ogg}{f}{s 5 5}不要啊！{p15}您可能确实{n}有那么一点……{p20}奇怪，可最后{n}不也挺{s 5 5}好的嘛！"
+
+[scene117.script.txt:201] <对话>
+[原文] "I appreciate it, but don't try to{n}console me, Mr. Justice.{p20}{n}I've been indecisive all my life."
+[译文] "谢谢你的好意，但别安慰我了，{n}王泥喜律师。{p20}{n}我这辈子就是优柔寡断。"
+
+[scene117.script.txt:202] <对话>
+[原文] "The sole reason I became a judge{n}was because of my {f}{s 5 5}father...{p20}{n}I never actually wanted it."
+[译文] "我当法官的唯一原因{n}就是{f}{s 5 5}我父亲……{p20}{n}我自己从来没想过要当。"
+
+[scene117.script.txt:203] <对话>
+[原文] "This is the first decision I've made{n}for myself,{p15}and I'm sticking to it."
+[译文] "这是我第一次为自己{n}做决定，{p15}我会坚持到底的。"
+
+[scene117.script.txt:205] <对话>
+[原文] "...{p20}A-{p10}{s 5 5}All right.{p10}{n}Good luck in...{p20} well, {s 5 5}whatever{n}you do from now on!"
+[译文] "……{p20}那—{p10}{s 5 5}好吧。{p10}{n}祝您……{p20}嗯，{s 5 5}以后不管{n}做什么都一帆风顺！"
+
+[scene117.script.txt:207] <对话>
+[原文] "Thank you.{p20} I truly hope{n}we will meet again...{p20}"
+[译文] "谢谢你。{p20}我真心希望{n}我们还能再见面……{p20}"
+
+[scene117.script.txt:211] <对话>
+[原文] "...{p20}It doesn't seem like{n}anyone else is coming."
+[译文] "……{p20}看来{n}不会有人再来了。"
+
+[scene117.script.txt:213] <对话>
+[原文] "Nope."
+[译文] "是啊。"
+
+[scene117.script.txt:215] <对话>
+[原文] "Once again, thank you{n}for everything..."
+[译文] "再次感谢你为我做的{n}一切……"
+
+[scene117.script.txt:216] <对话>
+[原文] "I suppose I need to go back to my{n}{f}cell in Clooney Prison's Asylum now."
+[译文] "我想我现在得回{n}{f}剑域凤芝精神病院的牢房了。"
+
+[scene117.script.txt:218] <对话>
+[原文] "Wh-{p20}{sfx/Bwaaah.ogg}{f}{s 10 10}What?{p10} {sfx/Ding.ogg}{f}Why?"
+[译文] "什—{p20}{sfx/Bwaaah.ogg}{f}{s 10 10}什么？{p10} {sfx/Ding.ogg}{f}为什么？"
+
+[scene117.script.txt:220] <对话>
+[原文] "Even if you proved Rhea was the{n}serial killer, I was only technically{n}acquitted for the murder of {sfx/Key.ogg}{f}Judge."
+[译文] "就算你证明了安挞番是{n}连环杀手，我也只是在程序上{n}洗清了谋杀{sfx/Key.ogg}{f}审判长的嫌疑。"
+
+[scene117.script.txt:221] <对话>
+[原文] "...{p20}But I'm sure I will{n}have a {f}re-trial soon."
+[译文] "……{p20}但我相信很快{n}就会{f}重审的。"
+
+[scene117.script.txt:223] <对话>
+[原文] "...{p10}Yeah, I'm sure you will."
+[译文] "……{p10}嗯，我相信会的。"
+
+[scene117.script.txt:225] <对话>
+[原文] "And then I can find the meaning{n}in my life again..{p20}."
+[译文] "到那时，我就能再次找到{n}我人生的意义了……{p20}"
+
+[scene117.script.txt:226] <对话>
+[原文] "From Shawn,{p10} from the{n}kids I'll teach...{p20}{n}and from {f}you."
+[译文] "从栽户人那里，{p10}从我将要教导的{n}孩子们那里……{p20}{n}还有从{f}你这里。"
+
+[scene117.script.txt:227] <对话>
+[原文] "Good-bye, Mr. Justice...{p30}{n}I look forward to our next meeting."
+[译文] "再见了，王泥喜律师……{p30}{n}我期待着我们的下一次见面。"
+
+[scene117.script.txt:229] <对话>
+[原文] "Good-bye...{p40} Robert."
+[译文] "再见……{p40}绍平。"
+
+[scene117.script.txt:232] <对话>
+[原文] "{c099}(It's all over now. Rhea has been{n}exposed for the psychopath she is,)"
+[译文] "{c099}（现在一切都结束了。安挞番{n}作为精神变态的真面目也被揭穿了，）"
+
+[scene117.script.txt:233] <对话>
+[原文] "{c099}(and all the lives she's dragged down{n}with her can finally continue{n}from where they left off.)"
+[译文] "{c099}（所有被她拖下水的人生{n}终于可以从中断的地方{n}继续前行了。）"
+
+[scene117.script.txt:234] <对话>
+[原文] "{c099}(She had no meaning in her life,{p15}{n}and drained the meaning of others'...)"
+[译文] "{c099}（她自己的人生没有意义，{p15}{n}于是就榨干别人人生的意义……）"
+
+[scene117.script.txt:235] <对话>
+[原文] "{c099}(But that's all over now.{p20} And{n}speaking of the meaning of my life,{p15}{n}I have a plane to Borginia to catch...)"
+[译文] "{c099}（但现在一切都结束了。{p20}说起{n}我人生的意义，{p15}{n}我还有一班去波鲁吉尼亚的飞机要赶……）"

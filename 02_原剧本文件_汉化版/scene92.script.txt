@@ -1,0 +1,95 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+prosecutor
+char poole
+"那份档案可真够厚的。{n}你指的是{n}哪一部分？"
+set _list_back_button false
+list thepage
+li 案情概要
+li 被害人资料
+li 嫌疑人资料
+li 庭审资料
+showlist
+scene12
+label 案情概要
+script scene93
+label 被害人资料
+judge
+char G.Strings
+"{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+judge
+char G.Strings
+"{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+penalty -20
+is penalty 0 gameover
+"现在请出示与{n}我们讨论内容相关的{n}那一页。"
+goto thepage
+label 嫌疑人资料
+judge
+char G.Strings
+"{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+judge
+char G.Strings
+"{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+penalty -20
+is penalty 0 gameover
+"现在请出示与{n}我们讨论内容相关的{n}那一页。"
+goto thepage
+label 庭审资料
+judge
+char G.Strings
+"{p40}{eserious}……依我看，这一页上{n}印着的恐怕只有一个词。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Key.ogg}{f}什么词？"
+judge
+char G.Strings
+"{eserious}{sfx /Bwaaah.ogg}{s}该罚！"
+penalty -20
+is penalty 0 gameover
+"现在请出示与{n}我们讨论内容相关的{n}那一页。"
+goto thepage
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

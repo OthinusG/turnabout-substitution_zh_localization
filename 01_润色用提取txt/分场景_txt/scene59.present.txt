@@ -1,0 +1,331 @@
+================================================================================
+# 文件：scene59.present.txt（中英对照，共 82 条）
+================================================================================
+
+[scene59.present.txt:9] <对话>
+[原文] "What, me? Well, I don't like to{n}talk about myself. I tend to stay out{n}of social events, parties, etc.,"
+[译文] "什么，我？这个嘛，我不太喜欢{n}谈论自己。我一般不爱参加{n}社交活动、派对什么的，"
+
+[scene59.present.txt:10] <对话>
+[原文] "as I find them rather uneasy{n}and stressful."
+[译文] "那种场合实在让人不自在{n}压力也大。"
+
+[scene59.present.txt:11] <对话>
+[原文] "Personally, I prefer solitary{n}pleasures such as reading, chess,{n}studying dolphins,"
+[译文] "就我个人来说，还是更喜欢独处的{n}乐趣，比如看看书、下下棋、{n}研究研究海豚。"
+
+[scene59.present.txt:12] <对话>
+[原文] "role-playing games, semi-scientific{n}experiments, making Ace Attorney{n}fangames,"
+[译文] "玩角色扮演游戏、做点半科学性质的{n}实验、制作逆转裁判的{n}同人游戏，"
+
+[scene59.present.txt:13] <对话>
+[原文] "and attempting to create artificial{n}life with a dead goldfish wired to{n}a potato."
+[译文] "还有试着用一条连着土豆的死金鱼{n}造出人造生命。"
+
+[scene59.present.txt:15] <对话>
+[原文] "That's...{p30} quite a variety of{n}interests you have there. {c099}(Well,{n}if there's one thing he and"
+[译文] "您的兴趣……{p30}还真是够广泛的啊。{n}{c099}（好吧，要说他和……）"
+
+[scene59.present.txt:16] <对话>
+[原文] "{c099}his father have in common, it's{n}that they're both self-loathing and{n}self-absorbed at the same time.)
+[译文] "{c099}他的父亲有什么共同点的话，{n}那就是他们父子俩既自我厌恶、{n}又自我中心。)
+
+[scene59.present.txt:22] <对话>
+[原文] "What do you think of this{n}person, Judge Strings?"
+[译文] "高旋草法官，您觉得{n}这个人怎么样？"
+
+[scene59.present.txt:24] <对话>
+[原文] "Aaaaaaaaaaaaaaaaaaaaah!"
+[译文] "啊啊啊啊啊啊啊啊啊啊！"
+
+[scene59.present.txt:26] <对话>
+[原文] "{c099}(Not again.)"
+[译文] "{c099}（又来了。）"
+
+[scene59.present.txt:28] <对话>
+[原文] "I apologize. I thought{n}Mephistopheles had just appeared{n}before me!"
+[译文] "抱歉。我还以为墨菲斯托费勒斯{n}刚刚出现在我面前了！"
+
+[scene59.present.txt:30] <对话>
+[原文] "You mean Prosecutor Poole?"
+[译文] "您是说直秤检察官吗？"
+
+[scene59.present.txt:32] <对话>
+[原文] "Be warned, Mr. Justice. The only{n}way to defeat Mephistopheles is to{n}learn his true name."
+[译文] "提醒你一句，王泥喜律师。想打败{n}墨菲斯托费勒斯，唯一的办法就是{n}知道他的真名。"
+
+[scene59.present.txt:33] <对话>
+[原文] "That's all I have to say{n}about that."
+[译文] "关于这个，{n}我只能说这么多。"
+
+[scene59.present.txt:35] <对话>
+[原文] "{c099}(He seems rather afraid of Poole. I{n}can't say I blame him.)
+[译文] "{c099}(他好像相当怕那位检察官。{n}不过说实话，我也不能怪他。)
+
+[scene59.present.txt:41] <对话>
+[原文] "Twelve poor innocent victims, each{n}with their families. What a{n}fiendish, psychopathic...{p40} wacko!"
+[译文] "十二个可怜无辜的受害者，每个{n}人都有自己的家庭。真是个{n}残忍、变态的……{p40}疯子！"
+
+[scene59.present.txt:42] <对话>
+[原文] "How could they let a monster{n}like him get away?"
+[译文] "他们怎么能让这种{n}怪物跑了？"
+
+[scene59.present.txt:44] <对话>
+[原文] "Actually, miss, it's quite{n}possible that he may have had more{n}than twelve victims."
+[译文] "其实，小姐，他的受害者{n}很可能{n}不止十二个。"
+
+[scene59.present.txt:45] <对话>
+[原文] "The only way we know that these{n}people were killed by the serial killer is{n}because he left clues at their homes."
+[译文] "我们之所以能确定这些{n}人是被连环杀手杀害的，是因为{n}他在他们家里留下了线索。"
+
+[scene59.present.txt:46] <对话>
+[原文] "Erlenmeyer could easily have killed{n}others, perhaps witnesses, and{n}chose not to leave clues,"
+[译文] "罪幸完全可以轻易杀掉{n}其他人，也许是目击者，然后{n}故意不留线索，"
+
+[scene59.present.txt:47] <对话>
+[原文] "simply dumping the bodies in{n}a river somewhere."
+[译文] "直接把尸体扔进{n}哪条河里。"
+
+[scene59.present.txt:48] <对话>
+[原文] "It is quite likely that other{n}people who have disappeared were{n}murdered by that man."
+[译文] "其他那些{n}失踪的人，很可能也是被{n}他杀害的。"
+
+[scene59.present.txt:49] <对话>
+[原文] "Such truly frightening crimes,{n}but one thing bothers me..."
+[译文] "真是可怕的罪行，{n}不过有一件事让我很在意……"
+
+[scene59.present.txt:51] <对话>
+[原文] "What?"
+[译文] "啥？"
+
+[scene59.present.txt:53] <对话>
+[原文] "If you look at the files and{n}combine that knowledge with what{n}occurred yesterday,"
+[译文] "你看看卷宗，{n}把里面的信息和昨天{n}发生的事对照一下，"
+
+[scene59.present.txt:55] <对话>
+[原文] "well...{p40} the pieces don't match.{n}He leaves clues at the scene of the{n}crime, but he hides the bodies."
+[译文] "就会发现……{p40}有点对不上。{n}他在犯罪现场留下线索，{n}却把尸体藏起来。"
+
+[scene59.present.txt:56] <对话>
+[原文] "He confesses to the crimes, and{n}then he goes through a lot of work{n}to escape from prison."
+[译文] "他明明认了罪，转头又{n}大费周章地从监狱里{n}逃了出去。"
+
+[scene59.present.txt:57] <对话>
+[原文] "It's almost as if he wants to get{n}caught in one case, and in another{n}he tries desperately to avoid capture."
+[译文] "就好像他在一个案子里巴不得{n}被抓，在另一个案子里又{n}拼了命地不想被捕。"
+
+[scene59.present.txt:59] <对话>
+[原文] "Some of that could be explained{n}by his madness, I guess...{p40}"
+[译文] "我想，这有一部分得归因于{n}他的疯狂……{p40}"
+
+[scene59.present.txt:60] <对话>
+[原文] "But what if some of these{n}killings weren't {c900}committed by{n}Erlenmeyer?"
+[译文] "可要是这些命案里，{n}有几桩{c900}根本不是罪幸干的呢？"
+
+[scene59.present.txt:62] <对话>
+[原文] "My thoughts exactly."
+[译文] "我也是这么想的。"
+
+[scene59.present.txt:68] <对话>
+[原文] "Ah, a battle of wits! You will serve us{n}each of a plate of food, but one{n}will be poisoned with atroquinine,"
+[译文] "啊，智力大比拼！你给我们每人{n}端上一盘食物，其中一盘{n}下了阿托奎宁，"
+
+[scene59.present.txt:69] <对话>
+[原文] "and I will have to figure out{n}which plate to eat from."
+[译文] "而我得找出{n}该吃哪一盘。"
+
+[scene59.present.txt:70] <对话>
+[原文] "Then we will find out who is{n}right, and who is dead. What an{n}excellent idea for a game, Apollo!"
+[译文] "然后就能知道谁是对的，{n}谁又死定了。这游戏主意真是{n}绝妙啊，法介！"
+
+[scene59.present.txt:72] <对话>
+[原文] "What? Oh nonononono..."
+[译文] "啥？噢不不不不不……"
+
+[scene59.present.txt:74] <对话>
+[原文] "I accept."
+[译文] "我接受。"
+
+[scene59.present.txt:76] <对话>
+[原文] "Mr. Strings, there isn't going{n}to be any battle of wits to the{n}death!"
+[译文] "高旋草先生，这里{n}可不会有什么赌上性命的{n}智力比拼！"
+
+[scene59.present.txt:78] <对话>
+[原文] "Now, a clever man would put{n}the poison in his own food, because{n}he would know that only"
+[译文] "那么，聪明人会把毒药{n}下在自己的食物里，因为{n}他知道只有"
+
+[scene59.present.txt:79] <对话>
+[原文] "a great fool would reach for{n}what he was given."
+[译文] "大傻瓜才会去拿{n}别人递来的东西。"
+
+[scene59.present.txt:80] <对话>
+[原文] "I am not a great fool, so I can{n}clearly not choose the plate in front{n}of you."
+[译文] "我可不是什么大傻瓜，所以{n}显然不能选你{n}面前那一盘。"
+
+[scene59.present.txt:81] <对话>
+[原文] "But you must have known I was{n}not a great fool- you would have{n}counted on it,"
+[译文] "可你肯定知道我{n}不是大傻瓜——你肯定{n}早料到了这一点，"
+
+[scene59.present.txt:83] <对话>
+[原文] "You've made your decision, then?{n}{c099}(Might as well get this over with.)"
+[译文] "那么，你决定了吗？{n}{c099}（还不如赶紧结束这一切。）"
+
+[scene59.present.txt:85] <对话>
+[原文] "Not remotely. Because atroquinine{n}comes from America, as everyone{n}knows!"
+[译文] "差远了。因为大家都知道，{n}阿托奎宁{n}来自美国！"
+
+[scene59.present.txt:86] <对话>
+[原文] "And America is entirely populated{n}with obese people."
+[译文] "而美国到处都是{n}肥胖的人。"
+
+[scene59.present.txt:87] <对话>
+[原文] "And Americans are used to having{n}people not trust them with food as{n}you are not trusted by me"
+[译文] "美国人早就习惯了{n}食物不被人信任，就像{n}你不被我信任一样"
+
+[scene59.present.txt:88] <对话>
+[原文] "with this food, so I can clearly{n}not choose the plate in front{n}of you."
+[译文] "配上这些食物，所以我显然{n}不能选你面前那个盘子。"
+
+[scene59.present.txt:90] <对话>
+[原文] "Truly, you have a dizzying intellect."
+[译文] "你这智商真是高得让人头晕目眩。"
+
+[scene59.present.txt:92] <对话>
+[原文] "Wait until I get going! Uh...{p40}{n}where was I?"
+[译文] "该我出招了！呃……{p40}{n}我刚才说到哪儿了？"
+
+[scene59.present.txt:94] <对话>
+[原文] "America."
+[译文] "亚美利加。"
+
+[scene59.present.txt:96] <对话>
+[原文] "Yes, America! And you must have{n}suspected that I knew the poison's{n}origin,"
+[译文] "对，亚美利加！那你肯定也{n}猜到了，我知道这种毒药的产地，"
+
+[scene59.present.txt:97] <对话>
+[原文] "so I can clearly not choose{n}the plate in front of me."
+[译文] "所以我当然不会选{n}自己面前这个盘子。"
+
+[scene59.present.txt:99] <对话>
+[原文] "You're just stalling now."
+[译文] "你就是在拖延时间。"
+
+[scene59.present.txt:101] <对话>
+[原文] "You'd like to think that, wouldn't{n}you!? You've beaten Prosecutor{n}Poole, which means you"
+[译文] "你倒是想这么认为，是不是！？{n}你连直秤检察官都打赢了，说明你"
+
+[scene59.present.txt:102] <对话>
+[原文] "are exceptionally fearsome, so you{n}could have put the poison in your{n}own food trusting on your"
+[译文] "相当可怕，所以你完全可能{n}把毒药下在自己那份里，{n}赌自己"
+
+[scene59.present.txt:103] <对话>
+[原文] "strength to save you."
+[译文] "能救得了自己。"
+
+[scene59.present.txt:104] <对话>
+[原文] "But you've also bested my father,{n}which means you must have studied{n}and in studying you"
+[译文] "可你连我父亲都打赢了，{n}说明你肯定研究过，{n}而研究下来你"
+
+[scene59.present.txt:105] <对话>
+[原文] "must have learned that man is mortal,{n}so you would have put the poison{n}as far from yourself as possible,"
+[译文] "一定明白人终有一死，{n}所以你会把毒药放得{n}离自己越远越好，"
+
+[scene59.present.txt:106] <对话>
+[原文] "so I can clearly not choose{n}the plate in front of me."
+[译文] "所以我当然不会选{n}自己面前这个盘子。"
+
+[scene59.present.txt:108] <对话>
+[原文] "You're trying to trick me into{n}giving away something. It won't work."
+[译文] "你想骗我露出破绽，{n}这招没用。"
+
+[scene59.present.txt:110] <对话>
+[原文] "It has worked! You've given{n}everything away! I know where{n}the poison is!"
+[译文] "已经管用了！你全都{n}暴露了！我知道毒药{n}在哪儿了！"
+
+[scene59.present.txt:112] <对话>
+[原文] "Well, then make your choice."
+[译文] "好啊，那就选吧。"
+
+[scene59.present.txt:114] <对话>
+[原文] "I will! And I choose...{p40} What{n}in the world can that be!?"
+[译文] "我选！我选……{p40}天呐，{n}那到底是什么鬼东西！？"
+
+[scene59.present.txt:116] <对话>
+[原文] "What? Where?"
+[译文] "什么？在哪儿？"
+
+[scene59.present.txt:118] <对话>
+[原文] "Huh? I don't see anything."
+[译文] "咦？我什么都没看到啊。"
+
+[scene59.present.txt:120] <对话>
+[原文] "Well, uh...{p40} I could have{n}sworn I saw something. Heh heh{n}heh..."
+[译文] "这个嘛，呃……{p40}我发誓{n}我刚才真看到了什么。呵呵{n}呵……"
+
+[scene59.present.txt:122] <对话>
+[原文] "What's so funny?"
+[译文] "有什么好笑的？"
+
+[scene59.present.txt:124] <对话>
+[原文] "I'll tell you in a minute.{n}Now, let's eat. Me from my{n}plate, and you from yours."
+[译文] "待会儿再告诉你。{n}现在，开吃吧。{n}我吃我的，你吃你的。"
+
+[scene59.present.txt:126] <对话>
+[原文] "Mr. Strings, I think you've{n}forgotten that there is only one{n}plate, and there is no poison."
+[译文] "高旋草先生，你大概{n}忘了，这儿只有一个盘子，{n}而且根本没有毒药。"
+
+[scene59.present.txt:128] <对话>
+[原文] "Oh...{p40} my word, I apologize.{n}It would seem that I got{n}carried away."
+[译文] "哎呀……{p40}天哪，真是抱歉。{n}看来我是有点{n}得意忘形了。"
+
+[scene59.present.txt:130] <对话>
+[原文] "{c099}(That's an understatement.)"
+[译文] "{c099}（这说得也太轻描淡写了吧。）"
+
+[scene59.present.txt:136] <对话>
+[原文] "What do you know about this,{n}Judge Strings?"
+[译文] "您对此了解多少，{n}高旋草法官？"
+
+[scene59.present.txt:138] <对话>
+[原文] "My, Mr. Justice, you sure enjoy{n}showing irrelevant things to people{n}in order to impress them."
+[译文] "哎呀，王泥喜律师，您可真爱{n}把不相干的东西摆出来给人看，{n}好让人对您刮目相看啊。"
+
+[scene59.present.txt:139] <对话>
+[原文] "If only I could give out{n}penalties in real life- that would{n}make things so much easier."
+[译文] "要是现实里也能这么{n}直接判罚就好了——那事情{n}可就简单多了。"
+
+[scene59.present.txt:141] <对话>
+[原文] "Hm...{p30} Justice Strings would have{n}answered that with an obscure{n}Latin phrase..."
+[译文] "嗯……{p30}要是王泥喜法官的话，{n}肯定会用一句生僻的{n}拉丁语来回答……"
+
+[scene59.present.txt:143] <对话>
+[原文] "Oh, a challenge, Mr. Justice?{n}I accept."
+[译文] "哦？这是在向我挑战吗，王泥喜律师？{n}我接受。"
+
+[scene59.present.txt:145] <对话>
+[原文] "Do you even know Latin, Judge{n}Strings?"
+[译文] "您还懂拉丁语，{n}高旋草法官？"
+
+[scene59.present.txt:147] <对话>
+[原文] "Of course I do. Estuans interius, ira{n}vehementi...{p40} Sephiroth! Sors{n}immanis, et inanis... Veni veni venias,"
+[译文] "当然懂。内心炽燃，怒火{n}激荡……{p40} 萨菲罗斯！命运{n}残忍而虚空……来吧，来吧，降临吧，"
+
+[scene59.present.txt:148] <对话>
+[原文] "ne me mori facias! Veni{n}veni venias, ne me mori facias!"
+[译文] "勿使我死去！来吧{n}来吧降临吧，勿使我死去！"
+
+[scene59.present.txt:150] <对话>
+[原文] "All right, all right, I get{n}it- you do speak Latin. What{n}were you saying, anyway?"
+[译文] "好了好了，我明白{n}了——您的确会说拉丁语。{n}不过您刚才到底在说什么？"
+
+[scene59.present.txt:152] <对话>
+[原文] "What? Mr. Justice, that was{n}just ominous Latin chanting."
+[译文] "什么？王泥喜律师，那不过是{n}一段听着不太吉利的拉丁语诵唱罢了。"
+
+[scene59.present.txt:154] <对话>
+[原文] "Oh. Well, glue a black wing{n}to my back and call me a SOLDIER."
+[译文] "哦。好吧，那干脆给我背上{n}粘只黑翅膀，管我叫神罗特种兵得了。"
+
+[scene59.present.txt:156] <对话>
+[原文] "Apollo, just stop now."
+[译文] "法介，快别说了。"

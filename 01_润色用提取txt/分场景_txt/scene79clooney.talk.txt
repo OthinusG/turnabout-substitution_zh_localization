@@ -1,0 +1,195 @@
+================================================================================
+# 文件：scene79clooney.talk.txt（中英对照，共 48 条）
+================================================================================
+
+[scene79clooney.talk.txt:6] <选项·无result同步原标签>
+[原文] li Psychological Profile
+[译文] li 心理鉴定报告
+
+[scene79clooney.talk.txt:15] <对话>
+[原文] "Director Clooney, could you please{n}tell us where the psychological{n}profiles of your patients are"
+[译文] "剑域凤芝院长，能告诉我们{n}病人的心理鉴定报告{n}存放在哪儿吗？"
+
+[scene79clooney.talk.txt:16] <对话>
+[原文] "kept? We are conducting a murder{n}investigation, and believe it is{n}essential. We need the profile of"
+[译文] "我们正在调查一桩谋杀案，{n}这份报告至关重要。{n}我们需要罪幸绍平的……"
+
+[scene79clooney.talk.txt:17] <对话>
+[原文] "Robert Erlenmeyer...{n}I'm sure you've heard of him."
+[译文] "您应该听说过他吧。"
+
+[scene79clooney.talk.txt:20] <对话>
+[原文] "Yes, yes... What a cutie we have{n}here. Delicious... Hm, yes..."
+[译文] "是的是的……这儿来了个{n}小可爱。真可口……嗯，是的……"
+
+[scene79clooney.talk.txt:23] <对话>
+[原文] "Please, just answer the question."
+[译文] "请直接回答问题。"
+
+[scene79clooney.talk.txt:26] <对话>
+[原文] "Hm... yes, you two are lucky...{n}I have that report right here.{n}Lucky, you two... Usually I only"
+[译文] "嗯……是的，你们两个很走运……{n}那份报告我正好带在身上。{n}走运，你们两个……通常我只"
+
+[scene79clooney.talk.txt:27] <对话>
+[原文] "keep the profiles of... female{n}patients. Helps me... understand{n}their problems, and they..."
+[译文] "保留……女性患者的报告。{n}这能帮我……了解她们的问题，{n}而她们也……"
+
+[scene79clooney.talk.txt:28] <对话>
+[原文] "confide in me. Hmm, yes, I love{n}it when they talk in their honey{n}voices..."
+[译文] "向我吐露心声。嗯，是的，{n}我喜欢她们用甜美的嗓音说话……"
+
+[scene79clooney.talk.txt:29] <对话>
+[原文] "{epervert}Sometimes they let me... touch--"
+[译文] "{epervert}有时候她们会让我……{n}摸——"
+
+[scene79clooney.talk.txt:38] <对话>
+[原文] "{c099}(D...Disgusting.)"
+[译文] "{c099}（恶……恶心。）"
+
+[scene79clooney.talk.txt:39] <对话>
+[原文] "We'd love to hear about... this{n}later, but right now could we{n}have that profile of Erlenmeyer?"
+[译文] "这些我们很乐意……稍后再听，{n}但现在能把罪幸绍平{n}的报告给我们吗？"
+
+[scene79clooney.talk.txt:42] <对话>
+[原文] "Hm, him... huh, huh. Not... a{n}'hottie,' but I knew right away{n}when I... 'found' his profile,"
+[译文] "嗯，他啊……唔，唔。算不上{n}‘帅哥’，但我‘发现’他的{n}报告时就立刻知道……"
+
+[scene79clooney.talk.txt:43] <对话>
+[原文] "it would be... invaluable. Hm,{n}yes... Eh he he... I'll give it{n}to you, in exchange for... a kiss."
+[译文] "它会……价值连城。{n}嗯，是的……呃呵呵……我可以把它{n}给你们，作为交换……一个吻。"
+
+[scene79clooney.talk.txt:47] <对话>
+[原文] "{s}{sfx/Smack.ogg}WHAT?!"
+[译文] "{s}{sfx/Smack.ogg}什么？！"
+
+[scene79clooney.talk.txt:50] <对话>
+[原文] "Y-You can't be serious!"
+[译文] "你、你在开玩笑吧！"
+
+[scene79clooney.talk.txt:53] <对话>
+[原文] "Hm, yes... Of course I am.{n}{epervert}Come on, sweetie..."
+[译文] "嗯，是的……当然是认真的。{n}{epervert}来吧，小甜心……"
+
+[scene79clooney.talk.txt:56] <对话>
+[原文] "Listen good, you {s}perverted pile{n}of platypus puke! I know you're{n}not a 'Director'! Not even the"
+[译文] "你给我听好了，{n}你这变态鸭嘴兽呕吐物！{n}我知道你根本不是什么‘院长’！"
+
+[scene79clooney.talk.txt:57] <对话>
+[原文] "crazies here would believe that!"
+[译文] "就连这儿的疯子都不会信你！"
+
+[scene79clooney.talk.txt:60] <对话>
+[原文] "Yes... Hm, I suppose I am less{n}of a 'director' and more of a...{n}'patient.'"
+[译文] "是的……嗯，我想我与其说是‘院长’，{n}不如说更像是个……{n}‘病人’。"
+
+[scene79clooney.talk.txt:63] <对话>
+[原文] "Well, duh. Anyway, you just{n}admitted to us that you steal{n}female patients' profiles."
+[译文] "废话。总之，你刚才{n}亲口承认偷了女性患者的档案。"
+
+[scene79clooney.talk.txt:64] <对话>
+[原文] "You aren't exactly in a position{n}to ask for anything. Give us the{n}profile, or you'll rot in here"
+[译文] "你现在没资格谈条件。{n}把报告交出来，不然你就{n}在这儿烂一辈子吧。"
+
+[scene79clooney.talk.txt:67] <对话>
+[原文] "{c099}(Rhea is getting kind of harsh...{n}Not that this guy doesn't{n}deserve it.)"
+[译文] "{c099}（政实还真够狠的……{n}不过这家伙确实活该。）"
+
+[scene79clooney.talk.txt:70] <对话>
+[原文] "Oooh... When you're angry...{n}you're sexy."
+[译文] "哦哦……你生气的样子……{n}真带劲。"
+
+[scene79clooney.talk.txt:73] <对话>
+[原文] "I mean it. Do you want to share a{n}cell with Earl the Gut-Eater, or{n}Tom Crude?"
+[译文] "我说到做到。你想跟{n}弗莱迪·克鲁格住一间牢房，{n}还是跟杰森·瓦赫住？"
+
+[scene79clooney.talk.txt:77] <对话>
+[原文] "Hm, no, no... huh. Here's his{n}profile. Not my type... but to{n}each their own, uh, uh..."
+[译文] "呃，不不……唔。这就是他的报告。{n}虽然不是我的菜……{n}不过各有所好嘛，唔，唔……"
+
+[scene79clooney.talk.txt:78] <对话>
+[原文] "Have fun... I'll just go back to{n}my cell. Our talk has got me...{n}excited... eh he he..."
+[译文] "慢慢看吧……我回牢房去了。{n}跟你们聊着聊着……{n}我都兴奋起来了……呃呵呵……"
+
+[scene79clooney.talk.txt:84] <对话>
+[原文] "{sfx/evidence.wav}{c099}Psychological Profile added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}心理鉴定报告已收录{n}至法庭档案。"
+
+[scene79clooney.talk.txt:91] <对话>
+[原文] "...+50 trauma points."
+[译文] "……创伤点数+50。"
+
+[scene79clooney.talk.txt:94] <对话>
+[原文] "I'm tired of all these psychos.{n}From now on I'm only taking sane{n}people as clients."
+[译文] "我受够这帮疯子了。{n}从今往后我只接{n}神志正常的当事人。"
+
+[scene79clooney.talk.txt:95] <对话>
+[原文] "Anyway, we finally have his real{n}psychological profile... Let's{n}see what it says. ...Hm... Oh!"
+[译文] "总之，我们终于拿到了他真实的{n}心理鉴定报告……看看上面{n}写了什么。……嗯……哦！"
+
+[scene79clooney.talk.txt:96] <对话>
+[原文] "Here's something..."
+[译文] "这里有东西……"
+
+[scene79clooney.talk.txt:100] <对话>
+[原文] "{sound}{c090}'According to his mother, his{n}parents had bought him a cat,{n}named Charles, of which he was"
+[译文] "{sound}{c090}“据其母亲所述，患者的{n}父母曾为他买了一只猫，{n}名叫查尔斯，他对此猫尤为喜爱。”"
+
+[scene79clooney.talk.txt:101] <对话>
+[原文] "{sound}{c090}particularly fond. On a Saturday{n}evening, in winter, the patient{n}was crossing the street with his"
+[译文] "{sound}{c090}“在一个冬天的周六傍晚，{n}患者带着他的猫过马路时，{n}突然遇到一辆逆行而来的黑色汽车。”"
+
+[scene79clooney.talk.txt:103] <对话>
+[原文] "{sound}{c090}cat when they suddenly encountered{n}a black car driving the wrong way.{n}Strangely, the patient was fast"
+[译文] "{sound}{c090}“奇怪的是，患者动作迅速{n}避开了车辆，而那只猫却被{n}撞到，没能活下来。”"
+
+[scene79clooney.talk.txt:105] <对话>
+[原文] "{sound}{c090}enough to avoid the vehicle, while{n}the animal was hit, and did not{n}survive. His mother remembers"
+[译文] "{sound}{c090}“他的母亲记得曾因他独自{n}带猫出门散步而斥责了他。{n}她还说，当她和丈夫”"
+
+[scene79clooney.talk.txt:107] <对话>
+[原文] "{sound}{c090}scolding him for taking the cat{n}out for a walk alone. She also{n}says that when she and his father"
+[译文] "{sound}{c090}“在花园里埋葬查尔斯时，{n}她的儿子意外地从卧室{n}目睹了这一幕。”"
+
+[scene79clooney.talk.txt:109] <对话>
+[原文] "{sound}{c090}were burying Charles in their{n}garden, her son accidentally{n}observed the scene from his"
+[译文] "{sound}{c090}“此事发生后的数日里，{n}患者卧床不起，几乎{n}不与家人说话。”"
+
+[scene79clooney.talk.txt:111] <对话>
+[原文] "W-Wait, so when he mentioned{n}'Charles,' he meant... his cat?"
+[译文] "等、等等，所以他提到的{n}“查尔斯”是指……他的猫？"
+
+[scene79clooney.talk.txt:119] <对话>
+[原文] "{sfx/evidence.wav}{c099}Charles added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}查尔斯已添加{n}至法庭记录。"
+
+[scene79clooney.talk.txt:123] <对话>
+[原文] "Anyway, this could be just{n}what we need!"
+[译文] "总之，这说不定正是{n}我们要找的！"
+
+[scene79clooney.talk.txt:126] <对话>
+[原文] "...I'm not so sure. Look at the{n}end:"
+[译文] "……我不太确定。你看{n}报告结尾那段："
+
+[scene79clooney.talk.txt:127] <对话>
+[原文] "'{c090}However, mentioning this incident{n}to the patient has not elicited{n}the expected response so far.{c}'"
+[译文] "“{c090}然而，截至目前，{n}向患者提及此事并未引发预期的反应。{c}”"
+
+[scene79clooney.talk.txt:128] <对话>
+[原文] "We're not the first to try this..."
+[译文] "我们不是第一个试这招的……"
+
+[scene79clooney.talk.txt:131] <对话>
+[原文] "Maybe... But they were trying to{n}figure out why he killed people.{n}We're probably the first using"
+[译文] "也许吧……可他们当时是想{n}查清他杀人的动机。{n}我们大概是头一个拿这事"
+
+[scene79clooney.talk.txt:132] <对话>
+[原文] "this to prove that he didn't...{n}It can't hurt to try, can it?"
+[译文] "来证明他没杀人的……{n}试试也无妨，对吧？"
+
+[scene79clooney.talk.txt:135] <对话>
+[原文] "...No, I guess not."
+[译文] "……嗯，说得也是。"
+
+[scene79clooney.talk.txt:138] <对话>
+[原文] "It's finally time to enter{n}Erlenmeyer's crazy world..."
+[译文] "该踏进罪幸绍平的{n}疯狂世界了……"

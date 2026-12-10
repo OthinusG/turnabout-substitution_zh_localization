@@ -1,0 +1,120 @@
+#-version-1
+present
+label top
+bg ts/1deekayandcooffice fade
+menu scene57
+
+label rhea$
+char Rhea fade e=normal
+"说真的，这也太可悲了。"
+char apollo hide
+"{sfx/sfx general/sfx-realization.wav}啊？什么？"
+char Rhea e=normal
+"述之和我互相扶持，{n}一起熬过失去{n}至亲的痛苦。"
+"我一直都知道他是{n}个好人——他绝不会去杀害{n}另一个人。"
+char apollo hide
+"这有什么可悲的？"
+char Rhea e=normal
+"嗯？高旋草居然毫无缘由地{n}想把杀人的罪名{n}栽到那个可怜的老人头上。"
+"什么样的人才会{n}干出这种事啊？"
+char apollo hide
+"我明白了。"
+char Rhea e=mad
+"啥？"
+char apollo hide
+"噢，我还以为你{n}要说点别的……{p40} {s}{f}{sfx/sfx general/sfx-lightbulb.wav}等等！"
+"我问的{c900}不是你{c}吗？{n}怎么又扯到述之身上去了！"
+char Rhea e=normal
+"哎呀，关于我的事基本都说过了。{n}嗯……{p60}当然，{n}还有我嚼东西的习惯！"
+char apollo hide
+"是是，我知道，简直{n}令人着迷。算了。"
+char nothing
+goto top
+
+label apollo$
+char Rhea fade e=mad
+"法介，你为什么给我看……{p40}{c900}你自己的照片？"
+char apollo hide
+"什么？噢，呃，我以为{n}你可能会想要一张，什么的……"
+char Rhea e=mad
+"你想知道我{n}是怎么看你的，对吧？如果你{n}想说什么，直说就好了。"
+char apollo hide
+"{c099}（她怎么看穿了我{n}巧妙的诡计！？）{p20}{c}是，女士……"
+char Rhea e=normal
+"我是怎么看你的？嗯，{n}你嚼东西的习惯其实{n}没什么特别的……"
+"我实在不想告诉你，{n}但你带了一点……{n}{p40} {c900}加拿大口音。"
+char apollo hide
+"{sfx/sfx general/sfx-objection.wav}{s}反对！我绝对没有{n}哪怕一丁点的口音！"
+"我完全不知道你在{n}说什么{c900}靴子！{c099} {sfx/sfx general/sfx-whoops.wav}（哎呀。）"
+char Rhea e=smiling2
+"{c900}靴子？{c}这叫什么话？{n}说得好像你在描述{n}雨天该穿什么鞋似的。"
+char apollo hide
+"不，不，我只是口误！{n}就这一次，{c900}你懂的靴！"
+char Rhea e=normal
+"我的陈述完毕，审判长。"
+char apollo hide
+"{c099}（怎么回事！？我说话从来不{n}带这种腔调的！难道是安挞番有什么{n}控制别人口音的超能力？）"
+char Rhea e=normal
+"先警告你一句。你要是盯着{n}我嚼东西看太久，会{n}看疯的。"
+"当然，等你说话开始{n}变奇怪的时候，就已经{n}来不及了。"
+char apollo hide
+"{c099}（她肯定是在开玩笑吧。她{n}不可能当真的。对吧？）"
+char nothing
+goto top
+
+label photograph
+char Rhea fade e=normal
+"这张照片不是真的，可是……{p40}{n}我还是能看见他，就好像{n}他就在我眼前一样。"
+"不过话说回来，这图像确实挺逼真的。"
+char apollo hide
+"{c099}（不知怎么的，我一开始{n}居然以为这是张真照片，现在想想{n}还真有点过意不去。）"
+char nothing
+goto top
+
+
+label ht5files
+char Rhea fade e=normal
+"我一直没想明白，{n}罪幸为什么偏偏选了{n}那些符号。"
+"达尔文那部分还算{n}有点道理，毕竟他本来就是{n}生物老师嘛。"
+"他可能是受了自然选择{n}之类的启发吧。可是……{p40}{n}那份乐谱又是怎么回事？"
+"还有半身像的问题。不管{n}他是不是真疯了，他那么做肯定{n}有他的理由——"
+"每次都把杀人现场{n}布置得那么精确。至少，{n}我希望这是有原因的。"
+"虽然这怎么着也改变不了{n}什么……"
+char apollo hide
+"嗯……{p40}这份乐谱。它是{n}名曲吗？"
+char Rhea e=normal
+"我不这么觉得。问题就出在{n}这儿——要是有一段{n}耳熟的旋律，说不定能当线索。"
+"也许跟作曲家的名字{n}有关，或者别的什么{n}类似的东西。"
+"可这类线索压根儿{n}没有。"
+char apollo hide
+"嗯，如果这段音乐不是什么{n}为人熟知的旋律，也没有{n}名字……{p40}也许它是"
+"那说不定真是某种暗号！这些音符可能{n}对应着一条信息的字母，{n}或者别的什么！"
+char Rhea e=normal
+"是啊，可警方早就{n}想到这点了。压根儿没发现{n}那种暗号。"
+char apollo hide
+"噢，好吧，那太可惜了。{c099}（我还以为{n}自己发现什么线索了呢……）"
+char nothing
+goto top
+
+
+label none
+char Rhea fade e=normal
+char apollo hide
+"安挞番……{p40}这个证物，你{n}怎么看？"
+char Rhea e=mad
+"法介。你其实并不真的想{n}听我怎么看它吧。你真正感兴趣的，{n}是我的反应，对不对。"
+char apollo hide
+"{sfx/shock.ogg}{c099}{s}（她到底以为{n}自己是谁啊？）"
+char Rhea e=mad
+"你要是想打听{n}我私生活里的劲爆八卦，嗯……{p40}那{n}你该早点问啊！"
+"不过我现在可没心情{n}跟你分享。"
+char apollo hide
+"{s}什么！？{c099}（{sfx/sfx general/sfx-whoops.wav}我觉得刚才被怼了，{n}但又不太确定……）"
+char nothing
+goto top
+
+
+
+
+
+

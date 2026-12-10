@@ -1,0 +1,59 @@
+#-version-1
+mus
+bg nothing
+nt
+"{c090}{center}{type}12月26日{n}剑域凤芝监狱 精神病区"
+bg ts/1clooneyprisonasylumentrance fade
+pause 120
+char rhea
+"哇。还真不愧是精神病区啊。"
+char apollo hide
+"是啊……"
+char ??? hide
+"这里是监狱……{n}从科学角度来说。"
+"毕竟，这里的病人{n}个个都是{sfx/Key.ogg}{c900}杀人犯{c}。"
+char Ema e=adjusts
+mus 122 - Apollo Justice - Ema.ogg
+char apollo hide
+"嘿，宝月警官。"
+addev ema$
+char Ema e=hiya
+"哟，小鬼们。"
+char Ema 
+"……说到小鬼，{sfx/Key.ogg}美贯人呢？"
+char apollo hide
+"她……她现在不在国内。"
+char rhea
+"{sfx/Ding.ogg}法介，你认识这位女士？"
+char Ema e=mu
+"哼，我明白了。"
+"你最好别把女朋友{n}带到犯罪现场来。"
+char apollo hide
+"{sfx/Shock.ogg}{s}女朋友？！{sfx/Smack.ogg}不不不不不不{p5}{next}"
+char Ema e=uninterested
+"这里通常血腥得很，{n}她们来了也帮不上什么忙。"
+char apollo hide
+"{sfx/Smack.ogg}可是{p5}{next}"
+char rhea e=mad
+"{sfx/Ding.ogg}法介，让我来。"
+mus
+"宝月……茜……小姐……"
+char Ema e=mu 
+"{sfx/Smack.ogg}请叫我宝月小姐。"
+char rhea e=mad
+"宝月小姐，我可是干殡葬的。{n}我亲兄弟的葬礼{n}都是我一手操办的。"
+char rhea
+"死亡早就吓不倒我了。{n}至于血？"
+pause 30 script
+"不过是一摊红色的污渍罢了。"
+mus 122 - Apollo Justice - Ema.ogg
+char Ema 
+"可这也太不{n}科学了吧？"
+char apollo hide
+"是啊，说到这个……"
+char Ema 
+"你就是他的律师？"
+char Ema e=glasses
+"{sfx/Ding.ogg}没错。跟我来。"
+"不过你最好把白大褂穿上，{n}接下来可有得瞧了！"
+script scene7

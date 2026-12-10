@@ -1,0 +1,29 @@
+#-version-1
+clear
+nt
+"{c090}{center}{type}12月27日，上午10:09{n}地方法院{n}第4法庭"
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness nothing
+set _judge nothing
+set _helper Rhea
+startcourt
+sfx /Jury.ogg
+defense
+emo thinking name=dc
+set _speaking dc
+"{c099}(他至少也该提前说一声{n}自己要迟到啊……)"
+scrollprosecutor
+"{c099}(也许是审判长意识到自己{n}明显有罪，所以干脆决定{n}不来了吧。)"
+addev poole$
+pause 60 script
+sfx /dooropens.wav
+judge
+pause 30 script
+sfx /swoop.wav
+char G.Strings e=shocked fade
+"大、大家好！对不起，{n}我迟到了……我、我一开始走错{n}房间了……"
+script scene20

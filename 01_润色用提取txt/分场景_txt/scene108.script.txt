@@ -1,0 +1,123 @@
+================================================================================
+# 文件：scene108.script.txt（中英对照，共 30 条）
+================================================================================
+
+[scene108.script.txt:10] <对话>
+[原文] "It's {f}right here{n}in the trial data!"
+[译文] "{f}就在这里，{n}就在庭审资料里！"
+
+[scene108.script.txt:11] <对话>
+[原文] "It plainly says here you{n}were a {f}witness in{n}Erlenmeyer's trial."
+[译文] "这里写得清清楚楚，{n}你是{f}罪幸一案的{n}证人。"
+
+[scene108.script.txt:12] <对话>
+[原文] "But you weren't a witness{n}because Nathan was killed...{p60}{n}it's {sfx/Key.ogg}{f}{c900}the opposite{c}!"
+[译文] "可你成为证人，{n}并不是因为宾飞被杀了……{p60}{n}而是{sfx/Key.ogg}{f}{c900}恰恰相反{c}！"
+
+[scene108.script.txt:13] <对话>
+[原文] "Nathan was {s 8 8}killed so that{n}you could be a {s 8 8}witness!"
+[译文] "宾飞被杀，{n}就是为了让你能当上{s 8 8}证人！"
+
+[scene108.script.txt:14] <对话>
+[原文] "With your brother as a victim, no one{n}would find it suspicious once you{n}got involved in the case."
+[译文] "你哥哥是受害者，这样一来，{n}就算你插手这起案件，{n}也不会有人起疑。"
+
+[scene108.script.txt:15] <对话>
+[原文] "You'd get {f}confidential, {f}inside{n}information that would{n}put"
+[译文] "你就能拿到{f}机密的{f}内部{n}情报，好让你……"
+
+[scene108.script.txt:16] <对话>
+[原文] "you one step ahead of{n}the authorities."
+[译文] "……比{n}警方抢先一步。"
+
+[scene108.script.txt:17] <对话>
+[原文] "Most of all, you could use this{n}position to {f}{s 10 10}lead the police{n}against a scapegoat!"
+[译文] "最关键的是，你能利用这个{n}身份，{f}{s 10 10}把警方的矛头{n}引向一个替罪羊！"
+
+[scene108.script.txt:18] <对话>
+[原文] "Testifying against Erlenmeyer,{n}befriending Judge...{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12} you did it for{n}your own benefit!"
+[译文] "指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，全都是为了{n}你自己！"
+
+[scene108.script.txt:19] <对话>
+[原文] "{enormal-nobrac}Of course, this is also{n}the reason you became{n}{sfx/Key.ogg}{f}my assistant."
+[译文] "{enormal-nobrac}当然，这也是{n}你愿意当{n}{sfx/Key.ogg}{f}我助手的原因。"
+
+[scene108.script.txt:20] <对话>
+[原文] "You {f}joined me to make sure{n}the {s 8 8}truth came out"
+[译文] "你{f}加入我，就是为了确保{n}{s 8 8}真相大白，"
+
+[scene108.script.txt:21] <对话>
+[原文] "when you found out Judge{n}had supposedly killed{n}Erlenmeyer, since you thought it"
+[译文] "因为当你发现审判长{n}“杀死”了{n}罪幸时，你就觉得……"
+
+[scene108.script.txt:22] <对话>
+[原文] "{f}wasn't the whole story."
+[译文] "……{f}事情没那么简单。"
+
+[scene108.script.txt:24] <对话>
+[原文] "{emad}...{p30}{sfx /Ding.ogg}{f}Fine, but {s 5 5}this{n}is only the beginning!"
+[译文] "{emad}……{p30}{sfx /Ding.ogg}{f}好吧，可{s 5 5}这{n}才只是个开始！"
+
+[scene108.script.txt:26] <对话>
+[原文] "I haven't faltered yet, and{n}I won't falter any{n}time soon."
+[译文] "我可没动摇，{n}短期内也{n}别想让我动摇。"
+
+[scene108.script.txt:28] <对话>
+[原文] "Let's talk about the{n}killer's {c900}modus operandi{c}."
+[译文] "咱们来聊聊{n}凶手的{c900}作案手法{c}吧。"
+
+[scene108.script.txt:31] <对话>
+[原文] "The {f}Charles Darwin signature...{n}Erlenmeyer was a {f}{s 8 8}biology teacher."
+[译文] "{f}查尔斯·达尔文的签名……{n}罪幸可是个{f}{s 8 8}生物老师。"
+
+[scene108.script.txt:32] <对话>
+[原文] "A {f}sheet of music...{p20} Erlenmeyer{n}could {f}{s 8 8}sing the melody even when he{n}couldn't form a coherent sentence!"
+[译文] "一张{f}乐谱……{p20}罪幸{n}就算连一句完整的话都说不出来，{n}也照样能{f}{s 8 8}哼出旋律！"
+
+[scene108.script.txt:33] <对话>
+[原文] "The {f}naked photographs...{p25} his{n}mental conditions must have made him{n}{f}{s 8 8}sexually frustrated!"
+[译文] "{f}裸照……{p25}他的{n}精神状态肯定让他{n}{f}{s 8 8}性压抑！"
+
+[scene108.script.txt:34] <对话>
+[原文] "All of these things fit in with{n}Erlenmeyer's psychological profile,"
+[译文] "这些全都符合{n}罪幸的心理侧写，"
+
+[scene108.script.txt:35] <对话>
+[原文] "but have absolutely{n}{sfx/Dunnn.ogg}{f}{s 10 10}no connection to me!"
+[译文] "可跟我{n}{sfx/Dunnn.ogg}{f}{s 10 10}没有半点关系！"
+
+[scene108.script.txt:38] <对话>
+[原文] "Yeah, but what about the{n}other aspects of the{n}modus operandi"
+[译文] "是啊，可作案手法的{n}其他方面呢？"
+
+[scene108.script.txt:39] <对话>
+[原文] "you {sfx/Key.ogg}{f}{c900}"conveniently"{c}{n}left out?"
+[译文] "那些被你{sfx/Key.ogg}{f}{c900}“顺手”{c}{n}忽略掉的方面？"
+
+[scene108.script.txt:40] <对话>
+[原文] "One in particular caught my{n}attention..."
+[译文] "其中有一点特别{n}引起了我的注意……"
+
+[scene108.script.txt:41] <对话>
+[原文] "{f}Especially because I have {f}{s 10 10}evidence{n}linking you to it!"
+[译文] "{f}尤其是我手上有{f}{s 10 10}证据{n}能证明你跟它有关！"
+
+[scene108.script.txt:47] <对话>
+[原文] "{c090}Of course, I'm talking about {f}this..!"
+[译文] "{c090}没错，我说的就是{f}这个……！"
+
+[scene108.script.txt:62] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Ha!{p30} That doesn't relate me to the{n}crimes at all."
+[译文] "{sfx/Smack.ogg}{s 10 10}哈！{p30}这根本证明不了我和那些{n}罪行有关。"
+
+[scene108.script.txt:66] <对话>
+[原文] "I don't see the connection either."
+[译文] "我也看不出有什么关联。"
+
+[scene108.script.txt:70] <对话>
+[原文] "Do you really have this evidence?"
+[译文] "你真有这个证据吗？"
+
+[scene108.script.txt:75] <对话>
+[原文] "{ehandsondesk}{f}Yes, Your Honor!"
+[译文] "{ehandsondesk}{f}有，审判长！"

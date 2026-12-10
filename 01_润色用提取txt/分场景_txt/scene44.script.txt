@@ -1,0 +1,275 @@
+================================================================================
+# 文件：scene44.script.txt（中英对照，共 68 条）
+================================================================================
+
+[scene44.script.txt:18] <对话>
+[原文] "...This wig was found inside{n}Clooney's Prison."
+[译文] "……这顶假发是在{n}凤芝监狱里发现的。"
+
+[scene44.script.txt:21] <对话>
+[原文] "We know."
+[译文] "这我们知道。"
+
+[scene44.script.txt:23] <对话>
+[原文] "Your Honor, please close your eyes-{p5}{next}"
+[译文] "审判长，请您闭上眼睛——{p5}{next}"
+
+[scene44.script.txt:27] <对话>
+[原文] "You're supposed to be proving{n}{sfx/Dunnn.ogg}{s 10 10}who the other Fisher was!"
+[译文] "您该证明的是，{n}{sfx/Dunnn.ogg}{s 10 10}另一个茗柏寺究竟是谁！"
+
+[scene44.script.txt:30] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}If you play along, it'll become{n}crystal clear to {f}you, too!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}只要您配合一下，马上就会{n}一清二楚！"
+
+[scene44.script.txt:32] <对话>
+[原文] "Objection overruled. Let's see{n}where Mr. Justice is going with this..."
+[译文] "反对无效。就让我们看看{n}王泥喜律师葫芦里卖的什么药……"
+
+[scene44.script.txt:35] <对话>
+[原文] "Ten bucks it's a ploy to run away."
+[译文] "我打十块钱赌，这又是想趁机逃跑的把戏。"
+
+[scene44.script.txt:38] <对话>
+[原文] "...Anyway, close your eyes{n}and picture Mr. Fisher."
+[译文] "……总之，请您闭上眼睛，{n}想象一下茗柏寺先生的样子。"
+
+[scene44.script.txt:42] <对话>
+[原文] "Now, imagine him wearing that{n}wig with a gray mustache."
+[译文] "现在，想象他戴着那顶假发，{n}还留着灰白色的胡子。"
+
+[scene44.script.txt:46] <对话>
+[原文] "O-okay..."
+[译文] "好、好的……"
+
+[scene44.script.txt:48] <对话>
+[原文] "You have that picture in mind?"
+[译文] "脑海里有画面了吗？"
+
+[scene44.script.txt:50] <对话>
+[原文] "Yes."
+[译文] "有了。"
+
+[scene44.script.txt:53] <对话>
+[原文] "Now open your eyes. Did your mental{n}image look anything like..."
+[译文] "请睁开眼睛。您想象出的画面{n}是不是很像……"
+
+[scene44.script.txt:56] <对话>
+[原文] "...{sfx/Key.ogg}{f}This?"
+[译文] "……{sfx/Key.ogg}{f}这个？"
+
+[scene44.script.txt:59] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 10 10}! It did!"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}！没错！"
+
+[scene44.script.txt:61] <对话>
+[原文] "But... {sfx/Key.ogg}{f}{s 5 5}why did you prepare{n}an edited photograph of{n}Mr. Fisher like that?"
+[译文] "可是……{sfx/Key.ogg}{f}{s 5 5}你为什么要准备一张{n}这样处理过的茗柏寺先生照片？"
+
+[scene44.script.txt:66] <对话>
+[原文] "This isn't an edited photograph."
+[译文] "这可不是什么处理过的照片。"
+
+[scene44.script.txt:73] <对话>
+[原文] "It's a {sfx/Dunnn.ogg}{f}{s 20 20}picture of the {sfx/Shing.ogg}{f}{s 20 20}{c900}victim,{n}{s 10 10}Robert Erlenmeyer!"
+[译文] "这就是{sfx/Dunnn.ogg}{f}{s 20 20}{sfx/Shing.ogg}{f}{s 20 20}{c900}被害人{n}{s 10 10}罪幸绍平{c}的照片！"
+
+[scene44.script.txt:78] <对话>
+[原文] "{sfx/Slash.ogg}{s 20 20}!!!"
+[译文] "{sfx/Slash.ogg}{s 20 20}！！！"
+
+[scene44.script.txt:80] <对话>
+[原文] "Erlenmeyer's wig and mustache{n}were {s 10 10}fake, and he {s 10 10}removed{n}them to {f}fool Meekins!"
+[译文] "罪幸的假发和胡子{n}{s 10 10}全是假的，他{s 10 10}摘下{n}它们来{f}欺骗原灰！"
+
+[scene44.script.txt:84] <对话>
+[原文] "Erlenmeyer is the only one it{n}{sfx/Bwaaah.ogg}{s 15 15}couldn't have been!"
+[译文] "绝不{n}{sfx/Bwaaah.ogg}{s 15 15}可能是罪幸！"
+
+[scene44.script.txt:85] <对话>
+[原文] "Do I need to remind you he was{n}{sfx/Shock.ogg}{s 15 15}{f}{c900}dead{c} at the time?"
+[译文] "难道还要我提醒你，他当时{n}{sfx/Shock.ogg}{s 15 15}{f}{c900}已经死了{c}吗？"
+
+[scene44.script.txt:88] <对话>
+[原文] "{sfx/Ding.ogg}{f}Was he?"
+[译文] "{sfx/Ding.ogg}{f}真的假的？"
+
+[scene44.script.txt:91] <对话>
+[原文] "Of {sfx/Smack.ogg}{s 15 15}course!"
+[译文] "{sfx/Smack.ogg}{s 15 15}当然！"
+
+[scene44.script.txt:94] <对话>
+[原文] "If you're so {epointing}convinced that{n}he's dead, why don't you{n}show me some evidence?"
+[译文] "既然你这么{epointing}确定{n}他死了，那为什么不{n}拿出点证据给我看看？"
+
+[scene44.script.txt:95] <对话>
+[原文] "Like, say, the {sfx/Shing.ogg}{f}{s 20 20}corpse!"
+[译文] "比如说，{sfx/Shing.ogg}{f}{s 20 20}尸体！"
+
+[scene44.script.txt:98] <对话>
+[原文] "Mr. Justice, what are you saying?"
+[译文] "王泥喜律师，你到底在说什么？"
+
+[scene44.script.txt:101] <对话>
+[原文] "This whole incident wasn't{n}a murder at all..."
+[译文] "这整件事根本{n}就不是什么谋杀……"
+
+[scene44.script.txt:106] <对话>
+[原文] "It was a {sfx/Dunnn.ogg}{f}{s 20 20}{c900}prison break{c} by Fisher{n}to get his {f}{c900}twin brother{c} out of jail!"
+[译文] "这是茗柏寺为了把他的{n}{f}{c900}双胞胎哥哥{c}弄出监狱{n}而策划的{sfx/Dunnn.ogg}{f}{s 20 20}{c900}越狱{c}！"
+
+[scene44.script.txt:113] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 15 15}ORDER! I will have order!"
+[译文] "{sfx/Bwaaah.ogg}{s 15 15}肃静！保持肃静！"
+
+[scene44.script.txt:114] <对话>
+[原文] "Hmmm... Mr. Justice, please explain{n}what you believe happened{n}in this context."
+[译文] "唔……王泥喜律师，请解释一下{n}在你看来，这种情况下{n}到底发生了什么。"
+
+[scene44.script.txt:117] <对话>
+[原文] "Well, I already explained how{n}they actually got Erlenmeyer{n}out of the prison."
+[译文] "那个，我已经解释过{n}他们是怎么把罪幸{n}弄出监狱的了。"
+
+[scene44.script.txt:118] <对话>
+[原文] "Fisher sent Chambers a letter with{n}a plan, the gun, and the uniform,{n}pretending to be Erlenmeyer."
+[译文] "茗柏寺假扮成罪幸，给述之寄了一封{n}附有越狱计划、手枪和制服的信。"
+
+[scene44.script.txt:120] <对话>
+[原文] "He promised to tell Chambers about{n}the Mysterious Bust Crimes,{n}knowing he would come."
+[译文] "他承诺会告诉述之关于{n}神秘半身像案件的内情，{n}他算准了述之一定会来。"
+
+[scene44.script.txt:122] <对话>
+[原文] "It was just a {epointing}{sfx/Shing.ogg}{f}{s 15 15}set-up to{n}break Erlenmeyer out!"
+[译文] "这只是一个{epointing}{sfx/Shing.ogg}{f}{s 15 15}为了让罪幸越狱的{n}骗局！"
+
+[scene44.script.txt:124] <对话>
+[原文] "But there's a big hole{n}in your theory..."
+[译文] "可你的说法里{n}有个天大的漏洞……"
+
+[scene44.script.txt:125] <对话>
+[原文] "You've explained how Chambers was{n}lured to Clooney Prison's Asylum,{n}and how Erlenmeyer waltzed out,"
+[译文] "你解释了述之是怎么被引诱到{n}剑域凤芝监狱疯人院的，{n}也解释了罪幸是怎么大摇大摆走出来的，"
+
+[scene44.script.txt:126] <对话>
+[原文] "but you've told us {sfx/Dunnn.ogg}{s 20 20}{f}nothing{n}about what happened at{n}Erlenmeyer's cell!"
+[译文] "可罪幸牢房里发生的事，你{n}{sfx/Dunnn.ogg}{s 20 20}{f}只字未提{n}！"
+
+[scene44.script.txt:127] <对话>
+[原文] "For Fisher and Erlenmeyer to do{n}this, Chambers would have needed{n}to be unconscious, right?"
+[译文] "茗柏寺和罪幸要办成这事，{n}述之就必须处于{n}失去意识的状态，对吧？"
+
+[scene44.script.txt:129] <对话>
+[原文] "Yes..."
+[译文] "是的……"
+
+[scene44.script.txt:131] <对话>
+[原文] "But we found {sfx/Smack.ogg}{s 15 15}no drugs{n}in the defendant's body!"
+[译文] "可我们在被告体内{n}{sfx/Smack.ogg}{s 15 15}没发现任何药物！"
+
+[scene44.script.txt:134] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Come on, Apollo! This has been{n}the biggest hole in our case{n}the entire trial..."
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}振作点，法介！这可是整个审判中{n}咱们案子里最大的漏洞了……"
+
+[scene44.script.txt:135] <对话>
+[原文] "If you can do it, then{n}it'll be a breeze after this!"
+[译文] "只要你能解决它，接下来{n}就易如反掌了！"
+
+[scene44.script.txt:138] <对话>
+[原文] "So can you do it, or not?"
+[译文] "所以，你能行吗？"
+
+[scene44.script.txt:139] <对话>
+[原文] "Because the {s 5 5}moment you {f}run out{n}of explanations is the {s 10 10}moment{n}you {f}lose the case!"
+[译文] "因为{s 5 5}你解释不了的那{f}一刻，{n}就是你{s 10 10}输掉官司的{f}一刻！"
+
+[scene44.script.txt:142] <对话>
+[原文] "...{sfx/Key.ogg}{f}I'll do it."
+[译文] "……{sfx/Key.ogg}{f}我会证明给你看的。"
+
+[scene44.script.txt:145] <对话>
+[原文] "All right then. How was the{n}defendant rendered unconscious?"
+[译文] "那好。被告是{n}怎么失去意识的？"
+
+[scene44.script.txt:156] <对话>
+[原文] "Think back to Mr. Fisher's{n}testimony about Erlenmeyer..."
+[译文] "回想一下茗柏寺先生{n}关于罪幸的证言……"
+
+[scene44.script.txt:164] <对话>
+[原文] "Mr. Justice, you're going to put{n}me to sleep trying to explain how{n}that put Mr. Chambers to sleep."
+[译文] "王泥喜律师，你费劲解释那是怎么{n}让述之先生睡着的，反倒快把{n}我给说睡着了。"
+
+[scene44.script.txt:167] <对话>
+[原文] "Uh..."
+[译文] "呃……"
+
+[scene44.script.txt:169] <对话>
+[原文] "And then you'll use that time to{n}figure out how to fill this{n}hole in your theory, right?"
+[译文] "然后你就趁那段时间{n}琢磨怎么补上你{n}理论里的漏洞，对吧？"
+
+[scene44.script.txt:172] <对话>
+[原文] "N-{sfx/Ding.ogg}{f}{s 5 5}No! I was... {esheepish}trying{n}to {sfx/Ding.ogg}{f}{s 5 5}surprise you!"
+[译文] "不、{sfx/Ding.ogg}{f}{s 5 5}不是的！我只是……{esheepish}想{n}给你个{sfx/Ding.ogg}{f}{s 5 5}惊喜！"
+
+[scene44.script.txt:173] <对话>
+[原文] "You know, keep you on your{n}toes, prevent you from falling{n}asleep... Heh..."
+[译文] "你知道的，让你保持警惕，{n}免得你睡着了……呵……"
+
+[scene44.script.txt:176] <对话>
+[原文] "Don't worry... I'm sure this{n}penalty will keep everyone{n}wide awake for a while!"
+[译文] "别担心……我相信这个{n}惩罚会让大家{n}清醒好一阵子！"
+
+[scene44.script.txt:181] <对话>
+[原文] "{sfx/Slash.ogg}{s 15 15}Gah!"
+[译文] "{sfx/Slash.ogg}{s 15 15}嘎啊！"
+
+[scene44.script.txt:184] <对话>
+[原文] "Now then, why don't you{n}actually answer the question!"
+[译文] "那么现在，你为什么不{n}老老实实回答问题呢！"
+
+[scene44.script.txt:187] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Do it, Apollo! You need to think about{n}everything you've heard today{n}to finally prove your case!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}就是现在，法介！你得回想{n}今天听到的一切，{n}一举证明你的案子！"
+
+[scene44.script.txt:197] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene44.script.txt:198] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene44.script.txt:199] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene44.script.txt:203] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene44.script.txt:206] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene44.script.txt:210] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene44.script.txt:213] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene44.script.txt:214] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene44.script.txt:216] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene44.script.txt:217] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene44.script.txt:218] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

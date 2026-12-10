@@ -1,0 +1,54 @@
+#-version-1
+label top
+
+examine
+region 17 0 33 50 zak
+region 0 120 95 65 mess
+region 92 15 53 35 box
+region 108 65 17 17 hat
+region 162 32 15 63 charley
+region 215 5 40 70 books
+menu scene4
+
+label zak 
+char apollo hide
+"布英该  友画。"
+"他是个天才魔术师，{n}可要是“布英该”是父亲的意思，{n}那“友画”大概就是“糟透了”的意思。"
+goto top
+
+label mess
+char apollo hide
+"这就是我所说的{n}一团糟。"
+"其实，这么叫的{n}不止我一个。"
+goto top
+
+label box
+char apollo hide
+"这招也太老套了。"
+"毕竟，人活着又不是非得{n}把脑袋好好长在脖子上。"
+"……除非你有个{n}没长脑袋的双胞胎兄弟，{n}那就说得通了。"
+goto top
+
+label hat
+char apollo hide
+"这是美贯的帽子之一。"
+"要是能从这个帽子里{n}掏出一份“无罪”判决就好了……"
+goto top
+
+label charley
+char apollo hide
+"这是盆栽查理。"
+"不知怎的，我总觉得它能比我们所有人都活得久。"
+goto top
+
+label books
+char apollo hide
+"那些看着就难的法律书{n}排成一排，气势汹汹。{n}它们在嘲笑我。"
+"我看看……{sfx/Bwaaah.ogg}{c900}《伪造证据：{n}初学者指南》{c}？！"
+"……{sfx/Ding.ogg}{c900}《钢琴傻瓜教程》{c}？"
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

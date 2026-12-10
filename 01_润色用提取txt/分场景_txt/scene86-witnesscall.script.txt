@@ -1,0 +1,583 @@
+================================================================================
+# 文件：scene86-witnesscall.script.txt（中英对照，共 145 条）
+================================================================================
+
+[scene86-witnesscall.script.txt:9] <对话>
+[原文] "{enormal-nobrac}I'd like to call a witness,{n}Your Honor...{p30}{next}"
+[译文] "{enormal-nobrac}法官阁下，我想传唤一位证人……{n}{p30}{next}"
+
+[scene86-witnesscall.script.txt:21] <对话>
+[原文] "...First of all, I think{n}your testimony might be a little...{p40}{n}{f}biased."
+[译文] "……首先，我觉得{n}你的证词可能有点……{p40}{n}{f}偏颇。"
+
+[scene86-witnesscall.script.txt:22] <对话>
+[原文] "And secondly, I doubt you{n}know anything about the case{n}not yet revealed."
+[译文] "其次，我怀疑你对这个案子{n}的了解，未必{n}有什么新东西。"
+
+[scene86-witnesscall.script.txt:24] <对话>
+[原文] "{eserious}I gave you one last chance,{n}Mr. Justice, but it seems you{n}didn't take it seriously."
+[译文] "{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+
+[scene86-witnesscall.script.txt:27] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:29] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:30] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:31] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:35] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:38] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:42] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:45] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:46] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:48] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:49] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:50] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:62] <对话>
+[原文] "...First of all, I think{n}her testimony might be a little...{p40}{n}{f}biased."
+[译文] "……首先，我觉得{n}她的证词可能有点……{p40}{n}{f}偏颇。"
+
+[scene86-witnesscall.script.txt:63] <对话>
+[原文] "And secondly, I doubt she{n}know anything about the case{n}not yet revealed."
+[译文] "其次，我怀疑她对这案子的{n}了解，未必{n}有什么新东西。"
+
+[scene86-witnesscall.script.txt:65] <对话>
+[原文] "{eserious}I gave you one last chance,{n}Mr. Justice, but it seems you{n}didn't take it seriously."
+[译文] "{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+
+[scene86-witnesscall.script.txt:68] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:70] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:71] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:72] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:76] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:79] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:83] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:86] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:87] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:89] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:90] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:91] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:103] <对话>
+[原文] "{sfx /Smack.ogg}{s}He just testified!"
+[译文] "{sfx /Smack.ogg}{s}他刚才已经作过证了！"
+
+[scene86-witnesscall.script.txt:104] <对话>
+[原文] "And if you couldn't find anything wrong{n}with his testimony before,"
+[译文] "再说，你之前都没能挑出{n}他证词里的毛病，"
+
+[scene86-witnesscall.script.txt:105] <对话>
+[原文] "{sfx /Key.ogg}{f}what makes you think it'll be different now?"
+[译文] "{sfx /Key.ogg}{f}凭什么觉得这回就会{n}不一样？"
+
+[scene86-witnesscall.script.txt:107] <对话>
+[原文] "{enormal-nobrac}Uh...{p60}{esweats-nobrac}{sfx /Ding.ogg}{f} A hunch?"
+[译文] "{enormal-nobrac}呃……{p60}{esweats-nobrac}{sfx /Ding.ogg}{f}凭直觉？"
+
+[scene86-witnesscall.script.txt:109] <对话>
+[原文] "{eserious}That is not good enough."
+[译文] "{eserious}这理由不充分。"
+
+[scene86-witnesscall.script.txt:110] <对话>
+[原文] "I agree with the prosecution, it is{n}pointless to have Detective{n}Marshall testify once more."
+[译文] "本庭同意检方的意见，{n}让罪门刑警再次作证{n}毫无意义。"
+
+[scene86-witnesscall.script.txt:113] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:115] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:116] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:117] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:121] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:124] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:128] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:131] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:132] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:134] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:135] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:136] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:148] <对话>
+[原文] "{s 8 8}Don't you think if we could{n}have gotten her to testify,{n}she {s 8 8}would have?"
+[译文] "{s 8 8}你想想，要是能{n}让她来作证，她{s 8 8}不早就来了吗？"
+
+[scene86-witnesscall.script.txt:149] <对话>
+[原文] "Besides, I doubt her testimony{n}would be much different from{n}Detective Marshall's."
+[译文] "而且，我怀疑她的证词{n}跟罪门刑警的{n}也差不了多少。"
+
+[scene86-witnesscall.script.txt:151] <对话>
+[原文] "{enormal-nobrac}{sfx /Smack.ogg}{s}But she's main detective of the{n}case, and Detective Marshall was{n}just temporarily reinstated!"
+[译文] "{enormal-nobrac}{sfx /Smack.ogg}{s}可她才是这起案子的{n}主要负责刑警，罪门刑警{n}不过是临时复职的！"
+
+[scene86-witnesscall.script.txt:152] <对话>
+[原文] "{epointing-nobrac}There could be some new{n}information in her testimony!"
+[译文] "{epointing-nobrac}她的证词里说不定有{n}新线索！"
+
+[scene86-witnesscall.script.txt:154] <对话>
+[原文] "{eserious}I'm sorry, but Detective Marshall's{n}testimony seemed good enough,{n}and I have no reason to believe"
+[译文] "{eserious}抱歉，但罪门刑警的{n}证词已经足够了，{n}本庭没有理由相信"
+
+[scene86-witnesscall.script.txt:155] <对话>
+[原文] "that Detective Skye will have some{n}vitally important information that{n}Detective Marshall didn't."
+[译文] "宝月刑警会掌握什么{n}罪门刑警没有的{n}关键信息。"
+
+[scene86-witnesscall.script.txt:158] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:160] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-witnesscall.script.txt:161] <对话>
+[原文] "But couldn't you have at least{n}presented something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个像样点的{n}东西出来吧？"
+
+[scene86-witnesscall.script.txt:163] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:164] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:165] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:169] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:172] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:176] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:179] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:180] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:182] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:183] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:184] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:196] <对话>
+[原文] "Sorry, Apollo, but there's no{n}{sfx/Ding.ogg}{f}spirit mediums in your game."
+[译文] "抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+
+[scene86-witnesscall.script.txt:199] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:201] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-witnesscall.script.txt:202] <对话>
+[原文] "But couldn't you have at least{n}presented {f}something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+
+[scene86-witnesscall.script.txt:204] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:205] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:206] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:210] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:213] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:217] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:220] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:221] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:223] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:224] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:225] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:237] <对话>
+[原文] "Sorry, Apollo, but there's no{n}{sfx/Ding.ogg}{f}spirit mediums in your game."
+[译文] "抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+
+[scene86-witnesscall.script.txt:240] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:242] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-witnesscall.script.txt:243] <对话>
+[原文] "But couldn't you have at least{n}presented {f}something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+
+[scene86-witnesscall.script.txt:245] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:246] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:247] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:251] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:254] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:258] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:261] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:262] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:264] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:265] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:266] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:278] <对话>
+[原文] "Sorry, Apollo, but there's no{n}{sfx/Ding.ogg}{f}spirit mediums in your game."
+[译文] "抱歉，王泥喜，可你的游戏里{n}压根没有{sfx/Ding.ogg}{f}灵媒师。"
+
+[scene86-witnesscall.script.txt:281] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:283] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-witnesscall.script.txt:284] <对话>
+[原文] "But couldn't you have at least{n}presented {f}something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+
+[scene86-witnesscall.script.txt:286] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:287] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:288] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:292] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:295] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:299] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:302] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:303] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:305] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:306] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:307] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:319] <对话>
+[原文] "I'd be happy to testify."
+[译文] "我很乐意作证。"
+
+[scene86-witnesscall.script.txt:320] <对话>
+[原文] "Of course, all I'll talk{n}about is {sfX/Key.ogg}{f}how Erlenmeyer is{n}guilty!"
+[译文] "当然，我只谈{sfX/Key.ogg}{f}绍平{n}有罪的部分！"
+
+[scene86-witnesscall.script.txt:323] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly.{n}What were you thinking?"
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}你搞砸了，法介。{n}你到底在想什么？"
+
+[scene86-witnesscall.script.txt:325] <对话>
+[原文] "{eserious}I gave you one last chance,{n}Mr. Justice, but it seems you{n}didn't take it seriously."
+[译文] "{eserious}正义小弟，本庭已经给过你最后一次机会了，{n}可你看来{n}并没有认真对待。"
+
+[scene86-witnesscall.script.txt:326] <对话>
+[原文] "Anyway, I believe we've reached a{n}conclusion."
+[译文] "总之，我相信我们已经{n}得出结论了。"
+
+[scene86-witnesscall.script.txt:327] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:328] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:332] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:335] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:339] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:342] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:343] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:345] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:346] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:347] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"
+
+[scene86-witnesscall.script.txt:367] <对话>
+[原文] "{sfx /Smack.ogg}{s}That person has {f}no place{n}testifying in this courtroom,{n}Antennas!"
+[译文] "{sfx /Smack.ogg}{s}那个人{f}没有资格{n}在本法庭作证，{n}天线小姐！"
+
+[scene86-witnesscall.script.txt:369] <对话>
+[原文] "{eserious}I agree.{n}There is no reason for{n}that person to testify."
+[译文] "{eserious}我同意。{n}那个人没有理由{n}作证。"
+
+[scene86-witnesscall.script.txt:372] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 5 5}Way to blow it, Polly."
+[译文] "{sfx /Smack.ogg}{f}{s 5 5}法介，你搞砸了。"
+
+[scene86-witnesscall.script.txt:374] <对话>
+[原文] "I understand that you didn't have{n}any evidence to present..."
+[译文] "我知道你根本拿不出{n}什么证据……"
+
+[scene86-witnesscall.script.txt:375] <对话>
+[原文] "But couldn't you have at least{n}presented {f}something that made{n}more sense?"
+[译文] "可你至少也该{n}拿个{f}更像样的{n}东西出来吧？"
+
+[scene86-witnesscall.script.txt:377] <对话>
+[原文] "{eserious}Anyway, I believe we've reached a{n}conclusion."
+[译文] "{eserious}总之，本庭认为{n}结论已经很清楚了。"
+
+[scene86-witnesscall.script.txt:378] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene86-witnesscall.script.txt:379] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene86-witnesscall.script.txt:383] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene86-witnesscall.script.txt:386] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene86-witnesscall.script.txt:390] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene86-witnesscall.script.txt:393] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene86-witnesscall.script.txt:394] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene86-witnesscall.script.txt:396] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene86-witnesscall.script.txt:397] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene86-witnesscall.script.txt:398] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

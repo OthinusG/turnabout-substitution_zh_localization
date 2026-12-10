@@ -1,0 +1,59 @@
+#-version-1
+set _list_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+
+flag doubleevidence startagain
+noflag doubleevidence firsttime
+
+label firsttime
+mus
+defense
+"如果一个茗柏寺在做{n}一件事，而另一个茗柏寺{n}在做另一件事……"
+pause 120 script
+emo objects name=dc
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"……那那天晚上{epointing}就必然有{n}{sfx/Dunnn.ogg}{f}{s 20 20}{c900}两个茗柏寺{c}！！"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"那{sfx/Bwaaah.ogg}{s 15 15}不可能！{n}茗柏寺栽户人只有一个！"
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"这是{s 5 5}唯一的解释，{n}{f}只有这样，两份证词才都说得通！"
+scrollprosecutor
+emo sarcastic name=pc
+"好吧。既然你对这个{n}小理论这么有信心，那就{n}让我看看你怎么证明。"
+"告诉我们另一个茗柏寺{f}{c900}是谁{c}，{n}再拿出他那天晚上在场的{n}{f}{c900}证据{c}！"
+judge
+"先来看看证据……{n}什么能证明有{n}两个茗柏寺？"
+set _allow_saveload false
+set _allow_click_load false
+label startagain
+set _cr_back_button false
+present
+
+label wigupdated
+set _cr_back_button true
+judge
+"那好，那个人{n}到底是谁？"
+script scene43
+
+label none
+set _cr_back_button true
+judge
+"那好，那个人{n}到底是谁？"
+script scene42

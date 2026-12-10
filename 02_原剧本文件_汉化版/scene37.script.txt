@@ -1,0 +1,40 @@
+#-version-1
+fg ani-judge-gavel.png
+pause 30 script
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+"现在重新开庭。{n}直秤女士，您的证人准备好了吗？"
+prosecutor
+"当然。"
+judge
+"那么就让他上庭吧。"
+witness
+pause 120 script
+defense
+emo sweats name=dc
+set _speaking dc
+"{sfx/Ding.ogg}{f}{c099}（他？！）"
+prosecutor
+"记录上已经有你的名字和{n}职业了，所以{n}我们就不必再重复那出闹剧了。"
+scrollwitness
+"是——{sfx/Smack.ogg}{s 5 5}是的，女士！"
+scrollprosecutor
+"那么，请你就为什么只有述之先生{n}可能是凶手{n}作出证言。"
+mus
+witness
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+nt
+"{n}{c900}{center}——一定是他干的，长官！——"
+script scene38meekinstestimony2
+

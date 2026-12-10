@@ -1,0 +1,98 @@
+#-version-1
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness nothing
+set _judge G.Strings
+set _helper Rhea
+startcourt
+prosecutor
+"{sfx/Ding.ogg}{f}那你确定{n}现在是开庭时间吗？"
+judge
+"……{sfx/Smack.ogg}{s 10 10}当然了！{n}我可是戴着表的。"
+prosecutor
+"{sfx/Ding.ogg}{f}你的表走时准吗？"
+judge
+"……{sfx/Shock.ogg}{s 10 10}呀！我得走了——{p10}{next}"
+fg HoldItAnimApollo
+pause 5 script
+defense
+"审判长，我认为这里就是{n}对的法庭。她只是{n}在耍你而已。"
+judge
+emo shocked name=jc
+"{sfx/Shock.ogg}{s 10 10}什么？真的吗？！"
+prosecutor
+"事情发生的时候你就在场。{n}是这样吗？"
+judge
+emo serious name=jc
+"唔……{sfx/Bwaaah.ogg}{s 20 20}你们两个都给我处罚！"
+defense
+emo objects name=dc
+"{sfx/Shing.ogg}{f}我可什么都没做！"
+judge
+"……{sfx/Ding.ogg}{f}好吧。不罚了。"
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（那她呢？{n}呃……我必须{n}赢下这场审理……）"
+"{c099}（我可受不了以后我所有的案子{n}都由这家伙来主持！）"
+judge
+"那么，检方{n}可以开始开庭陈述了吗？"
+prosecutor
+"你怎么知道我准备好了？"
+judge
+emo serious name=jc
+"你刚才已经说你准备好了！"
+prosecutor
+"{sfx/Key.ogg}{f}哦，是吗？"
+judge
+emo embarrassed name=jc
+"{sfx/Smack.ogg}{s 10 10}没错！然后你和辩方{n}就开始争论你为什么{n}是隐形的，可我……"
+"呃……{sfx/oops.wav}算了。你、你准备好了吗？"
+prosecutor
+"准备好了，我现在进行{n}开庭陈述。"
+scrolldefense
+emo objects name=dc
+"{sfx/Shing.ogg}{f}等等！那我呢？"
+scrollprosecutor
+"你有什么事吗，小弟？"
+scrolldefense
+emo sweats name=dc
+"……{sfx/Key.ogg}{f}她怎么在跟安挞番说话？"
+helper
+emo aideserious name=hc
+"她是在跟{sfx/Ding.ogg}{f}{c900}你{c}说话啊，法介！"
+set _speaking dc
+"{sfx/Shock.ogg}{s 10 10}什么？！"
+prosecutor
+emo serious name=pc
+"看来辩方还没准备好。"
+"当然，他准没准备好{n}跟本次审理的结果{n}毫无关系。"
+judge
+"本席同意。"
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（哈？！）"
+judge
+"请开始你的开庭陈述吧。"
+mus 112 - Apollo Justice - Trance Logic.ogg
+set _music_loop 112 - Apollo Justice - Trance Logicloop.ogg
+prosecutor
+"四个月前，罪幸 绍平{n}因“神秘半身像连环杀人案”{n}被判有罪。"
+emo serious name=pc
+"虽然有些人或许认为{n}这是正义之举，{n}但我绝不苟同。"
+"杀害杀人犯的人自己也是杀人犯，{n}并不比他的受害者更高尚——{n}甚至可能更为恶劣。"
+emo normal name=pc
+"而我将通过出示{n}动机、机会和决定性证据，"
+"{sfx/Shing.ogg}{f}证明述之审判长{n}就是那个杀人犯！"
+helper
+emo aide name=hc
+"哇，她真是气势逼人……{n}这开庭陈述真是{n}相当有力！"
+prosecutor
+"好了，各位可能正在好奇，{n}究竟是什么原因{n}能让警方逮捕一位"
+"像被告这样{n}品行端正的社会人士……"
+"……而我有一位{sfx/Dunnn.ogg}{f}证人，{n}能完美地回答这个问题！"
+"检方传唤{n}宝月茜刑警上证人席！"
+script scene22

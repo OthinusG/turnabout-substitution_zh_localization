@@ -1,0 +1,291 @@
+================================================================================
+# 文件：scene76.examine.txt（中英对照，共 72 条）
+================================================================================
+
+[scene76.examine.txt:19] <对话>
+[原文] "This seems like an ordinary{n}dresser to me...{n}No skeletons here."
+[译文] "在我看来这只是一个普通的衣柜……{n}里面没藏什么见不得人的东西。"
+
+[scene76.examine.txt:25] <对话>
+[原文] "I didn't know Judge was into{n}modern art... It's pretty awful."
+[译文] "没想到审判长还喜欢现代艺术……{n}真够难看的。"
+
+[scene76.examine.txt:31] <对话>
+[原文] "{s}Aha!{n}Let's see what's under his pillow!{p30}{n}...Nothing..."
+[译文] "{s}啊哈！{n}看看他枕头底下藏着什么！{p30}{n}……什么都没有……"
+
+[scene76.examine.txt:34] <对话>
+[原文] "What were you expecting?"
+[译文] "你指望能找到什么？"
+
+[scene76.examine.txt:37] <对话>
+[原文] "I don't know!{n}A gavel or something?"
+[译文] "不知道！{n}法槌之类的？"
+
+[scene76.examine.txt:40] <对话>
+[原文] "...Keep working on that logic,{n}lawyer-boy."
+[译文] "……那就继续发挥你的逻辑推理吧，{n}大律师。"
+
+[scene76.examine.txt:46] <对话>
+[原文] "Am I the only one who finds{n}this bed... scary?"
+[译文] "这张床……就我觉得有点瘆人吗？"
+
+[scene76.examine.txt:49] <对话>
+[原文] "...Why would it be scary?{n}It's a bed."
+[译文] "……瘆人？{n}不就是张床吗。"
+
+[scene76.examine.txt:52] <对话>
+[原文] "Well, every single morning Judge{n}woke up in this bed."
+[译文] "嗯，审判长每天早上都在这张床上醒来。"
+
+[scene76.examine.txt:55] <对话>
+[原文] "...And?"
+[译文] "……然后呢？"
+
+[scene76.examine.txt:58] <对话>
+[原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
+[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+
+[scene76.examine.txt:59] <对话>
+[原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"
+[译文] "他压根没想到，一切会结束得那么突然。{n}可怕的是，你醒来的时候，"
+
+[scene76.examine.txt:60] <对话>
+[原文] "the last time..."
+[译文] "根本不知道这是最后一次……"
+
+[scene76.examine.txt:63] <对话>
+[原文] "You want to know when you{n}are going to die?"
+[译文] "你想知道自己什么时候会死？"
+
+[scene76.examine.txt:66] <对话>
+[原文] "Yeah, so I can die bravely{n}and with dignity."
+[译文] "是啊，{n}这样我就能死得勇敢又有尊严。"
+
+[scene76.examine.txt:69] <对话>
+[原文] "...Okay, now you're starting to{n}creep me out."
+[译文] "……行吧，你这话开始让我发毛了。"
+
+[scene76.examine.txt:72] <对话>
+[原文] "...Sorry, Polly."
+[译文] "……对不起，法介。"
+
+[scene76.examine.txt:77] <对话>
+[原文] "Am I the only one who finds{n}this bed... scary?"
+[译文] "这张床……就我觉得有点瘆人吗？"
+
+[scene76.examine.txt:80] <对话>
+[原文] "...Why would it be scary?{n}It's a bed."
+[译文] "……瘆人？{n}不就是张床吗。"
+
+[scene76.examine.txt:83] <对话>
+[原文] "Well, every single morning Judge{n}woke up in this bed."
+[译文] "嗯，审判长每天早上都在这张床上醒来。"
+
+[scene76.examine.txt:86] <对话>
+[原文] "...And?"
+[译文] "……然后呢？"
+
+[scene76.examine.txt:89] <对话>
+[原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
+[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+
+[scene76.examine.txt:90] <对话>
+[原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"
+[译文] "他压根没想到，一切会结束得那么突然。{n}可怕的是，你醒来的时候，"
+
+[scene76.examine.txt:91] <对话>
+[原文] "the last time..."
+[译文] "根本不知道这是最后一次……"
+
+[scene76.examine.txt:94] <对话>
+[原文] "You want to know when you{n}are going to die?"
+[译文] "你想知道自己什么时候会死？"
+
+[scene76.examine.txt:97] <对话>
+[原文] "Yeah, so I can die bravely{n}and with dignity."
+[译文] "是啊，{n}这样我就能死得勇敢又有尊严。"
+
+[scene76.examine.txt:100] <对话>
+[原文] "...Okay, now you're starting to{n}creep me out."
+[译文] "……行吧，你这话开始让我发毛了。"
+
+[scene76.examine.txt:103] <对话>
+[原文] "...Sorry, Polly."
+[译文] "……对不起，法介。"
+
+[scene76.examine.txt:109] <对话>
+[原文] "Hey, his bedroom has a balcony..."
+[译文] "嘿，他卧室还有个阳台……"
+
+[scene76.examine.txt:112] <对话>
+[原文] "{s}{sfx/Smack.ogg}Don't open the door!"
+[译文] "{s}{sfx/Smack.ogg}别开门！"
+
+[scene76.examine.txt:115] <对话>
+[原文] "Huh?"
+[译文] "咦？"
+
+[scene76.examine.txt:118] <对话>
+[原文] "...All that snow will blow in{n}here. Do you really want to ruin{n}Judge's room like that?"
+[译文] "……外面的雪会吹进来的。{n}你忍心把审判长的房间弄成这样？"
+
+[scene76.examine.txt:119] <对话>
+[原文] "You can see from in here{n}there's nothing there."
+[译文] "从这里就能看到，外面什么也没有。"
+
+[scene76.examine.txt:122] <对话>
+[原文] "...Yeah, I guess you're right."
+[译文] "……嗯，你说得对。"
+
+[scene76.examine.txt:128] <对话>
+[原文] "This is Judge's desk... There{n}might be a clue here! Let's{n}take a closer look..."
+[译文] "这是审判长的书桌……{n}也许能找到线索！{n}仔细看看……"
+
+[scene76.examine.txt:135] <对话>
+[原文] "Hey! Post-its are soooo 1990s.{n}Why isn't he using iStickies?"
+[译文] "嘿！便利贴什么的也太九十年代了吧。{n}他怎么不用手机备忘录？"
+
+[scene76.examine.txt:138] <对话>
+[原文] "Let's see what he wrote on it...{n}'12/27 Forest Bones.' Whoa! It's{n}the date and location of"
+[译文] "看看他写了什么……{n}“12/27 森骨墓园”。哇！"
+
+[scene76.examine.txt:139] <对话>
+[原文] "the murder! This can't be{n}a coincidence!"
+[译文] "这正是案发的日期和地点！{n}肯定不是巧合！"
+
+[scene76.examine.txt:142] <对话>
+[原文] "...Technically, the murder was{n}on the 28th."
+[译文] "……严格来说，{n}谋杀案发生在28号。"
+
+[scene76.examine.txt:145] <对话>
+[原文] "Well, it was probably the night of{n}the 27th when he got there."
+[译文] "嗯，他应该是27号晚上去的。"
+
+[scene76.examine.txt:146] <对话>
+[原文] "Anyway, this post-it means he{n}wanted to ensure he wouldn't{n}forget to go to the cemetery."
+[译文] "总之，这张便利贴说明他特意记了一笔，{n}免得自己忘了去墓园。"
+
+[scene76.examine.txt:147] <对话>
+[原文] "Of course, now we need to{n}figure out why..."
+[译文] "当然，{n}现在得搞清楚他为什么要去……"
+
+[scene76.examine.txt:155] <对话>
+[原文] "{sfx/evidence.wav}{c099}Post-It Note added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}便利贴已添加到法庭记录。"
+
+[scene76.examine.txt:175] <对话>
+[原文] "It's a lamp. ...Rhea,{n}what are you doing?"
+[译文] "是盏台灯。……政实，你干嘛呢？"
+
+[scene76.examine.txt:178] <对话>
+[原文] "Rubbing it to see if a genie{n}will come out!"
+[译文] "擦擦看会不会有精灵冒出来！"
+
+[scene76.examine.txt:181] <对话>
+[原文] "{c099}(...It looks like she's{n}having fun. I won't ruin it{n}for her.)"
+[译文] "{c099}（……她好像玩得很开心。{n}我就不扫她的兴了。）"
+
+[scene76.examine.txt:187] <对话>
+[原文] "It's a picture of Judge's brother,{n}Arthur..."
+[译文] "是审判长弟弟卓佳的照片……"
+
+[scene76.examine.txt:190] <对话>
+[原文] "Yeah. They were really close... Of{n}course he'd have a picture here.{n}He has pictures of Arthur all over"
+[译文] "嗯。他们兄弟感情很好……{n}桌上摆张照片也不奇怪。"
+
+[scene76.examine.txt:191] <对话>
+[原文] "the house."
+[译文] "他家里到处都挂着卓佳的照片。"
+
+[scene76.examine.txt:194] <对话>
+[原文] "{c099}(Now both Chambers brothers{n}are gone...)"
+[译文] "{c099}（现在述之兄弟俩都不在了……）"
+
+[scene76.examine.txt:200] <对话>
+[原文] "Hey, does Judge have a dog{n}or something?"
+[译文] "嘿，审判长以前养过狗吗？"
+
+[scene76.examine.txt:203] <对话>
+[原文] "He's never mentioned anything{n}about one."
+[译文] "他从没提过。"
+
+[scene76.examine.txt:206] <对话>
+[原文] "Then this must be a vital clue!{n}I bet this picture is the key{n}to the entire case!"
+[译文] "那这肯定是重要线索！{n}我敢说这张照片就是整个案子的关键！"
+
+[scene76.examine.txt:207] <对话>
+[原文] "Its presence makes {sfx/Bwaaah.ogg}absolutely{s}{n}no sense!"
+[译文] "它出现在这儿{sfx/Bwaaah.ogg}完全{s}{n}说不通啊！"
+
+[scene76.examine.txt:210] <对话>
+[原文] "...Or maybe he had a dog when he{n}was younger, and he has a picture{n}to remember it by, just like"
+[译文] "……要么就是他小时候养过狗，{n}留张照片当纪念，"
+
+[scene76.examine.txt:211] <对话>
+[原文] "he has a picture of Arthur."
+[译文] "就像他留着卓佳的照片一样。"
+
+[scene76.examine.txt:214] <对话>
+[原文] "...Or maybe that."
+[译文] "……也有这个可能。"
+
+[scene76.examine.txt:220] <对话>
+[原文] "There are two bottles of medicine{n}here. Let's see... the blue one is{n}labeled 'tranquilizer.'"
+[译文] "这儿有两瓶药。{n}看看……{n}蓝瓶标签上写着“镇静剂”。"
+
+[scene76.examine.txt:223] <对话>
+[原文] "His career as a judge must have{n}given him a lot of stress. With{n}everything that's happened,"
+[译文] "他当法官这些年肯定压力不小。{n}经历了这么多事，"
+
+[scene76.examine.txt:224] <对话>
+[原文] "I kind of understand him...{n}in fact, I think I'd like a pill{n}right now."
+[译文] "我有点理解他了……说实话，{n}我现在都想吃一片。"
+
+[scene76.examine.txt:227] <对话>
+[原文] "...Are you serious?"
+[译文] "……你说真的？"
+
+[scene76.examine.txt:230] <对话>
+[原文] "Of course."
+[译文] "当然了。"
+
+[scene76.examine.txt:233] <对话>
+[原文] "Um, okay... Just be careful...{n}they aren't that great for you."
+[译文] "呃，好吧……你小心点……{n}这东西吃多了可不好。"
+
+[scene76.examine.txt:236] <对话>
+[原文] "I know, I know..."
+[译文] "知道了知道了……"
+
+[scene76.examine.txt:243] <对话>
+[原文] "{sfx/Ding.ogg}{c099}Tranquilizer given to Rhea."
+[译文] "{sfx/Ding.ogg}{c099}把镇静剂交给了政实。"
+
+[scene76.examine.txt:250] <对话>
+[原文] "Anyway, this green one is{n}apparently a soporific."
+[译文] "总之，这瓶绿色的应该就是安眠药。"
+
+[scene76.examine.txt:253] <对话>
+[原文] "Judge told me he had trouble{n}sleeping after Arthur's murder."
+[译文] "审判长跟我说过，{n}卓佳走后他一直睡不好觉。"
+
+[scene76.examine.txt:256] <对话>
+[原文] "I wonder if these have anything to{n}do with our case. ...And why Judge{n}put these two similar-looking"
+[译文] "不知道这些药跟咱们的案子有没有关系。{n}……话说回来，审判长为什么"
+
+[scene76.examine.txt:257] <对话>
+[原文] "medicine bottles right next to{n}each other!"
+[译文] "要把这两瓶长得这么像的药放在一块儿啊！"
+
+[scene76.examine.txt:264] <对话>
+[原文] "{sfx/evidence.wav}{c099}Soporific added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}安眠药已加入法庭记录。"
+
+[scene76.examine.txt:271] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"
+
+[scene76.examine.txt:283] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

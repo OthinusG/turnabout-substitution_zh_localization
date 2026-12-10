@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene91.script.txt（中英对照，共 25 条）
+================================================================================
+
+[scene91.script.txt:10] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}We all had {sfx/Ding.ogg}{f}faulty{n}assumptions from the start!"
+[译文] "{ehandsondesk-nobrac}我们打从一开始{sfx/Ding.ogg}{f}就搞错了前提！"
+
+[scene91.script.txt:11] <对话>
+[原文] "{enormal-nobrac}And those assumptions{n}stemmed from...{p40}{sfx /Key.ogg}{f}{c900} these pictures{c}."
+[译文] "{enormal-nobrac}而这一切错误的根源……{p40}{sfx /Key.ogg}{f}{c900}就是这些照片{c}。"
+
+[scene91.script.txt:12] <对话>
+[原文] "Yesterday, a janitor at Larry Butz{n}High School reported that"
+[译文] "昨天，矢张育才高中一名{n}清洁工报告说，"
+
+[scene91.script.txt:13] <对话>
+[原文] "the biology classroom had been{n}vandalized overnight,"
+[译文] "生物教室一夜之间被人破坏，"
+
+[scene91.script.txt:14] <对话>
+[原文] "with obscene pictures everywhere{n}and a page of music{n}signed Charles Darwin."
+[译文] "现场到处散落着案发照片，还有一页{n}署名查尔斯·达尔文的乐谱。"
+
+[scene91.script.txt:15] <对话>
+[原文] "In other words, he stumbled upon{n}a crime scene for a{n}{sfx /Ding.ogg}{f}{c900}Mysterious Bust Killing{c}."
+[译文] "换句话说，他偶然撞见了{n}一起{sfx /Ding.ogg}{f}{c900}神秘半身像杀人案{c}的案发现场。"
+
+[scene91.script.txt:18] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Get to the point."
+[译文] "{sfx /Smack.ogg}{s}说重点。"
+
+[scene91.script.txt:21] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}While investigating, we{n}quickly assumed that it{n}was the work of an imposter,"
+[译文] "{ehandsondesk-nobrac}调查过程中，我们{n}很快推断这是模仿犯所为，"
+
+[scene91.script.txt:22] <对话>
+[原文] "because the condition of the{n}classroom contradicted a certain{n}piece of evidence..."
+[译文] "因为教室的状况与某份{n}证据对不上……"
+
+[scene91.script.txt:39] <对话>
+[原文] "{sfx /Ding.ogg}{f}I don't see anything{n}contradictory, Mr. Justice."
+[译文] "{sfx /Ding.ogg}{f}我可没看出有什么矛盾，{n}正义小弟。"
+
+[scene91.script.txt:42] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Key.ogg}{f}Huh?{p40} But I thought--{p10}{next}"
+[译文] "{ehandsondesk-nobrac}{sfx /Key.ogg}{f}咦？{p40} 可我以为——{p10}{next}"
+
+[scene91.script.txt:45] <对话>
+[原文] "{prosecutor}{sfx /Key.ogg}Wrong.{n}You thought wrong, Antennas."
+[译文] "{sfx /Key.ogg}错。{n}你想错了，天线头。"
+
+[scene91.script.txt:48] <对话>
+[原文] "{judge}{enormal}I'm sure that's not what{n}you were going to say, Mr. Justice,{n}but it's true nonetheless."
+[译文] "{enormal}正义小弟，我想您{n}不是这个意思，{n}但事实就是如此。"
+
+[scene91.script.txt:52] <对话>
+[原文] "So now let's see the real{n}evidence you want to{n}present."
+[译文] "那么现在，让我们看看您{n}真正想出示的证据吧。"
+
+[scene91.script.txt:62] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene91.script.txt:63] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene91.script.txt:64] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene91.script.txt:68] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene91.script.txt:71] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene91.script.txt:75] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene91.script.txt:78] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene91.script.txt:79] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene91.script.txt:81] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene91.script.txt:82] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene91.script.txt:83] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

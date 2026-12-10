@@ -1,0 +1,253 @@
+#EVIDENCE
+
+set attorneybadge_name 律师徽章
+set attorneybadge_pic attorneybadge
+set attorneybadge_desc 只要戴上它，我就会感到……{n}“没问题！”
+
+set bracelet_name 手镯
+set bracelet_pic bracelet
+set bracelet_desc 继承自或真敷一族，{n}能看穿人们紧张时的小动作。
+
+set chambersrequest_name 述之审判长的委托
+set chambersrequest_pic envelope
+set chambersrequest_desc 审判长居然想让我为他辩护，{n}他一定是疯了。
+
+set rheabusinesscard_name 安挞番的名片
+set rheabusinesscard_pic rheabusinesscard
+set rheabusinesscard_desc 殡葬服务公司的入殓师名片。{n}这骷髅图案倒是我见过最可爱的了。
+
+set gun_name 手枪
+set gun_pic revolver
+set gun_desc 凶器……{n}我们目前掌握的就只有这些。
+
+set blood_name 血迹
+set blood_pic blood
+set blood_desc 在现场发现的血迹……{n}我们目前掌握的就只有这些。
+
+set gunupdated_name 手枪
+set gunupdated_pic revolver
+set gunupdated_desc 凶器，曾开过两枪。{n}上面附有述之审判长的指纹。
+
+set bloodupdated_name 血迹
+set bloodupdated_pic blood
+set bloodupdated_desc 被害人的血迹。{n}在案发现场发现。{n}牢房外没有留下任何痕迹。{n}凶手到底是如何处理尸体的？
+
+set wig_name 假发
+set wig_pic wig
+set wig_desc 谜团之中叠着谜团的谜案。{n}在精神病院里发现的——{n}但这东西怎么会掉在那儿？
+
+set uniform_name 制服
+set uniform_pic uniform
+set uniform_desc 所有看守都必须穿的制服。{n}述之审判长曾用它伪装成原灰警官的上级。
+
+set letter_name 信件
+set letter_pic letter
+set letter_desc 能证明述之审判长在听从？？？的指示。{n}虽说严格来讲它并不存在，{n}但我坚信它总会……派上用场的。
+
+set goldenplate_name 金盘子
+set goldenplate_pic goldenplate
+set goldenplate_desc 在高旋草先生的办公室里发现。{n}上面的铭文提到了“480”。{n}按政实的说法，这是一个谜题，{n}谜底是列奥尼达的儿子。
+
+set bust_name 半身像
+set bust_pic bust
+set bust_desc 列奥尼达的半身像。{n}同时也是一部精巧的电话。{n}高旋草先生曾接到过来自？？？的恐吓电话。
+
+set wigupdated_name 假发
+set wigupdated_pic wig
+set wigupdated_desc 属于罪幸 绍平。{n}是被害人在案发现场附近遗落的。
+
+set photograph_name 政实与宾飞的照片
+set photograph_pic newphoto
+set photograph_desc 在政实的办公室里发现。{n}实际上是一张合成的伪造照片。
+
+set phone_name 手机
+set phone_pic apollophone
+set phone_desc 我的手机。{n}通讯录里存着：龙一、优海、美贯。
+set phone_check check_phone
+
+set fisherstestimony_name 茗柏寺的证词
+set fisherstestimony_pic letter
+set fisherstestimony_desc “我刚一走进牢房就遭到了袭击。{n}在失去意识之前，我听到了枪声。”
+
+set letterupdated_name 信件
+set letterupdated_pic letter
+set letterupdated_desc 能证明述之审判长{n}在听从高旋草 宗先的指示。
+
+set bustupdated_name 半身像
+set bustupdated_pic bust
+set bustupdated_desc 列奥尼达的半身像。{n}同时也是一部精巧的电话。{n}高旋草先生曾接到过来自茗柏寺的恐吓电话。
+
+set ht5files_name HT-5号案件案卷
+set ht5files_pic newreport
+set ht5files_desc 罪幸 绍平案的审判卷宗。
+set ht5files_check check_ht5files
+
+set ht5files2_name HT-5号案件案卷
+set ht5files2_pic newreport
+set ht5files2_desc 罪幸 绍平案的审判卷宗。
+set ht5files2_check check_ht5files
+
+set awfulrequest_name 奇怪的辩护委托
+set awfulrequest_pic strangerequest
+set awfulrequest_desc 罪幸先生委托我担任辩护律师的申请……{n}我猜大概是吧。{n}上面画着一只猫。
+
+set caralarm_name 汽车警报器
+set caralarm_pic caralarm
+set caralarm_desc 凌晨1点，{n}凶手与被害人发生扭打，{n}从而触发了汽车的防盗警报，{n}并自动报了警。
+
+set autopsy_name 解剖记录
+set autopsy_pic newreport
+set autopsy_desc 被害人曾遭车辆多次撞击。{n}死亡时间：凌晨1点。
+
+set judgescar_name 述之审判长的车
+set judgescar_pic car
+set judgescar_desc 被害人的车。{n}一辆白色老款车。后视镜损坏了。
+
+set steeringwheel_name 方向盘
+set steeringwheel_pic letter
+set steeringwheel_desc 审判长座驾的方向盘上，{n}会不会留有凶手的指纹呢？
+
+set gum_name 几块口香糖
+set gum_pic gum
+set gum_desc 一块柠檬味，一块草莓味。{n}是在案发现场的雪堆里发现的。
+
+set weatherreport_name 天气预报
+set weatherreport_pic notepollo
+set weatherreport_desc 案发当天凌晨12:30到{n}1:10之间下过雪。
+
+set carphoto_name 车内照片
+set carphoto_pic carinterior
+set carphoto_desc 在方向盘上发现了两组指纹：{n}述之审判长和罪幸的。
+set carphoto_check check_carphoto
+
+set sheetmusic_name 乐谱
+set sheetmusic_pic sheetmusic
+set sheetmusic_desc 连环杀手留下的著名线索之一。{n}并非赝品。
+
+set erlenmeyerphotos_name 罪幸的照片
+set erlenmeyerphotos_pic newphoto
+set erlenmeyerphotos_desc 连环杀手留下的著名线索之一。{n}通常是被害人的照片。
+
+set mice_name 实验用小白鼠
+set mice_pic mice
+set mice_desc 在生物教室发现的{n}毛色诡异的实验用小白鼠。{n}我从没见过这种东西……
+
+set postit_name 便利贴
+set postit_pic postit
+set postit_desc 12/27 森骨墓园。{n}可能是个重要线索。
+
+set tranquilizer_name 镇定剂
+set tranquilizer_pic tranquilizer
+set tranquilizer_desc 一瓶镇定剂药片，{n}是述之审判长的。
+
+set soporific_name 安眠药
+set soporific_pic soporific
+set soporific_desc 一瓶安眠药，{n}是述之审判长的。
+
+set virus_name 五号病毒
+set virus_pic virus
+set virus_desc 会与动物体内的色素发生反应，{n}并麻痹其肌肉。{n}对人类具有传染性，{n}但具体危害尚未明确。
+
+set miceupdated_name 实验用小白鼠
+set miceupdated_pic mice
+set miceupdated_desc 在生物教室被发现。{n}感染了五号病毒。
+
+set psychprofile_name 心理档案
+set psychprofile_pic newreport
+set psychprofile_desc 罪幸 绍平的心理评估报告。
+set psychprofile_check check_psychprofile
+
+set drug_name 安眠药
+set drug_pic drug
+set drug_desc 强效安眠药。在安挞番的办公室里被发现。
+
+set computerfile_name 电脑文件
+set computerfile_pic computerfile
+set computerfile_desc 记录了述之 卓佳信息的电脑文件。{n}在安挞番的办公室里发现。
+set computerfile_check check_computerfile
+
+set rippedphoto_name 撕碎的照片
+set rippedphoto_pic rippedphoto
+set rippedphoto_desc 查无此人爵士
+
+#PROFILES
+
+set apollo$_name 王泥喜 法介
+set apollo$_pic apollo
+set apollo$_desc 年龄：22 性别：男{n}这就是我。嗯，不过没有角的话，其实只能算半个我。
+
+set judge$_name 述之 审判长
+set judge$_pic judge
+set judge$_desc 年龄：?? 性别：男{n}本案被告。一位资深审判长，也是个可爱的老爷爷。
+
+set rhea$_name 安挞番 政实
+set rhea$_pic rhea
+set rhea$_desc 年龄：23 性别：女{n}我的新助手。一位开朗的葬礼策划师。
+
+set ema$_name 宝月 茜
+set ema$_pic ema
+set ema$_desc 年龄：25 性别：女{n}痴迷于法医学的刑警。负责初步搜查。
+
+set meekins$_name 原灰 进
+set meekins$_pic meekins
+set meekins$_desc 年龄：31 性别：男{n}一名狱警。他……人还是挺好的。
+
+set pstrings$_name 高旋草 宗先
+set pstrings$_pic pstrings
+set pstrings$_desc 年龄：56 性别：男{n}新任的首席法官。他在这出戏剧中扮演着什么角色？
+
+set achambers$_name 述之 卓佳
+set achambers$_pic achambers
+set achambers$_desc 年龄：已故{n}性别：男{n}审判长的弟弟，也是一名法官。被罪幸  绍平所杀。
+
+set fisher$_name 茗柏寺 栽户人
+set fisher$_pic fisher
+set fisher$_desc 年龄：50 性别：男{n}目击了谋杀案的狱警。也许是社会的错吧，但他这人真够难缠的。
+
+set erlenmeyer$_name 罪幸 绍平
+set erlenmeyer$_pic erlenmeyer
+set erlenmeyer$_desc 年龄：已故{n}性别：男{n}本案被害人。臭名昭著的连环杀手，犯下了神秘半身像连环杀人案。
+
+set nathan$_name 安挞番 宾飞
+set nathan$_pic nathan
+set nathan$_desc 年龄：已故{n}性别：男{n}神秘半身像杀人案件的受害者之一。也是安挞番的哥哥。
+
+set phoenix$_name 成步堂龙一
+set phoenix$_pic phoenix
+set phoenix$_desc 年龄：33 性别：男{n}一个音符都不会弹的钢琴家。{n}以前是位小有名气的王牌律师。
+
+set gstrings$_name 高旋草 青晶
+set gstrings$_pic gstrings
+set gstrings$_desc 年龄：28 性别：男{n}本地的新法官。{n}他是首席法官的儿子。
+
+set poole$_name 直秤 秀
+set poole$_pic poole
+set poole$_desc 年龄：67 性别：女{n}一位强硬的资深检察官。{n}她和审判长曾是恋人。
+
+set fisherupdated$_name 茗柏寺 栽户人
+set fisherupdated$_pic fisher
+set fisherupdated$_desc 年龄：50 性别：男{n}目击了谋杀案的狱警。{n}原来他其实是罪幸的双胞胎兄弟。
+
+set judgeupdated$_name 述之 审判长
+set judgeupdated$_pic judge
+set judgeupdated$_desc 年龄：已故{n}性别：男{n}一位资深法官，“神秘半身像杀人案件”的被害人。
+
+set erlenmeyerupdated$_name 罪幸 绍平
+set erlenmeyerupdated$_pic erlenmeyer
+set erlenmeyerupdated$_desc 年龄：50 性别：男{n}原以为已经死亡，但实际上越狱了。{n}被认为是杀害审判长的凶手，并委托我为他辩护。
+
+set vivian$_name 雪见 未实
+set vivian$_pic vivian
+set vivian$_desc 年龄：30 性别：女{n}罪幸案中的辩护律师。{n}没有她，罪幸早就被处决了。
+
+set hotti$_name 凤芝“院长”
+set hotti$_pic hotti
+set hotti$_desc 年龄：？？ 性别：男{n}他的脸看起来很眼熟……
+
+set charles$_name 查尔斯
+set charles$_pic charles
+set charles$_desc 罪幸的宠物猫。{n}在罪幸七岁时被车撞了。
+
+set jake$_name 罪门 恭介
+set jake$_pic jake
+set jake$_desc 年龄：40{n}性别：男{n}一位西部牛仔风格的警探。{n}他是前警察局长。

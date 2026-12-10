@@ -1,0 +1,319 @@
+mus
+clear
+pause 50 script
+fg ani-judge-gavel 
+pause 50 script
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+"现在继续开庭，{n}审理绍平{n}罪幸一案！"
+"{eserious}王泥喜律师，准备好了吗？"
+defense
+"{enormal-nobrac}{sfx/Shing.ogg}{f}{s 10 10}早就准备好了！"
+prosecutor
+"{eserious}{p20}{sfx /Ding.ogg}{f}……可你现在准备好了吗？"
+defense
+"{enormal-nobrac}哦……{p40}{esweats-nobrac}{sfx/oops.wav}{f}是啊。"
+mus
+witness
+"{esad}{sfx /Key.ogg}{f}法、{p15}法官大人？"
+"在、{p15}{s 5 5}在辩护方开始{n}对我猛烈攻击之前，我{n}想提一个……{p60}{sfx /Key.ogg}{f}{c900}{enormal} 特殊请求{c}。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+defense
+"{ehandsondesk-nobrac(blink)}{sfx /Ding.ogg}{f}！"
+judge
+"{enormal}什么事，安挞番？"
+witness
+"这场审理{s 8 8}无疑暴露了{n}我认为是新司法体系中的一个{n}{sfx /Ding.ogg}{f}{c900}根本性缺陷{c}。"
+"当然，我说的就是{n}对辩护方{s 8 8}毫无底线的偏袒！"
+defense
+"{esweats-nobrac(blink)}{sfx /Smack.ogg}{s}{c099}(什么？！她不是在开玩笑吧！{n}咱们的处境在中世纪{n}都比现在有利！)"
+witness
+"法官大人，您想必也清楚，{n}过去这几年{n}刑法"
+"一直建立在{n}{f}这样一条原则上："
+"被警方以确凿证据逮捕的人，{n}极有可能{sfx/Ding.ogg}{f}有罪。"
+"乍看之下，这似乎能让检察官{n}更好地履行{n}职责，"
+"但也带来了一些不愿看到的……{p60}{sfx /Key.ogg}{f}{n}副作用。"
+"{esmiling2}比如说，{s 8 8}辩护律师要想获得无罪判决，{n}唯一的办法就是……
+"有人就借此{s 8 8}指控他人犯罪！"
+"所以，像{n}{f}这位如今已被吊销执照的成步堂龙一{n}，还有这位先生——这样的辩护律师"
+"——我右边这位——{s 8 8}都曾无耻地、{n}出人意料地{s 8 8}指控过{n}证人！"
+"{emad}他们被{s 10 10}一再施压、{n}一再施压，直到"
+"最终{sfx/Dunnn.ogg}{f}{s 10 10}崩溃，承认了{n}自己根本没犯过的罪行！"
+"辩护律师能接触到{n}各种各样的{f}文件和{n}{f}信息，"
+"还有充足的时间{n}设计论点、{f}“找”{n}证据来歪曲事实。"
+"可证人呢，{n}{f}手里没有任何额外信息，却被{n}要求{f}立刻反驳"
+"辩护方的当庭论证，{n}否则就可能被判有罪。"
+"{sfx/Smack.ogg}{s 10 10}更何况现在有了{n}陪审员，他们太容易被法介{n}这种职业骗子{s 10 10}牵着鼻子走了！"
+judge
+"{eserious}{sfx /Ding.ogg}{f}安挞番，你到底{n}在提议什么？"
+witness
+"{enormal}{sfx /Key.ogg}{f}我提议，让这场游戏公平一点。"
+"既然证人只有有限的时间{n}来{c900}回应{c}辩护方的论点，"
+"那辩护方也该只有有限的时间{n}来{sfx/Ding.ogg}{f}{c900}陈述{c}这些论点！{p20}这{n}才{f}{c900}合乎逻辑{c}！"
+defense
+"{ehandsondesk-nobrac}什——{p10}{sfx /Shock.ogg}{f}{s 12 12}什么？！"
+witness
+"{esmiling1}{sfx /Ding.ogg}{f}你紧张什么呀，法介？"
+"你刚才不是有半个小时{n}来准备论点吗……"
+"你{s 8 8}总不需要再花时间{n}斟酌措辞了吧！"
+defense
+"{ehandsondesk-nobrac(blink)}{sfx /Key.ogg}{f}！"
+"{c099}（她从一开始就{n}在打这个算盘……{p40}{sfx /Smack.ogg}{s}我完全{n}中了她的圈套！）"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}这、{p15}{s 12 12}这不符合标准{n}程序！{p20}这{s 10 10}肯定是{n}违法的！"
+judge
+"恐怕并非如此，{n}王泥喜律师。"
+"为了准备我的第一场审理，我{n}仔细研读过陪审员制度的{n}新法规，"
+"无论安挞番的想法{n}{f}是好是坏，法律条文中都没有{n}明文禁止。"
+"{enormal}{sfx /Ding.ogg}{f}此外，法官在庭审程序上{n}进行尝试也是有诸多{n}先例的。"
+defense
+"{esweats-nobrac}什-{p10}{sfx /Shock.ogg}{f}{s 10 10}什么?!
+"{esweats-nobrac(blink)}{c099}(为什么偏偏让我碰上{n}{f}唯一一个真正{n}懂法的法官啊？)"
+witness
+"{esmiling1}21世纪司法改革的口号{n}不就是{sfx/Ding.ogg}{f}“方法要灵活，{n}{f}结果不妥协”吗？"
+defense
+"{ehandsondesk-nobrac(blink)}{c099}(如果这就是他们所谓的{n}“正义”，{s 8 8}那我干脆把名字{n}改回布英该算了！)"
+witness
+"您想想啊，法官大人……"
+"如果这方法行得通，您就能独揽{n}所有的{c900}{f}{s 5 5}{sfx /Ding.ogg}功劳{c}！"
+"其他法官都会追随{n}您的步伐！"
+"他们会称您为{s 5 5}{c900}天才{c}，因为您{n}才第二次开庭就设计出了{n}这套系统！"
+judge
+"{eshocked}{f}{sfx /Ding.ogg}!!{p20}{ethinking}{n}……{s 5 5}话是这么说，但是……{p30}我{s 5 5}不太确定……{n}{enormal}这能不能通过。"
+"说不定它会因为某些{n}{s 8 8}荒唐的理由而受阻，比如{n}{c900}{f}{sfx /Key.ogg}人权{c}之类的？"
+prosecutor
+"……"
+defense
+"{ehandsondesk-nobrac(blink)}{s}{sfx /Smack.ogg}{c099}（这到底是怎么回事？）"
+"{c099}(简直就像是安挞番……{p60}{c900}{sfx /Key.ogg}{f}把她的疯狂{n}{c}传染给了所有人！)"
+witness
+"而且，您知道会因此而最敬重您的人{n}是谁，{n}对吧？"
+"{c900}那当然是您的父亲了。{c}{p50}"
+mus
+judge
+"{eshocked}{sfx /Key.ogg}{f}{s 10 10}！！！！"
+"{enormal}那、{p15}{s 8 8}那好吧！"
+"您的请求非常……{p50}{n}{s 5 5}合理，本庭{n}予以采纳，"
+"在本次审理的{n}剩余时间内有效。"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+"{ehandsondesk-nobrac}{f}{s 8 8}别听她的！"
+"{enormal-nobrac}您刚才不是还说，{n}在人命关天的大事上，{n}绝不能{f}为达目的{f}不择手段吗？"
+judge
+"{sfx /Ding.ogg}{f}请安静，王泥喜律师。"
+defense
+"{enormal-nobrac}如果这行不通，您的{n}职业生涯可就——{p10}{next}"
+judge
+"{eserious}{sfx /Bwaaah.ogg}{f}{s 20 20}住口！"
+"我受够你质疑{n}我的判断了，{s 10 10}尤其你{n}自己也根本毫无经验！"
+witness
+"{sfx /Key.ogg}{f}嘻嘻……"
+"说真的，法介。你可得{n}学会尊重别人。"
+judge
+"{f}没错！"
+"本庭一直对你{n}非常宽容，也给了你{n}很多次机会。"
+"你正在提出极其{s 8 8}严重的{n}指控，所以相对地，{n}你也要为此{f}负起责任。"
+"你只有{sfx/Ding.ogg}{f}有限的时间{n}来出示证据，以证实"
+"你对安挞番小姐{n}提出的主张。"
+mus
+defense
+"{ehandsondesk-nobrac}{sfx /Key.ogg}好吧……"
+"安挞番，你{s 8 8}或许改变了{n}游戏规则，但{n}你{s 8 8}还是赢不了！"
+"{ehandsondesk-nobrac(blink)}{c099}（……{p30}好吧。现在，我唯一{n}能依靠的人就是{n}{f}我自己了。）"
+"{c099}（不过没关系，因为{n}{s 8 8}证据{n}是站在我这边的！）"
+"{ethinking-nobrac(blink)}{c099}（我只需要{s 5 5}保持冷静，{n}{s 5 5}进行逻辑思考，然后{s 5 5}相信{n}我的直觉。）"
+witness  
+"{sfx /Ding.ogg}{f}这是你避免{n}耻辱性失败的{n}最后机会了，法介。"
+"既然你{n}{f}{s 5 5}明摆着要输，{f}{s 5 5}你确定{n}还要继续？"
+set _allow_saveload false
+set _allow_click_load false
+defense
+"{enormal-nobrac}{sfx /Key.ogg}{f}当然。"
+"就算这法庭里{s 8 8}只有我一个人{n}没被你的{n}花招骗到，"
+"{ehandsondesk-nobrac}{sfx/Smack.ogg}{s 10 10}我也绝不会让你赢！"
+mus 147 - Turnabout Substitution - Final Battle.ogg
+judge
+"很好。"
+"王泥喜律师，现在你可以{n}开始陈述了。"
+defense
+"{enormal-nobrac(blink)}{c099}（好吧，我现在得小心{n}左上角的那个{f}{c900}数字{c}了……）"
+"{enormal-nobrac}好的。{p40}{n}{ehandsondesk-nobrac(blink)}{c099}（正义登场！）"
+"{ehandsondesk-nobrac}12月27日晚上，你{n}偷偷溜出我的事务所，{n}跑到了{f}{s 8 8}这个地方……！"
+
+label question1
+timer 7200 outoftime
+set _double_screen_examine_fade false
+set _examine_showbars false
+bg timeline
+show_timer
+examine hide
+region 177 115 48 48 wrightanything
+region 120 7 48 48 rheasoffice
+region 63 60 48 48 cemetery
+region 121 60 48 48 cemetery2
+region 177 6 48 48 larrybschool
+region 63 115 48 48 bcroom
+scene103
+
+label wrightanything
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{sfx /Ding.ogg}{f}{emad}喂，要说我{sfx/Ding.ogg}{f}有哪个{n}地方没去，{n}那就是那儿了。"
+"{enormal}毕竟，我就是{n}从那儿出发的。"
+judge
+"是的，没错。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"王泥喜律师，{n}你现在{s 10 10}最好把{n}话说清楚！"
+goto question1
+
+label rheasoffice
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{sfx /Ding.ogg}{f}{emad}那正是我{n}想去的地方。"
+"我不是被{n}罪幸给{f]绑架了，{n}所以没去成嘛。"
+judge
+"{eserious}{sfx /Ding.ogg}{f}还是说，你的意思是{n}她{c900}确实{c}到过那里？"
+defense
+"{esweats-nobrac}不、不是……"
+judge 
+"{eserious}那么王泥喜律师，{n}请别再这样{n}浪费法庭的时间了。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"现在，{s 10 10}把你的{n}话说清楚！"
+goto question1
+
+label cemetery
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{esmiling1}{sfx /Ding.ogg}{f}我为什么要去那里？"
+"如果审判长只是碰巧去了那里，而{n}罪幸也并没有真的计划{n}要谋杀谁的话……"
+defense
+"{enormal-nobrac}{sfx /Ding.ogg}{f}哦，{p10}{esweats-nobrac}说得有道理……"
+judge
+"{eserious}虽然这看起来像是{n}显而易见的答案，但它{n}绝不是正确的答案。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"
+goto question1
+
+lablel cemetery2
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{esmiling1}{sfx /Ding.ogg}{f}我为什么要去那里？"
+"如果审判长只是碰巧去了那里，而{n}罪幸也并没有真的计划{n}要谋杀谁的话……"
+defense
+"{enormal-nobrac}{sfx /Ding.ogg}{f}哦，{p10}{esweats-nobrac}说得有道理……"
+judge
+"{eserious}虽然这看起来像是{n}显而易见的答案，但它{n}绝不是正确的答案。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"
+goto question1
+
+label larrybschool
+setflag choselarryb
+script scene104
+
+label bcroom
+setflag chosebcroom
+script scene104
+
+label none
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+endtimer
+fg TakeThatAnimApollo
+pause 5 script
+witness
+"{sfx /Ding.ogg}{f}……我就直说了：{p20}我{n}根本不可能{n}去过那种地方。"
+judge
+"嗯，这一点我不得不同意。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"王泥喜律师！{s 10 10}请把{n}你的思路理清楚！"
+goto question1
+
+
+label gameover
+script gameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

@@ -1,0 +1,28 @@
+#-version-1
+label top
+bg aj/wrightanything
+
+list scene5rheamove
+li 看守所
+li 剑域凤芝监狱 精神病区
+showlist
+menu scene5rhea
+
+label 看守所
+mus
+bg aj/detentioncenter fade
+sfx /swoop.wav
+char Strings
+char apollo hide
+"{c099}（哎呀！还是晚点再来吧。）"
+char nothing
+bg aj/wrightanything fade
+script scene5menu
+
+label 剑域凤芝监狱 精神病区
+noflag firstclooneyprisonasylum scene6
+flag firstclooneyprisonasylum scene8
+label scene6
+script scene6
+label scene8
+script scene8menu

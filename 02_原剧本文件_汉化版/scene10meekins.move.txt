@@ -1,0 +1,16 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrance
+
+list scene10meekinsmove
+li 成步堂万能事务所
+li 连体人牢房
+showlist
+menu scene10meekins
+
+label 成步堂万能事务所
+script scene11menu
+
+label 连体人牢房
+mus
+script scene9menu

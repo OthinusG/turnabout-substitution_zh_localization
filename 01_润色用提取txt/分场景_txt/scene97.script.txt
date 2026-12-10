@@ -1,0 +1,342 @@
+================================================================================
+# 文件：scene97.script.txt（无英文原版，仅汉化文本，共 113 条）
+================================================================================
+
+[scene97.script.txt:12] <对话>
+[译文] "那位神秘半身像杀手，曾多次{n}被人比作动物……"
+
+[scene97.script.txt:13] <对话>
+[译文] "{sfx/Ding.ogg}{f}直秤女士，某些动物{n}受到威胁时会怎么做？"
+
+[scene97.script.txt:16] <对话>
+[译文] "……{p30}跑了？"
+
+[scene97.script.txt:19] <对话>
+[译文] "有些会。但另一些……{sfx/Key.ogg}{f}{c900}会反击{c}。{n}{delay2}毫不留情。"
+
+[scene97.script.txt:22] <对话>
+[译文] "你要是准备长篇大论，{n}就{sfx/Smack.ogg}{s 8 8}跳过它直接说重点吧。"
+
+[scene97.script.txt:23] <对话>
+[译文] "我想审判员们也想{n}早点回家。"
+
+[scene97.script.txt:26] <对话>
+[译文] "如果凶手杀害述之，{n}是因为述之{sfx/Ding.ogg}{f}在某种程度上威胁到了他呢？"
+
+[scene97.script.txt:27] <对话>
+[译文] "威胁……{p40}就因为他{f}{s 10 10}看到了{n}不该看的东西。"
+
+[scene97.script.txt:31] <对话>
+[译文] "说重点{sfx/Smack.ogg}{s}，天线头！{n}你说的这个{f}“东西”{n}到底是什么？"
+
+[scene97.script.txt:34] <对话>
+[译文] "{sfx/Key.ogg}{f}{c900}那当然是杀人未遂{c}。"
+
+[scene97.script.txt:36] <对话>
+[译文] "我们知道罪幸绍平才是{n}生物教室里原本预定的受害者。"
+
+[scene97.script.txt:37] <对话>
+[译文] "再加上罪幸绍平和述之{n}都出现在案发现场这一点，"
+
+[scene97.script.txt:38] <对话>
+[译文] "结论就是：述之之所以被杀{n}，是因为{eobjects-nobrac}{p15}{epointing-nobrac}{sfx/Dunnn.ogg}{f}{s 12 12}{c900}他撞见真凶{n}正要对罪幸绍平下杀手{c}！"
+
+[scene97.script.txt:45] <对话>
+[译文] "{sfx/Bwaaah.ogg}{s 10 10}什——么？！"
+
+[scene97.script.txt:53] <对话>
+[译文] "你又回到你那{n}{sfx/Smack.ogg}{s 10 10}荒谬的‘第三人’{n}胡说八道了！"
+
+[scene97.script.txt:54] <对话>
+[译文] "我们已经证实了，墓地里{n}{s 8 8}根本没有其他人！"
+
+[scene97.script.txt:55] <对话>
+[译文] "你这故事倒是异想天开，{n}可归根结底还是第三个人的存在。"
+
+[scene97.script.txt:56] <对话>
+[译文] "你难道真要说现场{n}还有第三个人，{s 5 5}杀了被害人，"
+
+[scene97.script.txt:57] <对话>
+[译文] "{s 5 5}嫁祸给被告，然后{s 5 5}拍拍屁股走人，{n}却连{f}一丁点痕迹{n}都没留下？"
+
+[scene97.script.txt:58] <对话>
+[译文] "这种论点，我称之为{esarcastic}{sfx/Key.ogg}{f}“请相信我！”{n}式辩护。"
+
+[scene97.script.txt:60] <对话>
+[译文] "我有{sfx/Smack.ogg}{s 10 10}确凿的证据{n}证明罪幸绍平有罪。"
+
+[scene97.script.txt:61] <对话>
+[译文] "而你只有一个{s 8 8}虚构的故事，{n}完全{s 8 8}没有{n}任何证据支撑，连旁证都没有。"
+
+[scene97.script.txt:63] <对话>
+[译文] "想让我信你这套说辞，{n}我宁可相信罪幸绍平是{f}外星人！"
+
+[scene97.script.txt:66] <对话>
+[译文] "{eheadshakes-nobrac}{p15}{enormal-nobrac}没凭没据，纯属编故事，是吧？{n}{p30}{s 8 8}{f}直秤，你这套说辞里，{sfx/Key.ogg}{f}到底有多少漏洞？"
+
+[scene97.script.txt:67] <对话>
+[译文] "那个证明罪幸绍平是预定受害者{n}的{sfx/Ding.ogg}{f}最新神秘半身像案发现场{n}又怎么说？"
+
+[scene97.script.txt:68] <对话>
+[译文] "你的{sfx/Ding.ogg}{f}动机已经站不住脚了，{n}那这个事实你又怎么解释？"
+
+[scene97.script.txt:69] <对话>
+[译文] "你自己说的：{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}这场谋杀{s 10 10}总得有个原因！"
+
+[scene97.script.txt:73] <对话>
+[译文] "{sfx/Ding.ogg}！！{p60}{n}{eserious}你还真敢说啊，菜鸟。"
+
+[scene97.script.txt:74] <对话>
+[译文] "只有想{sfx/Smack.ogg}{s 10 10}质疑{n}既定事实的时候，才需要动机！"
+
+[scene97.script.txt:75] <对话>
+[译文] "手头有别的{f}决定性{n}证据时……{p30}{n}动机就变得{sfx/Ding.ogg}{f}次要了。"
+
+[scene97.script.txt:78] <对话>
+[译文] "我记得您之前说过，{n}动机是有罪判决的{n}必要组成部分之一吧。"
+
+[scene97.script.txt:81] <对话>
+[译文] "所以{s 8 8}我们不知道罪幸绍平为什么{n}杀害述之！{p15}那又怎样？"
+
+[scene97.script.txt:82] <对话>
+[译文] "我们也不知道他为什么杀了{f}十几个人，{n}{s 8 8}可那也没妨碍做出有罪判决啊！"
+
+[scene97.script.txt:86] <对话>
+[译文] "……{p30}也许{f}问题一直就出在{n}这里。"
+
+[scene97.script.txt:89] <对话>
+[译文] "也许罪幸绍平嫌{f}太冷了，{n}或者不喜欢法官汽车的{f}颜色，{n}再或者不喜欢它的{f}型号。"
+
+[scene97.script.txt:90] <对话>
+[译文] "也许他突然{s 5 5}冒出了{n}三天前还没有的杀人冲动，{n}原因不明。"
+
+[scene97.script.txt:91] <对话>
+[译文] "谁都会做{f}些奇怪的、{n}{f}没法解释的事。"
+
+[scene97.script.txt:92] <对话>
+[译文] "你能想象罪幸绍平这种人{s 8 8}情绪一失控{n}会干出什么吗？！"
+
+[scene97.script.txt:96] <对话>
+[译文] "太对了……{p30}我只要看到{sfx/Ding.ogg}{f}盘子{n}没摆正两度，就浑身难受！"
+
+[scene97.script.txt:99] <对话>
+[译文] "……{p30}总之，重点是{n}我们总能{s 8 8}找到点什么！{n}{p15}……{p30}{f}就你找不到。"
+
+[scene97.script.txt:100] <对话>
+[译文] "你就认了吧：你没辙了。{p20}{n}你现在纯粹是在瞎猜。"
+
+[scene97.script.txt:104] <对话>
+[译文] "……{p30}"
+
+[scene97.script.txt:108] <对话>
+[译文] "{sfx/Ding.ogg}{f}嗯？{p20}你并不否认？"
+
+[scene97.script.txt:112] <对话>
+[译文] "{delay2}呃……"
+
+[scene97.script.txt:116] <对话>
+[译文] "{sfx/Smack.ogg}{s 10 10}那就告诉我们这第三个人是谁！{n}{s 8 8}拿出他存在的证据来！"
+
+[scene97.script.txt:117] <对话>
+[译文] "如果你{s 8 8}这两点都做不到，{n}我{s 10 10}看不出再听你那个{n}荒谬理论还有什么意义！"
+
+[scene97.script.txt:118] <对话>
+[译文] "{f}您说呢，法官大人？"
+
+[scene97.script.txt:123] <对话>
+[译文] "……{p20}不，我也看不出。正义小弟，{n}你一直在试图指出"
+
+[scene97.script.txt:124] <对话>
+[译文] "直秤女士论点中的矛盾之处。{n}有几次确实成功了。"
+
+[scene97.script.txt:125] <对话>
+[译文] "但如果你最终不能提出{n}自己的坚实论点，{n}那这一切都{f}毫无意义。"
+
+[scene97.script.txt:126] <对话>
+[译文] "现场可能有第三个人……{p30}但{n}也可能是一头{sfx/Ding.ogg}{f}独角兽{n}出现，把被害人撕成了碎片。"
+
+[scene97.script.txt:127] <对话>
+[译文] "这次你无法逃避这个问题了。"
+
+[scene97.script.txt:128] <对话>
+[译文] "{eserious}{f}告诉我真正的凶手是谁，{n}以及相信你的充分理由，"
+
+[scene97.script.txt:129] <对话>
+[译文] "否则我现在就把此案{s 8 8}交给陪审团裁决。"
+
+[scene97.script.txt:132] <对话>
+[译文] "{c089}{sfx/Smack.ogg}{eohshit-nobrac}{p30}{esweats-nobrac}（{s 5 5}啊！我又被{s 5 5}逼到绝境了！{n}没时间思考或即兴发挥了……{p30}{n}他是{s 5 5}认真的！）"
+
+[scene97.script.txt:134] <对话>
+[译文] "{c089}（……{p30}我现在真的没法回答他们。{n}{p20}凭{f}直觉猜一下倒可以，可是……）"
+
+[scene97.script.txt:135] <对话>
+[译文] "{c089}（我{s 5 5}真的没有证据，{n}而且也不确定那样猜是{n}对的……{n}{p30}{f}我该怎么办？）"
+
+[scene97.script.txt:137] <对话>
+[译文] "法、{p20}{s 5 5}{f}法官大人，我……{p30}呃，{p20}{s 5 5}我……"
+
+[scene97.script.txt:141] <对话>
+[译文] "快点儿吧，正义小弟。{f}{p20}{n}不是我故意刁难你，但{n}连{f}我的耐心也是有限度的。"
+
+[scene97.script.txt:145] <对话>
+[译文] "放弃吧。{n}再拖下去也没用了。"
+
+[scene97.script.txt:149] <对话>
+[译文] "可——{p20}{s 5 5}可是……{p30}{sfx/Smack.ogg}{s 8 8}求您了，法官大人！{n}不是我{f}无话可说，只是……{p30}"
+
+[scene97.script.txt:150] <对话>
+[译文] "只是……{p30}我需要一点{s 8 8}时间{n}把思路整理好……"
+
+[scene97.script.txt:153] <对话>
+[译文] "……{p30}{sfx/Key.ogg}{f}正义小弟。我想您已经{n}{s 8 8}有足够多的时间了。"
+
+[scene97.script.txt:157] <对话>
+[译文] "我——{p15}{s 5 5}我知道，可是……{p30}"
+
+[scene97.script.txt:158] <对话>
+[译文] "{c089}（但是……{p60}{n}{delay2}……{sfx/Ding.ogg}！！{p30}{delay1}{n}{f}{s 10 10}{eohshit-nobrac}啊啊啊啊啊啊啊！！）"
+
+[scene97.script.txt:161] <对话>
+[译文] "{eshocked}正义小弟？！{n}{p30}{f}您那是什么表情？"
+
+[scene97.script.txt:165] <对话>
+[译文] "{c089}（我——{p15}{s 8 8}我不敢相信，可是……{p30}）"
+
+[scene97.script.txt:169] <对话>
+[译文] "{sfx/Bwaaah.ogg}{s 10 10}快说！"
+
+[scene97.script.txt:172] <对话>
+[译文] "{esweats-nobrac}我……{p30}{sfx/Ding.ogg}{f}{s 10 10}{enormal-nobrac}{c900}我知道是谁干的了{c}！而且我{n}有{f}{s 8 8}确凿的证据。"
+
+[scene97.script.txt:176] <对话>
+[译文] "{f}真的吗，法介？！"
+
+[scene97.script.txt:179] <对话>
+[译文] "{delay2}……{p30}{f}嗯。"
+
+[scene97.script.txt:183] <对话>
+[译文] "{sfx/Shock.ogg}{s 10 10}什么？！不可能！"
+
+[scene97.script.txt:187] <对话>
+[译文] "您最好这次不是在虚张声势，{n}正义小弟……{p30}{n}为了您的{f}当事人。"
+
+[scene97.script.txt:191] <对话>
+[译文] "{c089}（先说出{f}{s 5 5}名字，{n}再拿出{f}{s 5 5}证据！{p30}{n}{s 5 5}看招吧！）"
+
+[scene97.script.txt:207] <对话>
+[译文] "{delay2}所以你是说……{n}{sfx/Key.ogg}{f}这罪是你自己犯下的？"
+
+[scene97.script.txt:209] <对话>
+[译文] "什么？不，我……{sfx/Smack.ogg}{s 10 10}{eohshit-nobrac}{p30}{esweats-nobrac}啊！"
+
+[scene97.script.txt:211] <对话>
+[译文] "显然正义小弟根本不知道{n}自己在做什么，法官大人。{n}他说他知道凶手是谁，"
+
+[scene97.script.txt:212] <对话>
+[译文] "结果却给了我们这么个愚蠢的答复。{n}我看是时候结束这场{n}审判了。"
+
+[scene97.script.txt:214] <对话>
+[译文] "……{p30}{f}没错，我同意。"
+
+[scene97.script.txt:223] <对话>
+[译文] "{sfx/Smack.ogg}{s 10 10}等一下，正义小弟！{n}我{s 10 10}绝不允许您再次指控{n}我的父亲！"
+
+[scene97.script.txt:226] <对话>
+[译文] "什——{sfx/Shock.ogg}{s 10 10}什么？可他上次确实有罪啊！"
+
+[scene97.script.txt:228] <对话>
+[译文] "是的，可上次他并没有被关在{sfx/Ding.ogg}{f}牢房里。"
+
+[scene97.script.txt:231] <对话>
+[译文] "{delay2}……{sfx/oops.wav}{f}哦。"
+
+[scene97.script.txt:233] <对话>
+[译文] "看来您确实不知道{n}凶手是谁。"
+
+[scene97.script.txt:241] <对话>
+[译文] "所以您是在{sfx/Ding.ogg}{f}承认罪幸绍平{n}就是凶手？"
+
+[scene97.script.txt:244] <对话>
+[译文] "{delay2}呃——呃……"
+
+[scene97.script.txt:247] <对话>
+[译文] "{sfx/Smack.ogg}{s 8 8}法介，你脑子进水了吗？！"
+
+[scene97.script.txt:249] <对话>
+[译文] "好吧，既然辩方都这么说了，{n}那我认为审判没有必要{n}继续下去了。"
+
+[scene97.script.txt:251] <对话>
+[译文] "我同意，直秤女士。"
+
+[scene97.script.txt:258] <对话>
+[译文] "{c089}（还有证据……）"
+
+[scene97.script.txt:268] <对话>
+[译文] "您先指控我父亲，{n}现在{sfx/Bwaaah.ogg}{s 10 10}又指控我？！"
+
+[scene97.script.txt:271] <对话>
+[译文] "没、没错。{n}{sfx/Table Slam.ogg}{ehandsondesk-nobrac}因为你们{f}{s 10 10}都有罪！"
+
+[scene97.script.txt:273] <对话>
+[译文] "……{p30}{sfx/Key.ogg}{f}您的证据{n}毫无意义，这倒让我很高兴。"
+
+[scene97.script.txt:276] <对话>
+[译文] "{sfX/Shock.ogg}{s 10 10}什……？"
+
+[scene97.script.txt:278] <对话>
+[译文] "那份证据什么都证明不了，{n}天线头。看您指控时那副{n}严肃样，我还以为您真有什么料呢。"
+
+[scene97.script.txt:279] <对话>
+[译文] "我还以为您真有什么证据……{p30}{n}可您{sfx/Ding.ogg}{f}总是让我吃惊。"
+
+[scene97.script.txt:282] <对话>
+[译文] "到此为止了，正义小弟。{n}在我的法庭上，{n}我绝不容忍这种行为。"
+
+[scene97.script.txt:289] <对话>
+[译文] "{c089}（还有证据……）"
+
+[scene97.script.txt:298] <对话>
+[译文] "……{p30}您难道{sfx/Smack.ogg}{s 10 10}真要指控我{n}谋杀了我的一位朋友？"
+
+[scene97.script.txt:299] <对话>
+[译文] "一位一年前让我为他改变了{n}{sfx/Shing.ogg}{f}{s 10 10}整个生活方式{n}的挚友？"
+
+[scene97.script.txt:302] <对话>
+[译文] "……是——{p20}{sfx/Key.ogg}{f}是的。"
+
+[scene97.script.txt:304] <对话>
+[译文] "可惜那份证据什么都证明不了。{n}看您指控时那副严肃样，"
+
+[scene97.script.txt:305] <对话>
+[译文] "我还以为您真有什么证据……{p30}{n}可您{sfx/Ding.ogg}{f}总是让我吃惊。"
+
+[scene97.script.txt:307] <对话>
+[译文] "{sfx/Smack.ogg}{eohshit-nobrac}{p30}{esweats-nobrac}什——什么？！"
+
+[scene97.script.txt:309] <对话>
+[译文] "我也看不出那份证据{n}怎么就能证明直秤女士有罪。"
+
+[scene97.script.txt:312] <对话>
+[译文] "可——{p20}{s 5 5}可是……{p30}我以为……"
+
+[scene97.script.txt:314] <对话>
+[译文] "看来您想错了，{n}正义小弟。真的很抱歉，{n}但您根本不知道凶手是谁。"
+
+[scene97.script.txt:321] <对话>
+[译文] "{c089}（还有证据……）"
+
+[scene97.script.txt:330] <对话>
+[译文] "……{p30}{sfx/Key.ogg}{f}我直说了吧。{p30}{n}那个人{f}绝不可能是凶手。"
+
+[scene97.script.txt:332] <对话>
+[译文] "而且您的证据完全{n}毫不相关。"
+
+[scene97.script.txt:334] <对话>
+[译文] "{sfx/Smack.ogg}{eohshit-nobrac}{p30}{s 10 10}{sfx/Table Slam.ogg}{ehandsondesk-nobrac}等、等等！"
+
+[scene97.script.txt:337] <对话>
+[译文] "我们等得够久了，正义小弟。{n}您说您{s 5 5}知道{n}凶手是谁，可您{s 5 5}根本不知道。"
+
+[scene97.script.txt:338] <对话>
+[译文] "您浪费了我们太多时间；{n}这场审判{f}到此为止。"

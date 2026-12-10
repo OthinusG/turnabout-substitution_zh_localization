@@ -1,0 +1,59 @@
+#-version-1
+mus
+bg nothing
+nt
+"{c090}{center}{type}December 26{n}Clooney Prison's Asylum"
+bg ts/1clooneyprisonasylumentrance fade
+pause 120
+char rhea
+"Wow. This is an asylum alright."
+char 王泥喜 hide
+"Yeah..."
+char ??? hide
+"It's a prison...{n}scientifically speaking."
+"After all, these patients{n}are {sfx/Key.ogg}{c900}murderers{c}."
+char 茜 e=adjusts
+mus 122 - Apollo Justice - Ema.ogg
+char 王泥喜 hide
+"Hey, Ema."
+addev ema$
+char 茜 e=hiya
+"Hey, kids."
+char 茜 
+"...Speaking of kids, {sfx/Key.ogg}where is Trucy?"
+char 王泥喜 hide
+"She... she's not in the{n}country at the moment."
+char rhea
+"{sfx/Ding.ogg}Apollo, do you know this woman?"
+char 茜 e=mu
+"Hmph. I see."
+"You might not want to bring your{n}girlfriend to a crime scene."
+char 王泥喜 hide
+"{sfx/Shock.ogg}{s}Girlfriend ?! {sfx/Smack.ogg}Nonononononono{p5}{next}"
+char 茜 e=uninterested
+"It tends to be rather bloody,{n}and they're not that useful anyway."
+char 王泥喜 hide
+"{sfx/Smack.ogg}But{p5}{next}"
+char rhea e=mad
+"{sfx/Ding.ogg}Apollo. Let me handle this."
+mus
+"I'll have you know, Miss... Ema..."
+char 茜 e=mu 
+"{sfx/Smack.ogg}That's Miss Skye to you."
+char rhea e=mad
+"Miss Skye, that I'm a funeral{n}director. I even arranged the{n}burial of my own brother."
+char rhea
+"Death no longer scares me.{n}Blood?"
+pause 30 script
+"It's just a red stain."
+mus 122 - Apollo Justice - Ema.ogg
+char 茜 
+"But that's not very{n}scientific, is it?"
+char 王泥喜 hide
+"Yeah, about that..."
+char 茜 
+"You're his attorney?"
+char 茜 e=glasses
+"{sfx/Ding.ogg}Sure. Come with me."
+"But you'd better lab coat up,{n}'cause this is gonna be legendary!"
+script scene7

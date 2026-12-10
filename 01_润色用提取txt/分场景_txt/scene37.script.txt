@@ -1,0 +1,35 @@
+================================================================================
+# 文件：scene37.script.txt（中英对照，共 8 条）
+================================================================================
+
+[scene37.script.txt:16] <对话>
+[原文] "Court is now back in session.{n}Mrs. Poole, is your witness ready?"
+[译文] "现在重新开庭。{n}直秤女士，您的证人准备好了吗？"
+
+[scene37.script.txt:18] <对话>
+[原文] "Naturally."
+[译文] "当然。"
+
+[scene37.script.txt:20] <对话>
+[原文] "Then let's bring him out there."
+[译文] "那么就让他上庭吧。"
+
+[scene37.script.txt:26] <对话>
+[原文] "{sfx/Ding.ogg}{f}{c099}(HIM?!)"
+[译文] "{sfx/Ding.ogg}{f}{c099}（他？！）"
+
+[scene37.script.txt:28] <对话>
+[原文] "We already have your name and{n}occupation on the record, so{n}let's not repeat that travesty."
+[译文] "记录上已经有你的名字和{n}职业了，所以{n}我们就不必再重复那出闹剧了。"
+
+[scene37.script.txt:30] <对话>
+[原文] "Y-{sfx/Smack.ogg}{s 5 5}Yes, ma'am!"
+[译文] "是——{sfx/Smack.ogg}{s 5 5}是的，女士！"
+
+[scene37.script.txt:32] <对话>
+[原文] "Now then, please give your testimony{n}about why only Mr. Chambers{n}could be the murderer."
+[译文] "那么，请你就为什么只有述之先生{n}可能是凶手{n}作出证言。"
+
+[scene37.script.txt:38] <对话>
+[原文] "{n}{c900}{center}-- It Had To Be Him, Ma'am! --"
+[译文] "{n}{c900}{center}——一定是他干的，长官！——"

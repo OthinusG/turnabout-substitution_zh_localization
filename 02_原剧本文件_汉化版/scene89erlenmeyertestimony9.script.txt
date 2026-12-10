@@ -1,0 +1,509 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+witness
+label start
+startcourt
+cross erlenmeyertestimony9
+
+statement erlenmeyer9A
+witness
+char erlenmeyer
+"{enormal-witness}我在打台球……{p30}{n}但不能告诉你在哪。"
+
+statement erlenmeyer9B
+witness
+char erlenmeyer 
+"{enormal-witness}事情发生的时候我{n}大概在睡觉……{p40}毕竟，{n}我做的梦很奇怪。"
+
+statement erlenmeyer9F
+witness
+char erlenmeyer 
+"{enormal-witness}我……以为自己{n}睡着了……但那些{n}声音听起来很真实……"
+
+statement erlenmeyer9G
+witness
+char erlenmeyer 
+"{enormal-witness}很黑……{p40}我被{n}困住了……{p30}还有鸵鸟{n}在打架。"
+
+statement erlenmeyer9H
+witness
+char erlenmeyer 
+"{enormal-witness}我只是……{p40}在做{n}我该做的事……比如陪小白鼠{n}玩……{p30}跟平时一样……"
+
+statement erlenmeyer9C
+witness
+char erlenmeyer 
+"{esad-witness}然后我醒过来……{p40}人在墓地里……{n}述之已经死了。"
+
+statement erlenmeyer9D
+witness
+char erlenmeyer
+"{esad-witness}我不知道……我是怎么{n}到那里的……也不知道{n}发生了什么……"
+
+statement erlenmeyer9E
+witness
+char erlenmeyer
+"{enormal-witness}反正，水果沙拉{n}挺好吃的。"
+endcross
+
+label comments
+helper
+char Rhea e=aide
+"别忘了，罪幸绍平是你的{n}当事人，法介。"
+"发现矛盾要仔细想清楚，{n}先确保它不会反过来害了你的案子！"
+char apollo hide
+"也许吧……{p20}可要是{n}什么都拿不出来，他肯定会被判有罪！"
+"反正情况已经糟得不能再糟了，{n}我看我只要"
+"把我能找到的矛盾{n}一个不落地全指出来……"
+goto start
+
+label press erlenmeyer9A
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}您……呃……{p40}{n}{esweats-nobrac}两天前在打台球？"
+witness
+char erlenmeyer
+"{enormal-witness}……是的……"
+defense
+char apollo
+"{enormal-nobrac}{s 5 5}那请您告诉我们，您是在哪儿打的！"
+witness
+char erlenmeyer
+"{enormal-witness}{delay2}……"
+defense
+char apollo
+"{ehandsondesk-nobrac}求您了，罪幸绍平先生！"
+"这对您的案子一点好处都没有……{p40}{n}您昨天还说自己无罪，{n}从头到尾都是。"
+"{sfx /Ding.ogg}{f}怎么现在又不说了？"
+witness
+char erlenmeyer
+"{enormal-witness}我不记得……自己说过那句话。"
+"{esad-witness}我希望自己是……{p30}无辜的……{p30}{n}但我没有把握。"
+"{enormal-witness}{sfx /Ding.ogg}{f}如果这很重要的话……{p40}{n}我可以告诉你。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Shock.ogg}{s}真、真的吗？！在哪儿？"
+witness
+char erlenmeyer
+"{enormal-witness}我是在打台球……{p50}{n}{sfx /Key.ogg}{f}{c900}就在台球桌上{c}。"
+helper
+char Rhea e=aideserious
+"{f}{sfx /Smack.ogg}{f}胡说八道！"
+char Rhea e=aide
+"……{p30}{sfx/Ding.ogg}抱歉，这是我的{n}一个忌讳。"
+defense
+char apollo
+"{enormal-nobrac}那这张台球桌在哪儿？"
+witness
+char erlenmeyer
+"{sfx /Key.ogg}{f}……我不能告诉你。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}求您了！"
+witness
+char erlenmeyer
+"{esad-witness}{delay2}……"
+prosecutor
+char poole
+"所以说，永远别让{n}被告作证，菜鸟。"
+"这对他们从来就没好处。"
+"陪审员们运气好，这个连环杀手{n}没请到好律师，他们的{n}活儿可轻松多了。"
+judge
+char G.Strings
+"{enormal}我的活儿也轻松多了。{n}证人，请继续作证，{n}。"
+defense
+char apollo
+"{esweats-nobrac(blink)}{sfx /Shock.ogg}{c099}{s 5 5}（啊！{p90}{n}这下我看起来像个傻瓜！）"
+resume
+
+label press erlenmeyer9B
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{ehandsondesk-nobrac}{c099}（能问的地方不少……）"
+set _list_back_button false
+list whattoask
+li 为什么说“大概”？
+li 您梦见了什么？
+li 你当时在哪里？
+showlist
+scene89erlenmeyertestimony9
+label 为什么说“大概”？
+set _list_back_button true
+defense
+char apollo
+"{ethinking-nobrac}您为什么说自己{n}“大概”在睡觉？"
+prosecutor
+char poole
+"因为他{sfx/Ding.ogg}{f}没法证明自己当时在睡觉。"
+"他根本没睡——他{n}醒着，正在杀人——{p40}{next}"
+fg ObjectionAnimApollo
+pause 5 script
+defense
+char apollo
+"{ehandsondesk-nobrac}我是在问{s 5 5}证人您，{n}直秤女士！"
+witness
+char erlenmeyer 
+"{enormal-witness}我……以为自己{n}睡着了……可那些{sfx /Key.ogg}{f}{c900}声音{c}{n}听起来很真实……"
+judge
+char G.Strings
+"{enormal}这似乎是条重要线索。{n}请把它补充进{n}您的证词。"
+goto start
+label 你梦到了什么？
+set _list_back_button true
+defense
+char apollo
+"{ethinking-nobrac}您梦见了什么？"
+witness
+char erlenmeyer
+"{enormal-witness}很黑……{p40}我被{n}困住了……{p30}还有鸵鸟{n}在打架。"
+judge
+char G.Strings
+"{enormal}这似乎是条重要线索。{n}请把它补充进{n}您的证词。"
+goto start
+label  你在哪里？
+set _list_back_button true
+defense
+char apollo
+"{ethinking-nobrac}您入睡的时候{n}在哪里？"
+witness
+char erlenmeyer
+"{enormal-witness}我只是……{p40}在做{n}我非做不可的事……"
+"{n}比如和小白鼠玩……{p30}和平常一样……"
+judge
+char G.Strings
+"{enormal}这似乎是条重要线索。{n}请把它补充进{n}您的证词。"
+goto start
+
+label press erlenmeyer9F
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Ding.ogg}{f}有声音……？"
+witness
+char erlenmeyer
+"{enormal-witness}从……{sfx /Ding.ogg}{f}水果沙拉里传来的。{n}玉米有耳朵，土豆有眼睛。"
+defense
+char apollo
+"{esweats-nobrac}那个……水果沙拉{n}发出了什么声音？"
+witness
+char erlenmeyer
+"{enormal-witness}沉重的呼吸声……像{n}警报器一样……有人喊{n}{f}“请！”"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Key.ogg}“请”……？{p40}{sfx /Ding.ogg}{f}{enormal-nobrac}啊！{n}您大概是听成了“警察！”"
+judge
+char G.Strings
+"{enormal}也就是说，他听到了汽车警报，{n}以及随后打来的电话。"
+defense
+char apollo
+"{enormal-nobrac}所以他当时只是{n}{sfx /Key.ogg}{f}{c900}半梦半醒{c}！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}那又怎样？" 
+defense
+char apollo
+"{ehandsondesk-nobrac}如果现场还有第三个人，{n}他{s 8 8}说不定听到了{n}那个人的声音！"
+"罪幸绍平先生，您在梦里{n}有没有听到其他{n}人说话？"
+witness
+char erlenmeyer
+"{enormal-witness}{p90}{sfx /Key.ogg}{f}没有。"
+defense
+char apollo
+"{esweats-nobrac}{p90}{sfx /Key.ogg}……{p30}{f}真的假的？"
+witness
+char erlenmeyer
+"{enormal-witness}{sfx /Ding.ogg}{f}没错。"
+prosecutor
+char poole
+"恭喜你啊，天线头！"
+"你刚刚让被告{n}亲口承认了现场{f}没有第三个人。"
+"{sfx /Smack.ogg}{s}真是高明！{n}连我自己都做不到这么好。"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}等、等等！{p40} {enormal-nobrac}就算他没听到{n}别人说话，{n}也不代表现场没有其他人！"
+prosecutor
+char poole
+"这不是重点。"
+"是你在质疑警方的推论，{n}所以{s 8 8}该拿出证据的是你{n}！"
+"不管你是没能证明某件事，{n}还是证明了它不成立，结果{n}都一样：{p80}就是{sfx/Owned.ogg}{f}有罪判决！"
+judge
+char G.Strings
+"{eserious}别得意忘形，直秤女士。"
+"这份{n}证词还没诘问完呢……"
+"虽然我不觉得{n}能问出什么名堂。"
+"证人，请继续。"
+helper
+char Rhea e=aide
+"{p90}……奇怪，居然没人指出{n}玉米算谷物，土豆算蔬菜。"
+resume
+
+label press erlenmeyer9G
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Ding.ogg}{f}鸵鸟……？"
+witness
+char erlenmeyer
+"{enormal-witness}是的。"
+"我们在玩拼字游戏……{p40}然后它们{n}就打起来了。"
+"为了抢三倍得分奖励的{n}鸵鸟……"
+prosecutor
+char poole
+"让我猜猜……"
+"你准是要对这个梦{n}来一套{f}弗洛伊德式解读，"
+"说拼字游戏象征他孩子般的{n}纯洁，鸵鸟象征{n}他的纯真，对吧？"
+helper
+char Rhea e=aide
+"显然，拼字游戏代表{n}财富，鸵鸟代表{n}恐惧。"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Smack.ogg}不——不对，{p30}{enormal-nobrac}我是要{n}指出{c900}{sfx /Ding.ogg}{f}明显的矛盾{c}！"
+prosecutor
+char poole
+"{sfx /Key.ogg}{f}矛盾？"
+defense
+char apollo
+"{enormal-nobrac}如果那么暗……{p50}{sfx /Smack.ogg}{s}{epointing-nobrac}{n}他怎么可能看见{n}鸵鸟打架？！"
+mus
+helper
+char Rhea e=aideserious
+"……"
+judge
+char G.Strings
+"{eserious}……"
+prosecutor
+char poole
+"{p80}{delay2}……{sfx /Key.ogg}{f}那是在做梦啊。"
+defense
+char apollo
+"{esweats-nobrac}……对哦。"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+judge
+char G.Strings
+"正义小弟，我生命中{n}那一分钟再也回不来了。"
+"请带我们回到现实吧，{n}直秤女士。"
+resume
+
+label press erlenmeyer9H
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{esweats-nobrac}这到底是您那些半真半假、{n}半胡扯的证词之一，{n}还是纯粹胡扯？"
+witness
+char erlenmeyer
+"{enormal-witness}{p40}……{sfx /Ding.ogg}{f}我哪知道？"
+defense
+char apollo
+"{enormal-nobrac}……真是帮了大忙。"
+witness
+char erlenmeyer
+"{enormal-witness}{p40}……{sfx /Key.ogg}{f}正义小弟。"
+defense
+char apollo
+"{enormal-nobrac}{sfx /Key.ogg}{f}！"
+witness
+char erlenmeyer
+"{enormal-witness}就算你听不懂{n}我说的话，我也{f}{c900}从不说{c}谎。"
+defense
+char apollo
+"{ehandsondesk-nobrac}罪幸绍平先生……"
+witness
+char erlenmeyer
+"{enormal-witness}周三到周一不适用此承诺；{n}我们周二休息。"
+defense
+char apollo
+"{esweats}{c099}（这简直像用网去抓风……）"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}{f}法介？"
+char apollo hide
+"嗯？"
+helper
+char Rhea e=aideserious
+"{p30}……没——{p15}没什么。{n}呃……{p30}你有纸巾吗？"
+char apollo hide
+"{sfx /Ding.ogg}{f}当、当然……{p40}{n}你没事吧？"
+helper
+char Rhea e=aide
+"嗯……{p30}就是想{n}擤个鼻涕。{n}谢谢。"
+char apollo hide
+"{sfx /Key.ogg}{f}{c099}（{f}她刚才是不是想{n}跟我说什么？）"
+resume
+
+label press erlenmeyer9C
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}您是被当场逮捕的，{n}还是先被审讯了？"
+witness
+char erlenmeyer
+"{enormal-witness}我一睁眼……{p40}{n}一个女警对我说："
+"{esad-witness}“{f}你因谋杀述之审判长{n}被捕了{s 5 5}{f}。”"
+"我还没醒就被铐上了……{p40}{n}根本不知道发生了什么……"
+defense
+char apollo
+"{enormal-nobrac}有必要对我这么粗暴吗？{n}"
+prosecutor
+char poole
+"杀二十——{sfx /Ding.ogg}{f}三个人{n}，真有必要吗？"
+"{sfx /Smack.ogg}{s}发现一个连环杀手{n}躺在别人的血泊里睡觉，{n}你总不会{s 8 8}端杯咖啡跟他打招呼吧！"
+defense
+char apollo
+"{epointing-nobrac}{f}{s 8 8}可他们俩都可能是{n}意外的受害者啊！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}那还不如指望你在法庭上{n}提出有效论点呢。"
+"调查表明这{n}不是意外。"
+"再说，我们来这儿又不是讨论{n}被告被捕时的情况。"
+"如果没有更相关的论点，{n}我建议就此打住。"
+judge
+char G.Strings
+"同意。"
+resume
+
+label press erlenmeyer9D
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}嗯……呃……{p40}这个嘛{n}我实在帮不上忙……"
+"{c099}（看来他跟我一样{n}一头雾水。）"
+prosecutor
+char poole
+"一个无辜的连环杀手在案发现场{n}醒来，不知道自己怎么来的，{n}也不知道发生了什么……"
+"{sfx /Ding.ogg}{f}……你该去写小说。"
+"那可比杀人{n}强多了。"
+"当然，现实要{n}简单得多。"
+"罪幸绍平走到墓地，{n}冷血地{sfx/Shing.ogg}{f}{s 10 10}杀害了述之审判长，{n}对一切心知肚明！"
+"他{s 8 8}故意含糊其辞，{n}因为他根本没法为自己{n}辩解！"
+judge
+char G.Strings
+"{enormal}我不得不同意。这听起来就像{n}一个漏洞百出的谎话……{p90}"
+"{sfx /Ding.ogg}{f}就像我跟我爸说所有{n}巧克力都{sfx/Key.ogg}凭空消失了一样……"
+defense
+char apollo
+"{enormal-nobrac(blink)}{c099}（不——{p15}不对，不是这样……）"
+"{c099}（真凶一定是利用了{n}罪幸绍平的精神状态{n}来栽赃他……）"
+"{c099}（可我不知道是谁干的，{n}也不知道是怎么干的……）"
+resume
+
+label press erlenmeyer9E
+fg HoldItAnimApollo
+pause 5 script
+defense
+char apollo
+"{enormal-nobrac}那么……呃……{p40}{esad-nobrac}这沙拉到底{n}好在哪儿？"
+witness
+char erlenmeyer
+"{enormal-witness}{sfx /Key.ogg}{f}有嚼劲。"
+helper
+char Rhea e=aideserious
+"{p40}……呃。"
+char apollo hide
+"罪幸绍平的证词{n}根本站不住脚……"
+helper
+char Rhea e=aideserious
+"{sfx /Smack.ogg}{s}撑住，法介！"
+"我相信你一定能找到突破口！"
+char apollo hide
+"嗯。嗯……"
+"{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+"她干嘛非得穿{n}那种袖子？"
+judge
+char G.Strings
+"{eserious}……{p30}别{n}跑题，正义小弟。"
+char apollo hide
+"{sfx /Ding.ogg}{f}而且我敢打赌，要是宗先先生{n}长得更像罪门的话，{n}他会更有威信……"
+helper
+char Rhea e=aide
+"{sfx/Ding.ogg}{f}喂，法介。"
+char apollo hide
+"{sfx Ding.ogg}{f}嗯——{p15}嗯？什么？"
+helper
+char Rhea e=aideserious
+"我们听得见你说话。"
+char apollo hide
+"{sfx /Shock.ogg}{s 15 15}啊！"
+judge
+char G.Strings
+"{eserious}想{s 8 8}想看，我可是给了您{n}第二次机会……"
+defense
+char apollo
+"{esweats-nobrac}不——{p15}{s 8 8}不是的，法官大人！{n}我觉得您看起来{f}很棒！"
+judge
+char G.Strings
+"{eserious}算了，正义小弟。"
+"请继续您的诘问。"
+defense
+char apollo
+"{esweats-nobrac(blink)}{sfx/oops.wav}{c099}（糟了。）"
+resume
+
+label miceupdated erlenmeyer9H
+script scene90
+
+label none
+is wrongevidence1 wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+defense
+char apollo
+"{epointing-nobrac}{sfx /Smack.ogg}{s}法官大人，有一个……{p80}{n}嗯……"
+judge
+char G.Strings
+"{eserious}您听起来不太{n}确定啊，正义小弟。"
+"看来我只能对您{n}进行处罚了。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+defense
+char apollo
+"{esweats-nobrac(blink)}{c099}（该死！）"
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

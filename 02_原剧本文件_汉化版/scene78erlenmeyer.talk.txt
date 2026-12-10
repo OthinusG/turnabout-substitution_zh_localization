@@ -1,0 +1,45 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+list scene78erlenmeyertalk
+li 到底发生了什么？
+li 关于你自己
+showlist
+menu scene78erlenmeyer
+
+
+label 发生了什么？
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"关于当时发生的事，您还记得什么吗？"
+
+char erlenmeyer
+"……茄子被杀了。"
+
+char apollo hide
+"{sfx/Smack.ogg}{s}被、被杀了？！谁干的？！"
+
+char erlenmeyer
+"当然是草莓。{esad}抱歉，查尔斯……"
+
+char apollo hide
+"……唉"
+goto top
+
+
+label 关于你自己
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"那么，呃……关于您自己，{n}有什么想让我了解的吗？"
+
+char erlenmeyer e=squinting
+"我的头可不是柠檬。"
+
+char apollo hide
+"……好吧。"
+goto top

@@ -1,0 +1,77 @@
+#-version-1
+bg aj/courtlobby fade
+nt
+"{c090}{center}{type}12月27日 下午3:33{n}地方法院{n}第4被告人休息室"
+mus 109 - Apollo Justice - Victory.ogg
+set _music_loop 109 - Apollo Justice - Victoryloop.ogg
+char Ema fade
+"{sfx/Ding.ogg}{f}嘿，法介！安挞番！"
+char apollo hide
+"嘿，宝月警官。"
+char Ema e=profile
+"谢谢你帮我们{n}弄清楚了这一切。"
+char Ema e=glasses
+"警方已经在去{n}首席法官办公室的路上了！"
+char apollo hide
+"没问题。这只是我的工作。"
+char Rhea fade
+"并且{sfx/Ding.ogg}{s 5 5}帮他一起完成！"
+char Ema e=hair
+"要抓住他们应该很容易，{n}因为他们还没意识到{n}我们已经盯上他们了。"
+char Ema e=hiya
+"我们很快就能把{n}罪犯送进监狱！"
+"总之，{f}恭喜你们{n}打赢了官司！"
+"回头见！"
+char judge fade
+"{sfx/Key.ogg}{f}……"
+char Rhea fade e=sad
+"裁判长，怎么了？{n}咱们{f}不是赢了吗！"
+char judge fade
+"……法介、安挞番，我真的很感激，{n}谢谢你们俩做的一切，{n}{sfx/Key.ogg}{f}可是……我有一件事想不通。"
+char apollo hide
+"您想不通什么？"
+char judge
+"我认识高旋草这么多年了……{n}他为什么要诬陷我杀人？"
+char apollo hide
+"……其实，我大概知道原因。"
+present
+
+label gstrings$
+char judge
+"{sfx/Ding.ogg}{f}！"
+char apollo hide
+"他做这一切，都是为了他儿子。"
+"他想让他儿子当上{n}这座城市的高级法官……而要做到那一步，{n}就得先把您除掉。"
+char judge
+"他真的会做到那种地步……{sfx/Key.ogg}{f}就为了他儿子？"
+goto enddialogue
+
+label none
+char judge
+"抱歉，我还是没听明白。"
+char apollo hide
+"……呃……"
+char judge
+"{sfx/Ding.ogg}{f}不，没关系。{n}这事真的不重要。"
+goto enddialogue
+
+label enddialogue
+char Rhea fade
+"{sfx/Ding.ogg}{f}嘿，你们俩要不要来{n}我家，一起喝一杯庆祝庆祝？"
+char apollo hide
+"好啊。"
+char judge fade
+"抱歉，恕我不能奉陪。"
+"我还有一件{sfx/Key.ogg}{f}要紧的{n}事要办。"
+"回头见，{n}再次感谢你们。"
+char Rhea fade
+"不客气，审判长！"
+"……总之，看来{sfx/Ding.ogg}{f}就剩{n}咱们俩了，法介……"
+char apollo hide
+"{c099}（安挞番这主意不错，{n}就喝一杯，庆祝这事了结吧。）"
+"{c099}（可我万万没想到，{n}这压根就不是了结……）"
+clear
+pause 60 script
+fg tobecontinued fade x=60 y=85
+pause 300 script
+script scene53

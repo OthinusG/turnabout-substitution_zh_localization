@@ -1,0 +1,184 @@
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+mus 
+fg TakeThatAnimApollo
+pause 5 script
+defense
+"{ehandsondesk-nobrac}我们得知了五号病原体{n}对动物的某些{f}影响，{p20}{n}比如会影响{f}色素，"
+"也知道它会{f}传染给人类。{n}{econfident-nobrac}{s 5 5}{f}但是，我们从没听说过{n}它{sfx/Dunnn.ogg}{f}{s 10 10}{c900}对人类有什么影响{c}！"
+witness
+emo sweating name=wc
+"{sfx/Ding.ogg}{s 10 10}{f}……！{p20}那——{p15}{f}{s 5 5}那又怎样？"
+"我上学时可是优等生，{n}法介。"
+"要是我那时候就学过{n}五号病原体呢？"
+defense
+emo headshakes-nobrac name=dc
+pause 60 script
+"{enormal-nobrac}那还不是最关键的问题。"
+"我来总结一下你的证词："
+"{c090}“我走在街上的时候，{n}突然被人打晕了。”"
+"{c090}等我醒来，人已经在森骨墓园了，{n}{p20}就在那里，我亲眼目睹了"
+"{c090}罪幸跟述之审判长扭打起来，{n}然后杀了他。"
+"那我问你……{p60} {econfident-nobrac}{sfx/Dunnn.ogg}{s 10 10}{f}{c900}你刚才那段证词里，{n}哪一句提过罪幸{n}给自己感染病毒{c}？！"
+witness
+"{sfx/Shock.ogg}{s 15 15}{f}啊啊啊！！"
+defense
+"没错，{p20}我是说过罪幸{n}给自己注射了药物……{p40}但那只是{n}假设{sfx/Key.ogg}{f}{s 10 10}{c900}你是凶手{c}的前提下！"
+"{epointing-nobrac}你说过病原体会引起{n}抽搐，这就等于承认了——"
+"那天晚上，{s 5 5}{f}你就在那间教室里{n}见过罪幸！"
+"就算这不能直接证明{n}你就是凶手……"
+"……{p30}这也跟你{sfx/Shing.ogg}{f}{s 10 10}{c900}之前的证词{n}完全对不上！{c}"
+witness
+emo sweating name=wc
+"{s 8 8}……{p30} {s 8 8}……{p30} {s 8 8}……{p30} {s 8 8}……{p30} {s 8 8}……{p30}"
+emo normal name=wc
+"……{p30}{f}干得不错嘛，{p15}对一个低等生物来说。"
+"又或者，这不过是我{n}脑子里冒出来的幻觉，{p15}在提醒我{n}这辈子已经到头了。"
+emo smiling2 name=wc
+"{sfx/Ding.ogg}{f}{s 5 5}算了。{p20}至少我死的时候{n}还能知道，这辈子{sfx/Smack.ogg}{s 8 8}总算干成了点什么！"
+"我死的时候会知道，我这条命没白活，{n}{f}{s 10 10}不像这法庭里的其他人！"
+judge
+emo shocked name=jc
+"{sfx/Bwaaah.ogg}{f}{s 20 20}什——————么？！{n}你……{p30} {sfx/Key.ogg}{f}{c900}你承认了{c}？"
+"而——{p20}{s 8 8}而且……{n}而且我——{p15}{s 6 6}我……{sfx/Owned.ogg}{s 10 10}{f}不会吧！！"
+witness
+"你们这群人，就那么在意{n}我干了什么，{p20}在意那{sfx/Ding.ogg}{s 5 5}{f}过去！"
+"在意那些{n}早就尘埃落定的事。"
+"在意那些鸡毛蒜皮的细节……{p30}{n}{s 7 7}{f}谁干的，{p20}{s 7 7}{f}在哪儿，{p20}{n}{s 7 7}{f}什么时候，{p20}{s 7 7}{f}怎么干的……"
+"你们在这些破事上{n}花了那么多时间，{p20}一个个都那么{n}上心，"
+"结果{s 7 7}{f}连自己的事都忘了琢磨{n}！"
+"想知道我觉得{n}最有意思的是什么吗，法——{p20}{sfx/Key.ogg}{f}介？"
+defense
+"{enormal-nobrac}{p20}……"
+witness
+"就是{s 10 10}所有人拼了老命{n}想弄明白这案子的时候！"
+"那些照片、那张乐{n}谱、那尊半身像……{p40}{n}全都是{sfx/Ding.ogg}{f}{s 10 10}毫无意义的！"
+"我只是从字典里{n}随便挑了几个词，然后{s 10 10}瞧！{p20}{n}我的犯罪现场就诞生了。"
+"那么，{p10}知道真相的{n}感觉如何啊？"
+defense
+"……{p30}我一直在琢磨你{n}在辩护方休息室对我说的那番话。"
+"现在我总算{n}能给你一个答案了。"
+witness
+emo mad name=wc
+"{sfx/Ding.ogg}{f}哦，是吗？{n}我倒想听听你到底想出了{n}什么{f}{s 8 8}蠢答案！"
+defense
+mus 149 - the final.ogg
+"你{sfx/Key.ogg}{f}{s 5 5}{c900}大错特错{c}。"
+"赋予我们生命意义的……{n}{p40}是{sfx/Ding.ogg}{f}{s 5 5}他人的生命。"
+"你提到的那些人，{p15}{n}那些真正活着的人，{p20}{n}那些不畏惧{f}死亡的人……"
+"他们不怕死……{p40}{n}是因为他们{f}{s 10 10}根本没真正活过。"
+"他们只在乎自己的{n}命，{p15}只想在{f}{s 5 5}廉价又{f}{s 5 5}短暂的刺激里{n}找点意义。"
+"你知道为什么一个普通的“张三{n}李四”，{p15}就像你说的，{p15}受到威胁时{n}会求饶吗？"
+"因为他有{sfx/Key.ogg}{f}朋友和{n}家人，他不想离开他们。"
+"他不愿让朋友和家人{n}承受悲伤与苦难。"
+witness
+emo normal name=wc
+"{p30}……"
+defense
+"你说的每句话都{n}{s 5 5}{f}大错特错，{p15}安挞番。"
+"{ethinking-nobrac}这个房间里唯一一个{n}生命没有意义的人……{n}{enormal-nobrac}{p40}就是{sfx/Key.ogg}{f}{s 5 5}你。"
+"直秤检察官一直以来{n}都只是为了{f}审判长和{f}卓佳而战。"
+"高旋草当上法官也只是{n}因为他的{f}父亲。"
+"而我留在这个世界上的理由，{n}就{f}在这里，{n}{p40}为了家人。"
+sfx /evidenceshoop.wav
+ev phone name=apollophone
+pause 80 script
+sfx /evidenceshoop.wav
+delete name=apollophone
+
+
+"但是你，安挞番……{p30} {f}{s 10 10}你。"
+"我想不出比你这张所谓的全家福{n}更贴切的比喻了。"
+sfx /evidenceshoop.wav
+ev photograph name=newphoto x=185
+pause 80 script
+"乍一看，它好像{n}没什么问题，挺正常的。{n}可仔细一看……{p40}却是{sfx/Ding.ogg}{f}{s 8 8}假的。"
+"你不是为任何人而活，安挞番……{p30}{n}甚至不是为{f}{s 8 8}你自己。"
+"{epointing-nobrac}{sfx/Shing.ogg}{f}{s 10 10}这就是你人生的{n}真实写照，安挞番！"
+delete name=newphoto
+sfx /evidenceshoop.wav
+ev rippedphoto name=rippedphoto x=185
+pause 80 script
+delete name=rippedphoto
+"面对现实吧：你肤浅、{p20}{n}空洞……{p40} {s 8 8}{f}虚假。"
+"你以为自己已经{n}活得{f}淋漓尽致了？"
+"你以为你是最伟大的人类，{n}{p20}是我们所有人里活得最{f}有意义的那个？"
+"{econfident-nobrac}你{f}不是。{p30}{n}没人会在意你的消失。"
+"我不是说他们不会{n}为你的死而哀悼。"
+"我是说他们根本{n}不在乎，{p15}甚至{n}不会{sfx/Ding.ogg}{f}庆祝你的死亡。"
+"你以为你会作为一个令人闻风丧胆的罪犯{n}而名留{f}青史？"
+"{f}{s 5 5}呵。{p20}就连{f}那也办不到。"
+"{ehandsondesk-nobrac}你是我见过的{n}{sfx/Shing.ogg}{f}{s 10 10}最可悲的罪犯之一！"
+"你之所以被抓，{n}完全是你自己的错。"
+"你{f}{s 10 10}通过盘问自己，{n}把自己问到招供了。"
+"{econfident-nobrac}安挞番，{p20}{f}我给了你一把铲子……{p60}而{n}{sfx/Key.ogg}{f}{s 10 10}{c900}你却不停地往下挖{c}。"
+mus
+witness
+emo normal name=wc
+"……{p50}我知道了。"
+clear
+clearcourt
+mus 147 - Turnabout Substitution - Final Battle.ogg
+bg witness
+fg wbench
+char Rhea noauto e=ohshit(blink)
+"{s 60 10}……"
+pause 160
+bg grv fade
+char Rhea noauto e=shovel
+pause 280
+char Rhea noauto e=breakdown1
+pause 110
+char Rhea noauto e=breakdown2
+pause 70
+char Rhea noauto e=breakdown3
+pause 70
+char Rhea noauto e=breakdown4
+pause 70
+char Rhea noauto e=breakdown5
+pause 300
+sfx /sfx-thud4.wav
+bg black fade
+pause 300
+bg courtroom-rhea fade
+pause 500 script
+clear
+label court
+set _defense Apollo
+set _witness nothing
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+judge
+emo serious name=jc
+"把那个……{p30}那个……{p30}{s 8 8}东西给我赶出{n}我的法庭，{sfx/Smack.ogg}{s 10 10}立刻！马上！"
+"{sfx/Bwaaah.ogg}{f}{s 15 15}法警，我说了立刻！马上！"
+mus
+prosecutor
+"……{p20}{sfx/Ding.ogg}{f}！战斗已经胜利了……{p30}没有我？"
+defense
+set _speaking dc
+"{ehandsondesk}{c099}(……{p20}终于，结束了……{p30}我赢了！！)"
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+emo normal name=jc
+"……{p20}我想这并不意外，{n}有几位陪审员改变了他们的投票。"
+"我想应该没人会反对{n}我现在就宣布判决。"
+"经陪审团一致裁定，{p15}认定{n}被告人，{n}罪幸 绍平……{p20}{next}"
+notguilty
+pause 30 script
+sfx /gallerycheer.wav
+pause 160 script
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+script scene117

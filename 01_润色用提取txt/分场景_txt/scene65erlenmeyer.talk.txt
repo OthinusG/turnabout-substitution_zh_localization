@@ -1,0 +1,503 @@
+================================================================================
+# 文件：scene65erlenmeyer.talk.txt（中英对照，共 125 条）
+================================================================================
+
+[scene65erlenmeyer.talk.txt:7] <选项·无result同步原标签>
+[原文] li Defend you?
+[译文] li 为你辩护？
+
+[scene65erlenmeyer.talk.txt:19] <选项·无result同步原标签>
+[原文] li What happened?
+[译文] li 发生什么了？
+
+[scene65erlenmeyer.talk.txt:23] <选项·无result同步原标签>
+[原文] li Defense request
+[译文] li 辩护方的要求
+
+[scene65erlenmeyer.talk.txt:35] <对话>
+[原文] "Please, save... defend me."
+[译文] "求你了，救救我……替我辩护吧。"
+
+[scene65erlenmeyer.talk.txt:37] <对话>
+[原文] "...Did you, or did you not kill{n}Judge Chambers?"
+[译文] "……你到底有没有杀害{n}述之审判长？"
+
+[scene65erlenmeyer.talk.txt:40] <对话>
+[原文] "! {emad}Apollo, you said you wouldn't{n}defend him!"
+[译文] "！{emad}法介，你明明说过不会{n}替他辩护的！"
+
+[scene65erlenmeyer.talk.txt:42] <对话>
+[原文] "Please answer me, Mr. Erlenmeyer."
+[译文] "回答我，罪幸先生。"
+
+[scene65erlenmeyer.talk.txt:45] <对话>
+[原文] "... {c900}I don't know{c}."
+[译文] "……{c900}我{c}不知道。"
+
+[scene65erlenmeyer.talk.txt:48] <对话>
+[原文] "L-Liar!! You did it, didn't you?! {emad}First{n}you took my brother, and now{n}you took Judge!"
+[译文] "骗、骗子！！就是你干的，对吧？！{emad}先{n}夺走了我哥哥，现在{n}又夺走了审判长！"
+
+[scene65erlenmeyer.talk.txt:51] <对话>
+[原文] "{f}Rhea... {f}Wits."
+[译文] "{f}安挞番……{f}安挞番。"
+
+[scene65erlenmeyer.talk.txt:54] <对话>
+[原文] "*Gasp!*"
+[译文] "*倒抽一口凉气！*"
+
+[scene65erlenmeyer.talk.txt:56] <对话>
+[原文] "Erlenmeyer, please... just tell me{n}what happened."
+[译文] "罪幸，拜托……告诉我{n}到底发生了什么。"
+
+[scene65erlenmeyer.talk.txt:59] <对话>
+[原文] "...Okay."
+[译文] "……好吧。"
+
+[scene65erlenmeyer.talk.txt:62] <对话>
+[原文] "P-Polly! I can't believe you're{n}considering defending him!"
+[译文] "小、小王！真不敢相信，你{n}居然在考虑替他辩护！"
+
+[scene65erlenmeyer.talk.txt:64] <对话>
+[原文] "I just want to hear what he{n}has to say, Rhea!"
+[译文] "我只是想听听他{n}怎么说，安挞番！"
+
+[scene65erlenmeyer.talk.txt:76] <对话>
+[原文] "So, what happened last night?"
+[译文] "那么，昨晚发生了什么？"
+
+[scene65erlenmeyer.talk.txt:78] <对话>
+[原文] "I journeyed with the spoon...{n}to the great unknown..."
+[译文] "我拿着勺子踏上旅途……{n}前往伟大的未知……"
+
+[scene65erlenmeyer.talk.txt:80] <对话>
+[原文] "{sfx\Smack.ogg}{f}You're not making any sense!{n}I won't ask you again:{n}what happened?"
+[译文] "{sfx\Smack.ogg}{f}你这说的什么胡话！{n}我不会再问第二遍：{n}到底发生了什么？"
+
+[scene65erlenmeyer.talk.txt:81] <对话>
+[原文] "If you want me to defend you,{n}you need to tell me!"
+[译文] "如果你想让我为你辩护，{n}你就得告诉我！"
+
+[scene65erlenmeyer.talk.txt:83] <对话>
+[原文] "The spoon! An epic journey!{n}I became a dish!"
+[译文] "勺子！一场史诗般的旅程！{n}我变成了一道菜！"
+
+[scene65erlenmeyer.talk.txt:85] <对话>
+[原文] "You're already going back to jail,{n}and if you don't talk your fate{n}will just be much worse!"
+[译文] "你反正是要回监狱的，{n}要是你不说，{n}下场只会更惨！"
+
+[scene65erlenmeyer.talk.txt:87] <对话>
+[原文] "...I... don't know."
+[译文] "……我……不知道。"
+
+[scene65erlenmeyer.talk.txt:89] <对话>
+[原文] "{c099}(That's what he said before...){c}{n}Please, tell me as much as{n}you can anyway."
+[译文] "{c099}（他之前也是这么说的……）{c}{n}拜托了，无论如何{n}尽可能多告诉我一些吧。"
+
+[scene65erlenmeyer.talk.txt:92] <对话>
+[原文] "There's no use, Polly. He did it.{n}Everything he says is a lie."
+[译文] "没用的，小王。就是他干的。{n}他说的每一句话都是谎言。"
+
+[scene65erlenmeyer.talk.txt:95] <对话>
+[原文] "...I was playing with my mice...{n}and I fell asleep."
+[译文] "……我在和我的小白鼠玩……{n}然后我睡着了。"
+
+[scene65erlenmeyer.talk.txt:97] <对话>
+[原文] "And...?"
+[译文] "然后呢……？"
+
+[scene65erlenmeyer.talk.txt:99] <对话>
+[原文] "When I woke up, I was arrested."
+[译文] "等我醒过来，人已经被抓了。"
+
+[scene65erlenmeyer.talk.txt:101] <对话>
+[原文] "And...?"
+[译文] "然后呢……？"
+
+[scene65erlenmeyer.talk.txt:103] <对话>
+[原文] "...And then {sfx\oops.wav}{enormal}you came."
+[译文] "……再然后{sfx\oops.wav}{enormal}你们就来了。"
+
+[scene65erlenmeyer.talk.txt:105] <对话>
+[原文] "... Where were you when{n}you fell asleep?"
+[译文] "……你睡着的时候{n}在哪儿？"
+
+[scene65erlenmeyer.talk.txt:109] <对话>
+[原文] "How about when you woke up?"
+[译文] "那醒过来的时候呢？"
+
+[scene65erlenmeyer.talk.txt:111] <对话>
+[原文] "Sylvan Remains... a {c900}{sfx\Key.ogg}graveyard{c}."
+[译文] "森之遗骸……一座{c900}{sfx\Key.ogg}墓园{c}。"
+
+[scene65erlenmeyer.talk.txt:113] <对话>
+[原文] "! {c099}(That was probably the scene{n}of the crime!){c} Which one?"
+[译文] "！{c099}（那里很可能就是{n}案发现场！）{c}是哪一座？"
+
+[scene65erlenmeyer.talk.txt:115] <对话>
+[原文] "I told you: Sylvan Remains."
+[译文] "我说了：森之遗骸。"
+
+[scene65erlenmeyer.talk.txt:117] <对话>
+[原文] "...Argh, I don't get this... Maybe it{n}was in a burnt forest{n}or something?"
+[译文] "……啊，我没听懂……是{n}在一片烧焦的森林里{n}还是什么地方？"
+
+[scene65erlenmeyer.talk.txt:120] <对话>
+[原文] "...I really don't want to help you{n}two, but he might mean{n}{c900}Forest Bones Cemetery{c}."
+[译文] "……我实在不想帮{n}你们两个，不过他指的可能是{n}{c900}森骨墓园{c}。"
+
+[scene65erlenmeyer.talk.txt:121] <对话>
+[原文] "...I have quite a few graves there."
+[译文] "……我在那儿也有好几个墓位。"
+
+[scene65erlenmeyer.talk.txt:123] <对话>
+[原文] "Ah! That makes sense!{n}Is that where you woke up?"
+[译文] "啊！这就说得通了！{n}你是在那儿醒来的？"
+
+[scene65erlenmeyer.talk.txt:126] <对话>
+[原文] "Yes, I told you! I don't remember{n}going there... but I saw the name{n}on the way out."
+[译文] "对，我说过了！我不记得{n}自己去过那里……但我出来时{n}看到了名字。"
+
+[scene65erlenmeyer.talk.txt:128] <对话>
+[原文] "{c099}(...It's just like with Judge{n}Chambers.)"
+[译文] "{c099}（……和述之审判长{n}的情况一模一样。）"
+
+[scene65erlenmeyer.talk.txt:129] <对话>
+[原文] "{c099}(He doesn't remember anything, and{n}says he was unconscious the{n}moment of the murder.)"
+[译文] "{c099}（他什么都不记得了，还说{n}案发时他失去了意识。）"
+
+[scene65erlenmeyer.talk.txt:130] <对话>
+[原文] "{c099}(I hate to admit it, but he{n}could be telling the truth{n}about this crime...)"
+[译文] "{c099}（虽然不想承认，但{n}他说的可能是真的……）"
+
+[scene65erlenmeyer.talk.txt:131] <对话>
+[原文] "{c099}(Without more evidence and{n}information, there's really{n}no way to tell.)"
+[译文] "{c099}（没有更多证据和信息的话，{n}确实无法判断。）"
+
+[scene65erlenmeyer.talk.txt:132] <对话>
+[原文] "{c099}(It's easy to just assume that he's{n}guilty this time because of{n}previous murders...)"
+[译文] "{c099}（因为之前的杀人案，{n}很容易就认为他是有罪的……）"
+
+[scene65erlenmeyer.talk.txt:133] <对话>
+[原文] "{c099}(But it's been easy to assume a{n}lot of my clients have{n}been guilty.)"
+[译文] "{c099}（但我的很多委托人{n}也都容易被认为有罪。）"
+
+[scene65erlenmeyer.talk.txt:142] <对话>
+[原文] "{c099}(Oh... he's writing something...)"
+[译文] "{c099}（哦……他在写什么……）"
+
+[scene65erlenmeyer.talk.txt:144] <对话>
+[原文] "So... will you defend me?{n}Here is my defense request..."
+[译文] "那么……你会为我辩护吗？{n}这是我的辩护申请……"
+
+[scene65erlenmeyer.talk.txt:146] <对话>
+[原文] "Well..."
+[译文] "这个嘛……"
+
+[scene65erlenmeyer.talk.txt:149] <对话>
+[原文] "Of course not{f}! Give me that...{n}There's no way you can{n}accept this, Polly!"
+[译文] "当然不行{f}！把它给我……{n}你怎么能接受这个，小王！"
+
+[scene65erlenmeyer.talk.txt:151] <对话>
+[原文] "... It's not just a question of{n}reputation, Rhea. If he{n}really is guilty..."
+[译文] "……这不只是声誉问题，安挞番。{n}如果他真的有罪……"
+
+[scene65erlenmeyer.talk.txt:152] <对话>
+[原文] "I won't be able to live with{n}myself if I defend him."
+[译文] "要是替他辩护，我{n}没法原谅自己。"
+
+[scene65erlenmeyer.talk.txt:153] <对话>
+[原文] "But what if he's actually{n}telling the truth?"
+[译文] "可万一他说的其实是{n}实话呢？"
+
+[scene65erlenmeyer.talk.txt:155] <对话>
+[原文] "No! He {sfx\Smack.ogg}has to be lying!"
+[译文] "不可能！他{sfx\Smack.ogg}一定在撒谎！"
+
+[scene65erlenmeyer.talk.txt:157] <对话>
+[原文] "He may have confessed to the{n}Mysterious Bust killings...{n}but not to this crime."
+[译文] "他可能已经承认了{n}神秘胸像杀人案……{n}但不是这一起。"
+
+[scene65erlenmeyer.talk.txt:159] <对话>
+[原文] "{sfx\Slash.ogg}{f}You really think a serial murderer{n}like him is going to tell the truth?"
+[译文] "{sfx\Slash.ogg}{f}你真觉得像他这样的{n}连环杀手会说真话？"
+
+[scene65erlenmeyer.talk.txt:161] <对话>
+[原文] "Just listen to him, Rhea...{n}there's no way he's trying to{n}manipulate us."
+[译文] "听我说，安挞番……{n}他不可能是在试图{n}操纵我们。"
+
+[scene65erlenmeyer.talk.txt:162] <对话>
+[原文] "He genuinely doesn't know what{n}happened... He was knocked{n}unconscious and framed,"
+[译文] "他真的不知道发生了什么……{n}他被人打昏，然后遭了陷害，"
+
+[scene65erlenmeyer.talk.txt:163] <对话>
+[原文] "just like Judge!"
+[译文] "跟法官一个样！"
+
+[scene65erlenmeyer.talk.txt:165] <对话>
+[原文] "It's all an act, Polly! Why can't you{n}just see that?"
+[译文] "全是演的，小王！{n}你怎么就看不出来？"
+
+[scene65erlenmeyer.talk.txt:166] <对话>
+[原文] "I... I can't believe you're actually{n}considering defending him!"
+[译文] "我……真不敢相信你居然{n}在考虑替他辩护！"
+
+[scene65erlenmeyer.talk.txt:169] <对话>
+[原文] "Robby!"
+[译文] "绍平！"
+
+[scene65erlenmeyer.talk.txt:172] <对话>
+[原文] "M-Mr. Fisher?!"
+[译文] "茗、茗柏寺先生？！"
+
+[scene65erlenmeyer.talk.txt:174] <对话>
+[原文] "Just Bob Erlenmeyer, from now on.{n}Hey, Robby! Are you okay? I never{n}thought I'd get to speak with you!"
+[译文] "从现在起，叫我罪幸笼徒。{n}嘿，绍平！你还好吗？真{n}没想到还能跟你说上话！"
+
+[scene65erlenmeyer.talk.txt:177] <对话>
+[原文] "I'm... fine... Thanks... for visiting."
+[译文] "我……还好……谢谢……你来看我。"
+
+[scene65erlenmeyer.talk.txt:180] <对话>
+[原文] "Good to hear. {eboastful}Now listen up, Rookie!{n}You'd better defend Robby, or I'm{n}gonna get ya!"
+[译文] "听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给绍平辩护，不然{n}我跟你没完！"
+
+[scene65erlenmeyer.talk.txt:181] <对话>
+[原文] "He didn't do nothin'!{n}He never did nothin'!"
+[译文] "他什么都没做！{n}他从来就什么都没做！"
+
+[scene65erlenmeyer.talk.txt:183] <对话>
+[原文] "{c099}(I suppose I shouldn't point out{n}that means he did something...)"
+[译文] "{c099}（我想我不应该指出{n}这意味着他确实做了什么...）"
+
+[scene65erlenmeyer.talk.txt:185] <对话>
+[原文] "This whole damn thing has been a{n}conspiracy! The media, the judge,{n}the prosecutor..."
+[译文] "这整件事都是{n}阴谋！媒体、法官、{n}检察官……"
+
+[scene65erlenmeyer.talk.txt:186] <对话>
+[原文] "They were all against him,{n}but they had no evidence!"
+[译文] "他们全都针对他，可他们根本没有证据！"
+
+[scene65erlenmeyer.talk.txt:187] <对话>
+[原文] "That's why they forged his{n}psychological profile, y'know."
+[译文] "所以他们才伪造了{n}他的心理档案，{n}你懂吧。"
+
+[scene65erlenmeyer.talk.txt:189] <对话>
+[原文] "Uh, well..."
+[译文] "呃，这个……"
+
+[scene65erlenmeyer.talk.txt:191] <对话>
+[原文] "Listen! They let him go once... If he's{n}found guilty, they won't let{n}him go again."
+[译文] "听着！他们放过他一次了……{n}要是这次他被定罪，他们绝不会再放过他。"
+
+[scene65erlenmeyer.talk.txt:192] <对话>
+[原文] "{enormal}I'm sure you didn't come here{n}actually intending to defend{n}Robby..."
+[译文] "{enormal}我相信你来这儿，并不是真的{n}想给绍平辩护……"
+
+[scene65erlenmeyer.talk.txt:193] <对话>
+[原文] "But you're the only attorney who's{n}even come to reject Robby{n}to his face."
+[译文] "可你是唯一一个当面拒绝过绍平的律师。"
+
+[scene65erlenmeyer.talk.txt:194] <对话>
+[原文] "'Cause of the simple fact that{n}you just came... you're the only{n}one who'd go all the way to"
+[译文] "因为事实很简单——{n}你来了……{n}你是唯一一个会彻查……"
+
+[scene65erlenmeyer.talk.txt:195] <对话>
+[原文] "bring the truth out!"
+[译文] "查出真相的人！"
+
+[scene65erlenmeyer.talk.txt:196] <对话>
+[原文] "{s}{sfx\Smack.ogg}Please, don't turn{n}your back on Robby!" #MC: Bob and Rob are the same name, y'know.
+[译文] "{s}{sfx\Smack.ogg}拜托，不要对绍平置之不理!" #MC: Bob and Rob are the same name, y'know.
+
+[scene65erlenmeyer.talk.txt:198] <对话>
+[原文] "{c099}(I... What do I do?)"
+[译文] "{c099}（我……我该怎么办？）"
+
+[scene65erlenmeyer.talk.txt:199] <对话>
+[原文] "{c099}(First, Paul Strings tells me{n}Erlenmeyer is innocent, then I learn{n}they forged evidence to convict him,)"
+[译文] "{c099}（首先，高旋草告诉我罪幸是无罪的，{n}接着我又得知他们伪造证据给他定了罪。）"
+
+[scene65erlenmeyer.talk.txt:200] <对话>
+[原文] "{c099}(and now I've talked to him...{n}and he doesn't seem the type.)"
+[译文] "{c099}（现在我也和他谈过了……{n}他看起来不像是那种人。）"
+
+[scene65erlenmeyer.talk.txt:201] <对话>
+[原文] "{c099}(...I need to make a decision. Do I{n}trust my instincts, and take this{n}hopeless case?)"
+[译文] "{c099}（我得做个决定——要不要相信自己的直觉，{n}接下这个看似毫无胜算的案子？）"
+
+[scene65erlenmeyer.talk.txt:205] <对话>
+[原文] "{delay2}...{delay1}Robert Erlenmeyer."
+[译文] "{delay2}……{delay1}罪幸绍平。"
+
+[scene65erlenmeyer.talk.txt:206] <对话>
+[原文] "At this time, I am inclined to believe{n}that you are innocent of the{n}murder of Judge Chambers."
+[译文] "此刻，我倾向于相信你{n}没有谋杀述之审判长。"
+
+[scene65erlenmeyer.talk.txt:210] <对话>
+[原文] "{f}{sfx\Slash.ogg}WHAT!?" #MC: GOOD TIME TO CHANGE/REMOVE MUSIC???
+[译文] "{f}{sfx\Slash.ogg}什么!?" #MC: GOOD TIME TO CHANGE/REMOVE MUSIC???
+
+[scene65erlenmeyer.talk.txt:212] <对话>
+[原文] "Yeah! I knew you'd say yes!"
+[译文] "耶！我就知道你会答应的！"
+
+[scene65erlenmeyer.talk.txt:214] <对话>
+[原文] "HOWEVER! I still don't know{n}anything about the case, and could{n}be wrong."
+[译文] "但是！我对这案子还一无所知，{n}说不定我的判断会出错。"
+
+[scene65erlenmeyer.talk.txt:215] <对话>
+[原文] "So, while I'm agreeing to be your{n}attorney for now, if I think{n}that you are guilty..."
+[译文] "所以，虽然我暂时同意做你的律师，{n}可一旦我认为你有罪……"
+
+[scene65erlenmeyer.talk.txt:216] <对话>
+[原文] "...I will immediately drop this{n}case. Do you still want{n}me to defend you?"
+[译文] "……我会立刻放弃这个案子。{n}你还想让我为你辩护吗？"
+
+[scene65erlenmeyer.talk.txt:219] <对话>
+[原文] "...Yes."
+[译文] "……好的。"
+
+[scene65erlenmeyer.talk.txt:221] <对话>
+[原文] "Then I will do my best to{n}get you the verdict you deserve."
+[译文] "我会全力以赴，为你争取应得的裁决。"
+
+[scene65erlenmeyer.talk.txt:224] <对话>
+[原文] "I... I don't believe this!"
+[译文] "我……我不相信！"
+
+[scene65erlenmeyer.talk.txt:225] <对话>
+[原文] "{emad}Polly, you... you lied to me!"
+[译文] "{emad}小王，你……你骗了我！"
+
+[scene65erlenmeyer.talk.txt:226] <对话>
+[原文] "{esad}The verdict he deserves is guilty!{n}I thought you cared about me!" #MC: Maybe change to sweat?
+[译文] "{esad}他应得的判决是有罪！{n}我以为你在乎我！
+
+[scene65erlenmeyer.talk.txt:228] <对话>
+[原文] "Rhea, I--{next}"
+[译文] "安挞番，我——{next}"
+
+[scene65erlenmeyer.talk.txt:230] <对话>
+[原文] "{sfx/Smack.ogg}{s}No excuses! You knew it would hurt{n}me if you took his case... And you{n}still took it!"
+[译文] "{sfx/Smack.ogg}{s}别找借口！{n}你明明知道接这个案子会伤害我...{n}你还是接了！"#MC: Maybe change to sweat?
+
+[scene65erlenmeyer.talk.txt:231] <对话>
+[原文] "{esad}{f}I don't really matter{n}to you, do I?"
+[译文] "{esad}{f}我对你来说根本不重要，对吧？"
+
+[scene65erlenmeyer.talk.txt:233] <对话>
+[原文] "That's not true,--{next}"
+[译文] "不是这样的——{next}"
+
+[scene65erlenmeyer.talk.txt:235] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s}Yes it is! If I meant anything{n}to you, there's no way you'd{n}agree to defend that... {f}thing!"
+[译文] "{sfx/Bwaaah.ogg}{s}就是！如果我对你有一点重要性，{n}你绝不可能同意为那个……{n}{f}东西辩护！"
+
+[scene65erlenmeyer.talk.txt:236] <对话>
+[原文] "But I'll tell you this:{n}the worst part isn't that{n}you're hurting me..."
+[译文] "但我告诉你：最糟糕的不是你在伤害我……"
+
+[scene65erlenmeyer.talk.txt:237] <对话>
+[原文] "The worst part is that{n}you're hurting {f}yourself!"
+[译文] "最糟糕的是你在伤害{n}{f}你自己！"
+
+[scene65erlenmeyer.talk.txt:238] <对话>
+[原文] "You're throwing away all you stand{n}for by defending someone who{n}{f}{sfx\Dunnn.ogg}kills for no reason at all!"
+[译文] "你为了一个{f}{sfx\Dunnn.ogg}滥杀无辜的人辩护，{n}是在抛弃自己的原则！"
+
+[scene65erlenmeyer.talk.txt:240] <对话>
+[原文] "But he's {f}{sfx/Ding.ogg}innocent! I think..."
+[译文] "但他{f}{sfx/Ding.ogg}是无罪的！{n}我觉得……"
+
+[scene65erlenmeyer.talk.txt:242] <对话>
+[原文] "Think for one microsecond, Polly!{n}He's obviously just {s}{sfx\Slash.ogg}lying!"
+[译文] "动动脑子，小王！{n}他明显就是在{s}{sfx\Slash.ogg}说谎！"
+
+[scene65erlenmeyer.talk.txt:244] <对话>
+[原文] "But..."
+[译文] "但是……"
+
+[scene65erlenmeyer.talk.txt:246] <对话>
+[原文] "Is that you or your{n}ambition speaking?"
+[译文] "这是你的真心话{n}还是你的野心在说话？"
+
+[scene65erlenmeyer.talk.txt:248] <对话>
+[原文] "Rhea, I'm just trying to{n}do what's right..."
+[译文] "安挞番，{n}我只是想做正确的事……"
+
+[scene65erlenmeyer.talk.txt:250] <对话>
+[原文] "Then we have very different{n}definitions of 'right.'{n}You're on your own, Apollo!{sfx\Hush.ogg}"
+[译文] "那么我们对"正确"的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
+
+[scene65erlenmeyer.talk.txt:259] <对话>
+[原文] "{sfx/evidence.wav}{c099}Strange Defense Request{n}thrown at head by Rhea."
+[译文] "{sfx/evidence.wav}{c099}一份奇怪的辩护申请书砸到了安挞番头上。"
+
+[scene65erlenmeyer.talk.txt:262] <对话>
+[原文] "{c099}(What the..? No one's going to{n}believe this chicken scratch is{n}an official document...)"
+[译文] "{c099}（什么……？{n}没人会相信这鬼画符是正式文件……）"
+
+[scene65erlenmeyer.talk.txt:265] <对话>
+[原文] "Man, you really pissed her off."
+[译文] "哇，你可真把她惹毛了。"
+
+[scene65erlenmeyer.talk.txt:267] <对话>
+[原文] "{c099}(Yeah. Because of you{n}and your brother.)"
+[译文] "{c099}（是啊。因为你们兄弟俩。）"
+
+[scene65erlenmeyer.talk.txt:268] <对话>
+[原文] "{c099}(...But I should've known she'd react{n}like that, and I did tell her{n}I wouldn't defend him...)"
+[译文] "{c099}（……但我早该料到她会有这种反应，{n}明明说过不会为他辩护……）"
+
+[scene65erlenmeyer.talk.txt:269] <对话>
+[原文] "{c099}(Did I really do the right thing?)"
+[译文] "{c099}（我真的做对了吗？）"
+
+[scene65erlenmeyer.talk.txt:270] <对话>
+[原文] "{c099}(N-No, I don't have any{n}time to second-guess myself!)"
+[译文] "{c099}（不、不，{n}我没时间犹豫了！）"
+
+[scene65erlenmeyer.talk.txt:271] <对话>
+[原文] "{c099}(Especially in a case like this!)"
+[译文] "{c099}（尤其是在这种案子上！）"
+
+[scene65erlenmeyer.talk.txt:273] <对话>
+[原文] "Hey, it's time to leave, you two."
+[译文] "喂，你们两个该走了。"
+
+[scene65erlenmeyer.talk.txt:275] <对话>
+[原文] "Eh?! What for!?"
+[译文] "哎？！为什么啊？！"
+
+[scene65erlenmeyer.talk.txt:277] <对话>
+[原文] "The suspect needs to be taken in{n}for questioning."
+[译文] "嫌疑人得被带回局里{n}接受讯问。"
+
+[scene65erlenmeyer.talk.txt:279] <对话>
+[原文] "...All right. Robby, whatever you do,{n}don't doubt your innocence! Me and{n}Mr. Justice believe in you!"
+[译文] "……好吧。兄弟，不管怎样，{n}千万别怀疑自己的清白！{n}我和王泥喜律师都相信你！"
+
+[scene65erlenmeyer.talk.txt:282] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene65erlenmeyer.talk.txt:285] <对话>
+[原文] "See ya, Rookie."
+[译文] "回见，菜鸟。"
+
+[scene65erlenmeyer.talk.txt:286] <对话>
+[原文] "You'd better put your heart{n}and soul into setting{n}my brother free!"
+[译文] "你得全心全意帮我兄弟洗清罪名！"
+
+[scene65erlenmeyer.talk.txt:289] <对话>
+[原文] "O-Okay, I will..."
+[译文] "好、好的，我会的……"
+
+[scene65erlenmeyer.talk.txt:290] <对话>
+[原文] "{c099}(The crime happened in{n}Forest Bones Cemetery...)"
+[译文] "{c099}（犯罪发生在森骨墓园……）"
+
+[scene65erlenmeyer.talk.txt:291] <对话>
+[原文] "{c099}(That's my only lead right{n}now, I so I guess I{n}should check it out...)"
+[译文] "{c099}（这是我唯一的线索了，{n}看来我得去看看……）"

@@ -1,0 +1,131 @@
+================================================================================
+# 文件：scene73rhea.script.txt（中英对照，共 32 条）
+================================================================================
+
+[scene73rhea.script.txt:10] <对话>
+[原文] "{c090}{center}{type}December 28{n}Larry Butz High School"
+[译文] "{c090}{center}{type}12月28日{n}矢张政志高中"
+
+[scene73rhea.script.txt:13] <对话>
+[原文] "{sfx/Ding.ogg}{f}Polly!!"
+[译文] "{sfx/Ding.ogg}{f}小王！！"
+
+[scene73rhea.script.txt:16] <对话>
+[原文] "?"
+[译文] "？"
+
+[scene73rhea.script.txt:21] <对话>
+[原文] "Polly, I finally found you!"
+[译文] "小王，我总算找到你了！"
+
+[scene73rhea.script.txt:24] <对话>
+[原文] "Rhea! What are you doing here?"
+[译文] "安挞番！你怎么在这儿？"
+
+[scene73rhea.script.txt:27] <对话>
+[原文] "I... want to apologize for how{n}I acted at the detention center.{n}{enormal}You've been so nice to me!"
+[译文] "我……想为我在看守所的态度{n}向你道歉。{n}{enormal}你一直都对我这么好！"
+
+[scene73rhea.script.txt:28] <对话>
+[原文] "{esad}...It was stupid to think you{n}took the case to spite me."
+[译文] "{esad}……我居然以为你接这个案子{n}是为了跟我作对，真是太蠢了。"
+
+[scene73rhea.script.txt:31] <对话>
+[原文] "No, I should've known{n}how you'd react--"
+[译文] "不，我早该知道{n}你会是什么反应——"
+
+[scene73rhea.script.txt:34] <对话>
+[原文] "You didn't do anything wrong,{n}so {s}{sfx/Smack.ogg}{emad}just let me apologize, okay?{n}{enormal}You only did what you thought"
+[译文] "你一点都没做错，{n}所以 {s}{sfx/Smack.ogg}{emad}就让我好好道个歉吧，行吗？{n}{enormal}你只是做了你认为"
+
+[scene73rhea.script.txt:35] <对话>
+[原文] "was right. You thought he might{n}have been wrongly accused...{n}just like with Chambers three"
+[译文] "正确的事。你觉得他也许{n}是被冤枉的……{n}就跟三天前那次一样，"
+
+[scene73rhea.script.txt:36] <对话>
+[原文] "days ago. Nobody believed him,{n}all the evidence pointed to him,{n}yet you believed in his innocence"
+[译文] "没人信他，{n}所有证据都指向他，{n}可你还是相信他无罪"
+
+[scene73rhea.script.txt:37] <对话>
+[原文] "and took the case... and won.{n}Your strong conviction... that's{n}what I {sfx/Key.ogg}like about you, Polly."
+[译文] "还接下了案子……而且赢了。{n}你那份坚定的信念……{n}我就是喜欢你这一点，{sfx/Key.ogg}小王。"
+
+[scene73rhea.script.txt:38] <对话>
+[原文] "...Maybe you'll be right this{n}time, too. {esad}And even if Erlenmeyer{n}killed my brother..."
+[译文] "还接下了案子……还打赢了。{n}你那份坚定的信念……{esad}我就是喜欢你这一点，{n}小王。"
+
+[scene73rhea.script.txt:39] <对话>
+[原文] "I suppose if he really didn't{n}kill Judge, he doesn't deserve{n}to be declared guilty for it."
+[译文] "我想，如果他真没杀法官，{n}那就不该被判有罪。"
+
+[scene73rhea.script.txt:40] <对话>
+[原文] "{esmiling1}I figured I'd give you a second{n}chance. {enormal}So what have you found{n}so far?"
+[译文] "{esmiling1}我想，还是该再给你一次机会。{n}{enormal}那你目前发现了什么？{n}"
+
+[scene73rhea.script.txt:43] <对话>
+[原文] "Well, there's a{n}{c900}Mysterious Bust crime scene{c}{n}in this school here."
+[译文] "嗯，这所学校里有个{n}{c900}神秘的半身像案发现场{c}。"
+
+[scene73rhea.script.txt:46] <对话>
+[原文] "{sfx/Shock.ogg}{s}What?!"
+[译文] "{sfx/Shock.ogg}{s}什么？！"
+
+[scene73rhea.script.txt:49] <对话>
+[原文] "Yeah, in Erlenmeyer's{n}old biology classroom."
+[译文] "对，就在罪幸以前待过的{n}生物教室里。"
+
+[scene73rhea.script.txt:52] <对话>
+[原文] "...This isn't very good{n}for our case, Polly."
+[译文] "对，就在罪幸以前那间{n}生物教室里。"
+
+[scene73rhea.script.txt:55] <对话>
+[原文] "No, it's great! Remember how{n}there would always be pictures{n}of the victim?"
+[译文] "不，这太好了！你还记得吗，{n}现场总会摆出{n}受害者的照片？"
+
+[scene73rhea.script.txt:56] <对话>
+[原文] "This time there were{n}pictures of {sfx/Key.ogg}{c900}Erlenmeyer{c}."
+[译文] "这一次摆出来的{n}是{sfx/Key.ogg}{c900}罪幸{c}的照片。"
+
+[scene73rhea.script.txt:59] <对话>
+[原文] "{sfx/Smack.ogg}!!{p30}{n}But that means...{n}Erlenmeyer is innocent!"
+[译文] "这一次摆出来的{sfx/Smack.ogg}是{p30}{n}罪幸{n}的照片。"
+
+[scene73rhea.script.txt:60] <对话>
+[原文] "{emad}...Argh! {esad}I should have just{n}trusted you from the start..."
+[译文] "{emad}……啊啊！{esad}我一开始就该{n}相信你的……"
+
+[scene73rhea.script.txt:63] <对话>
+[原文] "Your reaction was perfectly{n}understandable, Rhea."
+[译文] "你的反应完全可以理解，安挞番。"
+
+[scene73rhea.script.txt:66] <对话>
+[原文] "...Thanks, Polly."
+[译文] "你的反应完全可以理解，安挞番。"
+
+[scene73rhea.script.txt:69] <对话>
+[原文] "Rhea, I think I'm onto something.{n}Something big. I think maybe{n}Erlenmeyer isn't just innocent"
+[译文] "安挞番，我觉得我抓到线索了。{n}而且是大线索。我觉得罪幸也许{n}不只是这起命案无辜"
+
+[scene73rhea.script.txt:70] <对话>
+[原文] "of this murder... maybe he's{n}innocent of {sfx/Ding.ogg}{c900}all{c} the murders.{n}And the real serial killer is"
+[译文] "……也许他对{sfx/Ding.ogg}{c900}所有{c}命案都无罪。{n}而真正的连环杀手"
+
+[scene73rhea.script.txt:71] <对话>
+[原文] "out there, feeling cocky and{n}confident because the police took{n}the wrong guy."
+[译文] "还逍遥在外，得意又自信，{n}因为警方已经抓错了人。{n}"
+
+[scene73rhea.script.txt:72] <对话>
+[原文] "But to bring this guy out of the{n}shadow and expose him..."
+[译文] "但要把这家伙从阴影里{n}揪出来并揭穿他……"
+
+[scene73rhea.script.txt:73] <对话>
+[原文] "I'm going to need your insight,{n}your strength... your wit.{n}I need {sfx/Key.ogg}{c900}you{c}, Rhea."
+[译文] "我需要你的洞察力，{n}你的坚强……你的机智。{n}我需要的，就是{sfx/Key.ogg}{c900}你{c}，安挞番。"
+
+[scene73rhea.script.txt:76] <对话>
+[原文] "Don't worry, Polly. I'll do{n}everything in my power to help{n}you! {enormal}...Phew, I'm glad"
+[译文] "别担心，小王。我会尽全力{n}帮你的！{n}{enormal}……呼，太好了，"
+
+[scene73rhea.script.txt:77] <对话>
+[原文] "everything is back to normal!{n}Now then, let's continue{n}investigating!"
+[译文] "一切恢复正常了！{n}那咱们继续{n}调查吧！"

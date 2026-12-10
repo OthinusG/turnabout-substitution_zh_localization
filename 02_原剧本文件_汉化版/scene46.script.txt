@@ -1,0 +1,86 @@
+#-version-1
+set _list_back_button false
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+prosecutor
+"可茗柏寺在案发现场{n}被发现时，明明是不省人事的。"
+"如果这一切都成立，那{n}{sfx/Shing.ogg}{f}{s 20 20}{c900}他到底是怎么被打晕的{c}？"
+helper
+emo aideserious name=hc
+"直秤生气了。"
+label howknockedunconscious
+defense
+emo pointing name=dc
+"很简单：他能被打晕，{n}全靠{n}这个人……！"
+set _cr_back_button false
+present
+
+label erlenmeyer$
+set _cr_back_button true
+script scene47
+
+label none
+set _cr_back_button true
+prosecutor
+"……这根本说不通。"
+defense
+emo confident name=dc
+"哦？是吗？我倒觉得很说得通。"
+prosecutor
+"{sfx/Ding.ogg}{f}你搞错了。"
+helper
+emo aide name=hc
+"{sfx/Ding.ogg}{f}就是你错了。"
+judge
+"{sfx/Ding.ogg}{f}没错。"
+defense
+"……{esweats}{sfx/Slash.ogg}{s 10 10}什么？"
+judge
+emo serious name=jc
+"惩罚。就这么简单。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+defense
+emo sheepish name=dc
+"{sfx/Key.ogg}{f}让我再试一次。"
+goto howknockedunconscious
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

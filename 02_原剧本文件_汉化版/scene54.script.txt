@@ -1,0 +1,90 @@
+#-version-1
+mus
+bg nothing
+nt
+"{c090}{center}{type}12月27日{n}最高法院大楼{n}首席法官办公室"
+bg ts/1stringsoffice fade
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+char apollo hide
+"{c099}（呼。警察已经包围了{n}这栋建筑。看来宝月{n}准备要实施逮捕了。）"
+char Ema fade e=mu
+"高旋草 宗先！你涉嫌{n}协助重罪犯越狱，{n}现在依法逮捕你！"
+char Strings fade e=normal
+"人不仅要负法律责任，{n}也有道德义务去遵守{n}公正的法律。"
+"反过来，{n}人也有道德义务去抵制不公正的法律。{n}马丁·路德·金就是这么说的。"
+char Ema fade e=mu
+"呃……啥？"
+char Strings fade e=normal
+"我承认，我{n}协助罪幸 绍平非法越狱。"
+"{ethinking}但我相信，我这么做{n}是为了更伟大的目的。"
+"如果伸张正义{n}需要我做出一点{n}小小的牺牲，"
+"那么，我愿意承担{n}这些后果。"
+char Ema fade e=mu
+"哈？正义？{n}够了，我们没时间了。{n}罪幸绍平在哪里？"
+char Strings fade e=normal
+"他不在这里。"
+char Ema fade e=mu
+sfx /sfx general/sfx-badum.wav
+"我知道！他到底去哪了？"
+char Strings fade e=normal
+"我不能告诉你们。{n}你们尽管对我{n}无休止地审问好了。"
+"但你们休想说服我{n}泄露他的位置。"
+char Ema fade e=mu
+"该死！你，把他收押。{n}问出他把罪幸藏在哪了。"
+char apollo hide nametag=Officer
+"是，长官。先生，请跟我来。"
+char Strings fade e=thinking
+"很好。"
+pause 60
+char nothing fade
+pause 120
+mus
+char Ema fade e=mu
+sfx /sfx general/sfx-shock2.wav
+"呃啊！现在怎么办？我们一点{n}线索都没有。罪幸可能藏在{n}任何地方！"
+char apollo hide
+"{c099}（至少现在我有机会{n}向宝月询问情况了。）{c}{p70}{n}呃，宝月？"
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char apollo hide
+sfx /sfx general/sfx-stab2.wav
+"宝月刑警！"
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char apollo hide
+sfx /sfx general/sfx-whoops.wav
+"{c099}（又来这套。）"
+char Rhea fade e=mad
+"她怎么不理人啊？"
+char apollo hide
+"宝月一烦起来就狂吃{n}江米条，然后{n}谁都不理。"
+char Rhea e=normal
+"哦，那好办。"
+nt
+"{c099}[拿走江米条。]"
+char Ema fade e=mu
+sfx /sfx general/sfx-stab.wav
+"喂！法介，赶紧叫你女朋友{n}把江米条还我，不然{n}有你好看的！"
+char apollo hide
+"她不是我的……{p60}{n}{c099}（呃，算了。）"
+char Rhea fade e=normal
+"你先告诉我们{n}想知道的事再说。"
+char Ema fade e=mu
+"绑架是吧？太恶毒了！{n}不过好吧，是你逼我的。"
+char Rhea e=normal
+"既然如此，你可以把它们拿回去了。
+nt
+"{c099}[归还江米条。]"
+char Ema fade e=hiya
+"噢，我的小甜心，谢天谢地{n}你们没事。她没{n}弄疼你们吧？"
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char apollo hide
+"{c099}（她对江米条的执念{n}简直有点吓人。）"
+setflag firststringsinoffice
+label scene54
+script scene54menu

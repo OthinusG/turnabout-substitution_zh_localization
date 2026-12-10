@@ -1,0 +1,15 @@
+================================================================================
+# 文件：scene22.script.txt（中英对照，共 3 条）
+================================================================================
+
+[scene22.script.txt:17] <对话>
+[原文] "Please state your{n}name and occupation."
+[译文] "请报上你的{n}姓名和职业。"
+
+[scene22.script.txt:19] <对话>
+[原文] "Ema Skye. Scientific detective."
+[译文] "宝月茜。科学搜查官。"
+
+[scene22.script.txt:22] <对话>
+[原文] "Will you please testify{n}about the circumstances{n}of the defendant's arrest?"
+[译文] "请你就{n}逮捕被告时的状况{n}作证，好吗？"

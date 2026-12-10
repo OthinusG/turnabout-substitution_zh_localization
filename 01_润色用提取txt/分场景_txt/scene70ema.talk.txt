@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene70ema.talk.txt（中英对照，共 25 条）
+================================================================================
+
+[scene70ema.talk.txt:5] <选项·无result同步原标签>
+[原文] li Facts of the Case
+[译文] li 案件基本情况
+
+[scene70ema.talk.txt:6] <选项·无result同步原标签>
+[原文] li Evidence?
+[译文] li 证据?
+
+[scene70ema.talk.txt:13] <对话>
+[原文] "For starters, the murder occured{n}this morning at 1 AM."
+[译文] "先说结论，凶案发生在{n}今天凌晨1点。"
+
+[scene70ema.talk.txt:15] <对话>
+[原文] "{sfx\Ding.ogg}{c099}(That's the {f}same time Erlenmeyer's{n}prison break happened!)"
+[译文] "{sfx\Ding.ogg}{c099}(那不就是{f}罪幸越狱的{n}同一时间吗！)"
+
+[scene70ema.talk.txt:17] <对话>
+[原文] "Chambers was run over by{n}his own car."
+[译文] "述之是被他自己的车{n}碾死的。"
+
+[scene70ema.talk.txt:19] <对话>
+[原文] "Really? Why was he killed in{n}such a strange way?"
+[译文] "真的？为什么要用{n}这么奇怪的方式杀人？"
+
+[scene70ema.talk.txt:21] <对话>
+[原文] "It seems that Chambers and{n}Erlenmeyer struggled..."
+[译文] "看样子述之和罪幸之间发生过扭打……"
+
+[scene70ema.talk.txt:22] <对话>
+[原文] "...since the car's alarm system was{n}set off and contacted{n}the police."
+[译文] "……因为触发了车子的警报系统，{n}还自动通知了{n}警方。"
+
+[scene70ema.talk.txt:23] <对话>
+[原文] "Erlenmeyer was pressed for time as{n}a result, and so he killed Chambers{n}with the car."
+[译文] "结果罪幸时间紧迫，{n}所以就开车把述之{n}碾死了。"
+
+[scene70ema.talk.txt:25] <对话>
+[原文] "The car alarm contacted you?"
+[译文] "车子的警报系统会联系你们？"
+
+[scene70ema.talk.txt:27] <对话>
+[原文] "Yeah. It's a new device that{n}automatically contacts the police{n}and gives us the car's location..."
+[译文] "对。那是新设备，{n}会自动联系警方，{n}并把车辆位置发给我们……"
+
+[scene70ema.talk.txt:28] <对话>
+[原文] "...whenever it's set off."
+[译文] "……只要它被触发就会这样。"
+
+[scene70ema.talk.txt:30] <对话>
+[原文] "Once Chambers was unconscious,{n}Erlenmeyer took the keys and ran{n}him over, forwards and backwards."
+[译文] "等述之昏过去之后，{n}罪幸拿上车钥匙，{n}开车来回碾压他。"
+
+[scene70ema.talk.txt:31] <对话>
+[原文] "...several times to make{n}sure he was dead."
+[译文] "……反反复复好几趟，{n}直到确认他断了气。"
+
+[scene70ema.talk.txt:33] <对话>
+[原文] "That's... That's horrible!"
+[译文] "这……这也太狠了！"
+
+[scene70ema.talk.txt:35] <对话>
+[原文] "Anyway, we found Erlenmeyer{n}unconscious in a pool of Chambers'{n}blood. We had to arrest him..."
+[译文] "总之，我们发现罪幸昏倒在{n}述之的血泊里。{n}只好先把他逮捕了……"
+
+[scene70ema.talk.txt:36] <对话>
+[原文] "{ehair}For killing Chambers, not{n}just because he was{n}an escaped convict." #MC: Sounds familiar. :P
+[译文] "{ehair}因为他杀了述之审判长，{n}而不仅仅因为他是个越狱逃犯。"
+
+[scene70ema.talk.txt:44] <对话>
+[原文] "Were there any witnesses?"
+[译文] "有目击证人吗？"
+
+[scene70ema.talk.txt:46] <对话>
+[原文] "Not that we know of."
+[译文] "据我们所知，没有。"
+
+[scene70ema.talk.txt:48] <对话>
+[原文] "...Which means that only{n}Erlenmeyer and Chambers{n}were there."
+[译文] "……也就是说，当时现场{n}只有罪幸和述之两个人。"
+
+[scene70ema.talk.txt:50] <对话>
+[原文] "Yep. Suicide is impossible{n}considering the cause of death,{n}which means you're out of luck..."
+[译文] "没错。从死因来看，{n}自杀根本不可能成立，{n}也就是说你这边没戏了……"
+
+[scene70ema.talk.txt:51] <对话>
+[原文] "...unless you plan on{n}accusing a zombie."
+[译文] "……除非你打算{n}告一只僵尸。"
+
+[scene70ema.talk.txt:53] <对话>
+[原文] "{c099}(She's right! He can't{n}be innocent under{n}circumstances like this...)"
+[译文] "{c099}（她说得对{n}！这种情况下，他根本不可能{n}被判无罪……）"
+
+[scene70ema.talk.txt:54] <对话>
+[原文] "Do you have any{n}decisive evidence?"
+[译文] "你们手上有{n}决定性证据吗？"
+
+[scene70ema.talk.txt:56] <对话>
+[原文] "...Sorry, I can't reveal{n}everything up our sleeve."
+[译文] "……抱歉，我们手里的牌{n}不能全亮给你看。"

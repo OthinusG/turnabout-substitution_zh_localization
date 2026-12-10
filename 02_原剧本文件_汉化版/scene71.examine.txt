@@ -1,0 +1,34 @@
+#-version-1
+label top
+bg ts/larrybutzhighschool
+
+examine
+region 0 183 256 9 snow
+region 33 0 192 88 building
+region 80 109 95 12 sign
+menu scene71
+
+label snow 
+char apollo hide
+"……下大雪……几年前我上学的时候，{n}这绝对是当天的大事件，"
+"甚至可能是整周的大新闻。{n}但现在，摊上这个案子……{n}我好像完全不在乎了……"
+goto top
+
+label building 
+char apollo hide
+"这砖砌建筑真整齐啊。"
+"……跟我高中完全不一样，{n}那学校看起来随时都会塌。"
+goto top
+
+label sign 
+char apollo hide
+"上面写着"矢张政志高校"。等等，{s}{c900}{n}矢张政志{c}？"
+"不可能就是成步堂先生{n}警告过我的那个人吧？……{n}牌匾上写着，"
+""谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。""
+"……{n}肯定是他没跑了。"
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

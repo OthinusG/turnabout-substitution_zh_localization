@@ -1,0 +1,26 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrancewithoutwig
+
+examine
+region 155 110 10 45 stepladder
+menu scene79clooney
+
+label stepladder
+char 王泥喜 hide
+"Look, a ladder."
+char rhea
+pause 60
+char rhea
+"...Actually, it's technically{n}a {sfx/Key.ogg}{c900}ladder{c}."
+char 王泥喜 hide
+"...I know. I just said it."
+char Rhea
+"...{sfx/Ding.ogg}Oh. You're right. My bad."
+char nothing
+goto top
+
+label none
+char 王泥喜 hide
+"No clues here."
+goto top

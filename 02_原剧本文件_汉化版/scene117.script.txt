@@ -1,0 +1,237 @@
+mus
+bg aj/courtlobby fade
+nt
+"{c090}{center}{type}12月29日 下午5点43分{n}地方法院{n}第4被告人休息室"
+mus 109 - Apollo Justice - Victory.ogg
+set _music_loop 109 - Apollo Justice - Victoryloop.ogg
+char apollo hide
+"{c099}(这案子总算彻底结束了！{p20}{n}感觉真是太棒了！)"
+char erlenmeyer fade e=squinting
+"王泥喜律师，{sfx/Ding.ogg}{f}{s 5 5}谢谢你……{p40}{n}为我做了这么多。"
+char erlenmeyer e=normal
+"为我赢得了无罪判决，而且……{p30}听了你{n}关于真相的辩护，{p15}{n}知道了为什么我不是凶手……"
+"我感觉自己{n}开始{sfx/Key.ogg}{f}{c900}好起来了{c}。"
+char apollo hide
+"真、{p20}{sfx/Ding.ogg}{f}真的吗？{p20}那真是太好了！"
+char erlenmeyer
+"这都多亏了你。{n}所以，{p10}那个……{p30}{sfx/Key.ogg}{f}我兄弟他怎么样了？"
+char apollo hide
+"嗯……{p30}他因为帮你越狱，{n}现在正被拘留。"
+char erlenmeyer e=sad
+"这样啊……{p15}"
+"我们也许算不上{n}多好的兄弟，{p15}但我绝不会"
+"像小时候那样，{p15}{n}现在又对他撒手不管。"
+char ??? hide
+"{sfx/Shock.ogg}{s 15 15}王！{p30} {sfx/Shock.ogg}{s 15 15}泥！{p30}喜！"
+char apollo hide
+"{c099}({s 5 5}糟了，{p10}这声音听着可不妙啊。)"
+char poole fade e=serious-outofcourt
+"我{sfx/Smack.ogg}{s 10 10}饶不了你！"
+char apollo hide
+"饶、{p20}{sfx/Ding.ogg}{f}饶不了我什么？ {c099}(我还以为她{n}已经不讨厌我了……{p30}{n}……{p20}至少私下里是这样。)"
+char poole e=serious-outofcourt
+"我之所以一直{n}当检控官，{n}就是为了{sfx/Smack.ogg}{s 10 10}抓住半身像连环杀人案的真凶！"
+"结果你倒好，一个人把她{n}{f}抓住了，而{f}我{n}却什么忙都没帮上！"
+char apollo hide
+"……{p30}{sfx/Key.ogg}{f}你在说什么啊？"
+char poole e=serious-outofcourt
+"{sfx/Bwaaah.ogg}{f}{s 10 10}少跟我装傻！"
+char apollo hide
+"{f}不，我说的是真的！{n}直秤女士……{p30}{n}没有你，我{sfx/Key.ogg}{f}根本办不到！"
+char poole e=serious-outofcourt
+"空口无凭。{p20}{n}我要{s 8 8}证据，天线头！"
+char apollo hide
+"证据？{p15}当然有。{n}{c099}(直秤{n}帮了我们的证据是……{p20})"
+present
+
+label postit
+char poole e=normal-outofcourt
+"{sfx/Ding.ogg}{f}审判长写的字条？"
+char apollo hide
+"还有他的药。{p30}正是这些东西{n}让我查明了审判长被杀的真正原因，{p20}{n}也让我{f}把一切串了起来！"
+"要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+char poole e=normal-outofcourt
+"嗯……{p30}说得也是……{p20}"
+char apollo hide
+"还有，要不是你指出了{n}我推理里的漏洞……"
+"……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+char poole e=normal-outofcourt
+"……我想，我也不能指望{n}做得更多了，"
+"毕竟我是检察官，而{n}真凶又不是被告。"
+"我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+"太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+char apollo hide
+"我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+char poole e=serious-outofcourt
+"我不该让个人感情{n}干涉司法公正……"
+"我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+char apollo hide
+"什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+char poole e=sarcastic-outofcourt
+"还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+char apollo hide
+"{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+char poole e=sarcastic-outofcourt
+"我想你听得很清楚。"
+char apollo hide
+"我……{p40}我得{s 5 5}考虑一下。"
+char poole e=sarcastic-outofcourt
+"我静候你的答复。"
+"{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+char nothing fade
+char apollo hide
+"真是……{p30}{s 5 5}太奇怪了。"
+goto stringsresignation
+
+
+label tranquilizer
+char poole e=normal-outofcourt
+"{sfx/Ding.ogg}{f}审判长的药？"
+char apollo hide
+"还有他留的字条。{p30}就是靠这些东西，{n}我才查明了审判长遇害的真相，{p20}{n}才把一切{f}弄了个水落石出！"
+"要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+char poole e=normal-outofcourt
+"嗯……{p30}说得也是……{p20}"
+char apollo hide
+"还有，要不是你指出了{n}我推理里的漏洞……"
+"……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+char poole e=normal-outofcourt
+"……我想，我也不能指望{n}做得更多了，"
+"毕竟我是检察官，而{n}真凶又不是被告。"
+"我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+"太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+char apollo hide
+"我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+char poole e=serious-outofcourt
+"我不该让个人感情{n}干涉司法公正……"
+"我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+char apollo hide
+"什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+char poole e=sarcastic-outofcourt
+"还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+char apollo hide
+"{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+char poole e=sarcastic-outofcourt
+"我想你听得很清楚。"
+char apollo hide
+"我……{p40}我得{s 5 5}考虑一下。"
+char poole e=sarcastic-outofcourt
+"我静候你的答复。"
+"{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+char nothing fade
+char apollo hide
+"真是……{p30}{s 5 5}太奇怪了。"
+goto stringsresignation
+
+label soporific
+char poole e=normal-outofcourt
+"{sfx/Ding.ogg}{f}审判长的药？"
+"还有他留的字条。{p30}就是靠这些东西，{n}我才查明了审判长遇害的真相，{p20}{n}才把一切{f}弄了个水落石出！"
+"要不是你告诉我审判长家的位置，{n}我根本找不到{n}那些东西。"
+char poole e=normal-outofcourt
+"嗯……{p30}说得也是……{p20}"
+char apollo hide
+"还有，要不是你指出了{n}我推理里的漏洞……"
+"……我也补不上那个漏洞，{n}更别说{f}说服陪审员了！"
+char poole e=normal-outofcourt
+"……我想，我也不能指望{n}做得更多了，"
+"毕竟我是检察官，而{n}真凶又不是被告。"
+"我所做的，恐怕已经是{n}站在我的立场上{p15}{n}能做到的极限了……"
+"太好了，这一切总算{n}结束了……{p30}我也终于可以{sfx/Key.ogg}{f}{s 8 8}退休了。"
+char apollo hide
+"我虽然不像你那样{n}跟这个案子有那么多牵扯，{n}{p15}但我也{f}很高兴。"
+char poole e=serious-outofcourt
+"我不该让个人感情{n}干涉司法公正……"
+"我决定{sfx/Dunnn.ogg}{f}去自首，{n}为我在罪幸的第一次审判中{n}提交伪造心理评估报告一事。"
+char apollo hide
+"什、{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+char poole e=sarcastic-outofcourt
+"还有，虽然我承认{n}自己有罪……{p40}但我还是希望你能{n}当我的{sfx/Key.ogg}{f}律师。"
+char apollo hide
+"{sfx/Shock.ogg}{f}{s 10 10}又、又来？！"
+char poole e=sarcastic-outofcourt
+"我想你听得很清楚。"
+char apollo hide
+"我……{p40}我得{s 5 5}考虑一下。"
+char poole e=sarcastic-outofcourt
+"我静候你的答复。"
+"{enormal-outofcourt}……{p30}很高兴能认识你。{p30}{n}也很高兴这次案件的律师{n}是你……{p40}{sfx/Key.ogg}{f}法介。"
+char nothing fade
+char apollo hide
+"真是……{p30}{s 5 5}太奇怪了。"
+goto stringsresignation
+
+label none
+char poole e=serious-outofcourt
+"……{p30}少{sfx/Smack.ogg}{s 8 8}来这套，{n}王泥喜律师！"
+char apollo hide
+"什——{p20}{sfx/Ding.ogg}{f}{s 5 5}什么？{n}我可是认真的！"
+char poole e=sarcastic-outofcourt
+"我唯一的遗憾，就是{n}已经{sfx/Key.ogg}{f}{s 8 8}递了辞呈！{p30}不然我{n}肯定留下来，{f}把你打得落花流水。"
+char erlenmeyer e=normal
+"……{p30}本来还能更好。"
+char apollo hide
+"也许吧……{p30}但我相信她内心深处{n}还是很高兴神秘半身像杀手被抓住了，{n}{p15}就这样。"
+goto stringsresignation
+
+label stringsresignation
+char G.Strings fade e=normal-outofcourt
+"{sfx/Ding.ogg}{f}{s 5 5}你好啊，王泥喜律师！"
+char apollo hide
+"{sfx/Ding.ogg}{f}{s 10 10}啊！{p15}您好，高旋草法官！"
+char G.Strings e=normal-outofcourt
+"现在都闭庭了，{n}王泥喜律师。"
+char apollo hide
+"哦——{p15}{sfx/oops.wav}{f}{s 5 5}哦……{p20}抱歉。"
+char G.Strings e=normal-outofcourt
+"不用道歉。{p15}{n}{s 5 5}{f}恭喜你，罪幸先生！"
+char erlenmeyer fade
+"……{p20}谢谢。"
+char G.Strings e=normal-outofcourt
+"而且……{p20}从今往后，{n}{sfx/Key.ogg}{f}再也不会有人叫我“法官”了。"
+char apollo hide
+"{sfx/Shock.ogg}{s 8 8}什么？"
+char G.Strings e=shocked-outofcourt
+"我……{p30}我算是明白了，{n}我根本当不好法官。"
+"庭审中途为你改规则，{n}{p10}还一味偏袒……{p20}偏袒的还是{sfx/Smack.ogg}{s 10 10}真凶！"
+"而且这还只是我{s 5 5}第二次开庭！{n}我不能再当法官了……{p20}{n}我必须辞职。"
+char apollo hide
+"不—{p10}{sfx/Ding.ogg}{f}{s 5 5}不要啊！{p15}您可能确实{n}有那么一点……{p20}奇怪，可最后{n}不也挺{s 5 5}好的嘛！"
+char G.Strings e=normal-outofcourt
+"谢谢你的好意，但别安慰我了，{n}王泥喜律师。{p20}{n}我这辈子就是优柔寡断。"
+"我当法官的唯一原因{n}就是{f}{s 5 5}我父亲……{p20}{n}我自己从来没想过要当。"
+"这是我第一次为自己{n}做决定，{p15}我会坚持到底的。"
+char apollo hide
+"……{p20}那—{p10}{s 5 5}好吧。{p10}{n}祝您……{p20}嗯，{s 5 5}以后不管{n}做什么都一帆风顺！"
+char G.Strings e=normal-outofcourt
+"谢谢你。{p20}我真心希望{n}我们还能再见面……{p20}"
+char nothing fade
+pause 60 script
+char erlenmeyer fade
+"……{p20}看来{n}不会有人再来了。"
+char apollo hide
+"是啊。"
+char erlenmeyer
+"再次感谢你为我做的{n}一切……"
+"我想我现在得回{n}{f}剑域凤芝精神病院的牢房了。"
+char apollo hide
+"什—{p20}{sfx/Bwaaah.ogg}{f}{s 10 10}什么？{p10} {sfx/Ding.ogg}{f}为什么？"
+char erlenmeyer
+"就算你证明了安挞番是{n}连环杀手，我也只是在程序上{n}洗清了谋杀{sfx/Key.ogg}{f}审判长的嫌疑。"
+"……{p20}但我相信很快{n}就会{f}重审的。"
+char apollo hide
+"……{p10}嗯，我相信会的。"
+char erlenmeyer
+"到那时，我就能再次找到{n}我人生的意义了……{p20}"
+"从栽户人那里，{p10}从我将要教导的{n}孩子们那里……{p20}{n}还有从{f}你这里。"
+"再见了，王泥喜律师……{p30}{n}我期待着我们的下一次见面。"
+char apollo hide
+"再见……{p40}绍平。"
+char nothing fade
+char apollo hide
+"{c099}（现在一切都结束了。安挞番{n}作为精神变态的真面目也被揭穿了，）"
+"{c099}（所有被她拖下水的人生{n}终于可以从中断的地方{n}继续前行了。）"
+"{c099}（她自己的人生没有意义，{p15}{n}于是就榨干别人人生的意义……）"
+"{c099}（但现在一切都结束了。{p20}说起{n}我人生的意义，{p15}{n}我还有一班去波鲁吉尼亚的飞机要赶……）"
+pause 120 script
+script scene118

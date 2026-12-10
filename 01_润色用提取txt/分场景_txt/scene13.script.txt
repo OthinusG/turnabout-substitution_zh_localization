@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene13.script.txt（中英对照，共 17 条）
+================================================================================
+
+[scene13.script.txt:8] <对话>
+[原文] "{c090}{center}{type}December 26{n}Supreme Court Building{n}Chief Justice Strings's Office"
+[译文] "{c090}{center}{type}12月26日{n}最高法院{n}高旋草首席法官办公室"
+
+[scene13.script.txt:12] <对话>
+[原文] "Wow. I can't believe I'm actually{n}in the office of the Chief Justice."
+[译文] "哇哦。真不敢相信，我居然{n}站在首席法官的办公室里。"
+
+[scene13.script.txt:14] <对话>
+[原文] "Who knows? Maybe one day{n}it'll be your office."
+[译文] "谁知道呢？说不定哪天{n}这儿就是你的办公室了。"
+
+[scene13.script.txt:16] <对话>
+[原文] "...Nah. No chance.{n}{c099}(Honestly, I don't have the time to{n}think about my career right now.)"
+[译文] "……得了吧。不可能的。{n}{c099}（说真的，我现在可没工夫{n}考虑我的职业生涯。）"
+
+[scene13.script.txt:17] <对话>
+[原文] "Anyway, he's obviously{n}not here, so{p10}{next}"
+[译文] "……得了吧，怎么可能。{n}{p10}（说真的，眼下我可没心思{next}操心什么职业前途。）"
+
+[scene13.script.txt:19] <对话>
+[原文] "{sfx/Ding.ogg}Sounds like a perfect time{n}to take a look around!"
+[译文] "{sfx/Ding.ogg}这正好是四处看看的{n}好时机！"
+
+[scene13.script.txt:21] <对话>
+[原文] "{sfx/oops.wav}Yeah, of course no one's going to{n}blame us for searching the office of{n}the highest-ranking judge in the"
+[译文] "{sfx/oops.wav}是啊，当然了，去搜这个国家最高级别法官的办公室，{n}"
+
+[scene13.script.txt:22] <对话>
+[原文] "country without any kind{n}of warrant. It's not like{n}it's illegal or anything."
+[译文] "还一张{n}搜查令都没有。反正这又不算{n}违法。"
+
+[scene13.script.txt:23] <对话>
+[原文] "...And don't you dare give me{n}those eyes. There's {sfx/Smack.ogg}no way I'm{n}defending you if you get arrested!"
+[译文] "……还有，别用那种眼神看我。{n}你要是被抓了，{n}我{sfx/Smack.ogg}绝对不给你辩护！"
+
+[scene13.script.txt:25] <对话>
+[原文] "Hey, you're kinda cute{n}when you're mad... {sfx/Key.ogg}Apollo."
+[译文] "嘿，你生气的样子{n}还挺可爱的嘛……{sfx/Key.ogg}法介。"
+
+[scene13.script.txt:26] <对话>
+[原文] "Come on, just looking won't hurt.{n}And there's no way you're{n}NOT defending me."
+[译文] "拜托啦，只是看看又不会怎么样。{n}再说了，你不可能不给我辩护的。"
+
+[scene13.script.txt:28] <对话>
+[原文] "...Yeah, you're right."
+[译文] "……好吧，算你说得对。"
+
+[scene13.script.txt:30] <对话>
+[原文] "Meaning we can investigate?{n}I {sfx/Ding.ogg}knew you wouldn't{n}say no to me, Apollo!"
+[译文] "那就是说可以调查了？{n}我{sfx/Ding.ogg}就知道你不会拒绝我的，法介！"
+
+[scene13.script.txt:32] <对话>
+[原文] "I meant about the defense thing."
+[译文] "我是说辩护的事。"
+
+[scene13.script.txt:34] <对话>
+[原文] "{sfx/Smack.ogg}Too late, mate!"
+[译文] "{sfx/Smack.ogg}晚啦，伙计！"
+
+[scene13.script.txt:36] <对话>
+[原文] "{c099}(Please grow up, Rhea.)"
+[译文] "{c099}（政实，拜托你快点长大吧。）"
+
+[scene13.script.txt:37] <对话>
+[原文] "{c099}(...Well, I guess there's no{n}harm in looking around a bit...)
+[译文] "{c099}(...好吧，我想稍微四处看看也没什么坏处...)

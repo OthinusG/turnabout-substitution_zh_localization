@@ -1,0 +1,52 @@
+#-version-1
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness nothing
+set _judge G.Strings
+set _helper Rhea
+startcourt
+prosecutor
+"那你怎么知道{n}这里就是对的法庭呢？"
+judge
+"这、这里是第四法庭，没错吧……？"
+prosecutor
+"{sfx/Ding.ogg}{f}是吗？"
+judge
+pause 30 script
+sfx /swoop.wav
+char nothing
+pause 30 script
+sfx /dooropens.wav
+pause 120
+sfx /dooropens.wav
+pause 30 script
+sfx /swoop.wav
+char G.Strings fade
+"是的，没错！"
+prosecutor
+char poole
+"{sfx/Ding.ogg}{f}你确定你看到的指示牌{n}对应的就是{n}这个法庭吗？"
+judge
+char G.Strings
+pause 30 script
+sfx /swoop.wav
+char nothing
+pause 30 script
+sfx /dooropens.Wav
+defense
+char apollo e=sweats
+char apollo hide
+"……"
+prosecutor
+char poole
+"……"
+judge
+char nothing
+sfx /dooropens.wav
+pause 30 script
+sfx /swoop.wav
+char G.Strings fade
+"是的，我确定！"
+script scene21

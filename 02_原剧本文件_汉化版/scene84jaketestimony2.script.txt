@@ -1,0 +1,239 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Jake
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+label start
+startcourt
+cross jaketestimony2
+
+statement jake2A
+witness
+char Jake 
+"{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+
+statement jake2B
+witness
+char Jake 
+"{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+
+statement jake2C
+witness
+char Jake 
+"{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+
+statement jake2D
+witness
+char Jake 
+"{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+
+statement jake2E
+witness
+char Jake 
+"{enormal}这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+endcross
+
+label comments
+judge
+char G.Strings
+"{sfx /Ding.ogg}{f}怎么样？"
+"您不是说证词里有{n}矛盾吗？"
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Key.ogg}{f}嗯……"
+witness
+char Jake 
+"{emad}老兄，连我都看得出来，你枪里{n}装的是空包弹。"
+judge
+char G.Strings
+"请吧，正义小弟。{n}要是找不出矛盾，{n}那就继续。"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（这可不好选……{p60}{n}我该怎么办？）"
+
+set _list_back_button false
+list conornot
+li 继续
+li 回到证词
+showlist
+label 回到证词
+set _list_back_button true
+mus
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}我想……{p40} {sfx /Key.ogg}{f}{s 5 5}我可能发现了{n}{s 5 5}证词里的问题。"
+helper
+char Rhea e=aideserious
+"{sfx /Smack.ogg}{s}那就赶紧指出来啊！"
+judge
+char G.Strings
+"{enormal}很好。{n}{eserious}回到诘问！"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+goto start
+
+label 继续
+set _list_back_button true
+mus
+script scene86
+
+label press jake2A
+fg ObjectionAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+"您说这份证词里有矛盾，{n}那就让我们看看吧！"
+defense
+char apollo
+"{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+goto start
+
+label press jake2B
+fg ObjectionAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+"您说这份证词里有矛盾，{n}那就让我们看看吧！"
+defense
+char apollo
+"{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+goto start
+
+label press jake2C
+fg ObjectionAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+"您说这份证词里有矛盾，{n}那就让我们看看吧！"
+defense
+char apollo
+"{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+goto start
+
+label press jake2D
+fg ObjectionAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+"您说这份证词里有矛盾，{n}那就让我们看看吧！"
+defense
+char apollo
+"{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+goto start
+
+label press jake2E
+fg ObjectionAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+"您说这份证词里有矛盾，{n}那就让我们看看吧！"
+defense
+char apollo
+"{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+judge
+char G.Strings
+"{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+goto start
+
+label none
+is wrongevidence 1 wrongevidence1
+
+label wrongevidence1
+fg ObjectionAnimApollo
+pause 5 script
+defense
+char apollo
+"{epointing-nobrac}这份证据明摆着——{p30}{next}"
+witness
+char Jake 
+"{emad}{sfx /Ding.ogg}{f}等等，小子。{n}你是在说我撒谎？"
+defense
+char apollo
+"{enormal-nobrac}呃，倒不算撒谎，{n}只是——{p30}{next}"
+witness
+char Jake 
+"{emad}{sfx/gunshot2.wav}{f}要搁得克萨斯，{n}光凭这个就能把你毙了！"
+judge
+char G.Strings
+"行了行了，先别急着定罪，{n}听听正义小弟怎么说。{n}你的证据呢？"
+defense
+char apollo
+"{esweats-nobrac}是……{p90}这个，法官大人。"
+judge
+char G.Strings
+"{enormal(blink)}{p60}……{f}砰！"
+sfx /gunshot2.wav
+penalty -20
+is penalty 0 gameover
+helper
+char Rhea e=aide
+"这位刑警的{n}影响力，未免也太大了点。"
+goto start
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

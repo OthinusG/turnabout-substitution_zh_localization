@@ -1,0 +1,23 @@
+================================================================================
+# 文件：scene14fisher.present.txt（中英对照，共 5 条）
+================================================================================
+
+[scene14fisher.present.txt:9] <对话>
+[原文] "{sfx/Smack.ogg}No thanks! I'll have you know I'm{n}not that easily corrupted."
+[译文] "{sfx/Smack.ogg}不用了，谢谢！我跟你说，我可{n}没那么容易被收买。"
+
+[scene14fisher.present.txt:11] <对话>
+[原文] "{sfx/oops.wav}{c099}(I never even considered{n}giving it to you!)"
+[译文] "{sfx/oops.wav}{c099}（我压根就没想过{n}要给你！）"
+
+[scene14fisher.present.txt:13] <对话>
+[原文] "See, yesterday Kerr "Were-Rabbit"{n}Rabbitt offered me fifty bucks."
+[译文] "你看，昨天同事想溜出去偷懒，塞了我五十块钱封口费。"
+
+[scene14fisher.present.txt:14] <对话>
+[原文] "Well, believe it or{n}not, I {sfx/Smack.ogg}strongly hesitated{n}before I accepted!"
+[译文] "嗯，不管你信不信，{n}我收下之前可是{sfx/Smack.ogg}狠狠{n}犹豫了一下！"
+
+[scene14fisher.present.txt:16] <对话>
+[原文] "{c099}(...That's not exactly{n}something to be proud of.)"
+[译文] "{c099}（……这好像没什么{n}值得骄傲的吧。）"

@@ -1,0 +1,175 @@
+================================================================================
+# 文件：scene16strings.examine.txt（中英对照，共 43 条）
+================================================================================
+
+[scene16strings.examine.txt:16] <对话>
+[原文] "That's a beautiful bust of{n}King Leonidas you have{n}here, Mr. Chief Justice."
+[译文] "您这尊列奥尼达像{n}真是精美，王泥喜先生。"
+
+[scene16strings.examine.txt:18] <对话>
+[原文] "Why, thank you. I have to say,{n}Mr.Justice,your knowledge of Greek{n}culture never ceases to amaze me."
+[译文] "哎呀，谢谢你。我得说，{n}王泥喜先生，你对希腊文化的了解{n}总是让我惊叹不已。"
+
+[scene16strings.examine.txt:20] <对话>
+[原文] "Yeah, I find it{n}pretty amazing myself."
+[译文] "是啊，我自己也觉得{n}挺神奇的。"
+
+[scene16strings.examine.txt:22] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene16strings.examine.txt:28] <对话>
+[原文] "That's a wonderful{n}golden plate you have{n}here, Mr. Chief Justice."
+[译文] "您这个金盘子{n}真漂亮，王泥喜先生。"
+
+[scene16strings.examine.txt:29] <对话>
+[原文] "I especially admire the dazzlingly{n}clever anagram for Pleistarchus."
+[译文] "我尤其佩服上面那个为“普雷斯塔库斯”{n}设计的字谜，构思真是绝妙。"
+
+[scene16strings.examine.txt:31] <对话>
+[原文] "{sfx/Shock.ogg}{s}How did you? You didn't...?"
+[译文] "{sfx/Shock.ogg}{s}你怎么会？你该不会……？"
+
+[scene16strings.examine.txt:33] <对话>
+[原文] "Yep, I figured it{n}out all by myself."
+[译文] "没错，这都是我{n}自己想出来的。"
+
+[scene16strings.examine.txt:35] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene16strings.examine.txt:42] <对话>
+[原文] "Ugh. Law books.{n}Now that's a horrid sight."
+[译文] "呃。法律书。{n}看着就让人头皮发麻。"
+
+[scene16strings.examine.txt:43] <对话>
+[原文] "They remind me of ex-boyfriends:{n}you erase them from your memory{n}because you're scared it might"
+[译文] "它们让我想起了前男友：{n}你把他们从记忆里抹掉，{n}因为你怕他们哪天又"
+
+[scene16strings.examine.txt:44] <对话>
+[原文] "come back to haunt you. I myself{n}bury everything that makes me{n}think of my ex-boyfriends."
+[译文] "回来缠着你。我自己{n}把所有让我想起{n}前男友的东西都埋了。"
+
+[scene16strings.examine.txt:47] <对话>
+[原文] "...{sfx/Key.ogg}Except the aforementioned{n}boyfriends, of course."
+[译文] "……{sfx/Key.ogg}当然，{n}不包括前面提到的男友本人。"
+
+[scene16strings.examine.txt:48] <对话>
+[原文] "The Chief Justice should{n}do the same, really."
+[译文] "说真的，王泥喜律师也{n}该这么干。"
+
+[scene16strings.examine.txt:49] <对话>
+[原文] "After reading so many law books{n}at school, you'd figure he'd want{n}to throw a little book-burning party."
+[译文] "在学校读了那么多法律书，{n}你可能会觉得会想{n}办个小小的焚书派对吧。"
+
+[scene16strings.examine.txt:51] <对话>
+[原文] "Sorry to ruin your metaphor{p10}{next}"
+[译文] "抱歉，我得打断一下你的比喻{p10}{next}"
+
+[scene16strings.examine.txt:53] <对话>
+[原文] "{sfx/Smack.ogg}Simile!"
+[译文] "{sfx/Smack.ogg}这是明喻！"
+
+[scene16strings.examine.txt:55] <对话>
+[原文] "Simile, but these are most{n}definitely not law books."
+[译文] "是明喻没错，可这些书{n}绝对不是什么法律书。"
+
+[scene16strings.examine.txt:56] <对话>
+[原文] "Homer's Iliad... Aesop's Fables...{n}Plato's Republic...{n}Sophocles's Oedipus Rex..."
+[译文] "荷马的《伊利亚特》……《伊索寓言》……{n}柏拉图的《理想国》……{n}索福克勒斯的《俄狄浦斯王》……"
+
+[scene16strings.examine.txt:57] <对话>
+[原文] "I guess we could say{n}he's a Greek geek."
+[译文] "我看他简直就是个{n}希腊神话宅。"
+
+[scene16strings.examine.txt:59] <对话>
+[原文] "I guess we could say you're {sfx/Ding.ogg}stupid."
+[译文] "我看你简直就是个{sfx/Ding.ogg}蠢货。"
+
+[scene16strings.examine.txt:61] <对话>
+[原文] "I guess..."
+[译文] "说得也是……"
+
+[scene16strings.examine.txt:67] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene16strings.examine.txt:69] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene16strings.examine.txt:71] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene16strings.examine.txt:72] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene16strings.examine.txt:74] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene16strings.examine.txt:76] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene16strings.examine.txt:78] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene16strings.examine.txt:80] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene16strings.examine.txt:82] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene16strings.examine.txt:84] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene16strings.examine.txt:90] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene16strings.examine.txt:92] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene16strings.examine.txt:94] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene16strings.examine.txt:95] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene16strings.examine.txt:97] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene16strings.examine.txt:99] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene16strings.examine.txt:101] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene16strings.examine.txt:103] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene16strings.examine.txt:105] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene16strings.examine.txt:107] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene16strings.examine.txt:113] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

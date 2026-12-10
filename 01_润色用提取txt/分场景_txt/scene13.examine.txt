@@ -1,0 +1,407 @@
+================================================================================
+# 文件：scene13.examine.txt（中英对照，共 101 条）
+================================================================================
+
+[scene13.examine.txt:15] <对话>
+[原文] "The Chief did strike me as{n}the self-important type,{n}but come on."
+[译文] "首席法官确实给我一种{n}自命不凡的感觉，{n}但这也太……"
+
+[scene13.examine.txt:16] <对话>
+[原文] "What kind of narcissistic prig{n}exhibits a bust of himself{n}in his own office?"
+[译文] "什么样的自恋狂{n}才会在自己办公室里{n}摆自己的半身像啊？"
+
+[scene13.examine.txt:18] <对话>
+[原文] "You're so right - except you're{n}wrong. This has nothing to do{n}with Strings whatsoever."
+[译文] "你说得很对——才怪。{n}这跟高旋草一点关系{n}都没有。"
+
+[scene13.examine.txt:20] <对话>
+[原文] "...It's actually a bust of an{n}unhelmeted {sfx/Key.ogg}{c900}King Leonidas{c}."
+[译文] "……这其实是{n}没戴头盔的{sfx/Key.ogg}{c900}列奥尼达半身像{c}。"
+
+[scene13.examine.txt:22] <对话>
+[原文] "{sfx/Smack.ogg}L-Leonidas? You mean,{n}like the chocolate?"
+[译文] "{sfx/Smack.ogg}列、列奥尼达？你是说，{n}像巧克力那样？"
+
+[scene13.examine.txt:24] <对话>
+[原文] "...{sfx/oops.wav}And you try to pass yourself{n}off as a Greek god?"
+[译文] "……{sfx/oops.wav}你还好意思顶着个{n}希腊神的名字？"
+
+[scene13.examine.txt:34] <对话>
+[原文] "An ancient-looking{n}golden plate."
+[译文] "一块看起来很古老的{n}金盘子。"
+
+[scene13.examine.txt:36] <对话>
+[原文] "...Maybe the Chief Justice{n}is {sfx/Key.ogg}Mormon?"
+[译文] "……也许首席法官{n}是{sfx/Key.ogg}摩门教徒？"
+
+[scene13.examine.txt:38] <对话>
+[原文] "Or maybe we should just{n}read what it says{n}before making assumptions."
+[译文] "或者在下结论之前，{n}我们该先读读上面写了什么。"
+
+[scene13.examine.txt:39] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene13.examine.txt:42] <对话>
+[原文] "{sfx/Dunnn.ogg}{c090}{center}480 is real putsch! Hes a culprits!"
+[译文] "{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+
+[scene13.examine.txt:44] <对话>
+[原文] "{sfx/Ding.ogg}!"
+[译文] "{sfx/Ding.ogg}！"
+
+[scene13.examine.txt:45] <对话>
+[原文] "{c099}(What could that possibly mean?)
+[译文] "{c099}(这到底是什么意思？)
+
+[scene13.examine.txt:51] <对话>
+[原文] "The infamous golden plate."
+[译文] "就是这块金盘子。"
+
+[scene13.examine.txt:52] <对话>
+[原文] "... 480 is real putsch!{n}Hes a culprits! ..."
+[译文] "……480才是真叛徒！{n}他是个罪人！……"
+
+[scene13.examine.txt:54] <对话>
+[原文] "Whoever wrote this must{n}have a great sense of humor."
+[译文] "写这个的人一定{n}很有幽默感。"
+
+[scene13.examine.txt:56] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene13.examine.txt:57] <对话>
+[原文] "Whoever wrote this{n}must have had a{n}great sense of humor..."
+[译文] "写这个的人{n}一定曾经{n}很有幽默感……"
+
+[scene13.examine.txt:58] <对话>
+[原文] "but then lost his wife in a{n}tragic accident and decided to{n}write anagrams to the Chief Justice."
+[译文] "但后来他妻子在一场{n}悲惨的事故中去世了，于是他决定{n}给首席法官写字谜。"
+
+[scene13.examine.txt:64] <对话>
+[原文] "Ugh. Law books.{n}Now that's a horrid sight."
+[译文] "呃。法律书。{n}看着就让人头皮发麻。"
+
+[scene13.examine.txt:65] <对话>
+[原文] "They remind me of ex-boyfriends:{n}you erase them from your memory{n}because you're scared it might"
+[译文] "它们让我想起了前男友：{n}你把他们从记忆中抹去，{n}因为你怕他们哪天又回来缠着你。"
+
+[scene13.examine.txt:66] <对话>
+[原文] "come back to haunt you. I myself{n}bury everything that makes me{n}think of my ex-boyfriends."
+[译文] "我自己把所有让我想起前男友的东西{n}都埋了。"
+
+[scene13.examine.txt:68] <对话>
+[原文] "...{sfx/Key.ogg}Except the aforementioned{n}boyfriends, of course."
+[译文] "……{sfx/Key.ogg}当然，{n}不包括前面提到的男友本人。"
+
+[scene13.examine.txt:69] <对话>
+[原文] "The Chief Justice should{n}do the same, really."
+[译文] "说真的，王泥喜律师也{n}该这么干。"
+
+[scene13.examine.txt:70] <对话>
+[原文] "After reading so many law books{n}at school, you'd figure he'd want{n}to throw a little book-burning party."
+[译文] "你在学校读了那么多法律书，{n}说不定还真想办个小小的{n}焚书派对呢。"
+
+[scene13.examine.txt:72] <对话>
+[原文] "Sorry to ruin your metaphor{p10}{next}"
+[译文] "抱歉，我得打断一下你的比喻{p10}{next}"
+
+[scene13.examine.txt:74] <对话>
+[原文] "{sfx/Smack.ogg}Simile!"
+[译文] "{sfx/Smack.ogg}这是明喻！"
+
+[scene13.examine.txt:76] <对话>
+[原文] "Simile, but these are most{n}definitely not law books."
+[译文] "是明喻没错，可这些书{n}绝对不是什么法律书。"
+
+[scene13.examine.txt:77] <对话>
+[原文] "Homer's Iliad... Aesop's Fables...{n}Plato's Republic...{n}Sophocles's Oedipus Rex..."
+[译文] "荷马的《伊利亚特》……《伊索寓言》……{n}柏拉图的《理想国》……{n}索福克勒斯的《俄狄浦斯王》……"
+
+[scene13.examine.txt:78] <对话>
+[原文] "I guess we could say{n}he's a Greek geek."
+[译文] "我看他简直就是个{n}希腊神话宅。"
+
+[scene13.examine.txt:80] <对话>
+[原文] "I guess we could say you're {sfx/Ding.ogg}stupid."
+[译文] "我看你简直就是个{sfx/Ding.ogg}蠢货。"
+
+[scene13.examine.txt:82] <对话>
+[原文] "I guess..."
+[译文] "说得也是……"
+
+[scene13.examine.txt:88] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene13.examine.txt:90] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene13.examine.txt:92] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene13.examine.txt:93] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene13.examine.txt:95] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene13.examine.txt:97] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene13.examine.txt:99] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene13.examine.txt:101] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene13.examine.txt:103] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene13.examine.txt:105] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene13.examine.txt:111] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene13.examine.txt:113] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene13.examine.txt:115] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene13.examine.txt:116] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene13.examine.txt:118] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene13.examine.txt:120] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene13.examine.txt:122] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene13.examine.txt:124] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene13.examine.txt:126] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene13.examine.txt:128] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene13.examine.txt:134] <对话>
+[原文] "{sfx/Key.ogg}Wait!{n}Did you just say {c900}480{c}?"
+[译文] "{sfx/Key.ogg}等等！{n}你刚才是不是说了{c900}480{c}？"
+
+[scene13.examine.txt:136] <对话>
+[原文] "Yeah, what about it?"
+[译文] "是啊，怎么了？"
+
+[scene13.examine.txt:138] <对话>
+[原文] "{sfx/Ding.ogg}Hang on. Leonidas... 480...{n}480... Leonidas... {sfx/Dunnn.ogg}{c900}Thermopylae{c}!
+[译文] "{sfx/Ding.ogg}等等. 列奥尼达... 480...{n}480... 列奥尼达... {sfx/Dunnn.ogg}{c900}温泉关战役{c}!
+
+[scene13.examine.txt:140] <对话>
+[原文] "Hmm... Pteridospermopsida...{n}Avestan... I see!{n}{sfx/Dunnn.ogg}{c900}Chromoplasm{c}!"
+[译文] "嗯……裸子植物纲……{n}阿维斯陀语……我明白了！{n}{sfx/Dunnn.ogg}{c900}是有色体{c}！"
+
+[scene13.examine.txt:142] <对话>
+[原文] "{sfx/Shock.ogg}Apollo!{n}You're smarter than that!"
+[译文] "{sfx/Shock.ogg}法介！{n}你比那聪明多了！"
+
+[scene13.examine.txt:143] <对话>
+[原文] "The Battle of {c900}Thermopylae{c}{n}was when the Spartan army,{n}led by {c900}King Leonidas{c},"
+[译文] "{c900}温泉关战役{c}，{n}是{c900}列奥尼达{c}率领军队，"
+
+[scene13.examine.txt:144] <对话>
+[原文] "fought against the Persians.{n}And it ocurred in {sfx/Awe.ogg}{c900}480{c} BC!"
+[译文] "与波斯人的那场仗。{n}而这场战役，就发生在{sfx/Awe.ogg}公元前{c900}480{c}年！"
+
+[scene13.examine.txt:145] <对话>
+[原文] "This can't be a coincidence.{n}The golden plate... the bust...{n}they're all related somehow."
+[译文] "这绝不可能是巧合。{n}金盘子……半身像……{n}它们之间肯定有什么关联。"
+
+[scene13.examine.txt:146] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene13.examine.txt:147] <对话>
+[原文] "{sfx/Ding.ogg}Let me see that inscription again."
+[译文] "{sfx/Ding.ogg}让我再看看那段铭文。"
+
+[scene13.examine.txt:150] <对话>
+[原文] "{sfx/Dunnn.ogg}{c090}{center}480 is real putsch! Hes a culprits!"
+[译文] "{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+
+[scene13.examine.txt:153] <对话>
+[原文] "I see..."
+[译文] "我明白了……"
+
+[scene13.examine.txt:154] <对话>
+[原文] "That message is not a{n}threat - there are too many{n}spelling mistakes to begin with."
+[译文] "这条信息不是{n}威胁——首先，{n}里面的拼写错误就太多了。"
+
+[scene13.examine.txt:155] <对话>
+[原文] "...It's an {sfx/Key.ogg}{c900}anagram{c}."
+[译文] "……这是一个{sfx/Key.ogg}{c900}字母换位谜题{c}。"
+
+[scene13.examine.txt:157] <对话>
+[原文] "An anagram?"
+[译文] "字母换位谜题？"
+
+[scene13.examine.txt:159] <对话>
+[原文] "...The gods really are facetious,{n}don't you think?"
+[译文] "……神明还真是爱开玩笑，{n}你不觉得吗？"
+
+[scene13.examine.txt:160] <对话>
+[原文] "Sometimes the greatest mysteries{n}can be solved by a mere wordplay."
+[译文] "有时候，最重大的谜团{n}靠一个小小的文字游戏就能解开。"
+
+[scene13.examine.txt:161] <对话>
+[原文] "...{sfx/Key.ogg}{c900}Pleistarchus{c}.{n}That's what we're{n}supposed to read."
+[译文] "……{sfx/Key.ogg}{c900}普雷斯塔库斯{c}。{n}这才是我们{n}应该读出的内容。"
+
+[scene13.examine.txt:162] <对话>
+[原文] "Incidentally, Pleistarchus was{n}King Leonidas's son."
+[译文] "顺便一提，普雷斯塔库斯是{n}列奥尼达的儿子。"
+
+[scene13.examine.txt:164] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene13.examine.txt:165] <对话>
+[原文] "...So {sfx/Shock.ogg}that's it?{n}That's your big mystery?"
+[译文] "……所以{sfx/Shock.ogg}就这？{n}这就是你的大发现？"
+
+[scene13.examine.txt:166] <对话>
+[原文] "We now know the Answer to Life,{n}the Universe, and Everything,{n}and it's... {sfx/oops.wav}480."
+[译文] "我们现在知道了生命、{n}宇宙以及一切的答案，{n}那就是……{sfx/oops.wav}480。"
+
+[scene13.examine.txt:167] <对话>
+[原文] "I'm sure Chambers will be{n}relieved to hear that{n}when he's on {sfx/Bwaaah.ogg}death row!"
+[译文] "我相信述之审判长在{n}死囚牢里听到这个消息，{n}一定会{sfx/Bwaaah.ogg}很欣慰的！"
+
+[scene13.examine.txt:169] <对话>
+[原文] "Well, if someone went{n}through the trouble of{n}hiding its true meaning..."
+[译文] "嗯，如果有人费了那么大劲{n}来隐藏它的真实含义……"
+
+[scene13.examine.txt:170] <对话>
+[原文] "...then my guess is there must be{n}a secret behind this golden plate."
+[译文] "……那我猜这块金盘子背后{n}一定藏着什么秘密。"
+
+[scene13.examine.txt:171] <对话>
+[原文] "And where there's a secret,{n}there's bound to be a clue."
+[译文] "而有秘密的地方，{n}就一定有线索。"
+
+[scene13.examine.txt:174] <对话>
+[原文] "{sfx/evidence.wav}{c099}Golden Plate added to{n}the Court Record."
+[译文] "{sfx/evidence.wav}{c099}金盘子已添加到{n}法庭档案。"
+
+[scene13.examine.txt:180] <对话>
+[原文] "Where's that music coming from?"
+[译文] "那音乐是哪儿来的？"
+
+[scene13.examine.txt:182] <对话>
+[原文] "A ringtone, perhaps?"
+[译文] "也许是手机铃声？"
+
+[scene13.examine.txt:187] <对话>
+[原文] "{s}Rhea? {sfx/Smack.ogg}What are you doing ?!"
+[译文] "{s}安挞番？{sfx/Smack.ogg}你搞什么鬼？！"
+
+[scene13.examine.txt:188] <对话>
+[原文] "{sfx/Bwaaah.ogg}RHEA!"
+[译文] "{sfx/Bwaaah.ogg}安挞番！"
+
+[scene13.examine.txt:189] <对话>
+[原文] "{sfx/Dunnn.ogg}I'm pressing charges!"
+[译文] "{sfx/Dunnn.ogg}我要告你！"
+
+[scene13.examine.txt:191] <对话>
+[原文] "{sfx/Smack.ogg}Rhea! {sfx/Bwaaah.ogg}Behind you! {sfx/Dunnn.ogg}THE BUST!"
+[译文] "{sfx/Smack.ogg}安挞番！{sfx/Bwaaah.ogg}你背后！{sfx/Dunnn.ogg}那个半身像！"
+
+[scene13.examine.txt:192] <对话>
+[原文] "{s 60 30}AAAAAAAAAAGGGHHHHHH!!!{p10}{next}"
+[译文] "{s 60 30}啊啊啊啊啊啊啊啊啊啊！！！{p10}{next}"
+
+[scene13.examine.txt:197] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene13.examine.txt:199] <对话>
+[原文] "Hello? You there?"
+[译文] "喂？有人吗？"
+
+[scene13.examine.txt:203] <对话>
+[原文] "{sfx/Dunnn.ogg}Hey! If you wanna pretend you're{n}not there, you don't answer the{n}damn phone, it's as simple as that!"
+[译文] "{sfx/Dunnn.ogg}喂！想装不在家，{n}就别接这破电话，{n}不就完了！"
+
+[scene13.examine.txt:205] <对话>
+[原文] "{c099}(So that bust was actually...{n}a phone?)"
+[译文] "{c099}（所以那个半身像其实是……{n}电话？）"
+
+[scene13.examine.txt:207] <对话>
+[原文] "Now listen good, 'cause{n}I'm only gonna say it once."
+[译文] "听好了，{n}我只说一遍。"
+
+[scene13.examine.txt:208] <对话>
+[原文] "I want my goddamn money,{n}and I want it now."
+[译文] "我要我的钱，{n}现在就要。"
+
+[scene13.examine.txt:209] <对话>
+[原文] "Not tomorrow, not tomorrow's{n}tofreakingmorrow - {sfx/Owned.ogg}{s}NOW!"
+[译文] "别跟我扯什么明天、什么狗屁明天——{n}{sfx/Owned.ogg}{s}就现在！"
+
+[scene13.examine.txt:210] <对话>
+[原文] "I did my part of the deal.{n}Now it's your turn."
+[译文] "交易里我那份已经办完了。{n}现在轮到你了。"
+
+[scene13.examine.txt:211] <对话>
+[原文] "Or else..."
+[译文] "不然的话……"
+
+[scene13.examine.txt:214] <对话>
+[原文] "{c090}beep{p30}{next}"
+[译文] "{c090}*哔*{p30}{next}"
+
+[scene13.examine.txt:218] <对话>
+[原文] "{sfx/Bwaaah.ogg}What the hell was that?"
+[译文] "{sfx/Bwaaah.ogg}那到底是什么？"
+
+[scene13.examine.txt:219] <对话>
+[原文] "The Chief Justice... {sfx/Key.ogg}{c900}blackmailed?{c}"
+[译文] "首席法官……{sfx/Key.ogg}{c900}被人勒索了？{c}"
+
+[scene13.examine.txt:222] <对话>
+[原文] "{sfx/evidence.wav}{c099}Bust added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}半身像已添加到法庭档案。"
+
+[scene13.examine.txt:224] <对话>
+[原文] "I don't care much for{n}the atmosphere here.{n}Let's return to the agency."
+[译文] "这气氛我不太喜欢。{n}回事务所吧。"
+
+[scene13.examine.txt:231] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

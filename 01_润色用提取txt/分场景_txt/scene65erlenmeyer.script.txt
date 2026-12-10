@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene65erlenmeyer.script.txt（中英对照，共 17 条）
+================================================================================
+
+[scene65erlenmeyer.script.txt:8] <对话>
+[原文] "{c090}{center}{type}December 28{n}Detention Center{n}Visitor's Room"
+[译文] "{c090}{center}{type}12月28日{n}看守所{n}会客室"
+
+[scene65erlenmeyer.script.txt:10] <对话>
+[原文] "Here he is. I hope{n}you've brought your{n}English-to-Crazy Dictionary."
+[译文] "他来了。希望{n}你们带了{n}疯话翻译词典。"
+
+[scene65erlenmeyer.script.txt:12] <对话>
+[原文] "Thanks..."
+[译文] "谢谢……"
+
+[scene65erlenmeyer.script.txt:16] <对话>
+[原文] "{c099}(This is it, the infamous serial killer{n}Robert Erlenmeyer...)"
+[译文] "{c099}（就是这里了，臭名昭著的连环杀手{n}罪幸 绍平……）"
+
+[scene65erlenmeyer.script.txt:18] <对话>
+[原文] "{center}..."
+[译文] "{center}……"
+
+[scene65erlenmeyer.script.txt:19] <对话>
+[原文] "{center}... ... ..."
+[译文] "{center}…… …… ……"
+
+[scene65erlenmeyer.script.txt:20] <对话>
+[原文] "{center}..."
+[译文] "{center}……"
+
+[scene65erlenmeyer.script.txt:22] <对话>
+[原文] "{f}Apollo... {f}Justice."
+[译文] "{f}王泥喜……{f}法介。"
+
+[scene65erlenmeyer.script.txt:24] <对话>
+[原文] "{p25}{delay3}Y-Yes..?"
+[译文] "{p25}{delay3}是、是的……？"
+
+[scene65erlenmeyer.script.txt:26] <对话>
+[原文] "Why did you bring... your{n}{f}{sfx\oops.wav}grandmother?"
+[译文] "你怎么把……你{n}{f}{sfx\oops.wav}奶奶也带来了？"
+
+[scene65erlenmeyer.script.txt:28] <对话>
+[原文] "Did he just call me... old?"
+[译文] "他刚才是不是……嫌我老？"
+
+[scene65erlenmeyer.script.txt:30] <对话>
+[原文] "{c099}(Wh-What is he talking about?)"
+[译文] "{c099}（他、他在说什么啊？）"
+
+[scene65erlenmeyer.script.txt:32] <对话>
+[原文] "Polly, tell me I'm pretty!"
+[译文] "小王，快说我漂亮！"
+
+[scene65erlenmeyer.script.txt:34] <对话>
+[原文] "Uh, Mr. Erlenmeyer..."
+[译文] "呃，罪幸先生……"
+
+[scene65erlenmeyer.script.txt:37] <对话>
+[原文] "{sfx\Smack.ogg}{s}TELL ME I'M PRETTY!"
+[译文] "{sfx\Smack.ogg}{s}快说我漂亮！"
+
+[scene65erlenmeyer.script.txt:39] <对话>
+[原文] "Okay, okay, you're beautiful!!{n}Now please let me talk to{n}Erlenmeyer for a minute..."
+[译文] "好好好，你最漂亮了！！{n}现在让我和罪幸{n}单独谈一会儿……"
+
+[scene65erlenmeyer.script.txt:40] <对话>
+[原文] "{c099}(Note to self: Investigate Rhea{n}being a sociopath.)"
+[译文] "{c099}（记下来：回头查查安挞番{n}是不是反社会人格。）"

@@ -1,0 +1,223 @@
+================================================================================
+# 文件：scene84jaketestimony2.script.txt（中英对照，共 55 条）
+================================================================================
+
+[scene84jaketestimony2.script.txt:16] <对话>
+[原文] "{witness}{enormal}Judge Chambers was trampled by his{n}own steed in Forest Bones Cemetery{n}at around 1 AM."
+[译文] "{enormal}述之审判长大约在凌晨1点，于{n}森骨墓园被自己的{n}座驾碾过。"
+
+[scene84jaketestimony2.script.txt:21] <对话>
+[原文] "{witness}{eserious}The victim's trusty steed called the{n}sheriffs, and at the same time the old{n}dog's flame was blown out."
+[译文] "{eserious}被害人那辆忠实的座驾叫来了{n}警长，可就在那时，那位老家伙的{n}生命之火也熄灭了。"
+
+[scene84jaketestimony2.script.txt:26] <对话>
+[原文] "{witness}{enoeyes}The only hombres at the{n}boneyard were the victim and{n}the defendant."
+[译文] "{enoeyes}当时在那片坟地里的{n}男人，只有被害人和被告。"
+
+[scene84jaketestimony2.script.txt:31] <对话>
+[原文] "{witness}{enormal}Erlenmeyer left a trail as{n}clear as day all over the keys and{n}steering wheel..."
+[译文] "{enormal}罪幸绍平留在钥匙和方向盘上的{n}痕迹，清楚得跟大白天一样……"
+
+[scene84jaketestimony2.script.txt:36] <对话>
+[原文] "{witness}{enormal}And that trail led to {n}Erlenmeyer himself, dozin' in{n}the victm's blood.
+[译文] "{enormal}这些痕迹全都指向{n}罪幸绍平本人——他正倒在{n}被害人的血泊里打盹呢。"
+
+[scene84jaketestimony2.script.txt:42] <对话>
+[原文] "{judge}{sfx /Ding.ogg}{f}Well?"
+[译文] "{sfx /Ding.ogg}{f}怎么样？"
+
+[scene84jaketestimony2.script.txt:43] <对话>
+[原文] "Didn't you say there was a{n}contradiction?"
+[译文] "您不是说证词里有{n}矛盾吗？"
+
+[scene84jaketestimony2.script.txt:46] <对话>
+[原文] "{defense}{ethinking-nobrac}{sfx /Key.ogg}{f}Yeah..."
+[译文] "{ethinking-nobrac}{sfx /Key.ogg}{f}嗯……"
+
+[scene84jaketestimony2.script.txt:49] <对话>
+[原文] "{witness}{emad}Even I can tell you've loaded{n}your gun with blanks, pardner."
+[译文] "{emad}老兄，连我都看得出来，你枪里{n}装的是空包弹。"
+
+[scene84jaketestimony2.script.txt:52] <对话>
+[原文] "{judge}Please, Mr. Justice.{n}If there is no contradiction,{n}just move on."
+[译文] "请吧，正义小弟。{n}要是找不出矛盾，{n}那就继续。"
+
+[scene84jaketestimony2.script.txt:55] <对话>
+[原文] "{defense}{ehandsondesk-nobrac(blink)}{c099}(This is a tough decision...{p60}{n}what do I do?)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（这可不好选……{p60}{n}我该怎么办？）"
+
+[scene84jaketestimony2.script.txt:59] <选项·无result同步原标签>
+[原文] li Move on
+[译文] li 继续
+
+[scene84jaketestimony2.script.txt:60] <选项·无result同步原标签>
+[原文] li Go back to the testimony
+[译文] li 回到证词
+
+[scene84jaketestimony2.script.txt:67] <对话>
+[原文] "{defense}{enormal-nobrac}{sfx /Ding.ogg}{f}I think....{p40} {sfx /Key.ogg}{f}{s 5 5}I may have found{n}{s 5 5}something wrong with the testimony."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}我想……{p40} {sfx /Key.ogg}{f}{s 5 5}我可能发现了{n}{s 5 5}证词里的问题。"
+
+[scene84jaketestimony2.script.txt:70] <对话>
+[原文] "{helper}{sfx /Smack.ogg}{s}Then present it already!"
+[译文] "{sfx /Smack.ogg}{s}那就赶紧指出来啊！"
+
+[scene84jaketestimony2.script.txt:73] <对话>
+[原文] "{judge}{enormal}Very well.{n}{eserious}Return to the cross-examination!"
+[译文] "{enormal}很好。{n}{eserious}回到诘问！"
+
+[scene84jaketestimony2.script.txt:88] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Now is not the time for{n}idle gossip, Lady Justice. "
+[译文] "{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+
+[scene84jaketestimony2.script.txt:89] <对话>
+[原文] "You said there was a contradiction{n}in this testimony, so let's{n}see it!"
+[译文] "您说这份证词里有矛盾，{n}那就让我们看看吧！"
+
+[scene84jaketestimony2.script.txt:92] <对话>
+[原文] "{defense}{esheepish-nobrac}{sfx /Ding.ogg}{f}Ah, sorry...{p30}{n}I just wanted to get a{n}little more information."
+[译文] "{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+
+[scene84jaketestimony2.script.txt:95] <对话>
+[原文] "{judge}{sfx /Smack.ogg}{s}If there is a contradiction,{n}you shouldn't need more information."
+[译文] "{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+
+[scene84jaketestimony2.script.txt:106] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Now is not the time for{n}idle gossip, Lady Justice. "
+[译文] "{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+
+[scene84jaketestimony2.script.txt:107] <对话>
+[原文] "You said there was a contradiction{n}in this testimony, so let's{n}see it!"
+[译文] "您说这份证词里有矛盾，{n}那就让我们看看吧！"
+
+[scene84jaketestimony2.script.txt:110] <对话>
+[原文] "{defense}{esheepish-nobrac}{sfx /Ding.ogg}{f}Ah, sorry...{p30}{n}I just wanted to get a{n}little more information."
+[译文] "{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+
+[scene84jaketestimony2.script.txt:113] <对话>
+[原文] "{judge}{sfx /Smack.ogg}{s}If there is a contradiction,{n}you shouldn't need more information."
+[译文] "{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+
+[scene84jaketestimony2.script.txt:124] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Now is not the time for{n}idle gossip, Lady Justice. "
+[译文] "{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+
+[scene84jaketestimony2.script.txt:125] <对话>
+[原文] "You said there was a contradiction{n}in this testimony, so let's{n}see it!"
+[译文] "您说这份证词里有矛盾，{n}那就让我们看看吧！"
+
+[scene84jaketestimony2.script.txt:128] <对话>
+[原文] "{defense}{esheepish-nobrac}{sfx /Ding.ogg}{f}Ah, sorry...{p30}{n}I just wanted to get a{n}little more information."
+[译文] "{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+
+[scene84jaketestimony2.script.txt:131] <对话>
+[原文] "{judge}{sfx /Smack.ogg}{s}If there is a contradiction,{n}you shouldn't need more information."
+[译文] "{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+
+[scene84jaketestimony2.script.txt:142] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Now is not the time for{n}idle gossip, Lady Justice. "
+[译文] "{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+
+[scene84jaketestimony2.script.txt:143] <对话>
+[原文] "You said there was a contradiction{n}in this testimony, so let's{n}see it!"
+[译文] "您说这份证词里有矛盾，{n}那就让我们看看吧！"
+
+[scene84jaketestimony2.script.txt:146] <对话>
+[原文] "{defense}{esheepish-nobrac}{sfx /Ding.ogg}{f}Ah, sorry...{p30}{n}I just wanted to get a{n}little more information."
+[译文] "{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+
+[scene84jaketestimony2.script.txt:149] <对话>
+[原文] "{judge}{sfx /Smack.ogg}{s}If there is a contradiction,{n}you shouldn't need more information."
+[译文] "{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+
+[scene84jaketestimony2.script.txt:160] <对话>
+[原文] "{prosecutor}{sfx /Smack.ogg}{s}Now is not the time for{n}idle gossip, Lady Justice. "
+[译文] "{sfx /Smack.ogg}{s}现在可不是闲聊的时候，{n}正义小弟。"
+
+[scene84jaketestimony2.script.txt:161] <对话>
+[原文] "You said there was a contradiction{n}in this testimony, so let's{n}see it!"
+[译文] "您说这份证词里有矛盾，{n}那就让我们看看吧！"
+
+[scene84jaketestimony2.script.txt:164] <对话>
+[原文] "{defense}{esheepish-nobrac}{sfx /Ding.ogg}{f}Ah, sorry...{p30}{n}I just wanted to get a{n}little more information."
+[译文] "{esheepish-nobrac}{sfx /Ding.ogg}{f}啊，抱歉……{p30}{n}我只是想多了解点{n}情况。"
+
+[scene84jaketestimony2.script.txt:167] <对话>
+[原文] "{judge}{sfx /Smack.ogg}{s}If there is a contradiction,{n}you shouldn't need more information."
+[译文] "{sfx /Smack.ogg}{s}要是有矛盾，{n}您就不该需要更多信息。"
+
+[scene84jaketestimony2.script.txt:181] <对话>
+[原文] "{defense}{epointing-nobrac}This evidence clearly--{p30}{next}"
+[译文] "{epointing-nobrac}这份证据明摆着——{p30}{next}"
+
+[scene84jaketestimony2.script.txt:184] <对话>
+[原文] "{witness}{emad}{sfx /Ding.ogg}{f}Whoa there, Jack.{n}You callin' me a liar?"
+[译文] "{emad}{sfx /Ding.ogg}{f}等等，小子。{n}你是在说我撒谎？"
+
+[scene84jaketestimony2.script.txt:187] <对话>
+[原文] "{defense}{enormal-nobrac}Well, not a liar per se,{n}but--{p30}{next}"
+[译文] "{enormal-nobrac}呃，倒不算撒谎，{n}只是——{p30}{next}"
+
+[scene84jaketestimony2.script.txt:190] <对话>
+[原文] "{witness}{emad}{sfx/gunshot2.wav}{f}'Cause they'd shoot you for that{n}in Texas!"
+[译文] "{emad}{sfx/gunshot2.wav}{f}要搁得克萨斯，{n}光凭这个就能把你毙了！"
+
+[scene84jaketestimony2.script.txt:193] <对话>
+[原文] "{judge}Now, now, let's hear Mr. Justice out{n}before we condemn him.{n}So what's your evidence?"
+[译文] "行了行了，先别急着定罪，{n}听听正义小弟怎么说。{n}你的证据呢？"
+
+[scene84jaketestimony2.script.txt:196] <对话>
+[原文] "{defense}{eswats-nobrac}It's...{p90} this, Your Honor."
+[译文] "{esweats-nobrac}是……{p90}这个，法官大人。"
+
+[scene84jaketestimony2.script.txt:199] <对话>
+[原文] "{judge}{enormal(blink){p60}...{f}BANG!"
+[译文] "{enormal(blink)}{p60}……{f}砰！"
+
+[scene84jaketestimony2.script.txt:205] <对话>
+[原文] "I think this detective might be having{n}too much of an influence."
+[译文] "这位刑警的{n}影响力，未免也太大了点。"
+
+[scene84jaketestimony2.script.txt:215] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene84jaketestimony2.script.txt:216] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene84jaketestimony2.script.txt:217] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene84jaketestimony2.script.txt:221] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene84jaketestimony2.script.txt:224] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene84jaketestimony2.script.txt:228] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene84jaketestimony2.script.txt:231] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene84jaketestimony2.script.txt:232] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene84jaketestimony2.script.txt:234] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene84jaketestimony2.script.txt:235] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene84jaketestimony2.script.txt:236] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

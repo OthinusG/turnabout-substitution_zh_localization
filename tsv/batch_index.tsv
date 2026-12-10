@@ -1,0 +1,18 @@
+batch_id	scope	files	records	status	notes
+B01	系统文本与开场	15	655	pending	含试点子集 P0（check_* + credits + scene1，154 条）
+B02	场景文件 scene3judge.talk–scene12judge.talk	33	621	pending	
+B03	场景文件 scene13.examine–scene23.script	25	559	pending	
+B04	场景文件 scene24ematestimony1.script–scene33.script	10	659	pending	
+B05	场景文件 scene34fishertestimony1.script–scene44.script	11	688	pending	
+B06	场景文件 scene45.script–scene56Strings.move	21	621	pending	
+B07	场景文件 scene56Strings.present–scene60.talk	18	635	pending	
+B08	场景文件 scene60a.script–scene70.move	29	697	pending	
+B09	场景文件 scene70ema.examine–scene77ema.move	36	674	pending	
+B10	场景文件 scene77ema.present–scene86-presentevidence.script	27	614	pending	
+B11	场景文件 scene86-witnesscall.script–scene89erlenmeyertestimony3.script	7	622	pending	
+B12	场景文件 scene89erlenmeyertestimony4.script–scene89erlenmeyertestimony7.script	4	580	pending	
+B13	场景文件 scene89erlenmeyertestimony9.script–scene98.script	10	660	pending	
+B14	场景文件 scene99.script–scene103.script	5	676	pending	
+B15	场景文件 scene104.script–scene116.script	15	606	pending	
+B16	场景文件 scene117.script–specialendgameover	3	165	pending	
+U01	PSP 程序界面文本（C 源码字符串）	1	168	pending	只改文本，不同步修改 C 源码

@@ -1,0 +1,60 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice fade
+
+examine
+region 250 110 5 10 computer
+region 35 101 10 10 picture
+menu scene57
+
+label computer
+char Rhea fade e=normal
+char apollo hide
+"我还不知道你{n}这么懂电脑呢。"
+char Rhea e=mad
+"真的，法介。你这话就跟说{n}“我都不知道你{n}居然会系鞋带”一样。"
+char apollo hide
+"{c099}（系鞋带有什么了不起的吗？）"
+"那你平时喜欢用电脑{n}做些什么呢？"
+char Rhea e=normal
+"哦，你知道的，就那些日常。"
+"在网上聊天，制作{n}水肺潜水模拟器，黑进{n}五角大楼的服务器……"
+"……诸如此类。"
+char apollo hide
+"{c099}（骗人！她绝对不可能{n}知道怎么在网上聊天。）"
+char nothing
+goto top
+
+label picture
+char Rhea fade e=normal
+"说来有趣。回想起来，{n}宾飞和我其实没怎么说过话。"
+"他对我总是有点冷淡，{n}我感觉他从未真正{n}信任过我。"
+"他总把人拒之千里，{n}我也就不再费心{n}去和他好好相处了。"
+"到头来，我们简直就像{n}互不相识的陌生人。"
+"可现在他不在了……{n}我总觉得，我们本来{n}是可以和睦相处的。"
+"我很确定。"
+char apollo hide
+"真奇怪。"
+char Rhea e=normal
+"啥？"
+char apollo hide
+"只是，我脑海里一直觉得{n}你和你哥哥的感情{n}非常要好。"
+char Rhea e=normal
+"我不是跟你说过了吗？{n}宾飞从来不和任何人{n}有亲密的合影。{esad}"
+"所以我只能自己做……"
+char apollo hide
+"噢，我真的不该{n}再勾起你不愉快的回忆了。"
+"考虑到发生的事情，{n}我刚才确实有点{n}考虑不周。"
+char Rhea e=mad
+"你怎么会这么想？{n}这对我来说没什么大不了的。{n}我哥哥已经死了——"
+"我亲手埋葬了他。{n}经历了那样的事，{n}还有什么能让我难过的呢？"
+char apollo hide
+"也是。我应该足够了解你，{n}知道你不是那种{n}会为了覆水难收而哭泣的人。"
+"或者，呃，洒出来的血。"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

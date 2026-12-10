@@ -1,0 +1,135 @@
+================================================================================
+# 文件：scene68ema.present.txt（中英对照，共 33 条）
+================================================================================
+
+[scene68ema.present.txt:11] <对话>
+[原文] "You gotta get a lot of calls from{n}alarms... Why was this{n}one so important?"
+[译文] "你们一定接到过很多警报电话吧……为什么{n}这次这么重要？"
+
+[scene68ema.present.txt:13] <对话>
+[原文] "Well, not many people have that{n}particular alarm installed,{n}it's pretty expensive..."
+[译文] "嗯，装那种警报器的人{n}本来就不多，{n}毕竟价格不菲……"
+
+[scene68ema.present.txt:14] <对话>
+[原文] "{enormal}But it's so expensive because{n}it's state-of-the-art."
+[译文] "{enormal}但它贵也有贵的道理，{n}那可是最先进的系统。"
+
+[scene68ema.present.txt:15] <对话>
+[原文] "{eglasses}Each alarm system has the ID{n}of its owner registered{n}in police data."
+[译文] "{eglasses}每套警报系统都会把{n}持有者的身份信息登记到{n}警方数据库里。"
+
+[scene68ema.present.txt:16] <对话>
+[原文] "So when the alarm went off, we saw{n}that it was from Chambers' car,{n}and rushed to see what happened."
+[译文] "所以警报一响，我们一查发现{n}是述之的车，{n}就立刻赶去查看情况。"
+
+[scene68ema.present.txt:17] <对话>
+[原文] "{eprofile}It's a good thing we did, or{n}Erlenmeyer might have{n}escaped again..."
+[译文] "{eprofile}还好我们赶到了，不然{n}罪幸说不定又要{n}溜掉了……"
+
+[scene68ema.present.txt:19] <对话>
+[原文] "{c099}(...In other words, if it was{n}someone like me,{n}no one would've cared.)"
+[译文] "{c099}（……也就是说，{n}如果是像我这种人的车，{n}根本不会有人在意。）"
+
+[scene68ema.present.txt:25] <对话>
+[原文] "...I can't believe he's dead."
+[译文] "……我还是不敢相信他死了。"
+
+[scene68ema.present.txt:26] <对话>
+[原文] "I mean, just the other day he was in{n}the defendant's chair, sweating{n}bullets, wishing he could go home..."
+[译文] "我是说，{n}前几天他还坐在被告席上，{n}紧张得满头大汗，一心只想赶快回家……"
+
+[scene68ema.present.txt:27] <对话>
+[原文] "{emu}and now he's gone."
+[译文] "{emu}可人现在已经不在了。"
+
+[scene68ema.present.txt:28] <对话>
+[原文] "{ehair}I remember when I first met him...{n}If you've studied Mr. Wright, you{n}have to know about SL-9."
+[译文] "{ehair}我还记得第一次见到他的时候……{n}你要是研究过成步堂律师，{n}就一定知道SL-9事件。"
+
+[scene68ema.present.txt:29] <对话>
+[原文] "I first met him in that case.{n}Everyone was trying to{n}get me to talk..."
+[译文] "我就是在那起案子里第一次见到他。{n}所有人都想方设法{n}逼我开口……"
+
+[scene68ema.present.txt:30] <对话>
+[原文] "...but he was the only one{n}who cared about me, instead{n}of what I knew."
+[译文] "……但只有他关心的{n}是我这个人，{n}而不是我知道些什么。"
+
+[scene68ema.present.txt:31] <对话>
+[原文] "{eprofile}He may not be the most competent{n}judge I've met, but he's {n}definintely the nicest."
+[译文] "{eprofile}他也许不是我见过{n}最能干的法官，{n}但绝对是最温柔的。"
+
+[scene68ema.present.txt:32] <对话>
+[原文] "{emu}...I don't have time to reminiscence.{n}I need to focus on the case, to put{n}the one who killed him behind bars!{f}"
+[译文] "{emu}……现在不是沉湎回忆的时候。{n}我得把心思放在案子上，{n}把杀他的凶手送进监狱！{f}"
+
+[scene68ema.present.txt:38] <对话>
+[原文] "From the beginning, no one could tell{n}how severe his mental condition{n}was, or even if he had one at all."
+[译文] "打从一开始，就没人说得准{n}他的精神状况到底有多严重，{n}甚至连有没有问题都难说。"
+
+[scene68ema.present.txt:39] <对话>
+[原文] "I've talked to him, and I{n}could barely understand{n}what he was saying."
+[译文] "我跟他聊过，{n}可他说的话我几乎{n}一句都听不懂。"
+
+[scene68ema.present.txt:40] <对话>
+[原文] "But yesterday you said he was able{n}to understand Strings' plan."
+[译文] "可你昨天明明说过，{n}他是能理解高旋草的计划的。"
+
+[scene68ema.present.txt:41] <对话>
+[原文] "And now that another murder{n}has been committed, what's{n}your opinion?"
+[译文] "现在又出了一起命案，{n}你现在的看法是{n}什么？"
+
+[scene68ema.present.txt:43] <对话>
+[原文] "He's smarter than I{n}gave him credit for."
+[译文] "他可比我想的{n}聪明多了。"
+
+[scene68ema.present.txt:44] <对话>
+[原文] "He had time to plan out his previous{n}crimes, and all he had to do to{n}escape was follow Strings' order."
+[译文] "他之前那些犯罪，{n}都有时间事先谋划，{n}逃跑也只要照高旋草的指示做就行。"
+
+[scene68ema.present.txt:45] <对话>
+[原文] "{eprofile}But here, the crime wasn't{n}premeditated..."
+[译文] "{eprofile}可这次的犯罪{n}并不是预谋好的……"
+
+[scene68ema.present.txt:46] <对话>
+[原文] "He had to think on his feet to use{n}Chambers' own car and kill him in{n}the quickest way possible."
+[译文] "他必须随机应变，利用{n}述之自己的车，{n}用最快的方式把人杀掉。"
+
+[scene68ema.present.txt:47] <对话>
+[原文] "{euninterested}If he hadn't fainted, he could've{n}dumped the body somewhere{n}and escaped."
+[译文] "{euninterested}要不是他昏了过去，{n}本来还能把尸体丢到别处，{n}然后逃之夭夭。"
+
+[scene68ema.present.txt:49] <对话>
+[原文] "But couldn't we come across the{n}exact same scene if Erlenmeyer was{n}innocent and just framed?"
+[译文] "可如果罪幸是无辜的、{n}只是被人栽赃，{n}现场也可能一模一样吧？"
+
+[scene68ema.present.txt:51] <对话>
+[原文] "There's too much evidence against him."
+[译文] "对他不利的证据实在太多了。"
+
+[scene68ema.present.txt:52] <对话>
+[原文] "There's no way you'll be able to use{n}his insanity to prove his innocence,{n}like what happened in his first trial."
+[译文] "你不可能再像他第一次审判时那样，{n}靠他的精神异常{n}来证明他无罪。"
+
+[scene68ema.present.txt:54] <对话>
+[原文] "{c099}(Then I'm going to have to find{n}{c900}contradictions{c099} in the evidence...)"
+[译文] "{c099}（那我就只能从证据里{n}找出{c900}矛盾点{c099}了……）"
+
+[scene68ema.present.txt:60] <对话>
+[原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
+[译文] "{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+
+[scene68ema.present.txt:62] <对话>
+[原文] "You know, I'm not actually{n}munching. I'm just pretending{n}because I don't want to talk to you."
+[译文] "你知道，我其实不是在嚼东西。{n}我只是装装样子，因为我不想跟你说话。"
+
+[scene68ema.present.txt:63] <对话>
+[原文] "...About this."
+[译文] "……关于这个。"
+
+[scene68ema.present.txt:65] <对话>
+[原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
+[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+
+[scene68ema.present.txt:66] <对话>
+[原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.
+[译文] "{c099}(这段对话听起来似曾相识。)"

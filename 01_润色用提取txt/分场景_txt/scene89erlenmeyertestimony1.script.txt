@@ -1,0 +1,479 @@
+================================================================================
+# 文件：scene89erlenmeyertestimony1.script.txt（中英对照，共 119 条）
+================================================================================
+
+[scene89erlenmeyertestimony1.script.txt:12] <对话>
+[原文] "{witness}{enormal-witness}I was playing billiards...{p30}{n}but I can't tell you where."
+[译文] "{enormal-witness}我在打台球……{p30}{n}但地点我不能说。"
+
+[scene89erlenmeyertestimony1.script.txt:13] <对话>
+[原文] "I was probably asleep when it{n}happened...{p40} After all,{n}my dream was strange."
+[译文] "案发时我大概在睡觉……{p40}毕竟，{n}我的梦很奇怪。"
+
+[scene89erlenmeyertestimony1.script.txt:14] <对话>
+[原文] "{esad-witness}I then woke up...{p40} in the graveyard...{n}with Judge dead."
+[译文] "{esad-witness}然后我醒了……{p40}在墓地里……{n}和死去的法官在一起。"
+
+[scene89erlenmeyertestimony1.script.txt:15] <对话>
+[原文] "I have no idea... how I got{n}there... or what happened..."
+[译文] "我不知道……自己是怎么到{n}那里的……也不知道发生了什么……"
+
+[scene89erlenmeyertestimony1.script.txt:16] <对话>
+[原文] "{enormal-witness}{sfx /Ding.ogg}{f}All in all, the fruit salad{n}was very tasty."
+[译文] "{enormal-witness}{sfx /Ding.ogg}{f}总之，水果沙拉{n}很好吃。"
+
+[scene89erlenmeyertestimony1.script.txt:20] <对话>
+[原文] "{judge}{eshocked}Uh... Thank you very much for{n}your gibb--{p90}{sfx /Ding.ogg}{f}{n}testimony, Mr. Erlenmeyer."
+[译文] "{eshocked}呃……非常感谢你{n}的胡言乱——{p90}{sfx /Ding.ogg}{f}{n}证词，绍平先生。"
+
+[scene89erlenmeyertestimony1.script.txt:21] <对话>
+[原文] "{enormal}You may begin your{n}cross-examination,{n}Mr. Justice."
+[译文] "{enormal}你可以开始{n}询问了，{n}正义小弟。"
+
+[scene89erlenmeyertestimony1.script.txt:30] <对话>
+[原文] "{n}{c900}{center}--Why Fruit Salad?--"
+[译文] "{n}{c900}{center}——为什么是水果沙拉？——"
+
+[scene89erlenmeyertestimony1.script.txt:40] <对话>
+[原文] "{witness}{enormal-witness}I was playing billiards...{p30}{n}but I can't tell you where."
+[译文] "{enormal-witness}我在打台球……{p30}{n}但地点我不能说。"
+
+[scene89erlenmeyertestimony1.script.txt:45] <对话>
+[原文] "{witness}{enormal-witness}I was probably asleep when it{n}happened...{p40} After all,{n}my dream was strange."
+[译文] "{enormal-witness}案发时我大概在睡觉……{p40}毕竟，{n}我的梦很奇怪。"
+
+[scene89erlenmeyertestimony1.script.txt:50] <对话>
+[原文] "{witness}{esad-witness}I then woke up...{p40} in the graveyard...{n}with Judge dead."
+[译文] "{esad-witness}然后我醒了……{p40}在墓地里……{n}和死去的法官在一起。"
+
+[scene89erlenmeyertestimony1.script.txt:55] <对话>
+[原文] "{witness}{esad-witness}I have no idea... how I got{n}there... or what happened..."
+[译文] "{esad-witness}我不知道……自己是怎么到{n}那里的……也不知道发生了什么……"
+
+[scene89erlenmeyertestimony1.script.txt:60] <对话>
+[原文] "{witness}{enormal-witness}All in all, the fruit salad{n}was very tasty."
+[译文] "{enormal-witness}总之，水果沙拉{n}很好吃。"
+
+[scene89erlenmeyertestimony1.script.txt:66] <对话>
+[原文] "{helper}Don't forget that Erlenmeyer is your{n}client, Polly. "
+[译文] "法介，别忘了绍平是你的当事人。"
+
+[scene89erlenmeyertestimony1.script.txt:67] <对话>
+[原文] "If you find a contradiction, think it{n}through and first make sure it{n}doesn't hurt your case!"
+[译文] "就算你发现了矛盾，也得先想清楚，{n}别让它反过来害了你的案子！"
+
+[scene89erlenmeyertestimony1.script.txt:69] <对话>
+[原文] "Maybe...{p20} but if there's{n}nothing, he'll get a guilty{n}verdict for sure!"
+[译文] "也许吧……{p20}可要是什么都找不到，{n}他肯定会被判有罪！"
+
+[scene89erlenmeyertestimony1.script.txt:70] <对话>
+[原文] "Considering it can't get much{n}worse, I think I just need to"
+[译文] "反正情况已经不可能更糟了，{n}我想我只需要"
+
+[scene89erlenmeyertestimony1.script.txt:71] <对话>
+[原文] "point out any and all{n}contradictions I might find..."
+[译文] "把能找到的矛盾{n}全都指出来就行……"
+
+[scene89erlenmeyertestimony1.script.txt:79] <对话>
+[原文] "{defense}{enormal-nobrac}And you were... uh...{p40}{n}{esweats-nobrac}playing billiards two nights ago?"
+[译文] "{enormal-nobrac}你打台球……呃……{p40}{n}{esweats-nobrac}是在两天前？"
+
+[scene89erlenmeyertestimony1.script.txt:82] <对话>
+[原文] "{witness}{enormal-witness}...Yes..."
+[译文] "{enormal-witness}……是的……"
+
+[scene89erlenmeyertestimony1.script.txt:85] <对话>
+[原文] "{defense}{enormal-nobrac}{s 5 5}Please tell us where you were{n}playing!"
+[译文] "{enormal-nobrac}{s 5 5}请告诉我们你是在哪里打的！"
+
+[scene89erlenmeyertestimony1.script.txt:88] <对话>
+[原文] "{witness}{enormal-witness}{delay2}..."
+[译文] "{enormal-witness}{delay2}……"
+
+[scene89erlenmeyertestimony1.script.txt:91] <对话>
+[原文] "{ehandsondesk-nobrac}Please, Mr. Erlenmeyer!"
+[译文] "{ehandsondesk-nobrac}求你了，绍平先生！"
+
+[scene89erlenmeyertestimony1.script.txt:92] <对话>
+[原文] "This isn't helping your case...{p40}{n}Yesterday you said that you're{n}innocent, and always have been."
+[译文] "这样对你的案子没有帮助……{p40}{n}你昨天还说自己一直是无辜的。"
+
+[scene89erlenmeyertestimony1.script.txt:93] <对话>
+[原文] "{sfx /Ding.ogg}{f}Why won't you say it now?"
+[译文] "{sfx /Ding.ogg}{f}为什么现在不说了？"
+
+[scene89erlenmeyertestimony1.script.txt:96] <对话>
+[原文] "{witness}{enormal-witness}I don't remember... saying that."
+[译文] "{enormal-witness}我不记得……说过那种话。"
+
+[scene89erlenmeyertestimony1.script.txt:97] <对话>
+[原文] "{esad-witness}I hope I'm...{p30} innocent...{p30}{n}but I'm not sure. "
+[译文] "{esad-witness}我希望我是……{p30}无辜的……{p30}{n}但我不确定。"
+
+[scene89erlenmeyertestimony1.script.txt:98] <对话>
+[原文] "{enormal-witness}{sfx /Ding.ogg}{f}I guess if it's that important...{p40}{n}I can tell you."
+[译文] "{enormal-witness}{sfx /Ding.ogg}{f}既然这事那么重要……{p40}{n}我就告诉你吧。"
+
+[scene89erlenmeyertestimony1.script.txt:101] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Shock.ogg}{s}R-Really?! Where?"
+[译文] "{ehandsondesk-nobrac}{sfx /Shock.ogg}{s}真、真的？！在哪儿？"
+
+[scene89erlenmeyertestimony1.script.txt:104] <对话>
+[原文] "{witness}{enormal-witness}I was playing billiards...{p50}{n}{sfx /Key.ogg}{f}{c900}at a pool table{c}."
+[译文] "{enormal-witness}我是在打台球……{p50}{n}{sfx /Key.ogg}{f}{c900}就在台球桌上{c}。"
+
+[scene89erlenmeyertestimony1.script.txt:107] <对话>
+[原文] "{helper}{f}{sfx /Smack.ogg}{f}BLASPHEMY!"
+[译文] "{f}{sfx /Smack.ogg}{f}简直岂有此理！"
+
+[scene89erlenmeyertestimony1.script.txt:109] <对话>
+[原文] "...{p30}{sfx/Ding.ogg}Sorry, it's one of my pet{n}peeves."
+[译文] "……{p30}{sfx/Ding.ogg}抱歉，这是我个人{n}特别在意的事。"
+
+[scene89erlenmeyertestimony1.script.txt:112] <对话>
+[原文] "{defense}{enormal-nobrac}So, where was this pool table?"
+[译文] "{enormal-nobrac}那么，那张台球桌在哪儿？"
+
+[scene89erlenmeyertestimony1.script.txt:115] <对话>
+[原文] "{sfx /Key.ogg}{f}...I can't tell you."
+[译文] "{sfx /Key.ogg}{f}……我不能告诉你。"
+
+[scene89erlenmeyertestimony1.script.txt:118] <对话>
+[原文] "{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}Please!"
+[译文] "{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}拜托了！"
+
+[scene89erlenmeyertestimony1.script.txt:121] <对话>
+[原文] "{witness}{esad-witness}{delay2}..."
+[译文] "{esad-witness}{delay2}……"
+
+[scene89erlenmeyertestimony1.script.txt:124] <对话>
+[原文] "{prosecutor}This is why you never ask{n}defendants to testify, rookie."
+[译文] "所以说，永远别{n}让被告作证，新手。"
+
+[scene89erlenmeyertestimony1.script.txt:125] <对话>
+[原文] "It never plays in their favor. "
+[译文] "对他们从来就没好处。"
+
+[scene89erlenmeyertestimony1.script.txt:126] <对话>
+[原文] "The jurists are lucky this serial killer{n}doesn't have a good attorney, since{n}it has made their job a lot easier."
+[译文] "陪审员们很走运，这个连环杀手{n}没请到好律师，这让他们{n}的工作轻松多了。"
+
+[scene89erlenmeyertestimony1.script.txt:129] <对话>
+[原文] "{judge}{enormal}And mine, too.{n}Please continue with your testimony,{n}witness."
+[译文] "{enormal}也让我省心多了。{n}继续作证吧，{n}证人。"
+
+[scene89erlenmeyertestimony1.script.txt:132] <对话>
+[原文] "{defense}{esweats-nobrac(blink)}{sfx /Shock.ogg}{c099}{s 5 5}(Argh!{p90}{n}This is making me look like a fool!)"
+[译文] "{esweats-nobrac(blink)}{sfx /Shock.ogg}{c099}{s 5 5}(啊！{p90}{n}这下我看起来像个傻瓜了！)"
+
+[scene89erlenmeyertestimony1.script.txt:140] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{c099}(There's plenty to ask about here...)"
+[译文] "{ehandsondesk-nobrac}{c099}（这里有很多可以问的……）"
+
+[scene89erlenmeyertestimony1.script.txt:143] <选项·无result同步原标签>
+[原文] li Why "probably"?
+[译文] li 为什么是“大概”？
+
+[scene89erlenmeyertestimony1.script.txt:144] <选项·无result同步原标签>
+[原文] li What was your dream?
+[译文] li 你梦见了什么？
+
+[scene89erlenmeyertestimony1.script.txt:145] <选项·无result同步原标签>
+[原文] li Where were you?
+[译文] li 你当时在哪里？
+
+[scene89erlenmeyertestimony1.script.txt:152] <对话>
+[原文] "{defense}{ethinking-nobrac}Why did you say you were{n}"probably" asleep?"
+[译文] "{ethinking-nobrac}你为什么说你"大概"在睡觉？"
+
+[scene89erlenmeyertestimony1.script.txt:155] <对话>
+[原文] "{prosecutor}Because he {sfx/Ding.ogg}{f}can't prove he was."
+[译文] "因为他{sfx/Ding.ogg}{f}无法证明自己睡着了。"
+
+[scene89erlenmeyertestimony1.script.txt:156] <对话>
+[原文] "We know he wasn't, since he{n}was awake, murdering--{p40}{next}"
+[译文] "我们知道他没睡着，因为他{n}当时醒着，正在杀人——{p40}{next}"
+
+[scene89erlenmeyertestimony1.script.txt:161] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}I was asking the {s 5 5}witness,{n}Mrs. Poole!"
+[译文] "{ehandsondesk-nobrac}我问的是{s 5 5}证人，{n}直秤女士！"
+
+[scene89erlenmeyertestimony1.script.txt:164] <对话>
+[原文] "{witness}{enormal-witness}I... thought I was{n}asleep... but the {sfx /Key.ogg}{f}{c900}noises{c}{n}seemed real..."
+[译文] "{enormal-witness}我……以为自己在{n}睡觉……但那些{sfx /Key.ogg}{f}{c900}声音{c}{n}听起来很真实……"
+
+[scene89erlenmeyertestimony1.script.txt:167] <对话>
+[原文] "{judge}{enormal}That seems like important{n}information. Please add it{n}to your testimony."
+[译文] "{enormal}这似乎是重要的信息。{n}请把它加进{n}你的证词里。"
+
+[scene89erlenmeyertestimony1.script.txt:173] <对话>
+[原文] "{defense}{ethinking-nobrac}What did you dream about?"
+[译文] "{ethinking-nobrac}你梦见了什么？"
+
+[scene89erlenmeyertestimony1.script.txt:176] <对话>
+[原文] "{witness}{enormal-witness}It was dark...{p40} I was{n}trapped...{p30} And the ostriches{n}were fighting."
+[译文] "{enormal-witness}很黑……{p40}我被困住了……{p30}鸵鸟们在打架。"
+
+[scene89erlenmeyertestimony1.script.txt:179] <对话>
+[原文] "{judge}{enormal}That seems like important{n}information. Please add{n}it to your testimony."
+[译文] "{enormal}这似乎是重要的信息。{n}请把它加进{n}你的证词里。"
+
+[scene89erlenmeyertestimony1.script.txt:185] <对话>
+[原文] "{defense}{ethinking-nobrac}Where were you while{n}you were falling asleep?"
+[译文] "{ethinking-nobrac}你睡着的时候在哪儿？"
+
+[scene89erlenmeyertestimony1.script.txt:188] <对话>
+[原文] "{witness}{enormal-witness}I was just...{p40} doing things{n}I had to do... "
+[译文] "{enormal-witness}我只是……{p40}在做一些{n}我必须做的事……"
+
+[scene89erlenmeyertestimony1.script.txt:189] <对话>
+[原文] "Like playing with the{n}mice...{p30}the usual...
+[译文] "比如和小白鼠玩……{p30}像往常一样……"
+
+[scene89erlenmeyertestimony1.script.txt:192] <对话>
+[原文] "{judge}{enormal}That seems like important{n}information. Please add{n}it to your testimony."
+[译文] "{enormal}这似乎是重要的信息。{n}请把它加进{n}你的证词里。"
+
+[scene89erlenmeyertestimony1.script.txt:200] <对话>
+[原文] "{defense}{enormal-nobrac}Were you immediately{n}arrested, or interrogated first?"
+[译文] "{enormal-nobrac}你是当场被捕的，{n}还是先被审讯了？"
+
+[scene89erlenmeyertestimony1.script.txt:203] <对话>
+[原文] "{witness}{enormal-witness}I opened my eyes...{p40}{n}A policewoman said,"
+[译文] "{enormal-witness}我睁开眼……{p40}{n}一个女警说，"
+
+[scene89erlenmeyertestimony1.script.txt:204] <对话>
+[原文] "{esad-witness}"{f}You're under {s 5 5}{f}arrest for{n}the murder of Judge Chambers.""
+[译文] "{esad-witness}"{f}你因涉嫌谋杀{n}述之审判长被捕了。"
+
+[scene89erlenmeyertestimony1.script.txt:205] <对话>
+[原文] "I was handcuffed before I woke up...{p40}{n}I didn't know what was going on..."
+[译文] "我还没完全清醒就被铐上了……{p40}{n}我完全不知道发生了什么……"
+
+[scene89erlenmeyertestimony1.script.txt:208] <对话>
+[原文] "{defense}{enormal-nobrac}Was that cruel treatment{n}really necessary?"
+[译文] "{enormal-nobrac}有必要对我这么粗暴吗？{n}"
+
+[scene89erlenmeyertestimony1.script.txt:211] <对话>
+[原文] "{prosecutor}Was killing twe--{sfx /Ding.ogg}{f}thirteen{n}people really necessary?"
+[译文] "杀了十——{sfx /Ding.ogg}{f}十三个人{n}有必要吗？"
+
+[scene89erlenmeyertestimony1.script.txt:212] <对话>
+[原文] "{sfx /Smack.ogg}{s}When you find a serial killer{n}sleeping in someone's blood, you{n}don't {s 8 8}greet him with a cup of coffee!"
+[译文] "{sfx /Smack.ogg}{s}当你发现一个连环杀手{n}躺在别人的血泊里，你{n}难道还{s 8 8}给他端杯咖啡？"
+
+[scene89erlenmeyertestimony1.script.txt:215] <对话>
+[原文] "{defense}{epointing-nobrac}{f}{s 8 8}But they could've both been{n}the victim of an accident!"
+[译文] "{epointing-nobrac}{f}{s 8 8}可他们俩都可能是{n}意外事件的受害者啊！"
+
+[scene89erlenmeyertestimony1.script.txt:218] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}That's as likely as you{n}making a valid point in court."
+[译文] "{sfx /Ding.ogg}这跟你能在法庭上{n}提出有效观点一样，根本不可能。"
+
+[scene89erlenmeyertestimony1.script.txt:219] <对话>
+[原文] "The investigation showed{n}it wasn't an accident."
+[译文] "调查显示{n}这不是意外。"
+
+[scene89erlenmeyertestimony1.script.txt:220] <对话>
+[原文] "Besides, we're not here to discuss{n}the conditions of the{n}defendant's arrest."
+[译文] "再说，我们在这里不是{n}讨论被告被捕时的状况。"
+
+[scene89erlenmeyertestimony1.script.txt:221] <对话>
+[原文] "If you don't have a more relevant{n}point, I propose we move on."
+[译文] "要是你没有更相关的观点，{n}我建议咱们继续。"
+
+[scene89erlenmeyertestimony1.script.txt:224] <对话>
+[原文] "Agreed."
+[译文] "同意。"
+
+[scene89erlenmeyertestimony1.script.txt:232] <对话>
+[原文] "{defense}{enormal-nobrac}Well... uh...{p40} can't{n}help you there..."
+[译文] "{enormal-nobrac}嗯……呃……{p40}这方面{n}我帮不了你……"
+
+[scene89erlenmeyertestimony1.script.txt:233] <对话>
+[原文] "{c099}(It seems he's as confused{n}about it as I am.)"
+[译文] "{c099}（看来他和我一样{n}对此感到困惑。）"
+
+[scene89erlenmeyertestimony1.script.txt:236] <对话>
+[原文] "{prosecutor}An innocent serial killer wakes{n}up at a crime scene with no idea{n}how he got there or what happened..."
+[译文] "一个无辜的连环杀手在{n}犯罪现场醒来，不知道自己{n}怎么到那里的，也不知道发生了什么……"
+
+[scene89erlenmeyertestimony1.script.txt:237] <对话>
+[原文] "{sfx /Ding.ogg}{f}...you should write books."
+[译文] "{sfx /Ding.ogg}{f}……你该去写小说。"
+
+[scene89erlenmeyertestimony1.script.txt:238] <对话>
+[原文] "That would have been much{n}more preferable to killing people."
+[译文] "那总比杀人强多了。"
+
+[scene89erlenmeyertestimony1.script.txt:239] <对话>
+[原文] "Of course, the reality is{n}much simpler."
+[译文] "当然，现实要{n}简单得多。"
+
+[scene89erlenmeyertestimony1.script.txt:240] <对话>
+[原文] "Erlenmeyer walked to the cemetery{n}and {sfx/Shing.ogg}{f}{s 10 10}murdered Judge Chambers in cold{n}blood, fully aware of everything!"
+[译文] "绍平走到墓地，{n}冷酷地{sfx/Shing.ogg}{f}{s 10 10}谋杀了述之审判长，{n}对一切心知肚明！"
+
+[scene89erlenmeyertestimony1.script.txt:241] <对话>
+[原文] "He is being {s 8 8}deliberately vague{n}because he cannot come up with{n}any explanation for himself!"
+[译文] "他故意说得含糊其辞，{n}就是因为他编不出{n}任何能替自己开脱的解释！"
+
+[scene89erlenmeyertestimony1.script.txt:244] <对话>
+[原文] "{judge}{enormal}I must agree. This sounds like a{n}badly-thought out lie...{p90}"
+[译文] "{enormal}我不得不同意。这听起来像是个{n}编得很拙劣的谎言……{p90}"
+
+[scene89erlenmeyertestimony1.script.txt:245] <对话>
+[原文] "{sfx /Ding.ogg}{f}Like when I told my father all{n}the chocolate simply{n}{sfx/Key.ogg}disappeared..."
+[译文] "{sfx /Ding.ogg}{f}就像我告诉我父亲，所有{n}巧克力都{n}{sfx/Key.ogg}凭空消失了一样……"
+
+[scene89erlenmeyertestimony1.script.txt:248] <对话>
+[原文] "{defense}{enormal-nobrac(blink)}{c099}(N-{p15}No, that's not it...)
+[译文] "{enormal-nobrac(blink)}{c099}(不——{p15}不，不是那样的……)
+
+[scene89erlenmeyertestimony1.script.txt:249] <对话>
+[原文] "{c099}(The real killer must have taken{n}advantage of Erlenmeyer's mental{n}state to frame him for the crime...)"
+[译文] "{c099}（真正的凶手一定是利用了{n}绍平的精神状态{n}来陷害他……）"
+
+[scene89erlenmeyertestimony1.script.txt:250] <对话>
+[原文] "{c099}(But I have no idea who{n}did it, or how...)"
+[译文] "{c099}(可我不知道是谁{n}干的，也不知道是怎么做到的……)"
+
+[scene89erlenmeyertestimony1.script.txt:258] <对话>
+[原文] "{defense}{enormal-nobrac} So... uh...{p40}{esad-nobrac} what made{n}the salad so good?"
+[译文] "{enormal-nobrac}那么……呃……{p40}{esad-nobrac}沙拉{n}为什么那么好吃？"
+
+[scene89erlenmeyertestimony1.script.txt:261] <对话>
+[原文] "{witness}{enormal-witness}{sfx /Key.ogg}{f}It was chewy."
+[译文] "{enormal-witness}{sfx /Key.ogg}{f}因为它很有嚼劲。"
+
+[scene89erlenmeyertestimony1.script.txt:264] <对话>
+[原文] "{helper}{p40}...Ew."
+[译文] "{p40}……呃。"
+
+[scene89erlenmeyertestimony1.script.txt:266] <对话>
+[原文] "Erlenmeyer's testimony makes{n}no sense..."
+[译文] "绍平的证词{n}根本站不住脚……"
+
+[scene89erlenmeyertestimony1.script.txt:269] <对话>
+[原文] "{helper}{sfx /Smack.ogg}{s}Just bear with it, Polly!"
+[译文] "{sfx /Smack.ogg}{s}忍着点，法介！"
+
+[scene89erlenmeyertestimony1.script.txt:270] <对话>
+[原文] "I'm sure you'll find something!"
+[译文] "我相信你一定能找到点什么！"
+
+[scene89erlenmeyertestimony1.script.txt:272] <对话>
+[原文] "Yeah. Hm... "
+[译文] "嗯。哼……"
+
+[scene89erlenmeyertestimony1.script.txt:273] <对话>
+[原文] "{sfx /Key.ogg}{f}What's with Rhea's shirt?"
+[译文] "{sfx /Key.ogg}{f}政实那件衬衫到底怎么回事？"
+
+[scene89erlenmeyertestimony1.script.txt:274] <对话>
+[原文] "Why can't she just have regular{n}sleeves?"
+[译文] "她干嘛非得穿{n}那种袖子？"
+
+[scene89erlenmeyertestimony1.script.txt:277] <对话>
+[原文] "{judge}{eserious}...{p30}Please don't get{n}sidetracked, Mr. Justice."
+[译文] "{eserious}……{p30}别{n}跑题，正义小弟。"
+
+[scene89erlenmeyertestimony1.script.txt:279] <对话>
+[原文] "{sfx /Ding.ogg}{f}And I bet Strings would be able{n}to command more {s 5 5}authority if{n}he looked more like Marshall..."
+[译文] "{sfx /Ding.ogg}{f}我敢说，高旋草要是{n}长得更像罪门一点，{n}肯定能更有{s 5 5}威严……"
+
+[scene89erlenmeyertestimony1.script.txt:282] <对话>
+[原文] "{helper}{sfx/Ding.ogg}{f}Hey, Polly."
+[译文] "{sfx/Ding.ogg}{f}喂，法介。"
+
+[scene89erlenmeyertestimony1.script.txt:284] <对话>
+[原文] "{sfx Ding.ogg}{f}H-{p15}Huh? What?"
+[译文] "{sfx Ding.ogg}{f}嗯——{p15}嗯？什么？"
+
+[scene89erlenmeyertestimony1.script.txt:287] <对话>
+[原文] "{helper}We can hear you."
+[译文] "我们听得见你说话。"
+
+[scene89erlenmeyertestimony1.script.txt:289] <对话>
+[原文] "{sfx /Shock.ogg}{s 15 15}ACK!"
+[译文] "{sfx /Shock.ogg}{s 15 15}啊！"
+
+[scene89erlenmeyertestimony1.script.txt:292] <对话>
+[原文] "{judge}{eserious}To {s 8 8}think, I gave you{n}a second chance..."
+[译文] "{eserious}你想想，{n}我可是给了你{n}第二次机会……"
+
+[scene89erlenmeyertestimony1.script.txt:295] <对话>
+[原文] "{defense}{esweats-nobrac}N-{p15}{s 8 8}No, Your Honor!{n}I think you look {f}great!"
+[译文] "{esweats-nobrac}不——{p15}{s 8 8}不，法官阁下！{n}我觉得您看起来{f}棒极了！"
+
+[scene89erlenmeyertestimony1.script.txt:298] <对话>
+[原文] "{judge}{eserious}Forget it, Mr. Justice."
+[译文] "{eserious}算了吧，正义小弟。"
+
+[scene89erlenmeyertestimony1.script.txt:299] <对话>
+[原文] "Just continue your{n}cross-examination."
+[译文] "继续你的{n}询问。"
+
+[scene89erlenmeyertestimony1.script.txt:302] <对话>
+[原文] "{defense}{esweats-nobrac(blink)}{sfx/oops.wav}{c099}(Oops.)"
+[译文] "{esweats-nobrac(blink)}{sfx/oops.wav}{c099}（糟了。）"
+
+[scene89erlenmeyertestimony1.script.txt:311] <对话>
+[原文] "{defense}{epointing-nobrac}{sfx /Smack.ogg}{s}Your Honor, there is an...{p80}{n}um...."
+[译文] "{epointing-nobrac}{sfx /Smack.ogg}{s}法官阁下，有一个……{p80}{n}呃……"
+
+[scene89erlenmeyertestimony1.script.txt:314] <对话>
+[原文] "{judge}{eserious}You don't sound very{n}sure, Mr. Justice."
+[译文] "{eserious}你听起来不太{n}确定啊，正义小弟。"
+
+[scene89erlenmeyertestimony1.script.txt:315] <对话>
+[原文] "I'm afraid I'm going to{n}pentalize you."
+[译文] "恐怕我要对你{n}进行处罚了。"
+
+[scene89erlenmeyertestimony1.script.txt:321] <对话>
+[原文] "{defense}{esweats-nobrac(blink)}{c099}(Damn it!)"
+[译文] "{esweats-nobrac(blink)}{c099}（该死！）"
+
+[scene89erlenmeyertestimony1.script.txt:331] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene89erlenmeyertestimony1.script.txt:332] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene89erlenmeyertestimony1.script.txt:333] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene89erlenmeyertestimony1.script.txt:337] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene89erlenmeyertestimony1.script.txt:340] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene89erlenmeyertestimony1.script.txt:344] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene89erlenmeyertestimony1.script.txt:347] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene89erlenmeyertestimony1.script.txt:348] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene89erlenmeyertestimony1.script.txt:350] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene89erlenmeyertestimony1.script.txt:351] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene89erlenmeyertestimony1.script.txt:352] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

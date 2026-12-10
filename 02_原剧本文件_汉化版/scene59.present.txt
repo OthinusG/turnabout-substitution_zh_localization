@@ -1,0 +1,158 @@
+#-version-1
+present
+label top
+bg records
+menu scene59
+
+label gstrings$
+char G.Strings fade e=normal-outofcourt
+"什么，我？这个嘛，我不太喜欢{n}谈论自己。我一般不爱参加{n}社交活动、派对什么的，"
+"那种场合实在让人不自在{n}压力也大。"
+"就我个人来说，还是更喜欢独处的{n}乐趣，比如看看书、下下棋、{n}研究研究海豚。"
+"玩角色扮演游戏、做点半科学性质的{n}实验、制作逆转裁判的{n}同人游戏，"
+"还有试着用一条连着土豆的死金鱼{n}造出人造生命。"
+char apollo hide
+"您的兴趣……{p30}还真是够广泛的啊。{n}{c099}（好吧，要说他和……）"
+"{c099}他的父亲有什么共同点的话，{n}那就是他们父子俩既自我厌恶、{n}又自我中心。)
+char nothing
+goto top
+
+label poole$
+char apollo hide
+"高旋草法官，您觉得{n}这个人怎么样？"
+char G.Strings fade e=shocked-outofcourt
+"啊啊啊啊啊啊啊啊啊啊！"
+char apollo hide
+"{c099}（又来了。）"
+char G.Strings e=normal-outofcourt
+"抱歉。我还以为墨菲斯托费勒斯{n}刚刚出现在我面前了！"
+char apollo hide
+"您是说直秤检察官吗？"
+char G.Strings e=shocked-outofcourt
+"提醒你一句，王泥喜律师。想打败{n}墨菲斯托费勒斯，唯一的办法就是{n}知道他的真名。"
+"关于这个，{n}我只能说这么多。"
+char apollo hide
+"{c099}(他好像相当怕那位检察官。{n}不过说实话，我也不能怪他。)
+char nothing
+goto top
+
+label ht5files
+char Rhea fade e=normal
+"十二个可怜无辜的受害者，每个{n}人都有自己的家庭。真是个{n}残忍、变态的……{p40}疯子！"
+"他们怎么能让这种{n}怪物跑了？"
+char G.Strings fade e=normal-outofcourt
+"其实，小姐，他的受害者{n}很可能{n}不止十二个。"
+"我们之所以能确定这些{n}人是被连环杀手杀害的，是因为{n}他在他们家里留下了线索。"
+"罪幸完全可以轻易杀掉{n}其他人，也许是目击者，然后{n}故意不留线索，"
+"直接把尸体扔进{n}哪条河里。"
+"其他那些{n}失踪的人，很可能也是被{n}他杀害的。"
+"真是可怕的罪行，{n}不过有一件事让我很在意……"
+char apollo hide
+"啥？"
+char G.Strings e=normal-outofcourt
+"你看看卷宗，{n}把里面的信息和昨天{n}发生的事对照一下，"
+char G.Strings e=shocked-outofcourt
+"就会发现……{p40}有点对不上。{n}他在犯罪现场留下线索，{n}却把尸体藏起来。"
+"他明明认了罪，转头又{n}大费周章地从监狱里{n}逃了出去。"
+"就好像他在一个案子里巴不得{n}被抓，在另一个案子里又{n}拼了命地不想被捕。"
+char apollo hide
+"我想，这有一部分得归因于{n}他的疯狂……{p40}"
+"可要是这些命案里，{n}有几桩{c900}根本不是罪幸干的呢？"
+char G.Strings e=normal-outofcourt
+"我也是这么想的。"
+char nothing
+goto top
+
+label goldenplate
+char G.Strings fade e=normal-outofcourt
+"啊，智力大比拼！你给我们每人{n}端上一盘食物，其中一盘{n}下了阿托奎宁，"
+"而我得找出{n}该吃哪一盘。"
+"然后就能知道谁是对的，{n}谁又死定了。这游戏主意真是{n}绝妙啊，法介！"
+char apollo hide
+"啥？噢不不不不不……"
+char G.Strings e=normal-outofcourt
+"我接受。"
+char apollo hide
+"高旋草先生，这里{n}可不会有什么赌上性命的{n}智力比拼！"
+char G.Strings e=normal-outofcourt
+"那么，聪明人会把毒药{n}下在自己的食物里，因为{n}他知道只有"
+"大傻瓜才会去拿{n}别人递来的东西。"
+"我可不是什么大傻瓜，所以{n}显然不能选你{n}面前那一盘。"
+"可你肯定知道我{n}不是大傻瓜——你肯定{n}早料到了这一点，"
+char apollo hide
+"那么，你决定了吗？{n}{c099}（还不如赶紧结束这一切。）"
+char G.Strings e=normal-outofcourt
+"差远了。因为大家都知道，{n}阿托奎宁{n}来自美国！"
+"而美国到处都是{n}肥胖的人。"
+"美国人早就习惯了{n}食物不被人信任，就像{n}你不被我信任一样"
+"配上这些食物，所以我显然{n}不能选你面前那个盘子。"
+char apollo hide
+"你这智商真是高得让人头晕目眩。"
+char G.Strings e=normal-outofcourt
+"该我出招了！呃……{p40}{n}我刚才说到哪儿了？"
+char Rhea fade e=normal
+"亚美利加。"
+char G.Strings fade e=normal-outofcourt
+"对，亚美利加！那你肯定也{n}猜到了，我知道这种毒药的产地，"
+"所以我当然不会选{n}自己面前这个盘子。"
+char apollo hide
+"你就是在拖延时间。"
+char G.Strings e=normal-outofcourt
+"你倒是想这么认为，是不是！？{n}你连直秤检察官都打赢了，说明你"
+"相当可怕，所以你完全可能{n}把毒药下在自己那份里，{n}赌自己"
+"能救得了自己。"
+"可你连我父亲都打赢了，{n}说明你肯定研究过，{n}而研究下来你"
+"一定明白人终有一死，{n}所以你会把毒药放得{n}离自己越远越好，"
+"所以我当然不会选{n}自己面前这个盘子。"
+char apollo hide
+"你想骗我露出破绽，{n}这招没用。"
+char G.Strings e=normal-outofcourt
+"已经管用了！你全都{n}暴露了！我知道毒药{n}在哪儿了！"
+char apollo hide
+"好啊，那就选吧。"
+char G.Strings e=normal-outofcourt
+"我选！我选……{p40}天呐，{n}那到底是什么鬼东西！？"
+char apollo hide
+"什么？在哪儿？"
+char Rhea fade e=normal
+"咦？我什么都没看到啊。"
+char G.Strings fade e=normal-outofcourt
+"这个嘛，呃……{p40}我发誓{n}我刚才真看到了什么。呵呵{n}呵……"
+char apollo hide
+"有什么好笑的？"
+char G.Strings e=normal-outofcourt
+"待会儿再告诉你。{n}现在，开吃吧。{n}我吃我的，你吃你的。"
+char apollo hide
+"高旋草先生，你大概{n}忘了，这儿只有一个盘子，{n}而且根本没有毒药。"
+char G.Strings e=shocked-outofcourt
+"哎呀……{p40}天哪，真是抱歉。{n}看来我是有点{n}得意忘形了。"
+char apollo hide
+"{c099}（这说得也太轻描淡写了吧。）"
+char nothing
+goto top
+
+label none
+char apollo hide
+"您对此了解多少，{n}高旋草法官？"
+char G.Strings fade e=normal-outofcourt
+"哎呀，王泥喜律师，您可真爱{n}把不相干的东西摆出来给人看，{n}好让人对您刮目相看啊。"
+"要是现实里也能这么{n}直接判罚就好了——那事情{n}可就简单多了。"
+char apollo hide
+"嗯……{p30}要是王泥喜法官的话，{n}肯定会用一句生僻的{n}拉丁语来回答……"
+char G.Strings e=normal-outofcourt
+"哦？这是在向我挑战吗，王泥喜律师？{n}我接受。"
+char apollo hide
+"您还懂拉丁语，{n}高旋草法官？"
+char G.Strings e=normal-outofcourt
+"当然懂。内心炽燃，怒火{n}激荡……{p40} 萨菲罗斯！命运{n}残忍而虚空……来吧，来吧，降临吧，"
+"勿使我死去！来吧{n}来吧降临吧，勿使我死去！"
+char apollo hide
+"好了好了，我明白{n}了——您的确会说拉丁语。{n}不过您刚才到底在说什么？"
+char G.Strings e=shocked-outofcourt
+"什么？王泥喜律师，那不过是{n}一段听着不太吉利的拉丁语诵唱罢了。"
+char apollo hide
+"哦。好吧，那干脆给我背上{n}粘只黑翅膀，管我叫神罗特种兵得了。"
+char Rhea fade e=mad
+"法介，快别说了。"
+char nothing
+goto top

@@ -1,0 +1,57 @@
+#-version-1
+mus
+bg ts/1clooneyprisonasylumentrance fade
+pause 60
+char ??? hide
+"那个……！"
+pause 30
+"{sfx/Smack.ogg}打扰一下！"
+pause 30
+mus 126 - Apollo Justice - Eccentric.ogg
+char Meekins e=megaphone
+"{sfx/megaphone.wav}报告——！{n}本官原灰进巡警，前来报到！"
+char apollo hide
+"{c099}({sfx/Shock.ogg}哇啊！有了这玩意儿，{n}谁还需要练什么大嗓门啊？)"
+"呃，请问有什么事吗？"
+char Meekins e=punch
+"本官正在寻找一间{n}精神病院！{sfx/Smack.ogg}精神病院！"
+char apollo hide
+"你眼前这栋不就是吗。"
+pause 30 script
+"……{sfx/Key.ogg}失礼了，{n}请问您也是警察吗，长官！？"
+"{c099}({sfx/Smack.ogg}完了，这病传染给我了！)
+char Meekins
+"{sfx/Ding.ogg}长官！"
+"本官的意思是，{sfx/Ding.ogg}那是自然！"
+char Meekins e=thoughtful
+"……本官的意思是，{sfx/oops.wav}其实也不算啦。"
+"如果您非要在{n}警察还是{sfx/Key.ogg}{c900}狱警{c}里给本官选个头衔的话，{n}……"
+char Meekins e=punch
+"{sfx/Smack.ogg}……那就叫本官狱警吧！"
+addev meekins$
+char apollo hide
+"{c099}（狱警？{n}有意思……）"
+"所以，你跑来这里到底要干嘛？"
+char Meekins e=thoughtful 
+"{sfx/Key.ogg}冒昧问一句，请问您就是那位长着{n}丑陋犄角的律师吗？"
+char apollo hide
+"你说什么？！"
+char Meekins
+"因为，{sfx/Smack.ogg}长官，有人特意嘱咐过本官{n}绝对不能和长着丑陋犄角的律师{n}讲半句话{sfx/Smack.ogg}！"
+char Meekins e=megaphone
+"{sfx/megaphone.wav}请问您究竟是不是那位{n}长着丑陋犄角的律师？！"
+char apollo hide
+"呃，应该……不是吧？{n}{c099}（这家伙脑子没问题吧？）"
+char rhea
+"{sfx/Ding.ogg}警官？请问您{n}也参与了罪幸案的调查吗？"
+char Meekins
+"{sfx/Smack.ogg}报告长官，是的！"
+char apollo hide
+"{c099}（我不觉得她能算得上是“长官”吧……）"
+char rhea
+"负责的检察官因为私事急着{n}抽不开身，所以现在由我{n}代替他……她……代替检方。"
+"能请您告诉我们{n}昨晚究竟发生了什么吗，警官？"
+char Meekins
+"{sfx/Smack.ogg}报告长官，是的！"
+setflag secondclooneyprisonasylum
+script scene10menu

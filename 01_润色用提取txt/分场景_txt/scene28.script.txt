@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene28.script.txt（中英对照，共 10 条）
+================================================================================
+
+[scene28.script.txt:7] <对话>
+[原文] "It was Christmas Eve...{n}I received a letter from Erlenmeyer."
+[译文] "那是圣诞夜……{n}我收到了罪幸寄来的一封信。"
+
+[scene28.script.txt:8] <对话>
+[原文] "He promised he would explain{n}everything to me if{n}I came to visit him."
+[译文] "他在信里说，只要我去见他，{n}就把一切{n}都解释清楚。"
+
+[scene28.script.txt:13] <对话>
+[原文] "The gun... the uniform...{n}they were not my idea."
+[译文] "那把枪……那身制服……{n}都不是我的主意。"
+
+[scene28.script.txt:14] <对话>
+[原文] "I received them in a package{n}along with the letter. They were part{n}of Erlenmeyer's conditions."
+[译文] "我是在一个包裹里收到它们的，{n}和信放在一起。这些都是{n}罪幸提出的条件。"
+
+[scene28.script.txt:26] <对话>
+[原文] "The whole set-up was a trap!"
+[译文] "整个布局就是个陷阱！"
+
+[scene28.script.txt:27] <对话>
+[原文] "The real killer lured Chambers to{n}Erlenmeyer's cell with a gun, drugged{n}him, and then framed Chambers!"
+[译文] "真凶用枪把述之引到{n}罪幸的牢房，给他下了药，{n}再嫁祸给述之！"
+
+[scene28.script.txt:30] <对话>
+[原文] "My, what an interesting tale!"
+[译文] "哎呀，多有趣的故事啊！"
+
+[scene28.script.txt:31] <对话>
+[原文] "Of course, that's all I'll{n}ever think it is, unless{n}you have some hard proof."
+[译文] "当然，在我看来那{n}不过是个故事罢了，除非{n}你拿得出确凿的证据。"
+
+[scene28.script.txt:33] <对话>
+[原文] "What happened to this letter?"
+[译文] "那封信怎么了？"
+
+[scene28.script.txt:36] <对话>
+[原文] "Well..."
+[译文] "这个嘛……"

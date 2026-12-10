@@ -1,0 +1,87 @@
+#-version-1
+clear
+nt
+pause 120
+"{c090}{center}{type}9月13日 上午10:00{n}地方法院{n}第6法庭"
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"现在开庭审理{n}罪幸绍平的案件。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=normal
+"检方依然准备就绪，{n}审判长。"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"辩方准备完毕，{n}审判长。"
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"昨天，辩方出于某些原因，{n}将主张从无罪改为了精神失常。"
+"检方提交的决定性证据。"
+"{ewarning}雪见律师，请解释一下{n}辩方为何突然改变主张。"
+bg aj/defenseseat
+fg dbench
+char Snow e=normal
+"好的，审判长。我的委托人绍平罪幸，{n}被捕后接受了多位各自领域内"
+"德高望重的精神科医生的检查。"
+"多数医生得出的结论是，他{n}患有精神病，也就是说，他已脱离现实，"
+"症状一应俱全：{n}幻觉、妄想，{n}还有语无伦次。"
+"他昨天的证词，不过是{n}进一步印证了这一诊断。"
+char Snow e=normal
+"因此可以确定，{n}罪幸分不清{n}现实与虚幻，"
+"因此，他无法{n}为自己的行为负责。{p25}{next}"
+fg ObjectionAnimPoole
+pause 5 script
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"审判长，雪见律师提交的{n}证据已经过时了。"
+"就在昨天，同一批精神科医生{n}应邀进行了{n}多项测试。"
+"这些测试的目的是{n}确定罪幸能否{n}分清"
+"哪些事他做过，哪些事他没做过。"
+"测验结果{n}记录在他最新的{n}心理鉴定报告中。"
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"法庭接受该报告{n}作为证据。"
+nt
+"{sfx/evidence.wav}{c099}心理鉴定报告已收录{n}至法庭档案。"
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"专家们虽然确认了{n}罪幸确实患有精神疾病，"
+"但测验反复表明，{n}他完全具备自主决策的{n}行为能力，"
+"并且完全清楚自己在做什么。{n}因此，应该由罪幸绍平{n}本人，而非他的精神状况，"
+"理应为自己的{n}罪行承担责任。"
+"罪幸清楚自己在做什么，{n}这些令人发指的罪行{n}必须由他负全责。"
+"所以，他必须{n}以死谢罪。"
+bg aj/judgeseat
+char Udgey e=normal nametag=Judge
+"嗯，看来这已经{n}铁证如山地{n}证明了罪幸的罪行，"
+"同时也让基于精神障碍的{n}无罪辩护{n}彻底站不住脚了。{p25}{next}"
+mus
+fg ObjectionAnimSnow
+pause 5 script
+bg aj/defenseseat
+fg dbench
+char Snow e=objection-pointing
+"审判长，我对这份证据的{n}{f}有效性提出异议。"
+"我有理由相信，{n}检方提交的这份心理侧写，{n}根本就是{f}伪造的！"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+bg aj/prosecutionseat
+fg pbench
+char poole e=serious
+"{sfx/sfx general/sfx-shock2.wav}{f}{s}什么！？"
+bg aj/judgeseat
+char Udgey e=surprised nametag=Judge
+"{sfx/sfx general/sfx-shock2.wav}{f}{s}什么！？{sfx/jury.ogg}"
+bg aj/defenseseat
+fg dbench
+char Snow e=objection
+"辩方请求中止{n}本案审理，{n}以便展开调查。"
+"这份档案究竟是怎么弄到手的。"
+bg black fade
+
+script scene62

@@ -1,0 +1,91 @@
+================================================================================
+# 文件：scene59.examine.txt（中英对照，共 22 条）
+================================================================================
+
+[scene59.examine.txt:13] <对话>
+[原文] "Let's see here. Well, there{n}aren't any other copies of{n}HT5 over here."
+[译文] "我看看。嗯，这里{n}没有其他HT5的副本了。"
+
+[scene59.examine.txt:15] <对话>
+[原文] "What's this? D...{p20} L...{p25} 6?{n}Check this file out, Apollo."
+[译文] "这是什么？D……{p20} L……{p25} 6号事件？{n}法介，你看看这份卷宗。"
+
+[scene59.examine.txt:17] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene59.examine.txt:20] <对话>
+[原文] "Wait a sec...{p40} {sfx/Shing.ogg}{f}Hold it right{n}there! Hands where I can see em!"
+[译文] "等等……{p40} {sfx/Shing.ogg}{f}不许动！{n}把手举起来，放到我看得见的地方！"
+
+[scene59.examine.txt:22] <对话>
+[原文] "{s}{sfx/shock.ogg}Oh, my word! {eembarrassed-outofcourt}{sfx/sfx general/sfx-whoops.wav}Whoops, now I've{n}dropped my papers."
+[译文] "{s}{sfx/shock.ogg}噢，天哪！{eembarrassed-outofcourt}{sfx/sfx general/sfx-whoops.wav}哎呀，我的文件{n}全掉地上了。"
+
+[scene59.examine.txt:24] <对话>
+[原文] "Oh, sorry, Mr. Strings. I thought{n}you were going to pull a weapon{n}on me, for some reason."
+[译文] "噢，抱歉，高旋草先生。不知怎么的，{n}我还以为你要掏武器呢。"
+
+[scene59.examine.txt:26] <对话>
+[原文] "Why on Earth would you think{n}something like that?"
+[译文] "你到底为什么会{n}这么想？"
+
+[scene59.examine.txt:27] <对话>
+[原文] "It will take hours for me to{n}resort these important trial{n}documents by case number!"
+[译文] "我又得花好几个小时，{n}才能把这些重要的审判文件{n}按案件编号重新整理好！"
+
+[scene59.examine.txt:29] <对话>
+[原文] "Sorry, my bad. {c099}(He can't get his{n}secretary to do that?)"
+[译文] "抱歉，是我的错。{c099}（这种事不能交给他的{n}秘书去做吗？）"
+
+[scene59.examine.txt:36] <对话>
+[原文] "Look at all of these files. With{n}all of these old cases...{p40} don't{n}you think it's"
+[译文] "看看这些卷宗。这么多{n}旧案摆在这儿……{p40}你不觉得有这种"
+
+[scene59.examine.txt:37] <对话>
+[原文] "possible that those who were{n}convicted were innocent, and the real{n}culprit is still on the loose?"
+[译文] "可能吗？有些被定罪的人其实是无辜的，{n}真凶却还逍遥法外？"
+
+[scene59.examine.txt:38] <对话>
+[原文] "Who would ever know? All it{n}takes is one little mistake. Doesn't{n}that frighten you, Apollo?"
+[译文] "谁说得准呢？只要{n}犯一个小错就够了。难道{n}你不觉得害怕吗，法介？"
+
+[scene59.examine.txt:40] <对话>
+[原文] "Uh, yeah...{p40} definitely."
+[译文] "呃，是啊……{p40}确实挺吓人的。"
+
+[scene59.examine.txt:46] <对话>
+[原文] "I wonder why all of these files{n}are behind this glass, while the{n}rest are out on the shelves."
+[译文] "我有点好奇，为什么这些卷宗{n}都放在玻璃柜里，而{n}其他的却摆在架子上。"
+
+[scene59.examine.txt:47] <对话>
+[原文] "Is there something special{n}about them?"
+[译文] "它们有什么特别的吗？"
+
+[scene59.examine.txt:49] <对话>
+[原文] "Let's take a look...{p40} Come{n}on, open! Why can't I open it?"
+[译文] "我看看……{p40}拜托，{n}开啊！怎么打不开？"
+
+[scene59.examine.txt:51] <对话>
+[原文] "Oh, um...{p40} the files that you{n}see are merely an illusion!"
+[译文] "噢，那个……{p40}你们看到的这些{n}卷宗只是幻觉！"
+
+[scene59.examine.txt:53] <对话>
+[原文] "What?"
+[译文] "啥？"
+
+[scene59.examine.txt:55] <对话>
+[原文] "Those files are, er... top secret.{n}Just pretend they aren't there."
+[译文] "这些卷宗是，呃……最高机密。{n}就当它们不存在吧。"
+
+[scene59.examine.txt:56] <对话>
+[原文] "Carry on people, nothing{n}to see here."
+[译文] "大家继续工作吧，这儿没什么{n}好看的。"
+
+[scene59.examine.txt:58] <对话>
+[原文] "{c099}(I wonder what's in those files{n}that he doesn't want us to see.{n}I can only imagine...)"
+[译文] "{c099}（不知道那些卷宗里有什么，{n}他居然不想让我们看到。{n}只能靠猜了……）"
+
+[scene59.examine.txt:64] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

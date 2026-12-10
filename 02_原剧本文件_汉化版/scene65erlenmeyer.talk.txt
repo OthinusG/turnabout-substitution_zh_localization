@@ -1,0 +1,293 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+# TALK MENU
+list scene65erlenmeyertalk1
+li 为你辩护？
+
+flag WhatHappened65 WhatHappened
+label scene65erlenmeyertalk2
+
+flag DefenseRequest65 DefenseRequest
+label scene65erlenmeyertalk3
+
+showlist
+menu scene65erlenmeyer
+
+label WhatHappened
+li 发生什么了？
+goto scene65erlenmeyertalk2
+
+label DefenseRequest
+li 辩护方的要求
+goto scene65erlenmeyertalk3
+
+showlist
+menu scene65erlenmeyer
+#END TALK MENU
+
+
+#TALK DEFEND YOU
+label 为你辩护?
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer e=sad
+"求你了，救救我……替我辩护吧。"
+char apollo hide
+"……你到底有没有杀害{n}述之审判长？"
+delete name=window
+char Rhea e=mad
+"！{emad}法介，你明明说过不会{n}替他辩护的！"
+char apollo hide
+"回答我，罪幸先生。"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+"……{c900}我{c}不知道。"
+delete name=window
+char Rhea e=mad
+"骗、骗子！！就是你干的，对吧？！{emad}先{n}夺走了我哥哥，现在{n}又夺走了审判长！"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer e=squinting
+"{f}安挞番……{f}安挞番。"
+delete name=window
+char Rhea
+"*倒抽一口凉气！*"
+char apollo hide
+"罪幸，拜托……告诉我{n}到底发生了什么。"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+"……好吧。"
+delete name=window
+char Rhea e=sad
+"小、小王！真不敢相信，你{n}居然在考虑替他辩护！"
+char apollo hide
+"我只是想听听他{n}怎么说，安挞番！"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+setflag WhatHappened65
+goto top
+
+
+#TALK WHAT HAPPENED?
+label 发生什么了?
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+char apollo hide
+"那么，昨晚发生了什么？"
+char erlenmeyer
+"我拿着勺子踏上旅途……{n}前往伟大的未知……"
+char apollo hide
+"{sfx\Smack.ogg}{f}你这说的什么胡话！{n}我不会再问第二遍：{n}到底发生了什么？"
+"如果你想让我为你辩护，{n}你就得告诉我！"
+char erlenmeyer e=rage
+"勺子！一场史诗般的旅程！{n}我变成了一道菜！"
+char apollo hide
+"你反正是要回监狱的，{n}要是你不说，{n}下场只会更惨！"
+char erlenmeyer e=sad
+"……我……不知道。"
+char apollo hide
+"{c099}（他之前也是这么说的……）{c}{n}拜托了，无论如何{n}尽可能多告诉我一些吧。"
+delete name=window
+char Rhea e=mad
+"没用的，小王。就是他干的。{n}他说的每一句话都是谎言。"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer e=sad
+"……我在和我的小白鼠玩……{n}然后我睡着了。"
+char apollo hide
+"然后呢……？"
+char erlenmeyer
+"等我醒过来，人已经被抓了。"
+char apollo hide
+"然后呢……？"
+char erlenmeyer e=squinting
+"……再然后{sfx\oops.wav}{enormal}你们就来了。"
+char apollo hide
+"……你睡着的时候{n}在哪儿？"
+char erlenmeyer e=squinting
+pause 200 script
+char apollo hide
+"那醒过来的时候呢？"
+char erlenmeyer
+"森之遗骸……一座{c900}{sfx\Key.ogg}墓园{c}。"
+char apollo hide
+"！{c099}（那里很可能就是{n}案发现场！）{c}是哪一座？"
+char erlenmeyer e=squinting
+"我说了：森之遗骸。"
+char apollo hide #MC: This sorta needs to be changed. Honestly, who has heard the word sylvan before?
+"……啊，我没听懂……是{n}在一片烧焦的森林里{n}还是什么地方？"
+delete name=window
+char Rhea
+"……我实在不想帮{n}你们两个，不过他指的可能是{n}{c900}森骨墓园{c}。"
+"……我在那儿也有好几个墓位。"
+char apollo hide
+"啊！这就说得通了！{n}你是在那儿醒来的？"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+"对，我说过了！我不记得{n}自己去过那里……但我出来时{n}看到了名字。"
+char apollo hide
+"{c099}（……和述之审判长{n}的情况一模一样。）"
+"{c099}（他什么都不记得了，还说{n}案发时他失去了意识。）"
+"{c099}（虽然不想承认，但{n}他说的可能是真的……）"
+"{c099}（没有更多证据和信息的话，{n}确实无法判断。）"
+"{c099}（因为之前的杀人案，{n}很容易就认为他是有罪的……）"
+"{c099}（但我的很多委托人{n}也都容易被认为有罪。）"
+setflag DefenseRequest65
+goto top
+
+#TALK 3 DEFENSE REQUEST
+label 辩护方的要求
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+char apollo hide
+"{c099}（哦……他在写什么……）"
+char erlenmeyer
+"那么……你会为我辩护吗？{n}这是我的辩护申请……"
+char apollo hide
+"这个嘛……"
+delete name=window
+char Rhea e=mad
+"当然不行{f}！把它给我……{n}你怎么能接受这个，小王！"
+char apollo hide
+"……这不只是声誉问题，安挞番。{n}如果他真的有罪……"
+"要是替他辩护，我{n}没法原谅自己。"
+"可万一他说的其实是{n}实话呢？"
+char Rhea e=mad
+"不可能！他{sfx\Smack.ogg}一定在撒谎！"
+char apollo hide
+"他可能已经承认了{n}神秘胸像杀人案……{n}但不是这一起。"
+char Rhea e=mad
+"{sfx\Slash.ogg}{f}你真觉得像他这样的{n}连环杀手会说真话？"
+char apollo hide
+"听我说，安挞番……{n}他不可能是在试图{n}操纵我们。"
+"他真的不知道发生了什么……{n}他被人打昏，然后遭了陷害，"
+"跟法官一个样！"
+char Rhea e=mad name=Rhea
+"全是演的，小王！{n}你怎么就看不出来？"
+"我……真不敢相信你居然{n}在考虑替他辩护！"
+delete Rhea
+char ??? hide
+"绍平！"
+charfisher
+char apollo hide
+"茗、茗柏寺先生？！"
+char fisher nametag=Bob
+"从现在起，叫我罪幸笼徒。{n}嘿，绍平！你还好吗？真{n}没想到还能跟你说上话！"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+"我……还好……谢谢……你来看我。"
+delete name=window
+char fisher nametag=Bob
+"听到你没事就好。{eboastful}现在听好了，新人！{n}你最好给绍平辩护，不然{n}我跟你没完！"
+"他什么都没做！{n}他从来就什么都没做！"
+char apollo hide
+"{c099}（我想我不应该指出{n}这意味着他确实做了什么...）"
+char fisher e=complaining nametag=Bob
+"这整件事都是{n}阴谋！媒体、法官、{n}检察官……"
+"他们全都针对他，可他们根本没有证据！"
+"所以他们才伪造了{n}他的心理档案，{n}你懂吧。"
+char apollo hide
+"呃，这个……"
+char fisher e=complaining nametag=Bob
+"听着！他们放过他一次了……{n}要是这次他被定罪，他们绝不会再放过他。"
+"{enormal}我相信你来这儿，并不是真的{n}想给绍平辩护……"
+"可你是唯一一个当面拒绝过绍平的律师。"
+"因为事实很简单——{n}你来了……{n}你是唯一一个会彻查……"
+"查出真相的人！"
+"{s}{sfx\Smack.ogg}拜托，不要对绍平置之不理!" #MC: Bob and Rob are the same name, y'know.
+char apollo hide
+"{c099}（我……我该怎么办？）"
+"{c099}（首先，高旋草告诉我罪幸是无罪的，{n}接着我又得知他们伪造证据给他定了罪。）"
+"{c099}（现在我也和他谈过了……{n}他看起来不像是那种人。）"
+"{c099}（我得做个决定——要不要相信自己的直觉，{n}接下这个看似毫无胜算的案子？）"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer e=squinting
+char apollo hide
+"{delay2}……{delay1}罪幸绍平。"
+"此刻，我倾向于相信你{n}没有谋杀述之审判长。"
+delete name=window
+mus
+char Rhea e=mad
+"{f}{sfx\Slash.ogg}什么!?" #MC: GOOD TIME TO CHANGE/REMOVE MUSIC???
+char fisher nametag=Bob
+"耶！我就知道你会答应的！"
+char apollo hide
+"但是！我对这案子还一无所知，{n}说不定我的判断会出错。"
+"所以，虽然我暂时同意做你的律师，{n}可一旦我认为你有罪……"
+"……我会立刻放弃这个案子。{n}你还想让我为你辩护吗？"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+"……好的。"
+char apollo hide
+"我会全力以赴，为你争取应得的裁决。"
+delete name=window
+char Rhea e=mad
+"我……我不相信！"
+"{emad}小王，你……你骗了我！"
+"{esad}他应得的判决是有罪！{n}我以为你在乎我！
+char apollo hide
+"安挞番，我——{next}"
+char Rhea e=mad
+"{sfx/Smack.ogg}{s}别找借口！{n}你明明知道接这个案子会伤害我...{n}你还是接了！"#MC: Maybe change to sweat?
+"{esad}{f}我对你来说根本不重要，对吧？"
+char apollo hide
+"不是这样的——{next}"
+char Rhea e=mad
+"{sfx/Bwaaah.ogg}{s}就是！如果我对你有一点重要性，{n}你绝不可能同意为那个……{n}{f}东西辩护！"
+"但我告诉你：最糟糕的不是你在伤害我……"
+"最糟糕的是你在伤害{n}{f}你自己！"
+"你为了一个{f}{sfx\Dunnn.ogg}滥杀无辜的人辩护，{n}是在抛弃自己的原则！"
+char apollo hide
+"但他{f}{sfx/Ding.ogg}是无罪的！{n}我觉得……"
+char Rhea e=mad
+"动动脑子，小王！{n}他明显就是在{s}{sfx\Slash.ogg}说谎！"
+char apollo hide
+"但是……"
+char Rhea e=mad
+"这是你的真心话{n}还是你的野心在说话？"
+char apollo hide
+"安挞番，{n}我只是想做正确的事……"
+char Rhea e=mad name=rheaagain
+"那么我们对"正确"的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
+char nothing fade
+pause 60 script
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer
+char game hide
+nt
+addev awfulrequest
+ev awfulrequest name=awfulrequest x=185
+"{sfx/evidence.wav}{c099}一份奇怪的辩护申请书砸到了安挞番头上。"
+delete name=awfulrequest
+char apollo hide
+"{c099}（什么……？{n}没人会相信这鬼画符是正式文件……）"
+delete name=window
+char fisher nametag=Bob
+"哇，你可真把她惹毛了。"
+char apollo hide
+"{c099}（是啊。因为你们兄弟俩。）"
+"{c099}（……但我早该料到她会有这种反应，{n}明明说过不会为他辩护……）"
+"{c099}（我真的做对了吗？）"
+"{c099}（不、不，{n}我没时间犹豫了！）"
+"{c099}（尤其是在这种案子上！）"
+char Guard hide
+"喂，你们两个该走了。"
+char fisher e=complaining nametag=Bob
+"哎？！为什么啊？！"
+char Guard hide
+"嫌疑人得被带回局里{n}接受讯问。"
+char fisher nametag=Bob
+"……好吧。兄弟，不管怎样，{n}千万别怀疑自己的清白！{n}我和王泥喜律师都相信你！"
+fg detentionfg loops=0 nowait name=window
+char erlenmeyer e=squinting
+"……"
+delete name=window
+char fisher nametag=Bob name=moo
+"回见，菜鸟。"
+"你得全心全意帮我兄弟洗清罪名！"
+delete moo
+char apollo hide
+"好、好的，我会的……"
+"{c099}（犯罪发生在森骨墓园……）"
+"{c099}（这是我唯一的线索了，{n}看来我得去看看……）"
+setflag openScene68
+menu scene65

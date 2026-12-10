@@ -1,0 +1,27 @@
+================================================================================
+# 文件：scene12judge.present.txt（中英对照，共 6 条）
+================================================================================
+
+[scene12judge.present.txt:10] <对话>
+[原文] "Your Honor! What do you think{n}about this evidence?"
+[译文] "审判长！您觉得{n}这个证物怎么样？"
+
+[scene12judge.present.txt:12] <对话>
+[原文] "Uh... I'm not sure I{n}follow you."
+[译文] "呃……我不太明白{n}你的意思。"
+
+[scene12judge.present.txt:14] <对话>
+[原文] "It clearly, er, contradicts the...{n}um... I thought..."
+[译文] "它很明显，呃，和那个……{n}嗯……我是想说……"
+
+[scene12judge.present.txt:16] <对话>
+[原文] "You don't sound very{n}sure, Mr. Justice."
+[译文] "你听起来不太确定啊，{n}王泥喜律师。"
+
+[scene12judge.present.txt:18] <对话>
+[原文] "Objection denied."
+[译文] "异议驳回。"
+
+[scene12judge.present.txt:20] <对话>
+[原文] "{c099}(This never gets old.)"
+[译文] "{c099}（这一套永远都听不腻呢。）"

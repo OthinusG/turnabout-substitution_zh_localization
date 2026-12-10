@@ -1,0 +1,240 @@
+#-version-1
+set _list_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+witness
+mus
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo confident name=dc
+"{sfx/Key.ogg}{f}你声称在半小时后{n}看到了茗柏寺……"
+pause 60 script
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+emo objects name=dc
+"但那是{epointing}{sfx/Dunnn.ogg}{s 20 20}{f}{c900}不可能的{c}！"
+scrollwitness
+emo yank name=wc
+"{sfx/Slash.ogg}{s 20 20}啊啊啊啊啊！！！！{p20}{next}"
+scrolldefense
+emo document name=dc
+"你看，茗柏寺先生向我们{n}作证说，{econfident}他{n}被击昏了！"
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"在你声称遇见{n}茗柏寺先生的时候，{n}他正{sfx/Shing.ogg}{f}{s 10 10}昏睡着！"
+judge
+emo shocked name=jc
+"您说得对！这{n}到底意味着什么？"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"您忽略了一个重要的{n}事实。茗柏寺的证词与{n}原灰的{sfx/Key.ogg}{f}{c900}证词{c}相互矛盾。"
+"这只是两人各执一词，{n}{sfx/Dunnn.ogg}{s 10 10}并非证词与证据之间的矛盾！"
+judge
+emo thinking name=jc
+"既然如此……那{n}究竟谁说的是实话？"
+label question
+list whoistellingthetruth
+li 茗柏寺
+li 原灰进
+li 两者都是
+showlist
+label 茗柏寺
+defense
+emo handsondesk name=dc
+"肯定是茗柏寺！毕竟他被发现时{n}正昏迷不醒。"
+scrollwitness
+emo sad name=wc
+"不——{sfx/Smack.ogg}{s 10 10}不！我说的{n}{f}全是实话，我发誓！"
+scrollprosecutor
+"其实双方都没有确凿的证据，{n}但这引出了一个{n}关键问题……"
+"{sfx/Ding.ogg}{f}{c900}那{c}原灰为什么要撒谎？"
+scrollwitness
+emo punch name=wc
+"我——我{sfx/Smack.ogg}{s 15 15}根本没有理由啊！"
+scrollprosecutor
+emo serious name=pc
+"唯一的理由就是{n}为了包庇茗柏寺。"
+"可他们又不是朋友，{n}原灰没道理无缘无故{n}说那种话。"
+judge
+"换言之……王泥喜律师{n}说错了？"
+prosecutor
+"没错。"
+judge
+emo serious name=jc
+"请您三思后再作答，{n}王泥喜律师。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"总之，回到{n}眼前的问题上……"
+"他们俩究竟谁说的是实话？"
+goto question
+label 原灰进
+defense
+emo handsondesk name=dc
+"肯定是原灰！{n}他没有撒谎的理由。"
+scrollprosecutor
+"可他被发现时昏迷不醒，所以他{n}说的肯定也是实话。"
+scrolldefense
+emo thinking name=dc
+"{sfx/Ding.ogg}{f}那可不一定。我们根本不知道{n}那是什么时候发生的……"
+emo confident name=dc
+"他可能杀了人，{n}然后回到牢房里{n}倒头就睡。"
+scrollprosecutor
+"如果他只是睡着了，{n}那身上的{sfx/Key.ogg}{f}{c900}瘀伤{c}又怎么解释？"
+defense
+emo sheepish name=dc
+"{sfx/oops.wav}{f}呃……"
+judge
+emo serious name=jc
+"看来在这儿带着瘀伤的，{n}可不止茗柏寺先生一个人啊。{n}"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"那么，请给我们{n}一个真正的答案。"
+goto question
+label 两者都是
+defense
+mus
+emo pointing name=dc
+"{sfx/Shing.ogg}{s 20 20}{c900}他们两个人{c}说的都是实话！"
+judge
+emo serious name=jc
+"……"
+pause 30 script
+"……干脆我现在就给你惩罚，{n}把这事了结了吧。"
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"不，这是{s 5 5}真的！原灰没有理由{n}撒谎，而茗柏寺被发现时{n}确实带着瘀伤、处于昏迷状态！"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"可他们不可能同时{n}都是对的！他们的证词{n}{sfx/Dunnn.ogg}{f}{s 15 15}{c900}相互矛盾{c}！"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+scrolldefense
+emo normal name=dc
+"……{sfx/Key.ogg}{f}其实，有一种情况{n}能让它们并不矛盾。"
+judge
+"{sfx/Smack.ogg}{s 10 10}解释一下，王泥喜律师！"
+label question2
+list contradictionexplanation
+li 茗柏寺有两个人
+li 原灰进产生了幻觉
+li 原灰进看到的是另一个人
+showlist
+label 茗柏寺有两个人
+script scene41
+label 原灰进产生了幻觉
+defense
+emo pointing name=dc
+"原灰是{sfx/Shing.ogg}{f}{s 5 5}产生了幻觉！{n}他只是{sfx/Key.ogg}{f}{c900}以为{c}自己看到了茗柏寺！"
+prosecutor
+"……那{sfx/Ding.ogg}{f}你为什么会这么想？"
+defense
+emo sheepish name=dc
+"呃……这很{sfx/Key.ogg}{s 5 5}说得通，不是吗？"
+scrollprosecutor
+"我想是吧……{n}只不过没有理由相信原灰{n}产生了幻觉。"
+"他没服用过任何药物，{n}也没有产生幻觉的病史。{n}此外也没有其他证据。"
+judge
+"听起来证人{n}可能并没有产生幻觉。"
+prosecutor
+emo serious name=pc
+"那是因为他可能真的没有……"
+defense
+emo sweats name=dc
+"{sfx/oops.wav}{s 5 5}呃……"
+judge
+emo sarcastic name=jc
+"别担心，王泥喜律师。{n}这次可不是幻觉。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"矛盾还是{n}没解决……"
+defense
+emo handsondesk name=dc
+"{sfx/Ding.ogg}{f}{s 5 5}让我再试一次！"
+goto question2
+label 原灰进看到的是另一个人
+defense
+emo pointing name=dc
+"原灰{f}一定是{f}看到了{n}{sfx/Shing.ogg}{f}{s 10 10}别人！"
+judge
+"嗯……这样的话，矛盾就{n}迎刃而解了。"
+witness
+emo thoughtful name=wc
+"可我{sfx/Key.ogg}{f}真没看到别人啊，长官！"
+scrolldefense
+emo normal name=dc
+"你凭什么这么肯定？"
+scrollwitness
+"呃，我是近距离看到他的，{n}不是远远地看。"
+"再说，茗柏寺长什么样我清楚得很，{n}天天都能见着。"
+scrollprosecutor
+"也就是说，你不可能{n}把看到的人{n}错认成茗柏寺。"
+scrollwitness
+emo punch name=wc
+"{sfx/Smack.ogg}{s 10 10}没错，女士！"
+scrollprosecutor
+"看来你的理论{n}站不住脚了，{n}王泥喜律师。"
+judge
+emo sarcastic name=jc
+"而且这次惩罚你也{n}逃不掉！"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+defense
+emo sweats name=dc
+"至少再给我一次机会{n}解释这个矛盾……"
+judge
+"好吧。"
+goto question2
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,195 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+defense
+char apollo
+"{enormal-nobrac}12月26日凌晨1点，{n}罪幸绍平的牢房里……{p30}"
+"罪幸绍平和述之{n}面对面站着，{n}这一点我们都很清楚。"
+"如果罪幸绍平真想杀述之，"
+"{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}他三天前就该动手了，{n}那时候机会多好啊！"
+prosecutor
+char poole
+"不一定。"
+"未必。两天前，罪幸绍平和述之{n}在同一时间、同一地点独处，"
+"结果其中一个人死了……{p30}{n}{sfx /Key.ogg}{f}这回可是真死了。"
+"{sfx /Ding.ogg}{f}那他为什么会被杀？"
+"{s 8 8}总得有个理由吧！"
+defense
+char apollo
+"{ehandsondesk-nobrac}{c099}（……{p30}她说得对。述之被杀{n}肯定有原因，"
+"{c099}（尤其如果罪幸绍平才是{f}原本的目标，{n}而述之只是{f}碰巧出现在那里的话……"
+"{c099}（……{p30}可我想不出是什么原因！）"
+helper
+char Rhea e=aide
+"{sfx /Ding.ogg}{f}喂，法介。"
+"你知道我为什么总把{n}{f}草莓味口香糖和{f}柠檬味口香糖{n}放在同一个盒子里吗？"
+char apollo hide
+"呃……{sfx /Ding.ogg}{f}因为你{n}很奇怪？"
+helper
+char Rhea e=aide
+"{sfx /Smack.ogg}{s}因为我想尝遍口香糖世界的{n}两面，想看到全局！"
+"回想一下你了解的所有关于{n}罪幸绍平和述之的事……{p40}真相{n}自然就清楚了。"
+defense
+char apollo 
+"{ehandsondesk-nobrac}{p40}……{sfx /Ding.ogg}{f}原来如此！{n}{enormal-nobrac}直秤女士，您以为这就能难倒我，{n}是吧？"
+"{econfident-nobrac}但您{s 5 5}没能得逞，因为我现在知道了{n}述之被杀的{f}{s 10 10}真正原因！"
+label figureditout
+list therealreason
+li 正当防卫
+li 意外
+li 述之看到了不该看的东西
+li 述之被误认成了别人
+showlist
+scene16
+label 正当防卫
+defense
+char apollo
+"{ehandsondesk-nobrac}述之{sfx/Slash.ogg}{f}{s 8 8}攻击了被告，{n}被告别无选择，只能{sfx/Slash.ogg}{f}{s 8 8}反击自卫！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}您真这么想？"
+defense
+char apollo
+"{enormal-nobrac}嗯，这只是一个推测……"
+prosecutor
+char poole
+"那我很高兴，您刚刚亲口承认了{n}罪幸绍平是{sfx/Key.ogg}{f}有罪的。"
+"您现在要更改抗辩吗？"
+defense
+char apollo
+"{ehandsondesk(blink)}{c099}（如果我那样做，最好的结果{n}也不过是{s 5 5}减刑！）"
+"{c099}（而且，我{f}根本没有证据证明述之攻击了罪幸绍平……）"
+"{c099}（连凶器之类的都没有。）"
+"{esweats-nobrac}算了，我{s 5 5}坚持“无罪”抗辩。"
+judge
+char G.Strings
+"{enormal}所以您改主意了？"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}不——不是！{enormal-nobrac}{sfx /Ding.ogg}{f}……{p30}我是说，是的。"
+judge
+char G.Strings
+"{esarcastic}别担心。{n}谁都会这样。我{n}甚至不会处罚您！"
+defense
+char apollo
+"{ehandsondesk-nobrac}真——{sfx /Ding.ogg}{f}真的吗？"
+judge
+char G.Strings
+"{enormal}……{p30}{sfx/oops.wav}{f}不，我改主意了。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那么，述之为什么被杀？"
+goto figureditout
+label 意外
+defense
+char apollo
+"{epointing-nobrac}{sfx /Shing.ogg}{f}述之不是被谋杀的！{n}他是{sfx/Slash.ogg}{f}{s 8 8}意外{c}死的！"
+prosecutor
+char poole
+"{sfx Key.ogg}{f}意外？"
+"这话说得太在理了。"
+"所以有人{f}“不小心”把述之撞上了车，"
+"{f}又“不小心”上了车，然后{n}{f}“不小心”挂了挡，接着{n}{f}“不小心”从他身上碾了过去？"
+defense
+char apollo 
+"{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}我都说了他不是被谋杀的！"
+prosecutor
+char poole
+"……{p30}{f}对。"
+"毕竟现在的车压根不懂{n}{f}什么叫“听话”。"
+defense
+char apollo
+"{esweats-nobrac(blink)}{c099}（……{p30}{sfx/oops.wav}{f}说真的，我到底在想什么啊？）"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}好——好吧，也许不全是{n}意外……"
+judge
+char G.Strings
+"{enormal}所以您改主意了？"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}不——不是！{enormal-nobrac}{sfx /Ding.ogg}{f}……{p30}我是说，是的。"
+judge
+char G.Strings
+"{esarcastic}别担心。{n}谁都会这样。我{n}甚至不会处罚您！"
+defense
+char apollo
+"{ehandsondesk-nobrac}真——{sfx /Ding.ogg}{f}真的吗？"
+judge
+char G.Strings
+"{enormal}……{p30}{sfx/oops.wav}{f}不，我改主意了。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那么，述之为什么被杀？"
+goto figureditout
+label 述之被误认成别人
+defense
+char apollo
+"{epointing}{sfx /Shing.ogg}{f}述之被杀，是因为{sfx/Dunnn.ogg}{f}{s 8 8}他被误认成别人了！"
+"{ethinking-nobrac}当时天那么黑，他很可能{n}被误认成……比如说……"
+judge
+char G.Strings
+"{eserious}{sfx /Smack.ogg}{s}圣诞老人？！"
+defense
+char apollo
+"{esweats-nobrac}……{p30}{f}不是。我本来想说{n}他{sfx/Key.ogg}{f}弟弟卓佳。"
+prosecutor
+char poole
+"他正好死了{f}一年。"
+"罪幸绍平应该清楚这一点，{n}毕竟卓佳就是他杀的。"
+defense
+char apollo
+"{ehandsondesk-nobrac}{s 8 8}没错！他在墓地里，{n}撞见了其中一个受害者的鬼魂……"
+"{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}他吓得魂飞魄散，{n}拼了命想甩掉它！"
+judge
+char G.Strings
+"{enormal}想象力加分，{n}正义小弟。"
+"{eserious}……{p30}我是说，最{n}{s 8 8}糟糕的那种意义上。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那述之真正的死因到底是什么？"
+goto figureditout
+label 述之看到了不该看的
+script scene97
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

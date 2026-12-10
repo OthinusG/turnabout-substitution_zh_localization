@@ -1,0 +1,307 @@
+================================================================================
+# 文件：scene96.script.txt（中英对照，共 76 条）
+================================================================================
+
+[scene96.script.txt:14] <对话>
+[原文] "{defense}{enormal-nobrac}On the morning of December 26,{n}at 1 AM, in Erlenmeyer's cell...{p30}"
+[译文] "{enormal-nobrac}12月26日凌晨1点，{n}罪幸绍平的牢房里……{p30}"
+
+[scene96.script.txt:15] <对话>
+[原文] "Erlenmeyer and Chambers stood{n}{f}face to face, as we all{n}know very well."
+[译文] "罪幸绍平和述之{n}面对面站着，{n}这一点我们都很清楚。"
+
+[scene96.script.txt:16] <对话>
+[原文] "If Erlenmeyer truly wanted{n}to kill Chambers,"
+[译文] "如果罪幸绍平真想杀述之，"
+
+[scene96.script.txt:17] <对话>
+[原文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}he would've done so three days{n}ago, when the had the perfect{n}opportunity!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}他三天前就该动手了，{n}那时候机会多好啊！"
+
+[scene96.script.txt:20] <对话>
+[原文] "{prosecutor}Not necessarily."
+[译文] "不一定。"
+
+[scene96.script.txt:21] <对话>
+[原文] "Two nights ago Erlenmeyer{n}and Chambers were alone{n}at the same time and place,"
+[译文] "未必。两天前，罪幸绍平和述之{n}在同一时间、同一地点独处，"
+
+[scene96.script.txt:22] <对话>
+[原文] "and one of them wound up dead...{p30}{n}{sfx /Key.ogg}{f}for real, this time."
+[译文] "结果其中一个人死了……{p30}{n}{sfx /Key.ogg}{f}这回可是真死了。"
+
+[scene96.script.txt:23] <对话>
+[原文] "{sfx /Ding.ogg}{f}So why was he killed?"
+[译文] "{sfx /Ding.ogg}{f}那他为什么会被杀？"
+
+[scene96.script.txt:24] <对话>
+[原文] "There {s 8 8}had to be a reason!"
+[译文] "{s 8 8}总得有个理由吧！"
+
+[scene96.script.txt:27] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{c099}(...{p30}She's right. There has to be a{n}reason Judge was killed,"
+[译文] "{ehandsondesk-nobrac}{c099}（……{p30}她说得对。述之被杀{n}肯定有原因，"
+
+[scene96.script.txt:28] <对话>
+[原文] "{c099}(especially if Erlenmeyer{n}was the intended {f}victim{n}and Judge was there by {f}accident..."
+[译文] "{c099}（尤其如果罪幸绍平才是{f}原本的目标，{n}而述之只是{f}碰巧出现在那里的话……"
+
+[scene96.script.txt:29] <对话>
+[原文] "{c099}(...{p30}but I have no idea what it was!)"
+[译文] "{c099}（……{p30}可我想不出是什么原因！）"
+
+[scene96.script.txt:32] <对话>
+[原文] "{helper}{sfx /Ding.ogg}{f}Hey, Polly."
+[译文] "{sfx /Ding.ogg}{f}喂，法介。"
+
+[scene96.script.txt:33] <对话>
+[原文] "Do you know why I always put{n}{f}strawberry chewing gum and {f}lemon{n}chewing gum in the same box?"
+[译文] "你知道我为什么总把{n}{f}草莓味口香糖和{f}柠檬味口香糖{n}放在同一个盒子里吗？"
+
+[scene96.script.txt:35] <对话>
+[原文] "Uh...{sfx /Ding.ogg}{f} because you're{n}weird?"
+[译文] "呃……{sfx /Ding.ogg}{f}因为你{n}很奇怪？"
+
+[scene96.script.txt:38] <对话>
+[原文] "{helper}{sfx /Smack.ogg}{s}Because I want to experience both{n}sides of that chewing gum world,{n}because I want to see the big picture!"
+[译文] "{sfx /Smack.ogg}{s}因为我想尝遍口香糖世界的{n}两面，想看到全局！"
+
+[scene96.script.txt:39] <对话>
+[原文] "Recall everything you know about{n}Erlenmeyer and about Judge...{p40} and{n}the truth will become clear."
+[译文] "回想一下你了解的所有关于{n}罪幸绍平和述之的事……{p40}真相{n}自然就清楚了。"
+
+[scene96.script.txt:42] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{p40}...{sfx /Ding.ogg}{f}Of course!{n}{enormal-nobrac}Mrs. Poole, you thought you had me,{n}didn't you?"
+[译文] "{ehandsondesk-nobrac}{p40}……{sfx /Ding.ogg}{f}原来如此！{n}{enormal-nobrac}直秤女士，您以为这就能难倒我，{n}是吧？"
+
+[scene96.script.txt:43] <对话>
+[原文] "{econfident-nobrac}Well you {s 5 5}don't, since I now know{n}the {f}{s 10 10}real reason for Chambers'{n}murder!"
+[译文] "{econfident-nobrac}但您{s 5 5}没能得逞，因为我现在知道了{n}述之被杀的{f}{s 10 10}真正原因！"
+
+[scene96.script.txt:46] <选项·无result同步原标签>
+[原文] li Self-defense
+[译文] li 正当防卫
+
+[scene96.script.txt:47] <选项·无result同步原标签>
+[原文] li Accident
+[译文] li 意外
+
+[scene96.script.txt:48] <选项·无result同步原标签>
+[原文] li Chb. saw sthg he shouldn't have
+[译文] li 述之看到了不该看的东西
+
+[scene96.script.txt:49] <选项·无result同步原标签>
+[原文] li Chb. mistaken fr smn else
+[译文] li 述之被误认成了别人
+
+[scene96.script.txt:55] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}Chambers {sfx/Slash.ogg}{f}{s 8 8}attacked the defendant,{n}who had no choice but to {sfx/Slash.ogg}{f}{s 8 8}strike{n}back in self-defense!"
+[译文] "{ehandsondesk-nobrac}述之{sfx/Slash.ogg}{f}{s 8 8}攻击了被告，{n}被告别无选择，只能{sfx/Slash.ogg}{f}{s 8 8}反击自卫！"
+
+[scene96.script.txt:58] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}{f}You really think so?"
+[译文] "{sfx /Ding.ogg}{f}您真这么想？"
+
+[scene96.script.txt:61] <对话>
+[原文] "{defense}{enormal-nobrac}Well, it's just a theory..."
+[译文] "{enormal-nobrac}嗯，这只是一个推测……"
+
+[scene96.script.txt:64] <对话>
+[原文] "{prosecutor}Then I'm glad you just admitted{n}that Erlenmeyer is {sfx/Key.ogg}{f}guilty."
+[译文] "那我很高兴，您刚刚亲口承认了{n}罪幸绍平是{sfx/Key.ogg}{f}有罪的。"
+
+[scene96.script.txt:65] <对话>
+[原文] "Are you going to change{n}your plea now?"
+[译文] "您现在要更改抗辩吗？"
+
+[scene96.script.txt:68] <对话>
+[原文] "{defense}{ehandsondesk(blink)}{c099}(If I do that, the best{n}scenario is just a {s 5 5}reduced{n}sentence!)"
+[译文] "{ehandsondesk(blink)}{c099}（如果我那样做，最好的结果{n}也不过是{s 5 5}减刑！）"
+
+[scene96.script.txt:69] <对话>
+[原文] "{c099}(Plus, I have {f}no proof that Judge attacked Erlenmeyer...)"
+[译文] "{c099}（而且，我{f}根本没有证据证明述之攻击了罪幸绍平……）"
+
+[scene96.script.txt:70] <对话>
+[原文] "{c099}(There wasn't a weapon or anything.)"
+[译文] "{c099}（连凶器之类的都没有。）"
+
+[scene96.script.txt:71] <对话>
+[原文] "{esweats-nobrac}Never mind, I'm {s 5 5}standing{n}by my plea of "Not Guilty.""
+[译文] "{esweats-nobrac}算了，我{s 5 5}坚持“无罪”抗辩。"
+
+[scene96.script.txt:74] <对话>
+[原文] "{judge}{enormal}So you've changed{n}your mind?"
+[译文] "{enormal}所以您改主意了？"
+
+[scene96.script.txt:77] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}N-No! {enormal-nobrac}{sfx /Ding.ogg}{f}...{p30}I mean, yes."
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}不——不是！{enormal-nobrac}{sfx /Ding.ogg}{f}……{p30}我是说，是的。"
+
+[scene96.script.txt:80] <对话>
+[原文] "{judge}{esarcastic}Don't worry about it.{n}It happens to all of us. I{n}won't even give you a penalty!"
+[译文] "{esarcastic}别担心。{n}谁都会这样。我{n}甚至不会处罚您！"
+
+[scene96.script.txt:83] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}R-{sfx /Ding.ogg}{f}Really?"
+[译文] "{ehandsondesk-nobrac}真——{sfx /Ding.ogg}{f}真的吗？"
+
+[scene96.script.txt:86] <对话>
+[原文] "{judge}{enormal}...{p30}{sfx/oops.wav}{f}No, I changed my mind."
+[译文] "{enormal}……{p30}{sfx/oops.wav}{f}不，我改主意了。"
+
+[scene96.script.txt:90] <对话>
+[原文] "So why was Chambers{n}killed?"
+[译文] "那么，述之为什么被杀？"
+
+[scene96.script.txt:95] <对话>
+[原文] "{defense}{epointing-nobrac}{sfx /Shing.ogg}{f}Chambers wasn't murdered!{n}He was killed by {sfx/Slash.ogg}{f}{s 8 8}accident!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}述之不是被谋杀的！{n}他是{sfx/Slash.ogg}{f}{s 8 8}意外{c}死的！"
+
+[scene96.script.txt:98] <对话>
+[原文] "{prosecutor}{sfx Key.ogg}{f}By accident?"
+[译文] "{sfx Key.ogg}{f}意外？"
+
+[scene96.script.txt:99] <对话>
+[原文] "Makes perfect sense."
+[译文] "这话说得太在理了。"
+
+[scene96.script.txt:100] <对话>
+[原文] "So someone {f}"accidentally" knocked{n}Chambers against the car, and"
+[译文] "所以有人{f}“不小心”把述之撞上了车，"
+
+[scene96.script.txt:101] <对话>
+[原文] "{f}"accidentally" got into the car, and{n}{f}"accidentally" put it in park, and{n}{f}"accidentally" ran him over?"
+[译文] "{f}又“不小心”上了车，然后{n}{f}“不小心”挂了挡，接着{n}{f}“不小心”从他身上碾了过去？"
+
+[scene96.script.txt:104] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}I said he wasn't murdered!"
+[译文] "{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}我都说了他不是被谋杀的！"
+
+[scene96.script.txt:107] <对话>
+[原文] "{prosecutor}...{p30}{f]Right."
+[译文] "……{p30}{f}对。"
+
+[scene96.script.txt:108] <对话>
+[原文] "Because cars these days just{n}don't know the meaning of{n}{f}"obedience.""
+[译文] "毕竟现在的车压根不懂{n}{f}什么叫“听话”。"
+
+[scene96.script.txt:111] <对话>
+[原文] "{defense}{esweats-nobrac(blink)}{c099}(...{p30}{sfx/oops.wav}{f}Seriously, what was I thinking?)"
+[译文] "{esweats-nobrac(blink)}{c099}（……{p30}{sfx/oops.wav}{f}说真的，我到底在想什么啊？）"
+
+[scene96.script.txt:112] <对话>
+[原文] "{enormal-nobrac}{sfx /Ding.ogg}{f}O-Okay, maybe it{n}wasn't an accident..."
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}好——好吧，也许不全是{n}意外……"
+
+[scene96.script.txt:115] <对话>
+[原文] "{judge}{enormal}So you've changed{n}your mind?"
+[译文] "{enormal}所以您改主意了？"
+
+[scene96.script.txt:118] <对话>
+[原文] "{defense}{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}N-No! {enormal-nobrac}{sfx /Ding.ogg}{f}...{p30}I mean, yes."
+[译文] "{esweats-nobrac}{sfx /Shock.ogg}{f}{s 8 8}不——不是！{enormal-nobrac}{sfx /Ding.ogg}{f}……{p30}我是说，是的。"
+
+[scene96.script.txt:121] <对话>
+[原文] "{judge}{esarcastic}Don't worry about it.{n}It happens to all of us. I{n}won't even give you a penalty!"
+[译文] "{esarcastic}别担心。{n}谁都会这样。我{n}甚至不会处罚您！"
+
+[scene96.script.txt:124] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}R-{sfx /Ding.ogg}{f}Really?"
+[译文] "{ehandsondesk-nobrac}真——{sfx /Ding.ogg}{f}真的吗？"
+
+[scene96.script.txt:127] <对话>
+[原文] "{judge}{enormal}...{p30}{sfx/oops.wav}{f}No, I changed my mind."
+[译文] "{enormal}……{p30}{sfx/oops.wav}{f}不，我改主意了。"
+
+[scene96.script.txt:131] <对话>
+[原文] "So why was Chambers{n}killed?"
+[译文] "那么，述之为什么被杀？"
+
+[scene96.script.txt:136] <对话>
+[原文] "{defense}{epointing}{sfx /Shing.ogg}{f}Chambers was killed because{n}he was {sfx/Dunnn.ogg}{f}{s 8 8}mistaken for someone else!"
+[译文] "{epointing}{sfx /Shing.ogg}{f}述之被杀，是因为{sfx/Dunnn.ogg}{f}{s 8 8}他被误认成别人了！"
+
+[scene96.script.txt:137] <对话>
+[原文] "{ethinking-nobrac}It was dark, so he could{n}be mistaken for someone like..."
+[译文] "{ethinking-nobrac}当时天那么黑，他很可能{n}被误认成……比如说……"
+
+[scene96.script.txt:140] <对话>
+[原文] "{judge}{eserious}{sfx /Smack.ogg}{s}Santa Claus?!"
+[译文] "{eserious}{sfx /Smack.ogg}{s}圣诞老人？！"
+
+[scene96.script.txt:143] <对话>
+[原文] "{defense}{esweats-nobrac}...{p30}{f}No. I was going{n}to say his {sfx/Key.ogg}{f}brother, Arthur{n}Chambers."
+[译文] "{esweats-nobrac}……{p30}{f}不是。我本来想说{n}他{sfx/Key.ogg}{f}弟弟卓佳。"
+
+[scene96.script.txt:146] <对话>
+[原文] "{prosecutor}Who had been {f}dead{n}exactly one year."
+[译文] "他正好死了{f}一年。"
+
+[scene96.script.txt:147] <对话>
+[原文] "And Erlenmeyer would know that,{n}since he is the one who killed him."
+[译文] "罪幸绍平应该清楚这一点，{n}毕竟卓佳就是他杀的。"
+
+[scene96.script.txt:150] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}{s 8 8}Exactly! He was at a{n}graveyard and saw the ghost of{n}one of his victims..."
+[译文] "{ehandsondesk-nobrac}{s 8 8}没错！他在墓地里，{n}撞见了其中一个受害者的鬼魂……"
+
+[scene96.script.txt:151] <对话>
+[原文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}He panicked, and tried{n}to get rid of it by all means!"
+[译文] "{epointing-nobrac}{sfx /Shing.ogg}{f}{s 10 10}他吓得魂飞魄散，{n}拼了命想甩掉它！"
+
+[scene96.script.txt:154] <对话>
+[原文] "{judge}{enormal}You get bonus points{n}for imagination,{n}Mr. Justice."
+[译文] "{enormal}想象力加分，{n}正义小弟。"
+
+[scene96.script.txt:155] <对话>
+[原文] "{eserious}...{p30}And I mean that in the{n}{s 8 8}worst possible way."
+[译文] "{eserious}……{p30}我是说，最{n}{s 8 8}糟糕的那种意义上。"
+
+[scene96.script.txt:159] <对话>
+[原文] "So why was Chambers really{n}killed?"
+[译文] "那述之真正的死因到底是什么？"
+
+[scene96.script.txt:171] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene96.script.txt:172] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene96.script.txt:173] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene96.script.txt:177] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene96.script.txt:180] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene96.script.txt:184] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene96.script.txt:187] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene96.script.txt:188] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene96.script.txt:190] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene96.script.txt:191] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene96.script.txt:192] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

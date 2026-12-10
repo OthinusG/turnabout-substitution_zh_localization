@@ -1,0 +1,11 @@
+================================================================================
+# 文件：scene71.script.txt（中英对照，共 2 条）
+================================================================================
+
+[scene71.script.txt:12] <对话>
+[原文] "{c090}{center}{type}December 28{n}Larry Butz High School"
+[译文] "{c090}{center}{type}12月28日{n}矢张政志高中"
+
+[scene71.script.txt:14] <对话>
+[原文] "{c099}(Ema went ahead to the crime{n}scene... I should follow her!{n}I don't have any time to waste!)"
+[译文] "{c099}(宝月已经先去案发现场了……{n}我得赶紧跟上她！{n}没时间可浪费了！)"

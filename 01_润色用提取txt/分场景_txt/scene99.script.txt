@@ -1,0 +1,279 @@
+================================================================================
+# 文件：scene99.script.txt（中英对照，共 69 条）
+================================================================================
+
+[scene99.script.txt:23] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}Get back here, Rhea.{p30} I {sfx/Key.ogg}{f}mean it."
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}你给我回来，安挞番。{p30}我{sfx/Key.ogg}{f}说真的。"
+
+[scene99.script.txt:26] <对话>
+[原文] "{s 8 8}Mr. Justice, I've already--{p30}{next}"
+[译文] "{s 8 8}正义小弟，我已经——{p30}{next}"
+
+[scene99.script.txt:30] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Give me a chance to explain{n}myself, Your Honor!{p30}{n}{s 10 10}Please!"
+[译文] "{sfx/Smack.ogg}{s 10 10}法官大人，请给我一个解释的机会！{n}{p30}{n}{s 10 10}求您了！"
+
+[scene99.script.txt:34] <对话>
+[原文] "...{p30}{sfx/Ding.ogg}{f}What is it, Apollo?{p30}{n}This had {f}better be good."
+[译文] "……{p30}{sfx/Ding.ogg}{f}什么事，法介？{p30}{n}最好{f}真是要紧事。"
+
+[scene99.script.txt:39] <对话>
+[原文] "It will be, Rhea.{p20} I must say,{n}for such a wonderful {f}liar...{p40}{n}you were pretty {econfident-nobrac}{sfx/Ding.ogg}sloppy today."
+[译文] "一定会是要紧事的，安挞番。{p20} 我说啊，{n}你撒谎这么{f}在行……{p40}{n}今天可真是{econfident-nobrac}{sfx/Ding.ogg}马虎得离谱。"
+
+[scene99.script.txt:43] <对话>
+[原文] "{delay2}..."
+[译文] "{delay2}……"
+
+[scene99.script.txt:46] <对话>
+[原文] "Earlier today, you mentioned{n}putting {f}strawberry and {f}lemon{n}gum in the same box."
+[译文] "今天早些时候，你提到过把{f}草莓味和{f}柠檬味{n}的口香糖装在同一个盒子里。"
+
+[scene99.script.txt:47] <对话>
+[原文] "I didn't give that comment a{n}second thought...{p30} until {s 8 8}{f}now."
+[译文] "我当时没多想……{p30}直到{s 8 8}{f}现在。"
+
+[scene99.script.txt:51] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Chewing gum? You're basing a{n}murder accusation on an off-{n}hand remark about {s 8 8}chewing gum?"
+[译文] "{sfx/Smack.ogg}{s 10 10}口香糖？你就凭一句关于{s 8 8}口香糖的{n}随口一提，就想指控谋杀？"
+
+[scene99.script.txt:57] <对话>
+[原文] "I have right here two pieces of{n}chewing gum found next to the{n}victim's car."
+[译文] "我手上有两块口香糖，是在被害人{n}汽车旁找到的。"
+
+[scene99.script.txt:58] <对话>
+[原文] "One is strawberry-flavored,{n}the other lemon."
+[译文] "一块草莓味，{n}一块柠檬味。"
+
+[scene99.script.txt:61] <对话>
+[原文] "{enormal-nobrac}I believe that matches up {f}exactly{n}with what you said earlier, Rhea."
+[译文] "{enormal-nobrac}这跟你之前说的{n}话{f}完全对得上，安挞番。"
+
+[scene99.script.txt:65] <对话>
+[原文] "...{p30}{sfx/Ding.ogg}{f}So what?{p20}{n}That doesn't prove anything."
+[译文] "……{p30}{sfx/Ding.ogg}{f}那又怎样？{p20}{n}这能证明什么？"
+
+[scene99.script.txt:68] <对话>
+[原文] "We can assume they came from the{n}{f}same box, since they were so close{n}to each other.{p30} {s 8 8}How many people do"
+[译文] "两块糖挨得这么近，{f}可以推断它们来自同一个{n}盒子。{n}{p30} {s 8 8}你觉得有多少人"
+
+[scene99.script.txt:69] <对话>
+[原文] "you think put {sfx/Shing.ogg}{f}{s 10 10}different flavors of{n}chewing gum in the same box, let{n}alone {s 8 8}{f}strawberry and {s 8 8}{f}lemon?"
+[译文] "{sfx/Shing.ogg}{f}{s 10 10}会把不同口味的口香糖{n}放进同一个盒子，{n}更别说是{s 8 8}{f}草莓味和{s 8 8}{f}柠檬味了？"
+
+[scene99.script.txt:72] <对话>
+[原文] "I'd have to say not many."
+[译文] "说实话，会这么干的人可不多。"
+
+[scene99.script.txt:76] <对话>
+[原文] "S-{p20}{sfx/Smack.ogg}{f}{s 8 8}So what?"
+[译文] "所——{p20}{sfx/Smack.ogg}{f}{s 8 8}那又怎样？"
+
+[scene99.script.txt:79] <对话>
+[原文] "Are you really going to {s 10 10}deny{n}that these pieces of gum{n}are {f}yours, Rhea?!"
+[译文] "你该不会真要{s 10 10}否认{n}这些口香糖是{f}你的吧，安挞番？！"
+
+[scene99.script.txt:83] <对话>
+[原文] "...Apollo, {sfx/Key.ogg}{f}when did I ever{n}deny anything like that?"
+[译文] "……法介，{sfx/Key.ogg}{f}我什么时候{n}否认过这种事？"
+
+[scene99.script.txt:87] <对话>
+[原文] "...{p30}{f}Eh?"
+[译文] "……{p30}{f}诶？"
+
+[scene99.script.txt:90] <对话>
+[原文] "I said it didn't prove anything.{p30}{n}I didn't say they weren't mine."
+[译文] "我说了这证明不了任何事。{p30}{n}我可没说这不是我的。"
+
+[scene99.script.txt:94] <对话>
+[原文] "B-{p20}{s 8 8}But if they were yours...{n}that's {s 10 10}{f}basically admitting it!"
+[译文] "可——{p20}{s 8 8}可如果这是你的……{n}那不就等于{s 10 10}{f}承认了吗！"
+
+[scene99.script.txt:97] <对话>
+[原文] "...{p30}{sfx/Key.ogg}{f}Think, Apollo.{p30} I suppose I{n}gave you a bit too much credit."
+[译文] "……{p30}{sfx/Key.ogg}{f}动动脑子，法介。{p30}看来我{n}有点太高估你了。"
+
+[scene99.script.txt:98] <对话>
+[原文] "Remember that {f}card I gave you{n}when we first met?"
+[译文] "还记得咱们第一次见面时{n}我给你的那张{f}名片吗？"
+
+[scene99.script.txt:101] <对话>
+[原文] "Y-{p15}{s 5 5}Yeah, I have it right here..."
+[译文] "嗯——{p15}{s 5 5}嗯，我带着呢……"
+
+[scene99.script.txt:104] <对话>
+[原文] "Would you mind {sfx/Ding.ogg}{f}reading what{n}it says on there?"
+[译文] "你能{sfx/Ding.ogg}{f}读一下{n}上面写的是什么吗？"
+
+[scene99.script.txt:109] <对话>
+[原文] "'Rhea Wits...{p30} {f}Funeral Director.'"
+[译文] "“安挞番·政实……{p30} {f}葬礼负责人。”"
+
+[scene99.script.txt:114] <对话>
+[原文] "That's right: funeral director.{p30}{n}I dropped the gum on one of my{n}many {f}visits to that cemetery."
+[译文] "没错：葬礼负责人。{p30}{n}我是在去那个墓地的{f}很多次{n}探访中的某一次掉的口香糖。"
+
+[scene99.script.txt:115] <对话>
+[原文] "There's nothing more to it."
+[译文] "仅此而已。"
+
+[scene99.script.txt:118] <对话>
+[原文] "{sfx/Ding.ogg}{f}Oh yes, there is."
+[译文] "{sfx/Ding.ogg}{f}哦，不，不止如此。"
+
+[scene99.script.txt:122] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}What kind of game are you playing,{n}Apollo?!"
+[译文] "{sfx/Smack.ogg}{s 10 10}你到底在玩什么把戏，{n}法介？！"
+
+[scene99.script.txt:125] <对话>
+[原文] "It's called {sfx/Key.ogg}{f}'{c900}finding the truth{c}.'"
+[译文] "这叫{sfx/Key.ogg}{f}“{c900}查明真相{c}”。"
+
+[scene99.script.txt:126] <对话>
+[原文] "{c089}(Even with my bracelet gone,{n}I can still tell she's {f}hiding{n}something!)"
+[译文] "{c089}（就算没了手镯，{n}我也能看出她在{f}隐瞒{n}什么！）"
+
+[scene99.script.txt:127] <对话>
+[原文] "You dropped those pieces of gum{n}at the time of the crime...{p30} {n}and {s 8 8}{f}I can prove it!"
+[译文] "那些口香糖是你案发时掉的……{p30} {n}而且{s 8 8}{f}我能证明！"
+
+[scene99.script.txt:140] <对话>
+[原文] "The evidence...{p40} is the {sfx/Key.ogg}{f}weather."
+[译文] "证据……{p40} 就是{sfx/Key.ogg}{f}天气。"
+
+[scene99.script.txt:143] <对话>
+[原文] "What does that mean?"
+[译文] "什么意思？"
+
+[scene99.script.txt:146] <对话>
+[原文] "First you say she's a murderer{n}because of gum, and now because{n}of the weather."
+[译文] "你刚才说因为口香糖她是凶手，{n}现在又说因为天气她是凶手。"
+
+[scene99.script.txt:147] <对话>
+[原文] "{esarcastic}I suppose if she {sfx/Smack.ogg}{s 10 10}sneezes in{n}the next minute, that'll be{n}decisive proof?"
+[译文] "{esarcastic}我猜她要是接下来一分钟内{sfx/Smack.ogg}{s 10 10}打了个喷嚏，{n}那也算决定性证据了？"
+
+[scene99.script.txt:150] <对话>
+[原文] "Let me explain... The pieces of{n}gum were {sfx/Ding.ogg}{c900}covered in snow{c} when I{n}found them, so they were dropped"
+[译文] "让我解释一下……我发现这些口香糖时，{n}它们上面{sfx/Ding.ogg}{c900}覆盖着雪{c}，所以它们是在"
+
+[scene99.script.txt:151] <对话>
+[原文] "{sfx/Key.ogg}{f}{c900}before{c} it stopped snowing.{p30}{n}However, they were not at the{n}bottom of the layer of snow,"
+[译文] "雪停{sfx/Key.ogg}{f}{c900}之前{c}掉的。{p30}{n}然而，它们并不在积雪层的最底部，"
+
+[scene99.script.txt:152] <对话>
+[原文] "meaning they were dropped {sfx/Key.ogg}{f}{c900}after{c}{n}it started snowing!"
+[译文] "这意味着它们是在开始下雪{sfx/Key.ogg}{f}{c900}之后{c}{n}才掉的！"
+
+[scene99.script.txt:156] <对话>
+[原文] "This weather report says it was{n}snowing from {f}12:30 to {f}1:10AM,{n}and hasn't snowed since."
+[译文] "这份天气报告显示，{n}当天凌晨{f}12:30 到 {f}1:10 之间在下雪，{n}之后就没再下过。"
+
+[scene99.script.txt:160] <对话>
+[原文] "This means that the pieces of gum{n}had to be dropped between those{n}times...{p30} the {sfx/Shing.ogg}{f}{s 10 10}{c900}time of the murder{c}!"
+[译文] "这意味着这些口香糖一定是{n}在那段时间之间掉的……{p30} {n}也就是{sfx/Shing.ogg}{f}{s 10 10}{c900}案发时间{c}！"
+
+[scene99.script.txt:161] <对话>
+[原文] "You just admitted that{n}these are yours, Rhea."
+[译文] "你刚刚承认了{n}这些是你的，安挞番。"
+
+[scene99.script.txt:162] <对话>
+[原文] "This can only mean one thing:{p30}{n}you were at the scene of the crime{n}at the time of the crime!"
+[译文] "这只能说明一件事：{p30}{n}你在案发时间{n}出现在了案发现场！"
+
+[scene99.script.txt:163] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}You've been hiding something, and{n}this is it!"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}你一直在隐瞒什么，{n}这就是证据！"
+
+[scene99.script.txt:164] <对话>
+[原文] "{eobjects-nobrac}{p15}{epointing-nobrac}{sfx/Dunnn.ogg}{f}{s 15 15}You were the third person, the{n}one who killed Judge Chambers!"
+[译文] "{eobjects-nobrac}{p15}{epointing-nobrac}{sfx/Dunnn.ogg}{f}{s 15 15}你就是那第三个人，{n}杀害述之审判长的凶手！"
+
+[scene99.script.txt:168] <对话>
+[原文] "{sfx/Shock.ogg}{s 10 10}!!{p30}"
+[译文] "{sfx/Shock.ogg}{s 10 10}!!{p30}"
+
+[scene99.script.txt:169] <对话>
+[原文] "You'd better have a good{n}explanation for this,{n}young lady..."
+[译文] "你最好对此有个合理的解释，{n}这位小姐……"
+
+[scene99.script.txt:174] <对话>
+[原文] "...{p20}{sfx/Ding.ogg}{f}Fine. I admit it."
+[译文] "……{p20}{sfx/Ding.ogg}{f}好吧，我认了。"
+
+[scene99.script.txt:178] <对话>
+[原文] "{sfx/Ding.ogg}!{p30}"
+[译文] "{sfx/Ding.ogg}!{p30}"
+
+[scene99.script.txt:182] <对话>
+[原文] "B-{p15}{s 5 5}But I've been lying to{n}protect you, Apollo, you{n}have to believe me."
+[译文] "可是——{p15}{s 5 5}我撒谎是为了{n}保护你啊，法介，{n}你得相信我。"
+
+[scene99.script.txt:185] <对话>
+[原文] "{c089}(Yeah right.{p20} You're {f}admitting{n}to the crime!)"
+[译文] "{c089}（是啊，说得好听。{p20} 你这是在{f}认罪！）"
+
+[scene99.script.txt:188] <对话>
+[原文] "A {f}third person at the crime scene,{n}Judge being murdered because he{n}{f}saw something...{p30} You've been right"
+[译文] "案发现场的{f}第三个人，{n}法官因为{f}看到了什么{n}而被杀……{p30}你说的很多事"
+
+[scene99.script.txt:189] <对话>
+[原文] "about a lot of things, Apollo.{p30}{n}However, there is one thing{n}you're wrong about."
+[译文] "都没错，法介。{p30}{n}不过有一点{n}你说错了。"
+
+[scene99.script.txt:192] <对话>
+[原文] "And what's that...?"
+[译文] "哪件事……？"
+
+[scene99.script.txt:195] <对话>
+[原文] "You've said several times that{n}Erlenmeyer was the intended{n}victim, but that's not true."
+[译文] "你好几次说罪幸绍平是{n}预定的目标，可事实并非如此。"
+
+[scene99.script.txt:196] <对话>
+[原文] "That night, the intended victim...{n}{p40}{sfx/Ding.ogg}{delay2}{c900}was me{c}."
+[译文] "那天晚上，预定的目标……{n}{p40}{sfx/Ding.ogg}{delay2}{c900}是我{c}。"
+
+[scene99.script.txt:199] <对话>
+[原文] "{sfx/Smack.ogg}{eohshit-nobrac}{p30}{esweats-nobrac}{sfx/Bwaaah.ogg}{s}Whaaaat!?!"
+[译文] "{sfx/Smack.ogg}{eohshit-nobrac}{p30}{esweats-nobrac}{sfx/Bwaaah.ogg}{s}什么——？！"
+
+[scene99.script.txt:203] <对话>
+[原文] "I was just...{p30} too {s 5 5}scared{n}to say anything. I-{p15}{s 8 8}I'm...{p30}{n}sorry, Apollo."
+[译文] "我只是……{p30}太{s 5 5}害怕了{n}所以什么都没说。我——{p15}{s 8 8}我……{p30}{n}对不起，法介。"
+
+[scene99.script.txt:207] <对话>
+[原文] "{c666}If you think I'm going to{n}fall for this, you're{n}stupider than I thought."
+[译文] "{c666}如果你觉得我会相信这种话，{n}那你比我想象的还蠢。"
+
+[scene99.script.txt:211] <对话>
+[原文] "{c666}If you think you can catch me,{n}you're stupider than I thought,{n}and that's saying something."
+[译文] "{c666}如果你觉得你能抓到我，{n}那你比我想象的还蠢，{n}这话可有分量了。"
+
+[scene99.script.txt:215] <对话>
+[原文] "This is certainly a {f}shocking turn{n}of events. {enormal}However, it seems we{n}have a new eyewitness to the"
+[译文] "这可真是{f}惊人的转折。{n}{enormal}不过，看来我们{n}有了一位新的谋杀案目击者……"
+
+[scene99.script.txt:216] <对话>
+[原文] "murder...{n}Ms. Wits, please come up to the{n}witness stand!"
+[译文] "政实女士，{n}请上证人席！"
+
+[scene99.script.txt:225] <对话>
+[原文] "Come on, Apollo.{p20} All that proves{n}is that you have no idea what{n}you're talking about."
+[译文] "得了吧，法介。{p20}这只能证明{n}你根本不知道自己在说什么。"
+
+[scene99.script.txt:228] <对话>
+[原文] "I agree; that evidence proves{n}nothing."
+[译文] "我同意，那份证据{n}什么都证明不了。"
+
+[scene99.script.txt:233] <对话>
+[原文] "I dropped the gum on some random{n}visit.{p20} {f}Why are you making such a{n}big deal about it?"
+[译文] "我只是某次去的时候{n}掉了口香糖而已。{p20}{f}你至于这么大惊小怪吗？"
+
+[scene99.script.txt:236] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Because you didn't!"
+[译文] "{sfx/Smack.ogg}{s 10 10}因为你根本不是那时候掉的！"
+
+[scene99.script.txt:237] <对话>
+[原文] "I {s 8 8}really do have evidence to{n}prove {f}you dropped it at the{n}time of the crime!"
+[译文] "我{s 8 8}确实有证据能证明{f}你是在{n}案发时掉的！"

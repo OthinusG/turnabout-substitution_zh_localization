@@ -1,0 +1,63 @@
+================================================================================
+# 文件：scene109.script.txt（中英对照，共 15 条）
+================================================================================
+
+[scene109.script.txt:13] <对话>
+[原文] "The naked photographs of the{n}victims were, of course, {f}fake."
+[译文] "受害者的那些裸照，{n}当然是{f}伪造的。"
+
+[scene109.script.txt:15] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 10 10}Just like this picture of you{n}and your brother{n}that you showed me!"
+[译文] "{sfx/Shing.ogg}{f}{s 10 10}就像你给我看的那张{n}你和你哥哥的合照一样！"
+
+[scene109.script.txt:16] <对话>
+[原文] "{ethinking-nobrac}{f}{s 8 8}How many people involved in{n}the HT5 case have the technical ability{n}to make these kinds of fakes?"
+[译文] "{ethinking-nobrac}{f}{s 8 8}HT5案件的相关人员里，{n}有几个人有技术能力{n}伪造这种东西？"
+
+[scene109.script.txt:20] <对话>
+[原文] "Well {sfx/Ding.ogg}{f}there's me, for one."
+[译文] "嗯，{sfx/Ding.ogg}{f}算我一个。"
+
+[scene109.script.txt:25] <对话>
+[原文] "{f}But {f}{s 8 8}did you leave something at{n}the crime scene, and know {f}{s 8 8}several{n}details you shouldn't have?"
+[译文] "{f}可是，{f}{s 8 8}你在犯罪现场留下过什么东西吗，{n}还知道{f}{s 8 8}好几个{n}你本不该知道的细节？"
+
+[scene109.script.txt:29] <对话>
+[原文] "N-{p15}{s 5 5}No...{p20} But you still do make{n}{f}strange leaps in logic, and{n}the case against"
+[译文] "没——{p15}{s 5 5}没有……{p20}可你这逻辑跳得也太{f}离谱了，{n}而且指控"
+
+[scene109.script.txt:30] <对话>
+[原文] "Erlenmeyer is still much{n}more sound."
+[译文] "罪幸的案子还是更{n}站得住脚。"
+
+[scene109.script.txt:34] <对话>
+[原文] "I {sfx/Ding.ogg}{f}couldn't have said it{n}better myself."
+[译文] "我{sfx/Ding.ogg}{f}自己都说不出{n}比这更好的话了。"
+
+[scene109.script.txt:38] <对话>
+[原文] "He's right, Antennas."
+[译文] "他说得对，天线头。"
+
+[scene109.script.txt:42] <对话>
+[原文] "And {sfx/Smack.ogg}{s 10 10}I'm still not finished!{p30} We{n}still have the climax of my{n}book, the {s 8 8}best part!"
+[译文] "而且{sfx/Smack.ogg}{s 10 10}我还没说完呢！{p30}我{n}书里的高潮部分还没到，{n}那才是{s 8 8}最精彩的地方！"
+
+[scene109.script.txt:43] <对话>
+[原文] "There is a {f}{s 8 8}{c900}critical flaw{c} in{n}your {f}{s 8 8}{c900}premise{c}, which completely{n}{f}{s 8 8}destroys your entire argument!"
+[译文] "你的{f}{s 8 8}{c900}前提{c}里有个{f}{s 8 8}{c900}致命漏洞{c}，{n}足以彻底{n}{f}{s 8 8}推翻你的全部论点！"
+
+[scene109.script.txt:48] <对话>
+[原文] "{f}!"
+[译文] "{f}！"
+
+[scene109.script.txt:53] <对话>
+[原文] "{f}R-{p20}Really?{eserious} {p30}{s 10 10}Please tell the court{n}this flaw at once!"
+[译文] "{f}真——{p20}真的吗？{eserious}{p30}{s 10 10}请立刻告诉法庭{n}这个漏洞是什么！"
+
+[scene109.script.txt:57] <对话>
+[原文] "Of course, Your Honor.{p30}{n}Are you ready, Apollo?"
+[译文] "当然，审判长。{p30}{n}你准备好了吗，法介？"
+
+[scene109.script.txt:58] <对话>
+[原文] "Here it is, the{n}{sfx/Dunnn.ogg}{s}{f}{c900} coup de grace{c}!"
+[译文] "这就是，{n}{sfx/Dunnn.ogg}{s}{f}{c900}致命一击{c}！"

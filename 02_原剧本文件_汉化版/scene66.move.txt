@@ -1,0 +1,142 @@
+#-version-1
+label top
+bg aj/wrightanything
+
+
+# MOVE MENU FOR DAY 2
+list Day2Movement
+
+# Open immediately on start of Scene 67
+  li 看守所
+
+# Open based on events in other scenes/locations
+
+  # Dee Kay and Co Offices
+  flag openScene68 openDK
+  label DKopen
+
+  # Forest Bones Cemetery (Entrance)
+  flag openScene76 closeFBC #Delete this line when the menu is finished
+  flag openScene68 openFBC
+  label FBCopen
+
+  # Police Station
+  flag openScene69 openPoliceHQ
+  label PoliceHQopen
+
+  # Larry Butz High School
+  flag openScene79 closeLBHS #Delete this line when the menu is finished
+  flag openScene71 openLBHS
+  label LBHSopen
+
+  # Judge's Mansion (Bedroom)
+  flag openScene76 openBedroom
+  label Bedroomopen
+
+  # Clooney Prison's Asylum
+  flag openScene79 openCPA
+  label CPAopen
+
+showlist
+menu scene66
+
+# Adding menu items to the list
+label openDK
+li 迪凯公司办公室
+goto DKopen
+
+label openFBC
+li 森骨墓园
+goto FBCopen
+
+label openPoliceHQ
+li 警察局
+goto PoliceHQopen
+
+label openLBHS
+li 矢张政志 高校
+goto LBHSopen
+
+label openBedroom
+li 审判长的官邸
+goto Bedroomopen
+
+label openCPA
+li 剑域凤芝监狱 精神病区
+goto CPAopen
+
+# Removing menu items from the list - delete these when the menu is integrated
+
+label closeFBC
+goto FBCopen
+
+label closeLBHS
+goto LBHSopen
+
+# END MENU
+
+# Handlers for where each option takes you, based on events
+
+# DEE KAY AND CO OFFICE
+label 迪凯公司办公室
+  flag EmaGone scene74
+  script scene67
+
+  label scene74
+  script scene74rhea
+
+# DETENTION CENTER
+label 看守所
+  flag openScene80 scene80
+  flag openScene78 scene78
+  flag openScene68 scene65
+  script scene65erlenmeyer
+
+  label scene80
+  script scene80erlenmeyer
+
+  label scene78
+  script scene78erlenmeyer
+
+  label scene65
+  script scene65menu
+
+# FOREST BONES CEMETERY
+label 森骨墓园
+  flag openScene69 scene68
+  script scene68ema
+
+  label scene68
+  script scene68menu
+
+# POLICE STATION
+label 警察局
+  flag openScene77 scene77
+  flag openScene71 scene70
+  script scene70ema
+  
+  label scene77
+  script scene77ema
+
+  label scene70
+  script scene70menu
+
+# LARRY BUTZ HIGH SCHOOL
+label 矢张政志 高校
+  flag openScene73 scene73
+  script scene71
+
+  label scene73
+  script scene73rhea
+
+# JUDGE'S BEDROOM
+label 审判长的官邸
+  script scene76
+
+# CLOONEY PRISON'S ASYLUM
+label 剑域凤芝监狱 精神病区
+  flag openScene80 scene79
+  script scene79clooney
+
+  label scene79
+  script scene79menu

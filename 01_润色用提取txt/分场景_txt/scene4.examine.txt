@@ -1,0 +1,63 @@
+================================================================================
+# 文件：scene4.examine.txt（中英对照，共 15 条）
+================================================================================
+
+[scene4.examine.txt:15] <对话>
+[原文] "Zak Gramarye."
+[译文] "布英该  友画。"
+
+[scene4.examine.txt:16] <对话>
+[原文] "He was a gifted illusionist, but{n}if Gramarye meant father then{n}Zak would probably mean terrible."
+[译文] "他是个天才魔术师，{n}可要是“布英该”是父亲的意思，{n}那“友画”大概就是“糟透了”的意思。"
+
+[scene4.examine.txt:21] <对话>
+[原文] "And this is what I like{n}to call a mess."
+[译文] "这就是我所说的{n}一团糟。"
+
+[scene4.examine.txt:22] <对话>
+[原文] "Actually, I'm not the only one{n}who likes to call it that."
+[译文] "其实，这么叫的{n}不止我一个。"
+
+[scene4.examine.txt:27] <对话>
+[原文] "This is the easiest trick in the book."
+[译文] "这招也太老套了。"
+
+[scene4.examine.txt:28] <对话>
+[原文] "After all, just because you're alive{n}doesn't mean you still have your{n}head on your shoulders."
+[译文] "毕竟，人活着又不是非得{n}把脑袋好好长在脖子上。"
+
+[scene4.examine.txt:29] <对话>
+[原文] "...Especially if you have a twin{n}who doesn't have one. Right?"
+[译文] "……除非你有个{n}没长脑袋的双胞胎兄弟，{n}那就说得通了。"
+
+[scene4.examine.txt:34] <对话>
+[原文] "This is one of Trucy's hats."
+[译文] "这是美贯的帽子之一。"
+
+[scene4.examine.txt:35] <对话>
+[原文] "If only we could pull a Not Guilty{n}verdict out of this one..."
+[译文] "要是能从这个帽子里{n}掏出一份“无罪”判决就好了……"
+
+[scene4.examine.txt:40] <对话>
+[原文] "This is Charley the plant."
+[译文] "这是盆栽查理。"
+
+[scene4.examine.txt:41] <对话>
+[原文] "Somehow, I know it'll outlive us all."
+[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+
+[scene4.examine.txt:46] <对话>
+[原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
+[译文] "那些看着就难的法律书{n}排成一排，气势汹汹。{n}它们在嘲笑我。"
+
+[scene4.examine.txt:47] <对话>
+[原文] "Let's see...{sfx/Bwaaah.ogg}{c900}Forging Evidence:{n}A Beginner's Guide{c}?!"
+[译文] "我看看……{sfx/Bwaaah.ogg}{c900}《伪造证据：{n}初学者指南》{c}？！"
+
+[scene4.examine.txt:48] <对话>
+[原文] "...{sfx/Ding.ogg}{c900}Piano for Dummies{c}?"
+[译文] "……{sfx/Ding.ogg}{c900}《钢琴傻瓜教程》{c}？"
+
+[scene4.examine.txt:53] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

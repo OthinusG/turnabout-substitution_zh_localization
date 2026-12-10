@@ -1,0 +1,131 @@
+================================================================================
+# 文件：scene118.script.txt（中英对照，共 32 条）
+================================================================================
+
+[scene118.script.txt:4] <对话>
+[原文] "{c090}{center}{type}December 29, 8:09 PM{n}International Departures{n}Gate 12"
+[译文] "{c090}{center}{type}12月29日 晚上8:09{n}国际出发{n}12号登机口"
+
+[scene118.script.txt:6] <对话>
+[原文] "Yes,{p10} I got here{n}just in time!"
+[译文] "好耶，{p10}正好{n}赶上了！"
+
+[scene118.script.txt:8] <对话>
+[原文] "{c090}Attention, passengers."
+[译文] "{c090}各位旅客请注意。"
+
+[scene118.script.txt:9] <对话>
+[原文] "{c090}Flight HTSL-56 to Borginia{n}has been cancelled.{p20}{n}We apologize for any inconvenience."
+[译文] "{c090}飞往波鲁吉尼亚的NBSL-56次航班{n}已被取消。{p20}{n}给您带来的不便，我们深表歉意。"
+
+[scene118.script.txt:11] <对话>
+[原文] "Wh-{p20}{sfx/Bwaaah.ogg}{f}{s 10 10}What?!{p20} This isn't good..."
+[译文] "什—{p20}{sfx/Bwaaah.ogg}{f}{s 10 10}什么？！{p20}这下不妙了……"
+
+[scene118.script.txt:13] <对话>
+[原文] "Don't be so gullible.{p20} Seriously."
+[译文] "别这么容易上当啊。{p20}真是的。"
+
+[scene118.script.txt:15] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Ah!{p15} Mr. Wright!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}啊！{p15}成步堂先生！"
+
+[scene118.script.txt:17] <对话>
+[原文] "Did you really forget my voice{n}in such a short amount{n}of time...{p30} {c900}{sfx/Ding.ogg}{f}Polly?"
+[译文] "才这么点时间，{n}你就把我的声音给忘了……{p30}{c900}{sfx/Ding.ogg}{f}法介？"
+
+[scene118.script.txt:25] <对话>
+[原文] "...{p30}Could you...{p30} {s 5 5}not call{n}me that, please?"
+[译文] "……{p30}您能不能……{p30}{s 5 5}别那么{n}叫我？"
+
+[scene118.script.txt:27] <对话>
+[原文] "{sfx/Ding.ogg}{f}?{p15} What's wrong?{p15}{n}Something happened with the case?"
+[译文] "{sfx/Ding.ogg}{f}？{p15}怎么了？{p15}{n}案子出什么事了？"
+
+[scene118.script.txt:29] <对话>
+[原文] "It's...{p30} a long story."
+[译文] "这个……{p30}说来话长。"
+
+[scene118.script.txt:31] <对话>
+[原文] "It's a long plane ride."
+[译文] "飞机要飞很久呢。"
+
+[scene118.script.txt:33] <对话>
+[原文] "...{p20} It was kind of a {f}mess."
+[译文] "……{p20}这案子有点{f}乱。"
+
+[scene118.script.txt:34] <对话>
+[原文] "I proved the {f}{s 5 5}lunatic was completely{n}normal,{p15} got my girlfriend declared{n}guilty of {f}{s 5 5}serial murder,"
+[译文] "我证明了那个{f}{s 5 5}疯子完全{n}正常，{p15}还指证了我的女朋友{n}是{f}{s 5 5}连环杀人犯，"
+
+[scene118.script.txt:35] <对话>
+[原文] "and caused both the {f}judge{n}and {f}prosecutor to resign."
+[译文] "还害得{f}法官{n}和{f}检察官双双辞职。"
+
+[scene118.script.txt:37] <对话>
+[原文] "But you won, right?"
+[译文] "可你赢了，不是吗？"
+
+[scene118.script.txt:39] <对话>
+[原文] "Well,{p15} yeah..."
+[译文] "嗯，{p15}算是吧……"
+
+[scene118.script.txt:41] <对话>
+[原文] "Then {sfx/Ding.ogg}{f}{s 5 5}cheer up!{n}But man, all that, and it{n}was only your fifth case!"
+[译文] "那{sfx/Ding.ogg}{f}{s 5 5}就打起精神来！{n}话说回来，闹出这么多事，{n}这才只是你的第五个案子啊！"
+
+[scene118.script.txt:43] <对话>
+[原文] "In my fifth case I only got{n}rid of a {f}prosecutor and {f}policeman..."
+[译文] "我办第五个案子的时候，也就扳倒了{n}一个{f}检察官和一个{f}警察而已……"
+
+[scene118.script.txt:45] <对话>
+[原文] "B-{p20}But it was the {sfx/Dunnn.ogg}{f}{s 10 10}{c900}Chief Prosecutor{c}{n}and the {sfx/Dunnn.ogg}{f}{s 10 10}{c900}Chief of Police{c}!"
+[译文] "可——{p20}可那是{sfx/Dunnn.ogg}{f}{s 10 10}{c900}首席检察官{c}{n}和{sfx/Dunnn.ogg}{f}{s 10 10}{c900}警察局长{c}啊"
+
+[scene118.script.txt:47] <对话>
+[原文] "...{p20}Yeah, I was {sfx/Key.ogg}{f}much better in{n}my fifth case than you in yours."
+[译文] "……{p20}是啊，我第五个案子{n}可比你的{sfx/Key.ogg}{f}厉害多了。"
+
+[scene118.script.txt:49] <对话>
+[原文] "E-{p20}{sfx/Shock.ogg}{s 10 10}Eh?{p20} That's not what--{p10}{next}"
+[译文] "诶—{p20}{sfx/Shock.ogg}{s 10 10}诶？{p20}我不是那个意思——{p10}{next}"
+
+[scene118.script.txt:53] <对话>
+[原文] "Come on, Apollo.{n}The flight is boarding.{p20} I'm{n}surprised you actually decided to go."
+[译文] "快点，法介。{n}航班开始登机了。{p20}真没想到{n}我还以为你不会去了呢。"
+
+[scene118.script.txt:55] <对话>
+[原文] "...{p20}{sfx/Ding.ogg}{f}{s 5 5}Huh?"
+[译文] "……{p20}{sfx/Ding.ogg}{f}{s 5 5}嗯？"
+
+[scene118.script.txt:57] <对话>
+[原文] "I didn't think you had the{n}{s 5 5}funds to pay for it!"
+[译文] "我还以为你没钱{n}{s 5 5}付机票呢！"
+
+[scene118.script.txt:59] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}嗯？{p15} {sfx/Ding.ogg}{f}{s 5 5}嗯？"
+
+[scene118.script.txt:61] <对话>
+[原文] "I suppose I can give you a loan{n}if you need...{p30} but I can't guarantee{n}the {s 5 5}interest will be that good."
+[译文] "你要是需要的话，我可以借你钱……{p30}不过我可不敢保证{n}利息{s 5 5}有多优惠哦。"
+
+[scene118.script.txt:63] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}嗯？{p15} {sfx/Ding.ogg}{f}{s 5 5}嗯？{p15} {sfx/Ding.ogg}{f}{s 5 5}嗯？"
+
+[scene118.script.txt:65] <对话>
+[原文] "You got something to say, Apollo?"
+[译文] "你有什么话想说吗，法介？"
+
+[scene118.script.txt:67] <对话>
+[原文] "...{p30}Just one thing."
+[译文] "……{p30}还有一件事。"
+
+[scene118.script.txt:69] <对话>
+[原文] "Great.{p20} I've actually{n}missed it a little.{n}{s 5 5}Let it rip!"
+[译文] "太好了。{p20}说实话，我还真有点{n}怀念呢。{n}{s 5 5}来吧！"
+
+[scene118.script.txt:71] <对话>
+[原文] "Okay, here comes Justice...{p60}{next}"
+[译文] "好，王泥喜……{p60}{next}"

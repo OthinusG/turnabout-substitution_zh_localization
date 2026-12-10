@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg aj/detentioncenter fade
+
+list scene56Stringsmove
+li 成步堂万能事务所
+showlist
+menu scene56Strings
+
+label 成步堂万能事务所
+script scene55menu

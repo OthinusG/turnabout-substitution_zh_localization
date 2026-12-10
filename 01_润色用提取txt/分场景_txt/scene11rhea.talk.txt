@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene11rhea.talk.txt（中英对照，共 10 条）
+================================================================================
+
+[scene11rhea.talk.txt:6] <选项·无result同步原标签>
+[原文] li What to do
+[译文] li 接下来该做什么
+
+[scene11rhea.talk.txt:7] <选项·无result同步原标签>
+[原文] li Any ideas?
+[译文] li 有什么想法吗？
+
+[scene11rhea.talk.txt:14] <对话>
+[原文] "Well, what should we do?"
+[译文] "那么，接下来怎么办？"
+
+[scene11rhea.talk.txt:16] <对话>
+[原文] "When we're done with the crime{n}scene, I suggest we try{n}interrogating this mystery {c900}witness"
+[译文] "等犯罪{n}现场调查完，我建议我们去{n}审问一下那个神秘的{c900}目击者"
+
+[scene11rhea.talk.txt:17] <对话>
+[原文] "they keep talking about."
+[译文] "就是他们一直在说的那个人。"
+
+[scene11rhea.talk.txt:19] <对话>
+[原文] "I'd also like to ask Chambers{n}some questions, if you don't mind."
+[译文] "如果不介意的话，我还想问{n}述之审判长几个问题。"
+
+[scene11rhea.talk.txt:20] <对话>
+[原文] "We didn't really get the{n}chance to talk this morning..."
+[译文] "今天早上我们都没机会{n}好好聊聊……"
+
+[scene11rhea.talk.txt:27] <对话>
+[原文] "There are still plenty of unanswered{n}questions, such as : how did the{n}criminal dispose of the body?"
+[译文] "还有很多问题{n}没弄清楚，比如：犯人到底{n}是怎么处理尸体的？"
+
+[scene11rhea.talk.txt:29] <对话>
+[原文] "And if we can come up with our own{n}answers, then hopefully we'll stay{n}one step ahead of the prosecution."
+[译文] "要是能自己找到{n}答案，就有希望{n}抢在检方前头。"
+
+[scene11rhea.talk.txt:30] <对话>
+[原文] "{c099}(Think, Apollo, think! There must{n}be some way to{n}turn this case around...)"
+[译文] "{c099}（想想，法介，快想想！一定有办法{n}让这个案子{n}出现转机……）"

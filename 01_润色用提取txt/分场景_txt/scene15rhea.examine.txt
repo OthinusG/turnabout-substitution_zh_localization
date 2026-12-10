@@ -1,0 +1,59 @@
+================================================================================
+# 文件：scene15rhea.examine.txt（中英对照，共 14 条）
+================================================================================
+
+[scene15rhea.examine.txt:13] <对话>
+[原文] "I didn't know you were{n}good with computers."
+[译文] "我还不知道你{n}这么懂电脑呢。"
+
+[scene15rhea.examine.txt:15] <对话>
+[原文] "Really, Apollo. That's like{n}saying: I didn't know you{n}were good at shoe lacing."
+[译文] "真的，法介。你这话就跟说{n}“我都不知道你{n}居然会系鞋带”一样。"
+
+[scene15rhea.examine.txt:17] <对话>
+[原文] "{c099}(What's the big deal{n}with shoe lacing?)"
+[译文] "{c099}（系鞋带有什么了不起的吗？）"
+
+[scene15rhea.examine.txt:18] <对话>
+[原文] "So, what do you like to{n}do on your computer?"
+[译文] "那你平时喜欢用电脑{n}做些什么呢？"
+
+[scene15rhea.examine.txt:20] <对话>
+[原文] "Oh, you know, the usual stuff."
+[译文] "哦，你知道的，就那些日常。"
+
+[scene15rhea.examine.txt:21] <对话>
+[原文] "Chatting on the Internet, creating{n}scuba diving simulators, hacking{n}into Pentagon servers..."
+[译文] "在网上聊天，制作{n}水肺潜水模拟器，黑进{n}五角大楼的服务器……"
+
+[scene15rhea.examine.txt:22] <对话>
+[原文] "...That sort of thing."
+[译文] "……诸如此类。"
+
+[scene15rhea.examine.txt:24] <对话>
+[原文] "{c099}(Liar! There's no way she knows{n}how to chat on the Internet.)"
+[译文] "{c099}（骗人！她绝对不可能{n}知道怎么在网上聊天。）"
+
+[scene15rhea.examine.txt:30] <对话>
+[原文] "The man holding your hand{n}in this picture... he's..."
+[译文] "这张照片里牵着你的手的{n}男人……他是……"
+
+[scene15rhea.examine.txt:33] <对话>
+[原文] "{sfx/Key.ogg}Nathan - my older brother. You know,{n}the one who was brutally murdered?"
+[译文] "{sfx/Key.ogg}宾飞——我哥哥。你知道的，{n}就是那个被残忍杀害的哥哥？"
+
+[scene15rhea.examine.txt:35] <对话>
+[原文] "I... I probably shouldn't{n}have brought this up."
+[译文] "我……我或许不该{n}提这件事的。"
+
+[scene15rhea.examine.txt:37] <对话>
+[原文] "{sfx/Ding.ogg}It's alright, Apollo.{n}I can handle the truth."
+[译文] "{sfx/Ding.ogg}没关系，法介。{n}真相我扛得住。"
+
+[scene15rhea.examine.txt:39] <对话>
+[原文] "...Do you think you could{n}tell me more about him?"
+[译文] "……你能再多跟我{n}讲讲他的事吗？"
+
+[scene15rhea.examine.txt:46] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

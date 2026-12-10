@@ -1,0 +1,567 @@
+================================================================================
+# 文件：scene35fishertestimony2.script.txt（中英对照，共 141 条）
+================================================================================
+
+[scene35fishertestimony2.script.txt:21] <对话>
+[原文] "My job was to make sure Erlenmeyer{n}would remain quiet in his cell."
+[译文] "我的工作是确保罪幸{n}乖乖待在他的牢房里。"
+
+[scene35fishertestimony2.script.txt:26] <对话>
+[原文] "At 1 AM Mike arrived with Chambers.{n}He said our boss had ordered him{n}to check the cell, then Mike left."
+[译文] "凌晨1点，进带着述之来了。{n}他说上司命令他{n}来检查牢房，然后进就离开了。"
+
+[scene35fishertestimony2.script.txt:30] <对话>
+[原文] "Once we were in the cell, Chambers{n}suddenly whipped out his gun{n}and fired, but missed."
+[译文] "我们一进牢房，述之{n}突然拔出枪{n}开了一枪，但没打中。"
+
+[scene35fishertestimony2.script.txt:34] <对话>
+[原文] "There was a struggle between{n}Erlenmeyer and Chambers."
+[译文] "罪幸和述之{n}扭打在了一起。"
+
+[scene35fishertestimony2.script.txt:38] <对话>
+[原文] "Chambers shot Erlenmeyer in{n}the forehead! {sfx/gunshot.wav}{s}BANG!"
+[译文] "述之一枪打中了罪幸的{n}额头！{sfx/gunshot.wav}{s}砰！"
+
+[scene35fishertestimony2.script.txt:43] <对话>
+[原文] "He then knocked me unconscious{n}with his gun! {sfx/Slash.ogg}{s}BAM!"
+[译文] "然后他又用枪把我{n}打晕了！{sfx/Slash.ogg}{s}咣！"
+
+[scene35fishertestimony2.script.txt:49] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}C'mon Apollo, Think! What would{n}a second testimony sound like?"
+[译文] "{sfx/Smack.ogg}{s 5 5}拜托，法介，动动脑子！要是{n}有第二次证言会怎么样？"
+
+[scene35fishertestimony2.script.txt:50] <对话>
+[原文] "Figure out what's strange about{n}this testimony, and press him on it!"
+[译文] "找出这段证言里不对劲的地方，{n}然后逼问他！"
+
+[scene35fishertestimony2.script.txt:58] <对话>
+[原文] "So now... {sfx/Shing.ogg}{f}{s 5 5}Did you guard that{n}cell the entire night!"
+[译文] "那么……{sfx/Shing.ogg}{f}{s 5 5}你那一整晚都在{n}看守那间牢房吗！"
+
+[scene35fishertestimony2.script.txt:60] <对话>
+[原文] "Yep."
+[译文] "是的。"
+
+[scene35fishertestimony2.script.txt:63] <对话>
+[原文] "Oh really?"
+[译文] "哦，真的吗？"
+
+[scene35fishertestimony2.script.txt:66] <对话>
+[原文] "Yeah really."
+[译文] "真的。"
+
+[scene35fishertestimony2.script.txt:69] <对话>
+[原文] "Seriously?"
+[译文] "说真的？"
+
+[scene35fishertestimony2.script.txt:72] <对话>
+[原文] "Yeah seriously."
+[译文] "说真的。"
+
+[scene35fishertestimony2.script.txt:77] <对话>
+[原文] "That was a pretty stupid{n}question to ask."
+[译文] "你问的这个问题可真够蠢的。"
+
+[scene35fishertestimony2.script.txt:78] <对话>
+[原文] "First, if you had evidence{n}proving he left his post,{n}you should just present it."
+[译文] "首先，你要是真有证据证明他{n}擅离职守，直接出示就行了。"
+
+[scene35fishertestimony2.script.txt:79] <对话>
+[原文] "Secondly, it wouldn't change much{n}since he was there during{n}the time of the murder."
+[译文] "其次，就算他离开过也改变不了什么，{n}因为谋杀发生时他在现场。"
+
+[scene35fishertestimony2.script.txt:82] <对话>
+[原文] "That wasn't the question I{n}meant... I was just trying to{n}get some more information."
+[译文] "我不是这个意思……{n}我只是想多了解点情况。"
+
+[scene35fishertestimony2.script.txt:85] <对话>
+[原文] "Please try to focus and just ask{n}this question, Mr. Justice."
+[译文] "王泥喜律师，请您集中精神，{n}只问与本案相关的问题。"
+
+[scene35fishertestimony2.script.txt:90] <对话>
+[原文] "{c099}(No way...)"
+[译文] "{c099}（不会吧……）"
+
+[scene35fishertestimony2.script.txt:99] <对话>
+[原文] "Are you sure that this{n}occurred at 1 AM?"
+[译文] "您确定案发时间是{n}凌晨1点吗？"
+
+[scene35fishertestimony2.script.txt:101] <对话>
+[原文] "Well, I did have{n}a watch on."
+[译文] "呃，我确实{n}戴着表。"
+
+[scene35fishertestimony2.script.txt:103] <对话>
+[原文] "And Meekins must keep a record{n}of who he lets into{n}the prison, and when."
+[译文] "而且原灰肯定会记录下{n}他放谁进了监狱，{n}以及进入的时间。"
+
+[scene35fishertestimony2.script.txt:104] <对话>
+[原文] "This murder occurred at 1 AM - there{n}is no doubt about that."
+[译文] "这起谋杀发生在凌晨1点——{n}这点毫无疑问。"
+
+[scene35fishertestimony2.script.txt:106] <对话>
+[原文] "I believe that effectively demolishes{n}any theory you might have had,{n}Mr. Justice."
+[译文] "我相信这已经彻底击溃了你{n}可能抱有的任何推论，{n}王泥喜律师。"
+
+[scene35fishertestimony2.script.txt:111] <对话>
+[原文] "{sfx/Ding.ogg}{f}Wait! I still have{n}another question!"
+[译文] "{sfx/Ding.ogg}{f}等等！我还有{n}一个问题！"
+
+[scene35fishertestimony2.script.txt:120] <对话>
+[原文] "Was there anything {sfx/Key.ogg}{f}{c900}unusual{c}{n}about the gun?"
+[译文] "这把枪有什么{sfx/Key.ogg}{f}{c900}不寻常{c}{n}的地方吗？"
+
+[scene35fishertestimony2.script.txt:122] <对话>
+[原文] "Nope. It was the standard gun{n}issued to prison guards."
+[译文] "没有。这是配发给狱警的{n}制式手枪。"
+
+[scene35fishertestimony2.script.txt:125] <对话>
+[原文] "Stop with these pointless{n}questions, Mr. Justice!"
+[译文] "别再问这种毫无意义的{n}问题了，王泥喜律师！"
+
+[scene35fishertestimony2.script.txt:126] <对话>
+[原文] "You are wasting this court's time."
+[译文] "您这是在浪费法庭的时间。"
+
+[scene35fishertestimony2.script.txt:128] <对话>
+[原文] "I agree with the prosecution."
+[译文] "我同意检方意见。"
+
+[scene35fishertestimony2.script.txt:132] <对话>
+[原文] "Now ask a question that's{n}relevant and meaningful, or{n}stop wasting our time!"
+[译文] "现在提个相关且有意义的{n}问题，否则就别再{n}浪费我们的时间！"
+
+[scene35fishertestimony2.script.txt:135] <对话>
+[原文] "Wow, even Strings is getting{n}angry at you! You'd{n}better hurry it up!"
+[译文] "哇，连高旋草都对你{n}发火了！你最好{n}赶紧的！"
+
+[scene35fishertestimony2.script.txt:144] <对话>
+[原文] "And {sfx/Key.ogg}{f}what exactly were you{n}doing during the struggle?"
+[译文] "那么，在争斗发生时，{sfx/Key.ogg}{f}你到底在做什么？"
+
+[scene35fishertestimony2.script.txt:146] <对话>
+[原文] "I was...{sfx/Ding.ogg}{f}{s 5 5}!"
+[译文] "我……{sfx/Ding.ogg}{f}{s 5 5}！"
+
+[scene35fishertestimony2.script.txt:149] <对话>
+[原文] "{c099}(Got you now, Fisher!)"
+[译文] "{c099}（抓到你了，茗柏寺！）"
+
+[scene35fishertestimony2.script.txt:150] <对话>
+[原文] "Why didn't you do anything{n}to stop the struggle?"
+[译文] "为什么你没有采取任何行动{n}来阻止这场争斗？"
+
+[scene35fishertestimony2.script.txt:153] <对话>
+[原文] "I... I {sfx/Smack.ogg}{s 10 10}don't know! What was{n}I supposed to do?"
+[译文] "我……我{sfx/Smack.ogg}{s 10 10}不知道！我能怎么办啊？"
+
+[scene35fishertestimony2.script.txt:161] <对话>
+[原文] "You are a prison guard. It was {sfx/Shing.ogg}{f}{s 5 5}your{n}job to make sure nothing{n}like this happened!"
+[译文] "你是个狱警。防止这种事情发生{n}{sfx/Shing.ogg}{f}{s 5 5}本来就是你的职责！"
+
+[scene35fishertestimony2.script.txt:164] <对话>
+[原文] "Well... how was I supposed to{n}stop the goddamn struggle?"
+[译文] "呃……那我该怎么阻止这该死的争斗呢？"
+
+[scene35fishertestimony2.script.txt:167] <对话>
+[原文] "You had a {sfx/Shock.ogg}{s 10 10}gun, didn't you?"
+[译文] "你身上不是带着{sfx/Shock.ogg}{s 10 10}枪吗？"
+
+[scene35fishertestimony2.script.txt:169] <对话>
+[原文] "{sfx/Slash.ogg}{s 5 5}Er... I was... {sfx/Ding.ogg}{f}{s 5 5}too shocked to do{n}anything! I was glued to the spot!"
+[译文] "{sfx/Slash.ogg}{s 5 5}呃……我当时……{n}{sfx/Ding.ogg}{f}{s 5 5}吓坏了，根本动弹不得！{n}我整个人都僵住了！"
+
+[scene35fishertestimony2.script.txt:172] <对话>
+[原文] "I would also be scared if two{n}people broke into a fight like{n}that in front of me."
+[译文] "如果两个人当着我的面{n}像那样打起来，{n}我也会害怕的。"
+
+[scene35fishertestimony2.script.txt:176] <对话>
+[原文] "{c099}(Well, he got a believable answer{n}out... What should I do?)"
+[译文] "{c099}（嗯，他给出的回答还算可信……{n}我该怎么办？）"
+
+[scene35fishertestimony2.script.txt:178] <选项·无result同步原标签>
+[原文] li Back off
+[译文] li 退让
+
+[scene35fishertestimony2.script.txt:179] <选项·无result同步原标签>
+[原文] li Press harder
+[译文] li 再追问下去
+
+[scene35fishertestimony2.script.txt:185] <对话>
+[原文] "Okay. I'll just get back to{n}the cross-examination now...{p10}{next}"
+[译文] "好吧。那我现在就回到{n}询问……{p10}{next}"
+
+[scene35fishertestimony2.script.txt:189] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}Not so fast! What happened to{n}the contradiction you were{n}talking about before?"
+[译文] "{sfx/Smack.ogg}{s 5 5}没那么快！你之前说的{n}那个矛盾怎么没下文了？"
+
+[scene35fishertestimony2.script.txt:192] <对话>
+[原文] "{sfx/Key.ogg}{f}Oh, well..."
+[译文] "{sfx/Key.ogg}{f}噢，这个嘛……"
+
+[scene35fishertestimony2.script.txt:194] <对话>
+[原文] "You don't have to answer{n}that question. I'll just give{n}you a penalty instead."
+[译文] "您不必回答这个问题。{n}我直接给您扣分就好了。"
+
+[scene35fishertestimony2.script.txt:200] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Come on, Apollo! You were{n}on the right track!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}振作点，法介！你的思路{n}明明没错！"
+
+[scene35fishertestimony2.script.txt:208] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Come on, Fisher! You were trained{n}for this sort of thing!"
+[译文] "{sfx/Smack.ogg}{s 10 10}别开玩笑了，茗柏寺！你可是{n}受过专业训练的狱警！"
+
+[scene35fishertestimony2.script.txt:209] <对话>
+[原文] "Chambers is an old man who{n}has never used a gun."
+[译文] "述之不过是个连枪都没碰过的{n}老人家罢了。"
+
+[scene35fishertestimony2.script.txt:211] <对话>
+[原文] "There's {sfx/Shing.ogg}{f}{s 10 10}{epointing}no way you couldn't{n}stop him, especially when you{n}had a gun yourself!"
+[译文] "你根本{sfx/Shing.ogg}{f}{s 10 10}{epointing}不可能制不住他，{n}更何况你手里还有枪！"
+
+[scene35fishertestimony2.script.txt:215] <对话>
+[原文] "You're {sfx/Ding.ogg}{f}{s 5 5}badgering{n}my witness! Stop!"
+[译文] "你这是在{sfx/Ding.ogg}{f}{s 5 5}威逼{n}我的证人！快住口！"
+
+[scene35fishertestimony2.script.txt:220] <对话>
+[原文] "I {sfx/Smack.ogg}{s 10 10}refuse to believe{n}he just stood there!"
+[译文] "我{sfx/Smack.ogg}{s 10 10}绝不相信{n}他就那么干站着！"
+
+[scene35fishertestimony2.script.txt:222] <对话>
+[原文] "What if I didn't have time{n}to do anything, {sfx/Smack.ogg}{s 5 5}punk?"
+[译文] "要是我根本来不及{n}反应呢，{sfx/Smack.ogg}{s 5 5}臭小子？"
+
+[scene35fishertestimony2.script.txt:223] <对话>
+[原文] "Chambers {sfx/gunshot.wav}{s 5 5}shot the gun as soon{n}as he was in the cell!"
+[译文] "述之一进牢房{sfx/gunshot.wav}{s 5 5}就开枪了！"
+
+[scene35fishertestimony2.script.txt:229] <对话>
+[原文] "Of course you had time{n}to do something!"
+[译文] "你当然来得及{n}反应！"
+
+[scene35fishertestimony2.script.txt:230] <对话>
+[原文] "That first shot missed, and{n}afterwards there was a struggle!"
+[译文] "第一枪打偏了，{n}随后发生了缠斗！"
+
+[scene35fishertestimony2.script.txt:232] <对话>
+[原文] "I... was {sfx/Shock.ogg}{f}{s 5 5}nervous!"
+[译文] "我……{sfx/Shock.ogg}{f}{s 5 5}当时太紧张了！"
+
+[scene35fishertestimony2.script.txt:234] <对话>
+[原文] "You were {s 10 10}trained to be a prison{n}guard, and Chambers is an {f}old man!"
+[译文] "你可是受过专业训练的狱警，{n}述之不过是个{f}老人！{s 10 10}"
+
+[scene35fishertestimony2.script.txt:235] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 20 20}Anyone could have stopped{n}the struggle!!"
+[译文] "{sfx/Shing.ogg}{f}{s 20 20}换谁都能制止{n}那场缠斗！！"
+
+[scene35fishertestimony2.script.txt:238] <对话>
+[原文] "WELL COULD {s 5 5}ANYONE DO{n}ANYTHING WHILE{n}{sfx/Bwaaah.ogg}{f}{s 20 20}{c900}UNCONSCIOUS{c}?!?!"
+[译文] "难道有人能在{s 5 5}{n}{sfx/Bwaaah.ogg}{f}{s 20 20}{c900}昏迷{c}的时候{n}做什么吗？！？！"
+
+[scene35fishertestimony2.script.txt:241] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 10 10}!"
+[译文] "{sfx/Ding.ogg}{f}{s 10 10}！"
+
+[scene35fishertestimony2.script.txt:244] <对话>
+[原文] "{sfx/Awe.ogg}{f}{s 5 5}..."
+[译文] "{sfx/Awe.ogg}{f}{s 5 5}……"
+
+[scene35fishertestimony2.script.txt:246] <对话>
+[原文] "{sfx/Awe.ogg}{f}{s 5 5}..."
+[译文] "{sfx/Awe.ogg}{f}{s 5 5}……"
+
+[scene35fishertestimony2.script.txt:249] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene35fishertestimony2.script.txt:251] <对话>
+[原文] "...{sfx/oops.wav}{f}{s 5 5}Whoops."
+[译文] "……{sfx/oops.wav}{f}{s 5 5}哎呀。"
+
+[scene35fishertestimony2.script.txt:255] <对话>
+[原文] "{sfx/Gavel.ogg}{s 5 5}Order! {sfx/Gavel.ogg}{s 5 5}Order!"
+[译文] "{sfx/Gavel.ogg}{s 5 5}肃静！{sfx/Gavel.ogg}{s 5 5}肃静！"
+
+[scene35fishertestimony2.script.txt:257] <对话>
+[原文] "You were... {sfx/Key.ogg}{f}{c900}unconscious{c} when{n}the struggle happened?"
+[译文] "缠斗发生的时候，你……{n}{sfx/Key.ogg}{f}{c900}昏过去了{c}？"
+
+[scene35fishertestimony2.script.txt:259] <对话>
+[原文] "...{f}Yeah."
+[译文] "……{f}是的。"
+
+[scene35fishertestimony2.script.txt:261] <对话>
+[原文] "Tell us what happened. Now."
+[译文] "把经过说清楚。现在。"
+
+[scene35fishertestimony2.script.txt:265] <对话>
+[原文] "I walked into the cell first, and as{n}soon as I did Chambers hit me{n}over the head with the gun.
+[译文] "我第一个走进牢房，{n}结果刚一进去，被告就用枪砸了我的头.
+
+[scene35fishertestimony2.script.txt:266] <对话>
+[原文] "I heard the first gunshot{n}as I passed out."
+[译文] "我晕倒的时候{n}听到了第一声枪响。"
+
+[scene35fishertestimony2.script.txt:268] <对话>
+[原文] "So anything in your testimony{n}was just a {sfx/Key.ogg}{f}{c900}big lie{c}?"
+[译文] "那你证词里说的，{n}全是{sfx/Key.ogg}{f}{c900}弥天大谎{c}？"
+
+[scene35fishertestimony2.script.txt:270] <对话>
+[原文] "Well, starting with the{n}struggle... yeah."
+[译文] "呃，从缠斗开始……{n}是的。"
+
+[scene35fishertestimony2.script.txt:271] <对话>
+[原文] "But I {sfx/Ding.ogg}{f}{s 5 5}figured that was the{n}only thing that could've happened!"
+[译文] "但我{sfx/Ding.ogg}{f}{s 5 5}觉得，那是唯一{n}可能发生的情况！"
+
+[scene35fishertestimony2.script.txt:272] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}That's why I said{n}what I did!"
+[译文] "{sfx/Smack.ogg}{s 10 10}所以我才那么说的！"
+
+[scene35fishertestimony2.script.txt:275] <对话>
+[原文] "Even if that part of his{n}testimony is discarded..."
+[译文] "就算把证人证词里的那部分排除掉……"
+
+[scene35fishertestimony2.script.txt:276] <对话>
+[原文] "...The defendant {sfx/Shing.ogg}{f}{s 10 10}still attacked{n}the witness and fired the gun!"
+[译文] "……被告{sfx/Shing.ogg}{f}{s 10 10}还是袭击了证人，{n}还开了枪！"
+
+[scene35fishertestimony2.script.txt:281] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}That bullet missed! There's no way{n}you can prove Chambers{n}fired the second shot!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}那一枪打偏了！你们根本没有证据{n}证明述之开了第二枪！"
+
+[scene35fishertestimony2.script.txt:286] <对话>
+[原文] "I agree with the defense.{n}It is almost certain that{n}the defendant is guilty."
+[译文] "辩方说得有理。{n}虽然被告有罪几乎已是板上钉钉{n}。"
+
+[scene35fishertestimony2.script.txt:287] <对话>
+[原文] "However, we do not have an{n}eyewitness to the moment{n}of the crime, and therefore"
+[译文] "可是，犯罪现场没有{n}目击者，所以"
+
+[scene35fishertestimony2.script.txt:288] <对话>
+[原文] "there is still a{n}shred of doubt."
+[译文] "尚有一丝疑点。"
+
+[scene35fishertestimony2.script.txt:289] <对话>
+[原文] "I will extend this trial a{n}day, to give the prosecution{n}and defense--{p10}{next}"
+[译文] "本庭将延长一天审理，{n}让控辩双方——{p10}{next}"
+
+[scene35fishertestimony2.script.txt:295] <对话>
+[原文] "There is no need for that,{n}Your Honor."
+[译文] "不必了，{n}审判长。"
+
+[scene35fishertestimony2.script.txt:296] <对话>
+[原文] "If you want me to eliminate{n}that shred of doubt..."
+[译文] "您想打消那一丝疑点的话……"
+
+[scene35fishertestimony2.script.txt:297] <对话>
+[原文] "...All I need is another short{n}recess to prep a {sfx/Key.ogg}{f}{c900}witness{c}."
+[译文] "……我只需要短暂休庭，{n}准备一下{sfx/Key.ogg}{f}{c900}证人{c}。"
+
+[scene35fishertestimony2.script.txt:299] <对话>
+[原文] "...Are you positive that this{n}witness will be able to{n}eliminate all doubt?"
+[译文] "……你确定这位证人能{n}消除所有疑虑吗？"
+
+[scene35fishertestimony2.script.txt:301] <对话>
+[原文] "Of course."
+[译文] "当然了。"
+
+[scene35fishertestimony2.script.txt:304] <对话>
+[原文] "Very well."
+[译文] "很好。"
+
+[scene35fishertestimony2.script.txt:305] <对话>
+[原文] "Court is adjourned for{n}a 10-minute recess!"
+[译文] "本庭现在休庭10分钟！"
+
+[scene35fishertestimony2.script.txt:315] <对话>
+[原文] "How come Chambers could shoot{n}Erlenmeyer this time, but{n}missed the first time?"
+[译文] "为什么述之这次能射中罪幸，{n}第一枪却打偏了？"
+
+[scene35fishertestimony2.script.txt:317] <对话>
+[原文] "Luck of the shot, I guess."
+[译文] "大概是运气吧。"
+
+[scene35fishertestimony2.script.txt:318] <对话>
+[原文] "Plus Erlenmeyer was recovering from{n}the struggle, so he was an easier{n}target than the first shot."
+[译文] "再加上罪幸刚经历缠斗还没缓过来，{n}所以比第一枪时更容易射中。"
+
+[scene35fishertestimony2.script.txt:320] <对话>
+[原文] "Wasn't that made clear from{n}the previous cross-examination?{n}{sfx/Bwaaah.ogg}{s 5 5}Penalty, Mr. Justice!"
+[译文] "之前的询问不是已经说得很清楚了吗？{n}{sfx/Bwaaah.ogg}{s 5 5}扣分，王泥喜律师！"
+
+[scene35fishertestimony2.script.txt:323] <对话>
+[原文] "{sfx/Shock.ogg}{s 10 10}Wait! You can't give{n}me a penalty!"
+[译文] "{sfx/Shock.ogg}{s 10 10}等等！你不能扣我的分！"
+
+[scene35fishertestimony2.script.txt:325] <对话>
+[原文] "{sfx/Gavel.ogg}{s 5 5}Settle down, you two!{n}You're both right!"
+[译文] "{sfx/Gavel.ogg}{s 5 5}安静，你们两个！{n}你们都没错！"
+
+[scene35fishertestimony2.script.txt:327] <对话>
+[原文] "Mrs. Poole can't give out{n}penalties... but Mr. Justice is{n}getting one anyway."
+[译文] "直秤女士无权扣分……{n}不过王泥喜律师还是得扣分。"
+
+[scene35fishertestimony2.script.txt:331] <对话>
+[原文] "Now get on with it!"
+[译文] "好了，继续吧！"
+
+[scene35fishertestimony2.script.txt:339] <对话>
+[原文] "Where in the head{n}were you hit?"
+[译文] "你被打中了头部的哪里？"
+
+[scene35fishertestimony2.script.txt:341] <对话>
+[原文] "My temple. And I got a nasty{n}bruise to prove it, too!"
+[译文] "太阳穴。我还有一块难看的{n}淤青可以证明！"
+
+[scene35fishertestimony2.script.txt:343] <对话>
+[原文] "...{p30}I don't see anything."
+[译文] "……{p30}我什么都没看到。"
+
+[scene35fishertestimony2.script.txt:345] <对话>
+[原文] "...{p30}{sfx/Key.ogg}{f}I know a good{n}make-up artist."
+[译文] "……{p30}{sfx/Key.ogg}{f}我认识一个不错的{n}化妆师。"
+
+[scene35fishertestimony2.script.txt:347] <对话>
+[原文] "The investigation team confirmed{n}that Fisher had a bruise on his head.{n}That was a waste of a question."
+[译文] "调查组确认了茗柏寺头上{n}有淤青。{n}你问了个废问题。"
+
+[scene35fishertestimony2.script.txt:350] <对话>
+[原文] "I'll make sure this penalty isn't{n}a waste, though!"
+[译文] "不过，我保证这次扣分不会白扣！"
+
+[scene35fishertestimony2.script.txt:355] <对话>
+[原文] "{sfx/Ding.ogg}{f}Wait! Please let me{n}ask one more!"
+[译文] "{sfx/Ding.ogg}{f}等等！请让我{n}再问一个问题！"
+
+[scene35fishertestimony2.script.txt:359] <对话>
+[原文] "Fine, but stop wasting our time!"
+[译文] "好吧，但别再浪费我们的时间了！"
+
+[scene35fishertestimony2.script.txt:372] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene35fishertestimony2.script.txt:375] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene35fishertestimony2.script.txt:376] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene35fishertestimony2.script.txt:377] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene35fishertestimony2.script.txt:378] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene35fishertestimony2.script.txt:381] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene35fishertestimony2.script.txt:384] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}当然不是。"
+
+[scene35fishertestimony2.script.txt:385] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene35fishertestimony2.script.txt:391] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene35fishertestimony2.script.txt:402] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene35fishertestimony2.script.txt:407] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene35fishertestimony2.script.txt:409] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene35fishertestimony2.script.txt:412] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene35fishertestimony2.script.txt:415] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene35fishertestimony2.script.txt:416] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene35fishertestimony2.script.txt:419] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene35fishertestimony2.script.txt:421] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene35fishertestimony2.script.txt:431] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene35fishertestimony2.script.txt:433] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene35fishertestimony2.script.txt:435] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene35fishertestimony2.script.txt:441] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+
+[scene35fishertestimony2.script.txt:454] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene35fishertestimony2.script.txt:455] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene35fishertestimony2.script.txt:456] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene35fishertestimony2.script.txt:460] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene35fishertestimony2.script.txt:463] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene35fishertestimony2.script.txt:467] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene35fishertestimony2.script.txt:470] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene35fishertestimony2.script.txt:471] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene35fishertestimony2.script.txt:473] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene35fishertestimony2.script.txt:474] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene35fishertestimony2.script.txt:475] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

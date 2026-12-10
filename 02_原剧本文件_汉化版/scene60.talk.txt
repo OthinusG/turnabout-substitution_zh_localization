@@ -1,0 +1,64 @@
+#-version-1
+label top
+bg aj/courtlobby
+
+list scene60talk
+li 关于今天的庭审
+flag todaystrial todaystrial
+label scene60talk2
+showlist
+menu scene60
+
+label todaystrial
+li 另一个原因
+goto scene60talk2
+#end menu
+
+label 关于今天的庭审
+char poole fade e=normal-outofcourt
+"你今天表现得很出色，法介。{n}大多数像你这样的新人，在面对"
+"哪怕是比牙琉响也更有经验的检察官，{n}到了这种局面都会顶不住压力，{n}可你却没受影响。"
+"你只是为了证明述之无罪，{n}竭尽了全力。"
+char apollo hide
+"那是因为案件的真相{n}站在我这一边。"
+"说到底，{n}最关键的是{n}去说服该被说服的人。"
+"律师的技巧没那么重要……{p40}{n}真相才是最重要的。"
+"如果述之真的有罪，{n}我做什么都改变不了。"
+"哪怕我是全世界{n}最厉害的辩护律师。"
+"我能让他拿到无罪判决，{n}是因为我相信他是清白的。"
+char poole e=normal-outofcourt
+"很高兴看到还有人{n}愿意相信这一点，法介。{n}哪怕那只是个童话。"
+char apollo hide
+"那您呢？您相信{n}述之是有罪的吗？"
+char poole e=serious-outofcourt
+"至少一开始，我是相信的。"
+"这跟证据没关系，{n}我知道那些证据站不住脚。"
+"不，还有{sfx/sfx general/sfx-realization.wav}{c900}另一个原因。"
+setflag todaystrial
+char nothing
+goto top
+
+label 另一个原因
+char poole fade e=serious-outofcourt
+char apollo hide
+"另一个原因{n}是什么意思？"
+char poole e=serious-outofcourt
+"其实，这就是我叫你来这里{n}的原因。有些事我{n}必须向你坦白。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+"我没法再背负着自己做过的事{n}继续活下去了。我必须把这些{n}一吐为快。"
+"其实，这就是我叫你来这儿{n}的原因。有件事我{n}必须向你坦白。"
+"你和我一样，都是{n}永不轻言放弃的人。"
+"我知道不该这么说，{n}但说实话，你让我{n}想起了我儿子。"
+"我不会对你说谎，法介：{n}执着通常是个优点，{n}但是……{p40}"
+"这种性格会把你逼上极端。"
+"我准备好把一切都告诉你了，{n}但首先，你得向我{n}出示一样东西。"
+"向我证明你明白{n}我在说什么。明白这整个案子{n}究竟是怎么回事。"
+delev ht5files
+addev ht5files2
+setflag theotherreason
+char nothing
+goto top
+
+
+

@@ -1,0 +1,103 @@
+================================================================================
+# 文件：scene68ema.script.txt（中英对照，共 25 条）
+================================================================================
+
+[scene68ema.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 28{n}Forest Bones Cemetery{n}Entrance"
+[译文] "{c090}{center}{type}12月28日{n}森骨墓园{n}入口"
+
+[scene68ema.script.txt:8] <对话>
+[原文] "It's so gloomy...{n}Almost like a horror movie."
+[译文] "好阴森啊……简直像恐怖片一样。"
+
+[scene68ema.script.txt:9] <对话>
+[原文] "Of course, it is a graveyard{n}AND a crime scene."
+[译文] "那当然了，这里既是墓地又是犯罪现场。"
+
+[scene68ema.script.txt:11] <对话>
+[原文] "Hi, Apollo."
+[译文] "你好，法介。"
+
+[scene68ema.script.txt:14] <对话>
+[原文] "Hey, Ema. How are you doing?"
+[译文] "嘿，茜小姐。你还好吗？"
+
+[scene68ema.script.txt:16] <对话>
+[原文] "{sfx\Smack.ogg}{s}I was woken up early in the{n}morning to investigate the second{n}gruesome murder in a week!"
+[译文] "{sfx\Smack.ogg}{s}一大早我就被叫起来，{n}调查一周内的第二起恐怖谋杀案！"
+
+[scene68ema.script.txt:17] <对话>
+[原文] "How do you {f}think I feel?"
+[译文] "你觉得{f}我是什么感受？"
+
+[scene68ema.script.txt:19] <对话>
+[原文] "S-Sorry..."
+[译文] "对……对不起……"
+
+[scene68ema.script.txt:21] <对话>
+[原文] "So much for a Christmas break...{n}Say, where's your girlfriend? Did she{n}ditch you after Chambers' trial?"
+[译文] "圣诞节假期泡汤了……{n}话说，你女朋友呢？{n}述之审判后她甩了你吗？"
+
+[scene68ema.script.txt:23] <对话>
+[原文] "N-No... We had a fight."
+[译文] "不……不是……我们吵架了。"
+
+[scene68ema.script.txt:25] <对话>
+[原文] "Hmph. So, I'm guessing you're{n}Erlenmeyer's attorney?"
+[译文] "哼。那我猜你是罪幸的辩护律师？"
+
+[scene68ema.script.txt:28] <对话>
+[原文] "{sfx\evidenceshoop.wav}Y-Yeah. {c099}(Why am I even showing{n}her this? It's not like anyone{n}would accept it...)"
+[译文] "{sfx\evidenceshoop.wav}是……是的。{n}{c099}（为什么我要给她看这个？{n}没人会接受的……）"
+
+[scene68ema.script.txt:31] <对话>
+[原文] "...Okay, I guess that means I need{n}to tell you what happened."
+[译文] "……好吧，{n}那我想我得告诉你发生了什么。"
+
+[scene68ema.script.txt:33] <对话>
+[原文] "Thank you, Ema."
+[译文] "谢、谢谢，茜小姐。"
+
+[scene68ema.script.txt:35] <对话>
+[原文] "Don't thank me yet. You're{n}defending a well-known serial{n}killer, and this case is more"
+[译文] "先别急着谢我。{n}你辩护的对象可是个臭名昭著的连环杀手，{n}而这案子"
+
+[scene68ema.script.txt:36] <对话>
+[原文] "open-and-shut than that{n}Misham one."
+[译文] "比米沙姆那件还一目了然。"
+
+[scene68ema.script.txt:37] <对话>
+[原文] "Are you doing this for your{n}career, or do you really{n}think he's innocent?"
+[译文] "你是为了保住饭碗，{n}还是真觉得他无罪？"
+
+[scene68ema.script.txt:39] <对话>
+[原文] "I think he's innocent."
+[译文] "我认为他是无罪的。"
+
+[scene68ema.script.txt:40] <对话>
+[原文] "...If I start to think he's guilty,{n}I'm dropping the case."
+[译文] "……如果我开始认为他有罪，{n}我就放弃这个案件。"
+
+[scene68ema.script.txt:42] <对话>
+[原文] "Then at least one of us will get a{n}Christmas break..."
+[译文] "那至少我们中有一个人能过圣诞节假期……"
+
+[scene68ema.script.txt:44] <对话>
+[原文] "{c099}(Thanks for the confidence boost.)"
+[译文] "{c099}（谢谢你的信心鼓励。）"
+
+[scene68ema.script.txt:46] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene68ema.script.txt:48] <对话>
+[原文] "...What?"
+[译文] "……什么？"
+
+[scene68ema.script.txt:50] <对话>
+[原文] "Oh, nothing. It's just{n}that... {ehiya}you really are{n}Mr. Wright's prot�g�."
+[译文] "哦，没什么。只是觉得……{n}{ehiya}你还真是{n}成步堂先生的得意门生。"
+
+[scene68ema.script.txt:52] <对话>
+[原文] "N-Never mind.{n}Let's get down to business."
+[译文] "没、没事。{n}我们说正事吧。"

@@ -1,0 +1,93 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+mus 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain So.ogg
+set _music_loop 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain Soloop.ogg
+witness
+char erlenmeyer e=normal-witness(blink)
+pause 150 script
+prosecutor
+char poole
+"请报上你的姓名{n}和职业。"
+witness
+char erlenmeyer 
+"{enormal-witness}{p50}……{sfx /Key.ogg}{f}王泥喜 法介。{n}我是辩护律师。"
+prosecutor
+char poole
+"……{p30}这纯粹是浪费时间。"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Smack.ogg}{s}“你”指的是你自己，不是我！"
+witness
+char erlenmeyer 
+"{enormal-witness}{p30}……罪幸 绍平，{sfx /Key.ogg}{f}{esad-witness}{c900}杀人犯{c}。"
+defense
+char apollo
+"{esweats-nobrac}什{p30}-{sfx /Smack.ogg}{s 25}什么？！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}{f}看来我话说{n}得太早了。"
+witness
+char erlenmeyer
+"{enormal-witness}可是……{p40}{esad-witness}{sfx /Key.ogg}{f} 弯秤羞女士一直{n}都是这么叫我的……"
+helper
+char Rhea e=aide
+"看来我话说早了。"
+witness
+char erlenmeyer 
+"{esad-witness}大家都……{p30} {f}所有人……{p40}都是这么说的……"
+defense
+char apollo 
+"{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}我才不管别人怎么说！"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}你真的是杀人犯吗？"
+witness
+char erlenmeyer
+"{esad-witness}{delay2}……"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（救命，救命啊！）"
+"{ehandsondesk-nobrac}你——{sfx /Smack.ogg}{s}述之审判长是你杀的吗？！"
+witness 
+char erlenmeyer
+"{esad-witness}……{p30}{enormal-witness}{sfx /Key.ogg}{f}不是。"
+defense
+char apollo
+"{esweats-nobrac(blink)}{c099}（……总算。{p20}我感觉寿命{n}刚被阎王划走了一半……）"
+"{enormal-nobrac}你知道我们为什么{n}叫你来做证吗？"
+witness
+char erlenmeyer
+pause 60 script
+"{enormal-witness}……{p30}{f}我知道。"
+prosecutor
+char poole
+"{sfx /Smack.ogg}{s}别装了，老老实实{n}回答问题。"
+witness
+char erlenmeyer
+"{enormal-witness}{sfx /Key.ogg}{f}一直称……法介。"
+prosecutor
+char poole
+"{sfx /Shock.ogg}*倒吸一口气！*"
+mus
+witness
+char erlenmeyer
+"{enormal-witness}……我更喜欢……{p40}{sfx /Key.ogg}{f}台球。{n}{p90}我午饭……{p40}{sfx /Key.ogg}{f}能吃水果沙拉吗？"
+prosecutor
+char poole
+"……"
+defense
+char apollo
+"{esweats-nobrac(blink)}{sfx /Shock.ogg}{f}{c099}（这要是装出来的，那他{n}绝对是我见过最好的演员……）"
+"{enormal-nobrac}绍平先生，请就{n}案发当晚的情况作证。"
+pause 20 script
+witness
+char erlenmeyer
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+pause 5 script
+nt
+"{n}{c900}{center}——为什么是水果沙拉？——"
+script scene89erlenmeyertestimony1

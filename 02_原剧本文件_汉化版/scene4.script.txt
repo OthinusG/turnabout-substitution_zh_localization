@@ -1,0 +1,12 @@
+#-version-1
+mus
+noflag firstwrightanything introductionscene4
+flag firstwrightanything scene4
+label introductionscene4
+bg nothing
+nt
+"{c090}{center}{type}12月26日{n}成步堂万能事务所"
+setflag firstwrightanything
+label scene4
+bg aj/wrightanything fade
+menu scene4

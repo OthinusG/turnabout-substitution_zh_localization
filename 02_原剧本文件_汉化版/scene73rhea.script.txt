@@ -1,0 +1,82 @@
+#-version-1
+label top
+mus
+bg ts/larrybutzhighschool
+
+flag scene73repeat skipintro
+setflag scene73repeat
+
+nt
+"{c090}{center}{type}12月28日{n}矢张政志高中"
+
+char ??? hide
+"{sfx/Ding.ogg}{f}小王！！"
+
+char apollo hide
+"？"
+
+mus 141 - Turnabout Substitution - Rhea Wits - Under Six Feet.ogg
+set _music_loop 141 - Turnabout Substitution - Rhea Wits - Under Six Feetloop.ogg
+char Rhea fade
+"小王，我总算找到你了！"
+
+char apollo hide
+"安挞番！你怎么在这儿？"
+
+char Rhea e=sad
+"我……想为我在看守所的态度{n}向你道歉。{n}{enormal}你一直都对我这么好！"
+"{esad}……我居然以为你接这个案子{n}是为了跟我作对，真是太蠢了。"
+
+char apollo hide
+"不，我早该知道{n}你会是什么反应——"
+
+char Rhea
+"你一点都没做错，{n}所以 {s}{sfx/Smack.ogg}{emad}就让我好好道个歉吧，行吗？{n}{enormal}你只是做了你认为"
+"正确的事。你觉得他也许{n}是被冤枉的……{n}就跟三天前那次一样，"
+"没人信他，{n}所有证据都指向他，{n}可你还是相信他无罪"
+"还接下了案子……而且赢了。{n}你那份坚定的信念……{n}我就是喜欢你这一点，{sfx/Key.ogg}小王。"
+"还接下了案子……还打赢了。{n}你那份坚定的信念……{esad}我就是喜欢你这一点，{n}小王。"
+"我想，如果他真没杀法官，{n}那就不该被判有罪。"
+"{esmiling1}我想，还是该再给你一次机会。{n}{enormal}那你目前发现了什么？{n}"
+
+char apollo hide
+"嗯，这所学校里有个{n}{c900}神秘的半身像案发现场{c}。"
+
+char Rhea e=surprised
+"{sfx/Shock.ogg}{s}什么？！"
+
+char apollo hide
+"对，就在罪幸以前待过的{n}生物教室里。"
+
+char Rhea
+"对，就在罪幸以前那间{n}生物教室里。"
+
+char apollo hide
+"不，这太好了！你还记得吗，{n}现场总会摆出{n}受害者的照片？"
+"这一次摆出来的{n}是{sfx/Key.ogg}{c900}罪幸{c}的照片。"
+
+char Rhea e=surprised
+"这一次摆出来的{sfx/Smack.ogg}是{p30}{n}罪幸{n}的照片。"
+"{emad}……啊啊！{esad}我一开始就该{n}相信你的……"
+
+char apollo hide
+"你的反应完全可以理解，安挞番。"
+
+char Rhea
+"你的反应完全可以理解，安挞番。"
+
+char apollo hide
+"安挞番，我觉得我抓到线索了。{n}而且是大线索。我觉得罪幸也许{n}不只是这起命案无辜"
+"……也许他对{sfx/Ding.ogg}{c900}所有{c}命案都无罪。{n}而真正的连环杀手"
+"还逍遥在外，得意又自信，{n}因为警方已经抓错了人。{n}"
+"但要把这家伙从阴影里{n}揪出来并揭穿他……"
+"我需要你的洞察力，{n}你的坚强……你的机智。{n}我需要的，就是{sfx/Key.ogg}{c900}你{c}，安挞番。"
+
+char Rhea e=smiling2
+"别担心，小王。我会尽全力{n}帮你的！{n}{enormal}……呼，太好了，"
+"一切恢复正常了！{n}那咱们继续{n}调查吧！"
+
+script scene71
+
+label skipintro
+script scene71

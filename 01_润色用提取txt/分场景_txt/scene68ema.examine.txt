@@ -1,0 +1,31 @@
+================================================================================
+# 文件：scene68ema.examine.txt（中英对照，共 7 条）
+================================================================================
+
+[scene68ema.examine.txt:13] <对话>
+[原文] "Why is it never{n}sunny at cemeteries?"
+[译文] "为什么墓地永远见不着阳光？"
+
+[scene68ema.examine.txt:14] <对话>
+[原文] "I mean, I know there's a bunch of{n}dead people and it's solemn and all,{n}but still..."
+[译文] "我是说，我知道这里埋着很多死人，很庄严，但……"
+
+[scene68ema.examine.txt:15] <对话>
+[原文] "I bet if I take 10 steps back, out{n}of this place, the sky will{n}be blue and sunny."
+[译文] "我敢打赌，只要往回走10步离开这里，外面就是晴空万里。"
+
+[scene68ema.examine.txt:16] <对话>
+[原文] "...Nope."
+[译文] "……并没有。"
+
+[scene68ema.examine.txt:21] <对话>
+[原文] "The gate... The entrance to{n}this field of souls, like the{n}gate to Hell itself..."
+[译文] "大门……灵魂之地的入口，就像地狱之门……"
+
+[scene68ema.examine.txt:22] <对话>
+[原文] "...Is it just me, or did{n}it just get warmer?"
+[译文] "……是我的错觉吗，还是突然变暖和了？"
+
+[scene68ema.examine.txt:28] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

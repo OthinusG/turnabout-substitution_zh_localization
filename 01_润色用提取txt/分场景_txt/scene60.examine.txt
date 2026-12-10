@@ -1,0 +1,51 @@
+================================================================================
+# 文件：scene60.examine.txt（中英对照，共 12 条）
+================================================================================
+
+[scene60.examine.txt:13] <对话>
+[原文] "I've just noticed it now, but{n}I've been staring at that door the{n}whole time,"
+[译文] "我这才注意到，{n}自己一直盯着那扇门看，"
+
+[scene60.examine.txt:14] <对话>
+[原文] "like it's about to call me forward{n}into yet another impossible trial."
+[译文] "就好像它随时会把我叫进去，{n}再打一场不可能的官司。"
+
+[scene60.examine.txt:15] <对话>
+[原文] "Take it easy, Apollo- it's{n}already over and done with."
+[译文] "放轻松，法介——{n}一切都结束了。"
+
+[scene60.examine.txt:21] <对话>
+[原文] "This couch is so comfortable, plenty{n}of attorneys or clients fall asleep{n}here right before their trial."
+[译文] "这张沙发太舒服了，好多律师{n}和委托人开庭前都爱{n}在这儿打盹。"
+
+[scene60.examine.txt:22] <对话>
+[原文] "In the past, from what I hear,{n}it's had disastrous results."
+[译文] "据我所知，以前就因为这出过{n}灾难性的岔子。"
+
+[scene60.examine.txt:23] <对话>
+[原文] "I think they ought to replace it{n}with a line of cheap plastic chairs to{n}prevent that sort of"
+[译文] "我看他们该把它换成{n}一排廉价塑料椅，{n}免得再出"
+
+[scene60.examine.txt:24] <对话>
+[原文] "thing from happening."
+[译文] "那种事。"
+
+[scene60.examine.txt:30] <对话>
+[原文] "So much meaning can be derived{n}from this painting. It could be a wise{n}old man looking to the sun for advice,"
+[译文] "这幅画能读出不少意思。{n}可以是位睿智的老人向太阳寻求指引，"
+
+[scene60.examine.txt:31] <对话>
+[原文] "or a sick elderly cripple gazing{n}off into the distance..."
+[译文] "也可以是位年迈多病的瘸子{n}在眺望远方……"
+
+[scene60.examine.txt:33] <对话>
+[原文] "Or it could be an indentured servant{n}looking up with sweat on his brow{n}from a hard day's work."
+[译文] "也可能是个签了卖身契的仆役，{n}干了一整天活，{n}满头大汗地抬头仰望。"
+
+[scene60.examine.txt:35] <对话>
+[原文] "Hm...{p30} I did not think of{n}it like that."
+[译文] "嗯……{p30}这我倒{n}没想过。"
+
+[scene60.examine.txt:41] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

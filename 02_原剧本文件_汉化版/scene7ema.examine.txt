@@ -1,0 +1,93 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumcell
+
+examine
+region 192 96 16 16 bullethole
+region 154 114 48 39 blood
+region 174 92 17 20 bloodyhandprint
+region 120 170 28 22 gun
+menu scene7ema
+
+label bullethole
+char apollo hide
+"一个弹孔。"
+"看来绍平是{n}头部中弹的……"
+char rhea e=smiling2
+"{sfx/Ding.ogg}干净、利落、精准。{n}犯罪现场就该这样。"
+char nothing
+goto top
+
+label blood
+char apollo hide
+"血……墙上也有……{n}监狱的床上也是。"
+"还有一个血手印——{n}大概是受害者留下的。"
+pause 60 script
+"……"
+"不就是一摊红色的污渍嘛。……对吧？"
+char rhea
+"没错。{n}不过，这处血迹{n}让我有点在意……"
+noflag blood noblood
+flag blood blood
+label noblood
+char game hide
+nt
+addev blood
+"{sfx/evidence.wav}{c099}血迹已记入法庭档案。"
+setflag blood
+char nothing
+goto top
+label blood
+char nothing
+goto top
+
+label bloodyhandprint
+char apollo hide
+"血……墙上也有……{n}监狱的床上也是。"
+"还有一个血手印——{n}大概是受害者留下的。"
+pause 60 script
+"……"
+"不就是一摊红色的污渍嘛。……对吧？"
+char rhea
+"没错。{n}不过，这处血迹{n}让我有点在意……"
+noflag blood noblood
+flag blood blood
+label noblood
+char game hide
+nt
+addev blood
+"{sfx/evidence.wav}{c099}血迹已记入法庭档案。"
+setflag blood
+char nothing
+goto top
+label blood
+char nothing
+goto top
+
+label gun
+char apollo hide
+"一把枪……{sfx/Shock.ogg}是凶器！"
+char rhea
+"{sfx/Ding.ogg}多谢提醒啊，福尔摩斯。{n}推理一如既往地精彩。"
+char apollo hide
+"枪还能拿来干嘛？{sfx/Smack.ogg}打蘑菇吗？"
+char rhea e=smiling1
+"哈哈，开个玩笑。"
+noflag gun nogun
+flag gun gun
+label nogun
+char game hide
+nt 
+addev gun
+"{sfx/evidence.wav}{c099}手枪已记入法庭档案。"
+setflag gun
+char nothing
+goto top
+label gun
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

@@ -1,0 +1,131 @@
+#-version-1
+set _list_back_button false
+
+sfx /swoop.wav
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+witness
+emo complaining name=wc
+"他很少说话，就算开口，也只是{n}用那种{sfx/Key.ogg}{f}{c900}无聊、缓慢又单调的声音{c}{n}胡说八道。"
+"最难的就是{n}{sfx/Ding.ogg}{f}{s 5 5}别让自己睡着！"
+delete
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+defense
+emo thinking name=dc
+"如果结合罪幸拥有{n}那种声音的事实……"
+pause 30 script
+"……述之先生脆弱{n}又轻信他人的性格……"
+pause 30 script
+emo normal name=dc
+"……他潜入监狱的压力{n}肯定让他累得够呛，"
+"再加上当时已经是深夜……"
+pause 60 script
+emo objects name=dc
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+"我认为{epointing}罪幸有可能{n}{sfx/Shing.ogg}{f}{s 25 25}{c900}催眠{c}了述之！"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"这个推论太牵强了。{n}那是{sfx/Bwaaah.ogg}{s 20 20}绝对不可能{n}发生的！"
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo handsondesk name=dc
+"我承认这有点扯，但这确实是{n}一种{sfx/Shing.ogg}{f}{s 15 15}可能性！"
+emo objects name=dc
+"但{epointing}重要的是，{n}这{sfx/Dunnn.ogg}{f}{s 20 20}消除了我之前解释中的{n}矛盾！"
+prosecutor
+"{sfx/Slash.ogg}{s 25 25}！"
+sfx /Jury.ogg
+pause 60 script
+judge
+"我同意辩方的看法。{n}这虽然不太可能，{n}但依然是一种可能。"
+defense
+"继续讲那晚发生的事……"
+emo normal name=dc
+"述之被催眠睡着后，{n}罪幸割伤了自己。"
+"接着，他和茗柏寺一起伪造了血迹，{n}把现场布置成命案的样子。"
+"罪幸穿上述之的制服{n}来沾血，并摘下了他的假发{n}和假胡子，"
+"离开时，{n}撞上了原灰。"
+scrollprosecutor
+emo serious name=pc
+"哼。你在推论中漏掉了{n}一件重要的事……{n}就是这把“凶器”。"
+"如果那晚没有发生谋杀……{n}{sfx/Key.ogg}{f}{c900}那是谁开的枪{c}？"
+label whofiredthegun
+set _cr_back_button false
+present
+
+label erlenmeyer$
+set _cr_back_button true
+defense
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"只可能是罪幸绍平——{n}因为凶器上除了述之的指纹，{n}再没别人的了。"
+"而警方找到他哥哥时，{n}他手上可没戴手套。"
+"罪幸想嫁祸给述之，{n}把一切伪装成谋杀，"
+"于是他故意朝床边{n}与头部齐高的墙面开了一枪。"
+script scene46
+
+label none
+set _cr_back_button true
+judge
+"那人根本不在案发现场。{n}怎么可能是凶手？"
+defense
+emo sweats name=dc
+"呃……"
+prosecutor
+"直接给他惩罚，{n}让他重来一次吧。"
+judge
+"同意。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+goto whofiredthegun
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,31 @@
+================================================================================
+# 文件：scene78erlenmeyer.examine.txt（中英对照，共 7 条）
+================================================================================
+
+[scene78erlenmeyer.examine.txt:12] <对话>
+[原文] "Smile! Big Brother is watching you!"
+[译文] "笑一个！老大哥在看着你哦！"
+
+[scene78erlenmeyer.examine.txt:13] <对话>
+[原文] "Does anyone ever look at{n}the data anyway?"
+[译文] "话说回来，真的会有人{n}去看这些录像数据吗？"
+
+[scene78erlenmeyer.examine.txt:14] <对话>
+[原文] "Still, it's kind of scary."
+[译文] "不过，还是有点吓人。"
+
+[scene78erlenmeyer.examine.txt:15] <对话>
+[原文] "This always makes me wonder...{n}What if my life's some sort of{n}drama, like a television program?"
+[译文] "看到这个我总会想……{n}如果我的人生其实是一部{n}电视剧之类的节目呢？"
+
+[scene78erlenmeyer.examine.txt:16] <对话>
+[原文] "...Though a comic strip might{n}suit me better."
+[译文] "……不过可能连环画{n}更适合我一点。"
+
+[scene78erlenmeyer.examine.txt:21] <对话>
+[原文] "This guard doesn't look too{n}motivated... I personally wouldn't{n}let him guard my precious hair gel."
+[译文] "这名警卫看起来没什么{n}干劲啊……换作是我，绝对不会{n}让他来保管我宝贵的发胶。"
+
+[scene78erlenmeyer.examine.txt:26] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

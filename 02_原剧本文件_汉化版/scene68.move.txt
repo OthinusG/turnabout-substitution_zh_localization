@@ -1,0 +1,24 @@
+#-version-1
+label top
+bg ts/2cemetery
+
+list scene68
+li 成步堂万能事务所
+li 案发现场
+showlist
+menu scene68
+
+label 成步堂万能事务所
+script scene66menu
+
+label 案发现场
+flag openScene76 scene75nopoole
+flag openScene75 scene75poole
+script scene69
+
+label scene75nopoole
+bg ts/2cemeterycrimescene fade
+menu scene75
+
+label scene75poole
+script scene75poole

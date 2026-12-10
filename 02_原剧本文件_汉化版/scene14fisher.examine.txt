@@ -1,0 +1,67 @@
+#-version-1
+label top
+bg policehq
+
+examine
+region 15 60 10 50 detective
+region 120 50 10 25 captain
+region 160 50 15 17 bluebadger
+menu scene14fisher
+
+label detective
+char apollo hide
+"这帮刑警肯定为这案子{n}忙得团团转。"
+char rhea
+"……{sfx/Key.ogg}这位在打游戏。"
+char apollo hide
+"{sfx/Shock.ogg}{c900}逆转裁判艾利克斯·特露{c}？{n}这名字真{sfx/Smack.ogg}够蠢的！"
+char Rhea
+"不是艾利克斯，是{sfx/Ding.ogg}{c900}埃斯克利{c}。"
+char apollo hide
+"也许吧，可这名字还是蠢。"
+char nothing
+goto top
+
+label captain
+char apollo hide
+"科长，您好！"
+"……"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"{sfx/Shock.ogg}{s}我的天哪！他一点反应都没有！{n}他……他……他{sfx/Owned.ogg}{s}死了！"
+"……"
+mus
+"这不是科长。{n}……是个{sfx/oops.wav}人体模型。"
+char rhea e=surprised
+"{sfx/Key.ogg}看！他桌上有张纸条，{n}上面写着："
+char rhea
+"{c900}我拿人体模型替了自己，{n}就想看看你们能不能发现。{n}结果你们没发现。我辞职了。"
+"……{sfx/Ding.ogg}！这张纸条是{n}{sfx/Awe.ogg}{f}{c900}三年前{c}的！"
+char nothing fade
+char Captain hide
+"{sfx/Smack.ogg}啊哈哈哈！骗到你啦！我就是想{n}看看你的反应。"
+char apollo hide
+"什么反应啊……{n}{sfx/Bwaaah.ogg}{s}以后别再这么干了！"
+mus 138 - Apollo Justice - Investigation Core.ogg
+set _music_loop 138 - Apollo Justice - Investigation Coreloop.ogg
+goto top
+
+label bluebadger
+char apollo hide
+"逮捕君，警局的吉祥物，{n}真相与正义的守护者。"
+"这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+char rhea
+"{sfx/Ding.ogg}你知道逮捕君在其他国家被当成獾吗？{n}最好笑的一点是什么？{n}獾的视力很差。"
+char apollo hide
+"难怪这只獾{n}怎么看都不像獾。"
+char Rhea
+"话说回来，獾可是出了名的{n}勇敢又凶猛。"
+char apollo hide
+"{c099}（这怎么还播起动物纪录片了？）"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

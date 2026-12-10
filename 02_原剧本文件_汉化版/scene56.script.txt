@@ -1,0 +1,49 @@
+#-version-1
+mus
+bg aj/detentioncenter fade
+flag scene56repeat skipStrings
+nt
+"{c090}{center}{type}12月27日{n}看守所{n}会面室"
+fg detentionfg loops=0 nowait
+pause 60
+char Strings fade e=normal
+"哎，是啊。王泥喜律师。"
+char apollo hide
+"高旋草首席法官。"
+char Strings e=normal
+"唉，出了这种事，{n}我这个高旋草首席法官{n}怕是也当不久了。"
+"你要是来审问我{n}罪幸逃到哪儿去了，"
+"那我劝你{n}还是省省吧。"
+"警方早就试过了，{n}一点进展都没有。{n}说实话，我也不知道"
+"他在哪里。就算我知晓{n}这个情报，我也不会{n}告诉你的。"
+char apollo hide
+"可这是为什么？你为什么要为一个{n}定了罪的杀人犯牺牲自己？"
+char Strings e=normal
+"嗯，王泥喜律师，我觉得{n}从道义上讲，我必须这么做。"
+"伏尔泰说过，雪崩的时候，{n}没有一片雪花是无辜的……{n}不对，是“人皆有罪，因其未行之善”。"
+char apollo hide
+"放任一个连环杀手{n}逍遥法外，你怎么会觉得这是行善？"
+char Strings e=normal
+"罪幸完全有权利重获自由，{n}就像所有无辜的人一样。"
+"真遗憾，{n}你居然只关心那个可怜人{n}的下落。"
+"毕竟，{n}关于这个案子，我还知道些别的事，{n}你可能会觉得有意思得多。"
+char Rhea hide
+sfx /ding.ogg
+"！"
+char apollo hide
+"你这话是什么意思？"
+char Strings fade e=normal
+"我就知道{n}你会感兴趣。"
+"他们都觉得我{n}有妄想症，可实际上，{n}是他们看不清真相！"
+"不过跟您一谈，王泥喜律师，{n}我就感觉到您{n}与众不同。"
+"您是个在乎真相的人——{n}从您的眼神里{n}就看得出来。"
+"不过我很好奇，您准备好去{n}面对它了吗？"
+char apollo hide
+"那当然！别卖关子了，{n}快把你知道的都告诉我们！"
+char Strings e=thinking
+"我可不敢打包票说您真准备好了，{n}王泥喜律师。不过嘛，您想问什么{n}尽管问。"
+"反正我也没{n}别的事可做。"
+setflag scene56repeat
+script scene56Stringsmenu
+label skipStrings
+script scene56Stringsmenu

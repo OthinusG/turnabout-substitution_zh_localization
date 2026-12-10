@@ -1,0 +1,202 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+list scene3judgetalk1
+li 被逮捕的原因
+flag thevictim thevictim
+label scene3judgetalk2
+showlist
+menu scene3judge
+label thevictim
+li 关于被害人
+goto scene3judgetalk2
+
+label 被逮捕的原因
+char Udgey y=22 nametag=Judge
+char apollo hide
+"那么，您是因为什么被捕的呢？"
+char Udgey y=22 nametag=Judge
+"昨天凌晨1点左右，{n}我去牢房探望了一名犯人。"
+char apollo hide 
+"{sfx/Key.ogg}去牢房？{n}这可不像是标准程序啊。"
+char Udgey y=22 nametag=Judge
+"只能说，我拿到了特别许可。"
+char apollo hide
+"好吧，那后来发生了什么？"
+char Udgey y=22 nametag=Judge
+"我们当时只是在说话，{n}然后我突然一阵头晕，就晕倒了。"
+char apollo hide 
+"关于这个，您咨询过医生吗？"
+char Udgey e=surprised y=22 nametag=Judge
+"{sfx/Smack.ogg}他们根本不信我的话！"
+char apollo hide
+"为什么？"
+char Udgey e=surprised y=22 nametag=Judge
+"因为在他们看来，我健康得很！"
+"而且我醒过来的时候，{n}被害人的尸体竟然{sfx/Shing.ogg}{c900}不见了{c}！"
+char apollo hide
+"{sfx/Shock.ogg}什么？！"
+char Udgey e=warning y=22 nametag=Judge
+"{sfx/Key.ogg}{c900}他的血{c}溅得到处都是……"
+"我躺在地上，手里握着一把{n}{sfx/Key.ogg}{c900}枪{c}……"
+"凶器显然被{n}{sfx/Key.ogg}{c900}开了两枪{c}，其中一颗子弹{n}在案发现场找到了。"
+char Udgey e=surprised y=22 nametag=Judge
+"{sfx/Ding.ogg}{f}可我什么都没干啊！"
+char apollo hide
+"{c099}（听着就像{n}“我发誓，妈妈！”{n}“这个无价的花瓶自己就碎了”……）"
+"有目击证人吗？"
+char Udgey y=22 nametag=Judge
+"有，一名狱警。他声称自己{n}亲眼看到了案发瞬间。"
+char apollo hide
+"漂亮。{n}我可以给你的案子宣判了，{n}有罪。"
+char Udgey e=warning y=22 nametag=Judge
+"我早说过，该把成步堂先生也带来的。"
+char apollo hide
+"为什么非得是他？"
+char Udgey e=surprised y=22 nametag=Judge
+"因为他是个好律师？"
+char apollo hide
+"{c099}（曾经是个好律师。{n}不，曾经是个律师。）"
+char Udgey e=surprised y=22 nametag=Judge
+"……你愿意当我的辩护律师吗？"
+char apollo hide
+"{c099}（你妈是只仓鼠，{n}你爸闻着像接骨木果。{n}你愿意嫁给我吗？）"
+"唉，我也没得选了……"
+char Udgey y=22 nametag=Judge
+"{sfx/Ding.ogg}太感谢你了，王泥喜律师！{n}我就知道能指望你！"
+char apollo hide
+"{c099}（拍马屁没用，审判长大人。）"
+char Udgey y=22 nametag=Judge
+"等等，我给你写一份{n}正式的辩护委托书。"
+char game hide
+nt 
+addev chambersrequest
+"{sfx/evidence.wav}{c099}述之的委托书已收录{n}至法庭档案。"
+char Udgey e=warning y=22 nametag=Judge
+"你得告诉他们，王泥喜律师。{n}告诉他们，我是无辜的。"
+"我活不长了……{n}就算坐牢，也改变不了这个事实。"
+"但我想让孙子孙女们知道，{n}他们的爷爷是个什么样的人。"
+pause 60 script
+mus
+sfx /swoop.wav
+bg nothing fade
+char Udgey y=22 name=ud
+zoom mag=0.7 name=ud frames=1
+char apollo hide
+"{c099}（……振作点，法介。）"
+"{c099}（这可是人命关天啊。）"
+pause 60 script
+"{c099}（他是清白的。他一定是清白的。）"
+"{c099}（这就是你的理想。{n}为像他这样的人而战。）"
+"{c099}（他穷极一生为正义而战。{n}现在是时候把正义还给他了。）"
+"{c099}（现在，拿出律师的架势来。{n}让他觉得你值得信赖。）"
+sfx /swoop.wav
+bg aj/detentioncenter fade
+char Udgey y=22
+mus 124 - Apollo Justice - Police Cell.ogg
+char apollo hide
+"我……我尽力……审判长。"
+"那么，被害人那边是怎么回事？"
+setflag thevictim
+char nothing
+goto top
+
+label 关于被害人
+char Udgey y=22 nametag=Judge
+"{c900}被害人名叫{n}罪幸 绍平。"
+char apollo hide
+"{c900}罪幸 绍平{c}……{n}他是个什么样的人？"
+char Udgey e=surprised y=22 nametag=Judge
+"{sfx/Ding.ogg}你不认识他？"
+char apollo hide
+"我该认识他吗？"
+char Udgey e=thinking y=22 nametag=Judge
+"嗯……"
+char Udgey y=22 nametag=Judge
+"你听说过{n}{sfx/Key.ogg}{c900}神秘半身像连环杀人案{c}吗？"
+char apollo hide
+"……等等……"
+mus
+"{sfx/Shock.ogg}{s}！！"
+"那不就是{sfx/Owned.ogg}{c900}连环杀人案{c}吗！"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+char Udgey e=warning y=22 nametag=Judge
+"确实是非常可怕的案子。"
+"现场{c900}没找到任何尸体{c}……{n}只在地上留下拼成{c900}半身像{c}形状的{n}{c900}伪造照片{c}……"
+"……还有一张署名{n}{c900}查尔斯·达尔文{c}的乐谱。"
+"警方拼了命想查清真相，{n}结果却一无所获。"
+"直到有一天，一个男人{n}走进了警局。"
+"一个衣衫破旧、头发乱糟糟的{n}老生物老师。"
+"他全招了。而他的名字{n}就是……{sfx/Key.ogg}{c900}罪幸 绍平{c}。"
+char apollo hide
+"后来他怎么样了？"
+char Udgey e=warning y=22 nametag=Judge
+"警方采信了他的供词，{n}因为他知道只有凶手{n}才可能知道的细节。"
+"{sfx/Owned.ogg}他扛下了所有罪名{n}，接受了审判。"
+"经过一番激烈的庭审，他被判定为{n}精神失常但仍具危险性，随后被{n}送进了监狱精神病院。"
+"{sfx/Ding.ogg}{c900}剑域凤芝监狱精神病院{c}……{n}一切都是在那个地方发生的。"
+"你要想去调查的话，{n}就问一声{c900}连体人牢房{c}在哪儿吧。"
+char apollo hide
+"不过在去之前，我还有{n}一件事想问。"
+"{sfx/Key.ogg}你为什么要{n}去探望那个男人？"
+mus 
+char Udgey y=22 e=surprised nametag=Judge
+char ??? hide 
+"人类的一切行为，{n}都逃不出以下七种原因之一："
+"机遇、本性、强迫、习惯、{n}理性、激情与欲望，{n}亚里士多德是这么说的。"
+"这次又是哪一种呢，{n}述之先生？"
+char Strings fade y=22
+mus 140 - Turnabout Substitution - Paul Strings - Ex officio.ogg
+set _music_loop 140 - Turnabout Substitution - Paul Strings - Ex officioloop.ogg
+char apollo hide
+"{sfx/Shock.ogg}{c099}（……！{n}看守所里{n}还允许篮球大前锋进来？）"
+char Strings nametag=??? 
+"审判长，这些高墙恐怕{n}不太合您的格调啊。"
+char Strings e=laughing
+pause 60 script
+char Strings nametag=???
+"至善之败坏，乃为至恶，{n}述之先生。"
+pause 60 script
+"不过，我仍会再一次{n}把您从罪恶中拯救出来。"
+char apollo hide
+"{c099}（完全插不上话啊……）"
+char Strings nametag=???
+"哦，我还给您带了一杯茶。{n}我想这或许能帮您缓解一下心情。"
+char Udgey e=surprised y=22 nametag=Judge
+"哎呀，谢{next}"
+char Strings nametag=???
+"{sfx/Ding.ogg}那么，现在咱们也许可以{n}谈点正事了。"
+char apollo hide
+"{sfx/Smack.ogg}不好意思，不过述之先生{n}和我正在{next}"
+char Strings e=thinking nametag=???
+"{sfx/Key.ogg}那么你是……？"
+char apollo hide
+"我是他的律师。我叫{n}{sfx/Smack.ogg}王泥喜 法介，而且我{sfx/Smack.ogg}没有问题！"
+mus
+"{sfx/oops.wav}{c099}（……该死，说顺嘴了）"
+mus 140 - Turnabout Substitution - Paul Strings - Ex officio.ogg
+set _music_loop 140 - Turnabout Substitution - Paul Strings - Ex officioloop.ogg
+char Strings nametag=???
+"哦，对，王泥喜先生。"
+"在我的同僚之中，您可是{n}备受赞誉。他们总是{n}把您挂在嘴边。"
+char apollo hide
+"{sfx/Ding.ogg}{c099}（真的吗？）"
+char Strings nametag=???
+"很高兴终于能{n}见到您，王泥喜先生。"
+"那么如果不介意的话，请您……"
+char apollo hide
+"{sfx/Smack.ogg}但是！{next}"
+char Strings nametag=???
+"没有但是。我们有{n}重要的事情要讨论。"
+"您是个律师，不是吗？{n}您就没有什么工作要做吗？"
+char apollo hide
+"这个嘛，我{next}"
+char Strings e=thinking nametag=???
+"很好。那么现在请您离开吧。"
+char apollo hide
+"啊……"
+"{c099}（有时候我觉得自己就像{n}这世上任人踩踏的擦鞋垫……）"
+mus
+script scene5 

@@ -1,0 +1,141 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+
+flag chosemicequestion3 micequestion3intro
+flag chosevirusquestion3 virusquestion3intro
+
+label micequestion3intro
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+defense
+sfx /evidenceshoop.wav
+ev mice name=mice x=185
+"{ehandsondesk-nobrac}之前的庭审上，{n}我就提过这些小白鼠了。"
+"我记得我说过，{n}它们感染了一种{f}罕见的病毒……"
+sfx /evidenceshoop.wav
+delete name=mice
+"{sfx /Key.ogg}{f}具体来说，就是{f}{c900}五号病毒{c}。"
+"我和宝月刑警调查教室的时候{n}发现了这一点，"
+"我们发现了这些{n}{sfx/Ding.ogg}{f}颜色古怪的小白鼠。"
+goto question4
+
+label virusquestion3intro
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+defense
+sfx /evidenceshoop.wav
+ev mice name=mice x=185
+"{ehandsondesk-nobrac}我和宝月刑警在生物教室里{n}发现了{sfx/Ding.ogg}{f}颜色古怪的小白鼠。"
+sfx /evidenceshoop.wav
+delete name=mice
+"{sfx /Shing.ogg}{f}我们很快就查明，它们{n}感染了{c900}五号病毒{c}！"
+goto question4
+
+label question4
+defense
+"{enormal-nobrac}很明显，这些小白鼠{f}不可能{n}早在案发当晚之前很久{n}就被感染了，"
+"不然{f}老师肯定会{n}察觉。"
+"肯定是罪幸自己{n}{f}{s 10 10}给小白鼠注射了{n}病毒，"
+"然后{sfx/Shing.ogg}{f}{s 10 10}又跟它们玩耍，{n}好让自己也{n}染上！"
+"毕竟，五号病毒{n}是能{sfx/Key.ogg}{f}传染{n}给人类的。"
+"很明显，连我都能{n}想明白这一点，{n}{sfx/Dunnn.ogg}{f}{s 10 10}你也肯定能，安挞番！"
+witness
+"{p50}……{sfx/Ding.ogg}{f}哼。"
+defense
+"{ehandsondesk-nobrac}你戴着手套，然后{n}{f}开车去了矢张育才高中。"
+"你进了教室，{n}{sfx/sfx-thud4.wav}{s 8 8}把罪幸打晕了，"
+"然后布置成{n}半身像连环杀人案{n}的犯罪现场。"
+"接着你把{f}{s 8 8}罪幸塞进{n}车后备箱，开车{n}直奔森骨墓园！"
+witness
+"{emad}我{f}又为{n}什么要去那种地方？"
+defense
+"{c900}当然是去{sfx/Key.ogg}{f}处理{n}尸体{c}！"
+witness
+"{sfx /Ding.ogg}{f}去森骨墓园{n}到底能怎么帮我处理尸体？"
+"真想处理掉尸体，{n}我扔河里不就完了。"
+defense
+"墓园里{f}{s 5 5}有样东西{n}能让你把尸体处理干净。"
+"{f}{s 8 8}比如说{f}这个……！"
+"{ehandsondesk-nobrac(blink)}{c099}（我得在犯罪现场照片上{n}指出那个{f}地方，{n}让他们明白我的意思！）"
+
+clear
+label question4p1
+timer 7200 outoftime
+show_timer
+set _double_screen_examine_fade true
+set _examine_showbars true
+bg ts/2cemeterycrimescenefortrial
+examine hide
+region 18 53 63 93 gravesA
+region 82 53 57 69 gravesB
+region 147 98 23 28 graveC
+region 187 103 15 23 graveD
+region 211 96 23 18 graveE
+region 174 73 21 21 graveF
+scene106
+
+label gravesA
+script scene107
+
+label gravesB
+script scene107
+
+label graveC
+script scene107
+
+label graveD
+script scene107
+
+label graveE
+script scene107
+
+label graveF
+script scene107
+
+label none
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+judge
+"唯一被毁掉的……{p40}{n}是你的{f}信誉。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"{sfx /Smack.ogg}{s}现在给我认真点，{n}指出那个地方！"
+goto question4p1
+
+label gameover
+script gameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

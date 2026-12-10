@@ -1,0 +1,187 @@
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+fg TakeThatAnimApollo
+pause 10 script
+
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+emo handsondesk-nobrac name=dc
+defense
+"这份心理档案是{n}理解罪幸精神失常的{n}关键……"
+"同时也是理解{sfx/Key.ogg}{f}整个案件的关键。"
+"正如法庭各位能在这份{n}心理档案中看到的，当{n}罪幸八岁的时候，"
+"他的{f}猫查尔斯被一辆{n}黑色轿车撞死了。"
+"当罪幸看着{n}父母把查尔斯埋进土里时，"
+"他认定{n}自己{sfx/Key.ogg}就是{f}{c900}凶手{c}，"
+"可他{n}{f}{s 10 10}{c900}什——么都没做{c}！"
+pause 60 script
+"那么，{f}要是发生了某件事，{n}让罪幸{s 8 8}想起了{n}这段创伤呢？"
+"而且，{sfx/Ding.ogg}{f}要是这件事让他{n}认定自己就是{n}神秘半身像杀手，"
+"{f}{s 8 8}就像他当年以为是自己害死了{n}查尔斯一样呢？"
+
+emo surprised name=wc
+scrollwitness
+sfx /Key.ogg
+"{f}什——{p15}{s 8 8}你这话什么意思？"
+
+emo thinking-nobrac name=dc
+defense
+"我认为，历史{f}{s 10 10}重演{n}了！"
+"罪幸夜里开车，{n}结果出了{n}事故……"
+"……{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
+"之后，他碰巧撞见安挞番{n}{s 10 10}正在埋一具尸体，"
+"{sfx/Shing.ogg}{f}{s 10 10}正如他当年亲眼看着{n}父母埋葬他的猫一样！"
+"这个画面给罪幸的冲击{n}太强烈了。"
+"在他脑子里，{s 10 10}一切{n}都串了起来，{sfx/Owned.ogg}{f}认定自己就是{n}该负责的那个人。"
+"他彻底{s 10 10}失去了理智，{n}{s 10 10}深信是自己杀了那个{n}正被埋葬的人！"
+"换作平时，安挞番会{f}把这种目击者{n}灭口，"
+"就像她对审判长下手那样。但{n}这一次，发生了{n}不寻常的事……"
+
+sfx /swoop.wav
+"{f}{next}"
+clear
+
+char erlenmeyer hide
+"我{f}很抱歉。{p30}我{f}知道我不该{n}杀他的。我是个{n}{f}非常坏的孩子。"
+"我{f}保证，会把{f}所有事{n}都告诉警察的，妈妈！"
+sfx /swoop.wav
+"{f}{next}"
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo handsondesk-nobrac name=dc
+defense
+"安挞番明白了他的{n}意思……{p40} {sfx/Key.ogg}{f}疯子之间总是{n}心有灵犀。"
+"她{s 10 10}顺着他的妄想往下说，告诉{n}他{s 10 10}只有凶手才可能知道的{n}谋杀细节！"
+"罪幸随后就向警方{n}自首了……{p40}后面的事，我想我们{f}都{n}清楚。"
+pause 60 script
+"以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番 政实，"
+"也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸 绍平，"
+"让他相信自己就是{n}“神秘半身像杀手”，{n}然后——"
+"{s 10 10}为了守住自己的秘密，{n}杀害了述之审判长！！"
+mus
+"{enormal-nobrac}……{p50}辩方，{f}陈述完毕。"
+
+emo normal name=pc
+prosecutor
+"{f}{sfx/Awe.ogg}{delay2}……{p60}{next}"
+
+emo thinking name=jc
+judge
+"{f}{sfx/Awe.ogg}{delay2}……{p60}{next}"
+
+#Insert courtroomoverview here
+
+char Rhea hide name=???
+"{f}{s 10 10}嘻嘻……{p30} {f}{s 12 12}哈哈哈哈！！"
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo smiling2 name=wc
+witness
+"你就{sfx/Ding.ogg}{f}{s 8 8}陈述完毕了，{n}法介？{p20}就凭这些？{p20}{n}{sfx/Smack.ogg}{s 10 10}啊哈哈哈哈！"
+
+emo handsondesk-nobrac name=dc
+scrolldefense
+"你——{p20}{s 10 10}你这是什么意思？"
+
+emo smiling2 name=wc
+witness
+"你编的这个故事{f}可真精彩啊，{n}法介！"
+"确实没什么矛盾，{n}可你的论述里全是{s 10 10}逻辑跳跃{n}和荒唐的断言！"
+"你也就只能靠心理分析{n}来转移我们对真相的{n}注意力了。"
+"{f}人类的心灵，我们又能真正{n}理解多少呢？"
+"还有，罪幸在遇见我之前{n}遭遇的那场所谓的事故，{s 10 10}你有报告吗？"
+"{sfx/Smack.ogg}{s 10 10}你手里全是{n}旁证！"
+"你还缺了最关键的{n}一环……{p40}{sfx/Key.ogg}{f}决定性证据。"
+
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+emo sweats-nobrac name=dc
+defense
+sfx /Ding.ogg
+"{f}啊……！"
+
+emo normal name=wc
+witness
+"而且你已经{f}陈述完毕了，{n}也就是说，你的{n}{f}底牌已经全亮出来了……"
+"但{f}{s 10 10}这些没有一样是决定性的！"
+"我承认，我或许看起来很可疑……{p30}{n}可这种事，栽赃到{n}几乎{f}{s 10 10}任何人头上都行！"
+"{f}那罪门刑警呢？{p20}{n}{sfx/Ding.ogg}{f}他为什么突然回来？{p20}{n}{sfx/Ding.ogg}{f}他怎么会知道那么多？"
+"{sfx/Ding.ogg}{f}那犯罪现场那些{f}威士忌{n}酒滴又是从哪儿来的？"
+
+emo sheepish-nobrac name=dc
+defense
+"呃，{p20}他……{p20}{next}"
+
+emo normal name=wc
+witness
+"你可真是个{sfx/Smack.ogg}{s 10 10}无赖啊，法介，{n}你知道吗？"
+"{s 10 10}明明从一开始就知道自己{s 10 10}没有{n}决定性证据，{n}还敢来指控我！"
+"我相信{f}媒体肯定{n}很乐意报道这件事……"
+"{f}{c090}“走投无路的辩护律师{n}诬陷无辜女性是连环杀手！”{c}"
+"就算你没像你那个{s 10 10}{f}{c900}腐败的师父{c}一样{n}被{s 10 10}吊销执照，我估计{n}你短时间内也接不到什么案子了。"
+
+emo serious name=pc
+scrollprosecutor
+"话可不能说得这么满啊，{n}小姑娘……"
+
+emo thinking-nobrac name=dc
+defense
+"{c099}(……{p30}只要我{f}真能拿出决定性证据，{n}就一定能扭转整个{n}局面。)"
+"{ehandsondesk}{c099}(但我最好{s 10 10}快点把它{n}找出来！)"
+
+timer 5400 outoftime
+show_timer
+list decisiveevidence?
+li 关键证据
+li 没有
+showlist
+scene111
+
+label 关键证据
+script scene112
+
+label 没有
+setflag chosenodecisiveevidence
+script scene112
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

@@ -1,0 +1,118 @@
+clearcross
+mus
+fg ObjectionAnimApollo
+pause 5 script
+clear
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+defense
+char apollo
+"{enormal-nobrac}罪幸绍平先生，您刚才{n}提到小白鼠的时候，是不是……"
+sfx /evidenceshoop.wav
+ev mice name=mice x=185
+"{p40}……{sfx /Key.ogg}{f}指的是这个？"
+sfx /evidenceshoop.wav
+delete name=mice
+witness 
+char erlenmeyer
+"{enormal-witness}{sfx /Ding.ogg}{f}！你怎么……"
+defense
+char apollo
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+"{econfident-nobrac}我提前做过功课。"
+"{ehandsondesk}正如本庭所见，{n}这是一只小白鼠。"
+"不过，这只小白鼠身上有两个……{p40}{sfx /Key.ogg}{f}{enormal-nobrac}很有意思的{n}特征。"
+"第一，它感染了{sfx /Key.ogg}{f}{c900}一种罕见病毒{c}。"
+"第二，它被发现的地点{n}非常具体……"
+"{econfident-nobrac}{sfx /Dunnn.ogg}{c900}矢张育才高中{n}罪幸绍平以前待过的生物教室{c}！"
+"从罪幸绍平刚才的反应{n}可以断定，这就是他{n}证词中提到的那只小白鼠。"
+"{ethinking-nobrac}所以，如果他一直在和这只{n}小白鼠共度“美好时光”……"
+"{sfx /Shing.ogg}{f}{s 10 10}{epointing-nobrac}那他当时一定{n}就在那间教室里！"
+prosecutor
+char poole
+"{p30}……{sfx /Key.ogg}{f}那又怎样？{n}这改变不了什么。"
+defense
+char apollo
+"{ehandsondesk-nobrac}这改变了{sfx /Key.ogg}{f}{c900}一切{c}。"
+"我手上有一份证据，{n}再结合这个发现——"
+"{epointing-nobrac}足以让本庭对当晚事件的{n}解读发生{sfx /Shing.ogg}{f}{s 10 10}根本性的改变！"
+prosecutor
+char poole
+"{sfx /Ding.ogg}今天口气不小啊？"
+"这份万能证据最好别是……{n}{p40} {sfx/Ding.ogg}{f}让人空欢喜一场的东西。"
+"既然你要搞这么大阵仗，{n}就得做好承担"
+"拿不出东西的{f}后果。"
+"{sfx /Ding.ogg}{f}对吧，法官大人？"
+judge
+char G.Strings
+"{eserious}没错。如果你只是{n}在虚张声势，光靠简单的处罚{n}可没法让我满意。"
+defense
+char apollo
+"{enormal-nobrac(blink)}{c099}（没问题。{n}我正好有我需要的东西！）"
+"{c099}（要是罪幸绍平真在{n}那间教室里，他可得好好解释这个……！）"
+label wasintheclass
+set _cr_back button false
+present
+
+label erlenmeyerphotos
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+script scene91
+
+label none
+set _cr_back_button true
+fg TakeThatAnimApollo
+pause 5 script
+prosecutor
+char poole
+"{p30}……哼。看来你的生命之泉{n}，对你当事人来说更像是{n}死亡之毒啊……{p40}"
+sfx /Bwaaah.ogg
+penalty -40
+judge
+char G.Strings
+"{eserious}我还以为您真有什么{n}真本事呢。"
+is penalty 0 gameover
+defense
+char apollo 
+"{ehandsondesk}我——{p15}我当然有！{p40}{n}让我再试一次……"
+goto wasintheclass
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,195 @@
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+defense
+char apollo
+"{enormal-nobrac}{sfx /Key.ogg}{f}是动机。"
+"也就是说，罪幸绍平并不是{n}早就计划好要杀害述之的。"
+"{f}那罪幸绍平到了墓地之后，{n}为什么又动手了呢？"
+prosecutor
+char poole
+"他是个{sfx/Smack.ogg}{s 8 8}连环杀手：{n}杀谁都不需要动机。"
+"当然，要说{sfx/Key.ogg}{f}罪幸绍平{n}有动机杀的人，{n}那非述之审判长莫属。"
+judge
+char G.Strings
+"{enormal}嗯，这个解释{n}非常合理。"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（罪幸绍平杀害法官，是因为{n}法官判他入狱……）"
+"{enormal-nobrac}{c099}（这次我们都默认了这个动机，{n}可它真的站得住脚吗？）"
+list doesitwork
+li 说得通
+li 说不通
+showlist
+scene95
+label 说得通
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}是、是啊，这么说{n}也讲得通……"
+"……我还以为检方的推论有什么问题，{n}看来并没有……"
+helper
+char Rhea e=aideserious
+"{sfx /Smack.ogg}{s}法介，{n}你居然帮直秤说话？！"
+"你是想输掉这场{n}审判吗？"
+"先反对，再思考！"
+"{enormal}你师父以前不就是{n}这么干的吗？"
+char apollo hide
+"{c099}{sfx /Ding.ogg}{f}（啊——{p15}啊，对了！）"
+defense
+char apollo
+"{ehandsondesk-nobrac}{s 8 8}抱歉，法官大人，我想说的是{n}检方的推论{sfx/Shing.ogg}{f}=确实有问题！"
+"而且问题{s 8 8}大得很！"
+judge
+char G.Strings
+"{eserious}正义小弟，开口之前{n}先想清楚。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"那么，直秤女士的推论{n}究竟哪里有问题？"
+goto 16list
+label 说不通
+defense
+char apollo
+"{ethinking-nobrac}{sfx /Ding.ogg}{f}不……{p30}那个动机乍一看{n}也许合乎逻辑，但仔细推敲{n}就会发现它{f}{s 10 10}根本站不住脚！"
+goto 16list
+
+label 16list
+defense
+char apollo
+"{ehandsondesk-nobrac}罪幸绍平想杀害{n}述之审判长，是出于报复……"
+"{enormal-nobrac}{sfx /Ding.ogg}{f}这种说法，和某个特定{f}{s 8 8}{c900}时间{c}、{f}{s 8 8}{c900}地点{c}{n}发生的事件对不上！"
+judge
+char G.Strings
+"{enormal}{sfx /Ding.ogg}{f}你说的是{n}哪起事件？"
+label starttothink
+defense
+char apollo
+"{ehandsondesk-nobrac}这件事发生在……"
+set _double_screen_examine_fade false
+set _examine_showbars false
+bg timeline 
+examine hide
+region 63 8 49 48 cell
+scene95
+
+label cell
+clear
+clearcourt
+fg TakeThatAnimApollo
+pause 5 script
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+judge
+char G.Strings
+"{enormal}原来如此……{p40}{n}那这件事发生在什么时候？"
+set chosetime 1
+bg times
+examine hide
+region 5 41 195 34 mornof26
+
+label mornof26
+script scene96
+
+label none
+is chosetime 1 failtimeplace
+clear
+clearcourt
+fg TakeThatAnimApollo
+pause 5 script
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+judge
+char G.Strings
+"{enormal}原来如此……{p40}{n}那这件事发生在什么时候？"
+bg times
+examine hide
+region 0 0 256 192 failtimeplace
+
+
+label failtimeplace
+set chosetime 0
+clear
+clearcourt
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Erlenmeyer
+startcourt
+fg TakeThatAnimApollo
+pause 5 script
+judge
+char G.Strings
+"{enormal}在那个时间、那个地点{n}发生的事……{p90}{n}{eserious}{sfx /Smack.ogg}{s}完全没问题。"
+defense
+char apollo
+"{esweats-nobrac}{sfx /Shock.ogg}{f}{s 10 10}诶、诶？！"
+prosecutor
+char poole
+"根本没法否定{n}那个动机。"
+judge
+char G.Strings
+"虚张声势救不了您的案子，{n}正义小弟。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+"{eserious}您确定这件事{n}真的发生过？"
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}是，法官大人！{n}请再给我一次机会！"
+judge
+char G.Strings
+"{eserious}{p90}……好吧。"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（拜托了，{s 5 5}快想！有什么事件能证明{n}罪幸绍平不想杀害法官？）"
+goto starttothink
+
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

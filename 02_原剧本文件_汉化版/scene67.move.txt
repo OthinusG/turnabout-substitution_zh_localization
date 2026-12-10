@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice
+
+list scene67
+li 成步堂万能事务所
+showlist
+menu scene67
+
+label 成步堂万能事务所
+script scene66menu

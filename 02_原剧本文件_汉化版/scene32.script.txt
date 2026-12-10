@@ -1,0 +1,67 @@
+#-version-1
+bg aj/courtlobby fade
+char judge fade
+char nothing hide
+nt
+"{c090}{center}{type}12月27日 下午1:21{n}地方法院{n}第4被告休息室"
+mus 106 - Apollo Justice - Courtroom Lobby.ogg
+set _music_loop 106 - Apollo Justice - Courtroom Lobbyloop.ogg
+char apollo hide
+"……呼。你紧张吗？"
+char judge
+"没、{sfx/Smack.ogg}{s 5 5}没有！我很好！"
+char apollo hide
+"{c099}（你看上去都快晕倒了。）"
+char Rhea fade
+"{sfx/Ding.ogg}{f}没事的，审判长！{n}我们做得很好！"
+"再说了，直秤要是有什么决定性的证据，{n}我敢肯定她早就拿出来了！"
+"她在一砖一瓦地搭她的论点，{n}我们只要一砖一瓦地把它拆掉就行！"
+char apollo hide
+"{c099}（当然，我们还没怎么进行过{n}“拆”这个部分……）"
+char judge fade
+"但秀已经{f}{sfx/Key.ogg}证明{n}我有作案的机会，{n}还提供了证据。"
+"而且茗柏寺的证词很可能具有决定性，{n}足以让我被判有罪。"
+char Rhea fade e=mad
+"{sfx/Ding.ogg}{f}可我们见过茗柏寺，{n}了解他的性格！"
+char apollo hide
+"没错，{sfx/Smack.ogg}{s 5 5}就是这样！"
+"他脾气暴躁，{n}所以只要把他惹得够火，{n}他多半就会露出破绽！"
+char judge fade
+"这计划听起来很不错。"
+char apollo hide
+"{c099}（不如说是唯一的计划……）"
+char Rhea fade
+"总之，休庭时间快结束了。{n}我们最好回法庭去！"
+char apollo hide
+"{c099}（直秤已经拿到了三分之二的有罪判决进度。{n}摆在他们面前的阻碍只剩下一份证词……）"
+"{c099}（我得想办法一次性击破{n}证词、证据和动机，{n}不然我就完蛋了！）"
+mus
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness nothing
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+emo thinking name=jc
+"关于述之审判长一案，现在继续开庭。"
+"检方准备好{n}传唤证人了吗？"
+prosecutor
+"检方在休庭前就准备好了。{n}毕竟，休庭是您的主意。"
+judge
+emo shocked name=jc
+"{sfx/Ding.ogg}{f}{s 5 5}啊！对了，真是抱歉，{n}直秤女士！"
+prosecutor
+"没关系，审判长。"
+defense
+emo sweats name=dc
+set _speaking dc
+"{c099}（这女人可真够狡猾的……）"
+prosecutor
+"那么，检方传唤{n}茗柏寺 栽户人出庭作证！"
+script scene33

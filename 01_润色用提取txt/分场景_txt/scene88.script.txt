@@ -1,0 +1,84 @@
+================================================================================
+# 文件：scene88.script.txt（无英文原版，仅汉化文本，共 27 条）
+================================================================================
+
+[scene88.script.txt:15] <对话>
+[译文] "请报上你的姓名{n}和职业。"
+
+[scene88.script.txt:18] <对话>
+[译文] "{enormal-witness}{p50}……{sfx /Key.ogg}{f}王泥喜 法介。{n}我是辩护律师。"
+
+[scene88.script.txt:21] <对话>
+[译文] "……{p30}这纯粹是浪费时间。"
+
+[scene88.script.txt:24] <对话>
+[译文] "{esweats-nobrac}{sfx /Smack.ogg}{s}“你”指的是你自己，不是我！"
+
+[scene88.script.txt:27] <对话>
+[译文] "{enormal-witness}{p30}……罪幸 绍平，{sfx /Key.ogg}{f}{esad-witness}{c900}杀人犯{c}。"
+
+[scene88.script.txt:30] <对话>
+[译文] "{esweats-nobrac}什{p30}-{sfx /Smack.ogg}{s 25}什么？！"
+
+[scene88.script.txt:33] <对话>
+[译文] "{sfx /Ding.ogg}{f}看来我话说{n}得太早了。"
+
+[scene88.script.txt:36] <对话>
+[译文] "{enormal-witness}可是……{p40}{esad-witness}{sfx /Key.ogg}{f} 弯秤羞女士一直{n}都是这么叫我的……"
+
+[scene88.script.txt:39] <对话>
+[译文] "看来我话说早了。"
+
+[scene88.script.txt:42] <对话>
+[译文] "{esad-witness}大家都……{p30} {f}所有人……{p40}都是这么说的……"
+
+[scene88.script.txt:45] <对话>
+[译文] "{ehandsondesk-nobrac}{sfx /Smack.ogg}{s}我才不管别人怎么说！"
+
+[scene88.script.txt:46] <对话>
+[译文] "{enormal-nobrac}{sfx /Ding.ogg}{f}你真的是杀人犯吗？"
+
+[scene88.script.txt:49] <对话>
+[译文] "{esad-witness}{delay2}……"
+
+[scene88.script.txt:52] <对话>
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（救命，救命啊！）"
+
+[scene88.script.txt:53] <对话>
+[译文] "{ehandsondesk-nobrac}你——{sfx /Smack.ogg}{s}述之审判长是你杀的吗？！"
+
+[scene88.script.txt:56] <对话>
+[译文] "{esad-witness}……{p30}{enormal-witness}{sfx /Key.ogg}{f}不是。"
+
+[scene88.script.txt:59] <对话>
+[译文] "{esweats-nobrac(blink)}{c099}（……总算。{p20}我感觉寿命{n}刚被阎王划走了一半……）"
+
+[scene88.script.txt:60] <对话>
+[译文] "{enormal-nobrac}你知道我们为什么{n}叫你来做证吗？"
+
+[scene88.script.txt:64] <对话>
+[译文] "{enormal-witness}……{p30}{f}我知道。"
+
+[scene88.script.txt:67] <对话>
+[译文] "{sfx /Smack.ogg}{s}别装了，老老实实{n}回答问题。"
+
+[scene88.script.txt:70] <对话>
+[译文] "{enormal-witness}{sfx /Key.ogg}{f}一直称……法介。"
+
+[scene88.script.txt:73] <对话>
+[译文] "{sfx /Shock.ogg}*倒吸一口气！*"
+
+[scene88.script.txt:77] <对话>
+[译文] "{enormal-witness}……我更喜欢……{p40}{sfx /Key.ogg}{f}台球。{n}{p90}我午饭……{p40}{sfx /Key.ogg}{f}能吃水果沙拉吗？"
+
+[scene88.script.txt:80] <对话>
+[译文] "……"
+
+[scene88.script.txt:83] <对话>
+[译文] "{esweats-nobrac(blink)}{sfx /Shock.ogg}{f}{c099}（这要是装出来的，那他{n}绝对是我见过最好的演员……）"
+
+[scene88.script.txt:84] <对话>
+[译文] "{enormal-nobrac}绍平先生，请就{n}案发当晚的情况作证。"
+
+[scene88.script.txt:92] <对话>
+[译文] "{n}{c900}{center}——为什么是水果沙拉？——"

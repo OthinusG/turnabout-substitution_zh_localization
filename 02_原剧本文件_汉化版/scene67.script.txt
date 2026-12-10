@@ -1,0 +1,12 @@
+mus
+bg ts/1deekayandcooffice
+flag secondTime skipApollo
+nt
+"{c090}{center}{type}12月28日{n}迪凯丧葬服务公司{n}安挞番 政实办公室"
+char apollo hide
+"糟糕……看来安挞番没回来。我该走了……"
+setflag secondTime
+menu scene67
+
+label skipApollo
+menu scene67

@@ -1,0 +1,12 @@
+#-version-1
+label top
+bg ts/2cemeterycrimescene
+
+list scene69
+li 森骨墓园 大门入口
+showlist
+menu scene69
+
+label 森骨墓园大门入口
+bg ts/2cemetery fade
+menu scene68

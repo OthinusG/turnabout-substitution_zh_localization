@@ -1,0 +1,10 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+fg detentionfg loops=0 nowait
+char erlenmeyer
+char apollo hide
+"{c099}（以前跟他说不通，{n}现在也一样！{n}我得把在精神病区"
+"{c099}找到的东西拿给他看……）"
+menu scene80erlenmeyer

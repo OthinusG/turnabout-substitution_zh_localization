@@ -1,0 +1,933 @@
+================================================================================
+# 文件：phoneconvo.mcro（无英文原版，仅汉化文本，共 310 条）
+================================================================================
+
+[phoneconvo.mcro:7] <选项·无result同步原标签>
+[译文] li 打给成步堂
+
+[phoneconvo.mcro:8] <选项·无result同步原标签>
+[译文] li 打给美贯
+
+[phoneconvo.mcro:9] <选项·无result同步原标签>
+[译文] li 打给优海
+
+[phoneconvo.mcro:24] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:27] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:32] <对话>
+[译文] "喂，王泥喜。{p20}{n}那边情况怎么样？"
+
+[phoneconvo.mcro:34] <对话>
+[译文] "还是老样子，糟透了。"
+
+[phoneconvo.mcro:36] <对话>
+[译文] "哈哈，是吗……{p30}{n}查到什么新线索了吗？"
+
+[phoneconvo.mcro:38] <对话>
+[译文] "倒也没有特别的……"
+
+[phoneconvo.mcro:39] <对话>
+[译文] "事情看起来正在一件件理顺，{n}{p15}不过有几件事实在很蹊跷……"
+
+[phoneconvo.mcro:41] <对话>
+[译文] "讲讲看。"
+
+[phoneconvo.mcro:43] <对话>
+[译文] "呃，最棘手的是，{n}绍平的尸体居然不见了。"
+
+[phoneconvo.mcro:45] <对话>
+[译文] "那你确实该从这方面好好查查。"
+
+[phoneconvo.mcro:47] <对话>
+[译文] "我也是这么想的。"
+
+[phoneconvo.mcro:49] <对话>
+[译文] "哦，对了，{sfx/Ding.ogg}{f}{s 5 5}王泥喜？"
+
+[phoneconvo.mcro:51] <对话>
+[译文] "嗯？"
+
+[phoneconvo.mcro:53] <对话>
+[译文] "请在哔声后留言。"
+
+[phoneconvo.mcro:55] <对话>
+[译文] "什——{p20}{sfx/Shock.ogg}{f}{s 10 10}什么？！"
+
+[phoneconvo.mcro:59] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:61] <对话>
+[译文] "……{p30}我只想对你这个怪人说一句话……{p30}{next}"
+
+[phoneconvo.mcro:76] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:79] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:84] <对话>
+[译文] "喂？"
+
+[phoneconvo.mcro:86] <对话>
+[译文] "喂，美贯。"
+
+[phoneconvo.mcro:88] <对话>
+[译文] "哦，{sfx/Ding.ogg}{f}嗨，小喜！{p15}{n}真不敢相信，你居然没赶上咱们的航班！"
+
+[phoneconvo.mcro:90] <对话>
+[译文] "是——{p15}是啊……我知道……{p20}{n}但我现在被审判长这个案子缠住了，实在走不开。"
+
+[phoneconvo.mcro:92] <对话>
+[译文] "我知道……{p20}爸爸都跟我说了。{n}但我还是希望你能跟我们一起来嘛。"
+
+[phoneconvo.mcro:93] <对话>
+[译文] "或者至少我留在家里还能帮帮你。{p20}我是说，你{sfx/Ding.ogg}{f}真觉得没有我，自己能搞定这个案子吗？"
+
+[phoneconvo.mcro:95] <对话>
+[译文] "我想就这一次的话应该没问题……{p20}{n}而且有个叫安挞番·政实的女人在帮我。"
+
+[phoneconvo.mcro:97] <对话>
+[译文] "{sfx/Key.ogg}{f}嗯？{p15}{s 5 5}真的？"
+
+[phoneconvo.mcro:99] <对话>
+[译文] "是啊。她是审判长的朋友，而且跟我一样，坚信他是无辜的。"
+
+[phoneconvo.mcro:101] <对话>
+[译文] "审判长的朋友啊？{p15}那位{n}老奶奶{f}肯定最配你的性格了。"
+
+[phoneconvo.mcro:103] <对话>
+[译文] "她是审判长的朋友，可她才{s 8 8}23岁！"
+
+[phoneconvo.mcro:105] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}我就说嘛，是个老奶奶！"
+
+[phoneconvo.mcro:107] <对话>
+[译文] "{c099}（……{p20}美贯真是十五岁的年纪，五岁的心思。）"
+
+[phoneconvo.mcro:109] <对话>
+[译文] "不管怎么说，你可不知道自己错过了什么好玩的！"
+
+[phoneconvo.mcro:111] <对话>
+[译文] "哦？是吗？错过什么了？"
+
+[phoneconvo.mcro:113] <对话>
+[译文] "哼哼，我们去了一家美术馆哦！"
+
+[phoneconvo.mcro:114] <对话>
+[译文] "那里立着一座好大的雕像……{p15}{n}好像叫什么{f}阿莱夫·里德之类的……"
+
+[phoneconvo.mcro:115] <对话>
+[译文] "……不过爸爸给我讲了一个跟这尊雕像有关的{sfx/Shing.ogg}{f}{s 8 8}超有趣的案子！"
+
+[phoneconvo.mcro:117] <对话>
+[译文] "真——{p15}{s 5 5}真的吗？！{p15} 案子？{s 5 5}后来怎么样了！？"
+
+[phoneconvo.mcro:119] <对话>
+[译文] "……{p20}{sfx/Key.ogg}{f}我不记得了。{p15}当时根本没仔细听……"
+
+[phoneconvo.mcro:120] <对话>
+[译文] "我光顾着看他们展出的{f}丝绸礼帽和{f}斗篷了！"
+
+[phoneconvo.mcro:122] <对话>
+[译文] "这——{p15}这样啊……"
+
+[phoneconvo.mcro:124] <对话>
+[译文] "唉，你要是也来了，就能亲耳听那个故事了。"
+
+[phoneconvo.mcro:125] <对话>
+[译文] "而且你还错过了好多和{sfx/Ding.ogg}{f}妈妈在一起的时光呢！"
+
+[phoneconvo.mcro:127] <对话>
+[译文] "{c099}（是啊，优海……{p20} 想到要管她叫“妈妈”，感觉还真挺奇妙的。）"
+
+[phoneconvo.mcro:129] <对话>
+[译文] "她还给我热了牛奶烤了饼干呢……"
+
+[phoneconvo.mcro:131] <对话>
+[译文] "饼——{p15}{sfx/Ding.ogg}{f}{s 5 5}饼干？"
+
+[phoneconvo.mcro:133] <对话>
+[译文] "而且她每天晚上都会给我讲睡前故事呢。"
+
+[phoneconvo.mcro:135] <对话>
+[译文] "{c099}（我都多大的人了还听这个？{p20}不对，难道{s 8 8}她自己就不嫌幼稚吗？）"
+
+[phoneconvo.mcro:137] <对话>
+[译文] "她还教我怎么{f}{s 5 5}骑自行车呢！"
+
+[phoneconvo.mcro:139] <对话>
+[译文] "……{p20}你不是{sfx/oops.wav}{s 5 5}本来就会骑吗？"
+
+[phoneconvo.mcro:141] <对话>
+[译文] "会呀，但我们觉得这是弥补错过时光的好办法。"
+
+[phoneconvo.mcro:143] <对话>
+[译文] "……{p15}行吧，你说是就是吧。"
+
+[phoneconvo.mcro:144] <对话>
+[译文] "不管怎样，听到你过得开心我也放心了，不过我该回去继续查案子了。"
+
+[phoneconvo.mcro:146] <对话>
+[译文] "啊，对哦。{p15}一定要快点赢下官司，{f}然后赶紧过来找我们！"
+
+[phoneconvo.mcro:148] <对话>
+[译文] "好……{p20}一定。{p15}回头见。"
+
+[phoneconvo.mcro:150] <对话>
+[译文] "嗯！{f}拜拜，小喜！"
+
+[phoneconvo.mcro:154] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:167] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:170] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:174] <对话>
+[译文] "喂？"
+
+[phoneconvo.mcro:176] <对话>
+[译文] "您好，呃……{p20}那个，我是王泥喜。"
+
+[phoneconvo.mcro:178] <对话>
+[译文] "你好啊，王泥喜！{p15}{n}你最近好吗？"
+
+[phoneconvo.mcro:180] <对话>
+[译文] "挺——{p15}{s 5 5}挺好的，当然！{p20}{n}您——{p15}{s 5 5}您怎么样……{p20}{f}呃……{p20}"
+
+[phoneconvo.mcro:182] <对话>
+[译文] "你想怎么称呼我都行，王泥喜。"
+
+[phoneconvo.mcro:183] <对话>
+[译文] "{f}妈妈、{f}母亲、{f}优海……{p20}{n}甚至叫我{sfx/Ding.ogg}{f}拉米洛娃都行，只要你觉得最自在。"
+
+[phoneconvo.mcro:185] <对话>
+[译文] "嗯，叫{f}优海就好……"
+
+[phoneconvo.mcro:187] <对话>
+[译文] "那要是我换个称呼，不叫你“王泥喜”，会让你更自在些吗？"
+
+[phoneconvo.mcro:189] <对话>
+[译文] "不——{p15}不用了，叫王泥喜就挺好……"
+
+[phoneconvo.mcro:191] <对话>
+[译文] "那么，我听成步堂说你抽不开身过来，是因为接了个案子？"
+
+[phoneconvo.mcro:193] <对话>
+[译文] "哦——{p15}{sfx/Ding.ogg}{f}哦，对。{p15}就是马奇案和绘濑薇拉案里的那位审判长……{p20}{n}他被指控{sfx/Key.ogg}{f}谋杀。"
+
+[phoneconvo.mcro:195] <对话>
+[译文] "是他？"
+
+[phoneconvo.mcro:196] <对话>
+[译文] "虽然我并不认识他本人，但从那两次庭审中的表现来看，"
+
+[phoneconvo.mcro:197] <对话>
+[译文] "我实在无法想象他会做出违法的事，{p20}{n}尤其是谋杀。"
+
+[phoneconvo.mcro:199] <对话>
+[译文] "我知道！所以我才接了这个案子。{p15}{n}但是……{p30}情况不太乐观。"
+
+[phoneconvo.mcro:200] <对话>
+[译文] "被害人就是杀害审判长弟弟的那个{sfx/Key.ogg}{f}连环杀手。"
+
+[phoneconvo.mcro:202] <对话>
+[译文] "真的吗？……{p20}那这么说，案发地点是在监狱里？"
+
+[phoneconvo.mcro:204] <对话>
+[译文] "其——{p15}其实是个监狱兼精神病院……"
+
+[phoneconvo.mcro:206] <对话>
+[译文] "……{p20}我{sfx/Key.ogg}{f}实在不太放心让你在一个满是{f}精神不稳定的{s 5 5}罪犯的地方到处打探……"
+
+[phoneconvo.mcro:208] <对话>
+[译文] "我——{p15}{sfx/Smack.ogg}{s 8 8}我会没事的，真的！"
+
+[phoneconvo.mcro:210] <对话>
+[译文] "……{p20}一定要小心啊。{p15}{n}务必时刻跟狱警待在一起。"
+
+[phoneconvo.mcro:215] <对话>
+[译文] "{c099}（……{p20}要是她见识过原灰进那副样子，恐怕就会完全反过来劝我了。）"
+
+[phoneconvo.mcro:219] <对话>
+[译文] "不——{p15}总之，我想我现在该回去继续调查了……"
+
+[phoneconvo.mcro:221] <对话>
+[译文] "啊，好的。{p15} {f}祝你一切顺利，王泥喜！"
+
+[phoneconvo.mcro:223] <对话>
+[译文] "谢——{p15}谢谢您……"
+
+[phoneconvo.mcro:227] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:240] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:243] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:248] <对话>
+[译文] "喂，王泥喜。{p20}{n}出什么事了吗？"
+
+[phoneconvo.mcro:250] <对话>
+[译文] "啊……{p30} 没、没什么。{n}{c099}（这次最好真的是他……）"
+
+[phoneconvo.mcro:252] <对话>
+[译文] "哦？这么说你很快就能过来跟我们汇合了？"
+
+[phoneconvo.mcro:254] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}啊！我——{p15}我说漏嘴了，我手头的案子还有{p20}{n}大把事情要忙呢！"
+
+[phoneconvo.mcro:256] <对话>
+[译文] "这么说，你没法在一天之内把案子了结掉？"
+
+[phoneconvo.mcro:258] <对话>
+[译文] "是——{p15}是啊……{p20} 今天的情况变得有点失控了。{n}还有几个没解开的疑点需要我查清楚。"
+
+[phoneconvo.mcro:260] <对话>
+[译文] "没解开的疑点？{sfx/Key.ogg}{f}比如……？"
+
+[phoneconvo.mcro:262] <对话>
+[译文] "呃——{p20}嗯，这个嘛……{p25} 我有种直觉，搞不好整件事其实是一起{sfx/Shing.ogg}{f}{s 8 8}越狱案！"
+
+[phoneconvo.mcro:264] <对话>
+[译文] "一起……{sfx/Dunnn.ogg}{f}{s 10 10}{c900}越狱案{c}？"
+
+[phoneconvo.mcro:266] <对话>
+[译文] "对！他们帮绍平越了狱，而且用的手段是{f}陷害审判长，把谋杀绍平的罪名栽赃给他！"
+
+[phoneconvo.mcro:268] <对话>
+[译文] "……{p20} 这可不好说……{p30}{n}听起来未免有点太牵强了。"
+
+[phoneconvo.mcro:269] <对话>
+[译文] "真的会有人为了掩盖越狱，专门去伪造一起谋杀案吗？"
+
+[phoneconvo.mcro:270] <对话>
+[译文] "也许你该{sfx/oops.wav}{s 5 5}重新梳理一下这个推理了，王泥喜。"
+
+[phoneconvo.mcro:272] <对话>
+[译文] "呃……{p30} 我再看看吧。{p20}{n}我还想再深挖一下线索。"
+
+[phoneconvo.mcro:274] <对话>
+[译文] "好吧。{p20} 那“他们”指的又是谁？"
+
+[phoneconvo.mcro:276] <对话>
+[译文] "谁{sfx/Ding.ogg}{f}是谁？"
+
+[phoneconvo.mcro:278] <对话>
+[译文] "你刚才说‘{sfx/Key.ogg}{f}{c900}他们{c}帮绍平越了狱’。{p20}{n}‘他们’到底是谁？"
+
+[phoneconvo.mcro:280] <对话>
+[译文] "啊——{p15}啊……{p20}这个我也得查……"
+
+[phoneconvo.mcro:282] <对话>
+[译文] "好了，赶紧把这个案子结了吧。"
+
+[phoneconvo.mcro:284] <对话>
+[译文] "我尽力。"
+
+[phoneconvo.mcro:286] <对话>
+[译文] "你可得{s 5 5}赶紧过来！{p15}{n}你不想看看世界上最大的{f}茧吗？"
+
+[phoneconvo.mcro:288] <对话>
+[译文] "当——{p15}{sfx/Ding.ogg}{f}{s 5 5}当然想！"
+
+[phoneconvo.mcro:290] <对话>
+[译文] "那我期待很快见到你！{p15}{n}就让看茧这个念头{s 5 5}推着你往前走吧，王泥喜！"
+
+[phoneconvo.mcro:291] <对话>
+[译文] "我是说，想想你能用它做出多少{sfx/Key.ogg}{f}毒药！{p20}{n}好了，回头再聊。"
+
+[phoneconvo.mcro:293] <对话>
+[译文] "好，回头见……"
+
+[phoneconvo.mcro:297] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:299] <对话>
+[译文] "{c099}(……{p20}等等，他怎么不说说能用那个茧做出多少{sfx/Key.ogg}{f}{c900}解药{c}？)"
+
+[phoneconvo.mcro:313] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:316] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:321] <对话>
+[译文] "[�|$*�!&$$�]"
+
+[phoneconvo.mcro:323] <对话>
+[译文] "呃……"
+
+[phoneconvo.mcro:325] <对话>
+[译文] "那是波尔吉尼亚语里的{sfx/Ding.ogg}{f}{s 5 5}“你好”，小喜！"
+
+[phoneconvo.mcro:327] <对话>
+[译文] "那呃，{p20} ]|$*!$&$ 也给你。"
+
+[phoneconvo.mcro:329] <对话>
+[译文] "{sfx/Smack.ogg}{s 8 8}不对，小喜！"
+
+[phoneconvo.mcro:330] <对话>
+[译文] "是 [|$*!&$$]，不是 ]|$*!$&$！"
+
+[phoneconvo.mcro:331] <对话>
+[译文] "天哪，{p15}你学语言真是没一点天赋……"
+
+[phoneconvo.mcro:333] <对话>
+[译文] "{c099}（异——{sfx/Shing.ogg}{f}{s 8 8}异议あり！）"
+
+[phoneconvo.mcro:335] <对话>
+[译文] "那，你今天能飞过来吗？"
+
+[phoneconvo.mcro:337] <对话>
+[译文] "对——{p15}对不起，不行……{p20}我没能在一天之内结案。"
+
+[phoneconvo.mcro:339] <对话>
+[译文] "{f}{s 5 5}啊——！！{p15}可是我想和你一起去参加{s 8 8}波尔吉尼亚月亮节啊！"
+
+[phoneconvo.mcro:341] <对话>
+[译文] "我——{p15}看来只能等明年了……"
+
+[phoneconvo.mcro:343] <对话>
+[译文] "你是说等下一次的{sfx/Key.ogg}{f}28年后。{p20}{n}等它再出现的时候。"
+
+[phoneconvo.mcro:345] <对话>
+[译文] "{sfx/Shock.ogg}{s 8 8}28年？！"
+
+[phoneconvo.mcro:347] <对话>
+[译文] "根据波尔吉尼亚神话，他们的{sfx/Key.ogg}{f}{c900}月亮女神{c}得花那么长时间才能找到{f}{c900}壁虎王子！{c}"
+
+[phoneconvo.mcro:349] <对话>
+[译文] "真——{p15}{s 5 5}真的吗？"
+
+[phoneconvo.mcro:351] <对话>
+[译文] "嗯……{p20}我买了本讲这个的儿童读物……"
+
+[phoneconvo.mcro:352] <对话>
+[译文] "我唯一能认出来的词就是 [*$|*!$$]，所以我对这个神话的理解基本是靠看图猜出来的！"
+
+[phoneconvo.mcro:354] <对话>
+[译文] "{c099}（什么样的图会涉及壁虎王子啊？）"
+
+[phoneconvo.mcro:356] <对话>
+[译文] "当然，我可能把别的部分理解错了……{p20}也许是每{sfx/Ding.ogg}{f}28天一次？"
+
+[phoneconvo.mcro:358] <对话>
+[译文] "{c099}（……{p20}肯定不是。{p15}{n}那样才说得通。）"
+
+[phoneconvo.mcro:360] <对话>
+[译文] "不管怎样，{f}快点处理你的案子！"
+
+[phoneconvo.mcro:361] <对话>
+[译文] "说不定你至少还能赶上看到他们把东西全拆下来。"
+
+[phoneconvo.mcro:363] <对话>
+[译文] "也——{p15}也许吧……"
+
+[phoneconvo.mcro:365] <对话>
+[译文] "我{sfx/Ding.ogg}{f}{s 5 5}就知道，那个叫安挞番的女人，根本不像我这么会当助手！"
+
+[phoneconvo.mcro:366] <对话>
+[译文] "要是当时有我陪着你，{s 5 5}案子肯定早就结了。"
+
+[phoneconvo.mcro:368] <对话>
+[译文] "也——{p15}也许吧……{p20}这我倒是不怀疑，美贯。"
+
+[phoneconvo.mcro:370] <对话>
+[译文] "你想想，如果当时我在场，{f}会怎么做。"
+
+[phoneconvo.mcro:371] <对话>
+[译文] "那你{s 5 5}肯定一下子就把案子解决了！"
+
+[phoneconvo.mcro:373] <对话>
+[译文] "……{p20}你会把证物一股脑全塞进你的{f}神奇魔术裤里，{p20}然后我就再也别想见到了。"
+
+[phoneconvo.mcro:375] <对话>
+[译文] "说得对。{p20} ……{sfx/Ding.ogg}{f}不过还是试试看吧！"
+
+[phoneconvo.mcro:377] <对话>
+[译文] "……{p20}好吧。{p15}我这就去试试。"
+
+[phoneconvo.mcro:379] <对话>
+[译文] "真——{p15}{sfx/Ding.ogg}{f}真的吗？{p15}{n}{c090}{f}嘿，爸爸！{p15}我觉得我们终于说动小喜了！"
+
+[phoneconvo.mcro:381] <对话>
+[译文] "……{p20}*叹气*"
+
+[phoneconvo.mcro:385] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:398] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:401] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:405] <对话>
+[译文] "喂？"
+
+[phoneconvo.mcro:407] <对话>
+[译文] "唉……{p20}优——{p15}{s 5 5}优海。"
+
+[phoneconvo.mcro:409] <对话>
+[译文] "{f}你好，王泥喜！{p15}{n}庭审怎么样了？"
+
+[phoneconvo.mcro:411] <对话>
+[译文] "不——{p15}{s 8 8}不太顺利。{p15}{n}又推迟了一天……"
+
+[phoneconvo.mcro:412] <对话>
+[译文] "所以我{s 8 8}还不能马上飞过去。"
+
+[phoneconvo.mcro:414] <对话>
+[译文] "……{p20}{sfx/Key.ogg}{f}王泥喜。"
+
+[phoneconvo.mcro:415] <对话>
+[译文] "咱们虽然最近才相认，可我终究是你母亲，而且"
+
+[phoneconvo.mcro:416] <对话>
+[译文] "我觉得你不该对我{sfx/Ding.ogg}{f}撒谎。"
+
+[phoneconvo.mcro:418] <对话>
+[译文] "什——{p15}{sfx/Shock.ogg}{s 10 10}什么？！"
+
+[phoneconvo.mcro:420] <对话>
+[译文] "{sfx/Ding.ogg}{f}你干嘛这么吃惊？"
+
+[phoneconvo.mcro:421] <对话>
+[译文] "就算我以前不知道，可我身上流了这么多年的格拉马耶血统，"
+
+[phoneconvo.mcro:422] <对话>
+[译文] "所以别人紧不紧张，我一直都能轻易察觉。"
+
+[phoneconvo.mcro:423] <对话>
+[译文] "再说，我以前是{f}盲人，{n}只能靠别人的语调来判断。"
+
+[phoneconvo.mcro:424] <对话>
+[译文] "你和美贯能靠一个人的{f}肢体语言看出紧张，"
+
+[phoneconvo.mcro:425] <对话>
+[译文] "可我能靠那个人的{f}语调听出来……"
+
+[phoneconvo.mcro:426] <对话>
+[译文] "……{p20}所以你刚才在{s 5 5}撒谎，我听得一清二楚。"
+
+[phoneconvo.mcro:428] <对话>
+[译文] "{c099}（厉——{p15}厉害……）"
+
+[phoneconvo.mcro:430] <对话>
+[译文] "好了，快告诉我，庭审{f}到底怎么样了。"
+
+[phoneconvo.mcro:432] <对话>
+[译文] "我——{p15}我……我{sfx/Ding.ogg}{f}{s 8 8}赢了！"
+
+[phoneconvo.mcro:434] <对话>
+[译文] "那太{f}好了！"
+
+[phoneconvo.mcro:436] <对话>
+[译文] "结果查出来，那其实是罪犯们策划的一场{f}越狱，"
+
+[phoneconvo.mcro:437] <对话>
+[译文] "他们把它伪装成了审判长犯下的{f}谋杀案。"
+
+[phoneconvo.mcro:439] <对话>
+[译文] "原来是这样……{p30}{n}那你一开始为什么要对我{f}撒谎？"
+
+[phoneconvo.mcro:441] <对话>
+[译文] "呃……{p30}我{s 5 5}有点想自己在这边再多待一会儿。"
+
+[phoneconvo.mcro:443] <对话>
+[译文] "所以你想{f}{c900}一个人{c}待着……"
+
+[phoneconvo.mcro:445] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 8 8}啊！{p15} {f}不是！{p15}{n}不是我不想和你们待在一起……"
+
+[phoneconvo.mcro:447] <对话>
+[译文] "哦。{p20}{n}那是{f}成步堂和{f}美贯？"
+
+[phoneconvo.mcro:449] <对话>
+[译文] "呃……{p30}是——{p15}{s 5 5}是啊。"
+
+[phoneconvo.mcro:451] <对话>
+[译文] "可他们那么{f}有趣、那么有活力！"
+
+[phoneconvo.mcro:452] <对话>
+[译文] "也是，跟他们住上一阵子，说不定就会觉得……{p20}有点累。"
+
+[phoneconvo.mcro:453] <对话>
+[译文] "尤其是像你这样性子比较……{n}{p20}{sfx/Key.ogg}{f}内敛的人。"
+
+[phoneconvo.mcro:455] <对话>
+[译文] "是——{p15}是啊……{p20} 我只是想稍微离他们远一点。{p20} 仅此而已。"
+
+[phoneconvo.mcro:457] <对话>
+[译文] "我理解。{p20}但你要尽快{f}飞过来，好吗？"
+
+[phoneconvo.mcro:459] <对话>
+[译文] "好——{p15}好的。{p20}当然。"
+
+[phoneconvo.mcro:461] <对话>
+[译文] "很好。{p20}别担心，我{f}不会告诉成步堂或美贯的。"
+
+[phoneconvo.mcro:463] <对话>
+[译文] "谢谢。"
+
+[phoneconvo.mcro:465] <对话>
+[译文] "回头再聊，王泥喜。"
+
+[phoneconvo.mcro:469] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:481] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:484] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:489] <对话>
+[译文] "喂，王泥喜。{p20}{n}那边情况怎么样？"
+
+[phoneconvo.mcro:491] <对话>
+[译文] "唉，又来这套……"
+
+[phoneconvo.mcro:493] <对话>
+[译文] "哈哈，是吗……{p30}{n}查到什么新线索了吗？"
+
+[phoneconvo.mcro:495] <对话>
+[译文] "至少你的答录机留言毫无新意。"
+
+[phoneconvo.mcro:497] <对话>
+[译文] "讲讲看。"
+
+[phoneconvo.mcro:499] <对话>
+[译文] "我只希望这条{sfx/Smack.ogg}{s 8 8}蠢留言能短一点！"
+
+[phoneconvo.mcro:501] <对话>
+[译文] "那你确实该从这方面好好查查。"
+
+[phoneconvo.mcro:503] <对话>
+[译文] "是是是，你赶紧说完……"
+
+[phoneconvo.mcro:505] <对话>
+[译文] "哦，对了{sfx/Ding.ogg}{f}{s 5 5}王泥喜？"
+
+[phoneconvo.mcro:507] <对话>
+[译文] "我知道，'请在哔声后留言'是吧——{p20}{next}"
+
+[phoneconvo.mcro:509] <对话>
+[译文] "这次是{f}我本人。"
+
+[phoneconvo.mcro:511] <对话>
+[译文] "{sfx/Shock.ogg}{f}{s 10 10}哇啊啊啊！！"
+
+[phoneconvo.mcro:513] <对话>
+[译文] "拜托，王泥喜。{p20}你真听不见背景里{n}美贯和优海的声音吗？"
+
+[phoneconvo.mcro:515] <对话>
+[译文] "听——{p15}不到……{p20} {n}但你为什么老是{s 8 8}捉弄我啊？！"
+
+[phoneconvo.mcro:517] <对话>
+[译文] "因为好玩又容易啊。"
+
+[phoneconvo.mcro:519] <对话>
+[译文] "请你别——{p15}{s 5 5}别这样了……"
+
+[phoneconvo.mcro:521] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}才不要！"
+
+[phoneconvo.mcro:523] <对话>
+[译文] "{sfx/Smack.ogg}{s 8 8}成步堂先生……！"
+
+[phoneconvo.mcro:525] <对话>
+[译文] "至少我很坦诚，{n}没给你虚假的安全感。"
+
+[phoneconvo.mcro:527] <对话>
+[译文] "……{p20}我……{p20}这么说倒也是。"
+
+[phoneconvo.mcro:529] <对话>
+[译文] "对了，你不是说有什么{f}事情要告诉我吗？"
+
+[phoneconvo.mcro:531] <对话>
+[译文] "哦对…… {p15}{c099}（我完全忘了！）"
+
+[phoneconvo.mcro:533] <对话>
+[译文] "案子进展得怎么样了？"
+
+[phoneconvo.mcro:535] <对话>
+[译文] "挺怪的……{p15} 为一个连环杀手辩护，{n}总觉得哪里不太对劲。"
+
+[phoneconvo.mcro:537] <对话>
+[译文] "别被先入为主的观念蒙蔽了双眼。"
+
+[phoneconvo.mcro:539] <对话>
+[译文] "可确实有太多不利于绍平的证据了……"
+
+[phoneconvo.mcro:541] <对话>
+[译文] "照这么说的话，{n}当时不利于{n}{f}我、{f}王都楼、{n}{f}真琴、{f}土武六还有{f}审判长的证据，可也多得是啊。"
+
+[phoneconvo.mcro:542] <对话>
+[译文] "但那些以前也没能难倒你，不是吗？"
+
+[phoneconvo.mcro:544] <对话>
+[译文] "我——{p20}{s 5 5}我知道，可是我还是觉得……{p25}{n}唉，我真不知道该怎么形容。"
+
+[phoneconvo.mcro:546] <对话>
+[译文] "放轻松点。{p20}你要是一直这样紧绷，{n}不管是搜查还是上庭都办不好案的。"
+
+[phoneconvo.mcro:547] <对话>
+[译文] "做个深呼吸，找回你的自信与从容。"
+
+[phoneconvo.mcro:549] <对话>
+[译文] "好——{p15}好的……"
+
+[phoneconvo.mcro:551] <对话>
+[译文] "曾经有人对我说过，{n}律师的使命就是{f}{c900}给人们带来笑容{c}。"
+
+[phoneconvo.mcro:553] <对话>
+[译文] "笑——{p15}{sfx/Ding.ogg}{f}{s 5 5}笑容！？"
+
+[phoneconvo.mcro:555] <对话>
+[译文] "没错。"
+
+[phoneconvo.mcro:556] <对话>
+[译文] "不管局势有多绝望，你都要为了{n}委托人{f}保持微笑，{n}坚持战斗到{sfx/Key.ogg}{f}{c900}最后一刻{c}。"
+
+[phoneconvo.mcro:558] <对话>
+[译文] "啊……{p20}我想我有点明白了……"
+
+[phoneconvo.mcro:560] <对话>
+[译文] "这就对了。{n}{p15}那意思就是说，你很快就能把案子办结，{n}然后{sfx/Ding.ogg}{f}飞过来跟我们碰头了！"
+
+[phoneconvo.mcro:561] <对话>
+[译文] "这里的国家动物园里，波尔吉尼亚豹猫{n}一个月才叫一次，{p15}{n}就在{s 5 5}两天后哦！"
+
+[phoneconvo.mcro:562] <对话>
+[译文] "我知道你肯定不想错过的。"
+
+[phoneconvo.mcro:564] <对话>
+[译文] "是——{p15}是不想……{p20}我会尽全力的。"
+
+[phoneconvo.mcro:566] <对话>
+[译文] "太棒了。{p15}{f}祝你好运，王泥喜君！"
+
+[phoneconvo.mcro:570] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:572] <对话>
+[译文] "{c099}（律师的使命就是{f}{c900}微笑{c}……{p25}唔……{p20}{n}唉，不管了，先回去继续搜查吧。）"
+
+[phoneconvo.mcro:584] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:587] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:592] <对话>
+[译文] "喂，美贯。{p15}是我……{p20}王泥喜。"
+
+[phoneconvo.mcro:594] <对话>
+[译文] "你——{p15}{s 5 5}阿波……"
+
+[phoneconvo.mcro:596] <对话>
+[译文] "……"
+
+[phoneconvo.mcro:598] <对话>
+[译文] "……"
+
+[phoneconvo.mcro:600] <对话>
+[译文] "{sfx/Key.ogg}{f}怎么了吗，美贯？"
+
+[phoneconvo.mcro:602] <对话>
+[译文] "爸爸他……{p20}{f}已经把审判长的事都告诉我了。"
+
+[phoneconvo.mcro:604] <对话>
+[译文] "这样啊……{p20}嗯，我正接手这起案子呢，{n}一定要抓到杀害他的凶手。"
+
+[phoneconvo.mcro:606] <对话>
+[译文] "嗯——{p15}嗯……{p20}你可绝对{sfx/Smack.ogg}{s 10 10}要把那家伙绳之以法啊！"
+
+[phoneconvo.mcro:608] <对话>
+[译文] "放心吧，包在我身上。"
+
+[phoneconvo.mcro:610] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}太棒了！"
+
+[phoneconvo.mcro:612] <对话>
+[译文] "{c099}（呼，听上去她精神好点了……）"
+
+[phoneconvo.mcro:614] <对话>
+[译文] "{sfx/Ding.ogg}{f}哼，别以为我没看出来。"
+
+[phoneconvo.mcro:616] <对话>
+[译文] "看出来什么……？"
+
+[phoneconvo.mcro:618] <对话>
+[译文] "你刚才叫自己{sfx/Key.ogg}{f}“小喜”了！"
+
+[phoneconvo.mcro:620] <对话>
+[译文] "……{p20}{sfx/Shock.ogg}{s 8 8}啊！{p15}还真是！{n}{c099}（这下她永远都不会放过这个了！）"
+
+[phoneconvo.mcro:622] <对话>
+[译文] "那么，{sfx/Key.ogg}{f}{c900}小喜{c}，你什么时候过来这边？"
+
+[phoneconvo.mcro:624] <对话>
+[译文] "等我结案之后……{p20}{n}但我不确定什么时候能结。{n}{p15}这个案子相当复杂。"
+
+[phoneconvo.mcro:626] <对话>
+[译文] "{f}{s 5 5}啊……{p15}那我给你点{sfx/Ding.ogg}{f}动力怎么样？"
+
+[phoneconvo.mcro:628] <对话>
+[译文] "……{p20}我听着觉得不太妙。"
+
+[phoneconvo.mcro:630] <对话>
+[译文] "首先，你得把{f}钱包拿出来。{p15}{n}你带着呢，对吧？"
+
+[phoneconvo.mcro:632] <对话>
+[译文] "嗯，就在我口袋里。"
+
+[phoneconvo.mcro:634] <对话>
+[译文] "好。{p15}把手伸进口袋，掏出来。"
+
+[phoneconvo.mcro:636] <对话>
+[译文] "{c099}（她到底想干嘛……？）"
+
+[phoneconvo.mcro:637] <对话>
+[译文] "好，掏出来了……{p20}等——{p15}{sfx/Shock.ogg}{f}{s 10 10}等一下！{p15}{n}这——{p15}{s 8 8}这是……！"
+
+[phoneconvo.mcro:644] <对话>
+[译文] "看来我的{sfx/Shing.ogg}{f}魔术奏效了！"
+
+[phoneconvo.mcro:646] <对话>
+[译文] "美——{p15}美贯，{s 8 8}我钱包呢！{p20}{n}我{s 8 8}找不着了！"
+
+[phoneconvo.mcro:648] <对话>
+[译文] "别担心。{p20}它跟我在一起呢，在波尔吉尼亚，{n}安全得很！{sfx/Ding.ogg}{f}"
+
+[phoneconvo.mcro:650] <对话>
+[译文] "可——{p15}{s 8 8}可我今早还从钱包里{n}掏钱买{f}零食了啊！"
+
+[phoneconvo.mcro:651] <对话>
+[译文] "这么点工夫，你怎么可能{n}把我的钱包偷走？！"
+
+[phoneconvo.mcro:653] <对话>
+[译文] "想知道答案，{n}还想拿回你的{f}钱包的话……"
+
+[phoneconvo.mcro:654] <对话>
+[译文] "{s 8 8}那就把案子结了，{n}然后{sfx/Ding.ogg}{f}去波尔吉尼亚！"
+
+[phoneconvo.mcro:658] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:660] <对话>
+[译文] "……{p20}*叹气*{p15}人都跑到大西洋对岸了，{n}还能这么耍我……"
+
+[phoneconvo.mcro:672] <对话>
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p40}{next}"
+
+[phoneconvo.mcro:675] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:679] <对话>
+[译文] "喂？"
+
+[phoneconvo.mcro:681] <对话>
+[译文] "嗨……"
+
+[phoneconvo.mcro:683] <对话>
+[译文] "嗨，王泥喜。{p15}{n}成步堂把事情的经过都告诉我了。{n}{p20}{n}我觉得这太{f}可怕了。"
+
+[phoneconvo.mcro:685] <对话>
+[译文] "是啊……{p20}我也这么觉得。"
+
+[phoneconvo.mcro:687] <对话>
+[译文] "你是在给那个{n}被指控{sfx/Key.ogg}{f}杀害审判长的人辩护，{n}对吧？"
+
+[phoneconvo.mcro:689] <对话>
+[译文] "{s 5 5}嗯。"
+
+[phoneconvo.mcro:690] <对话>
+[译文] "我要……{p20}我一定要{s 8 8}揪出杀害审判长的凶手，{n}然后{sfx/Smack.ogg}{s 10 10}让他伏法！"
+
+[phoneconvo.mcro:692] <对话>
+[译文] "我{s 7 7}相信你做得到。"
+
+[phoneconvo.mcro:694] <对话>
+[译文] "{c099}（{s 5 5}嗯？{p15}我——{p15}我想……{p20}{n}她声音里好像透着一丝紧张……{p20}{n}还是别的什么……）"
+
+[phoneconvo.mcro:695] <对话>
+[译文] "嗯……{p20}优——{p15}优海，{n}是不是有什么事让你放心不下？"
+
+[phoneconvo.mcro:697] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}啊……！……{p20}{n}有时候我会忘记，别人身上也流着格拉马耶的血。"
+
+[phoneconvo.mcro:699] <对话>
+[译文] "所以，你是在担心什么事。"
+
+[phoneconvo.mcro:701] <对话>
+[译文] "……{p30}{sfx/Key.ogg}{f}{c900}就是{c}你。"
+
+[phoneconvo.mcro:703] <对话>
+[译文] "{sfx/Ding.ogg}{f}哎？！{p15} 可——{p15}{n}可我接的案子全都是杀人审判啊……"
+
+[phoneconvo.mcro:704] <对话>
+[译文] "你怎么比平时还要担心我？"
+
+[phoneconvo.mcro:706] <对话>
+[译文] "这起案件……{p30} {n}和那个{f}神秘半身像连环杀人案{n}彻底交织在一起了，对吧？"
+
+[phoneconvo.mcro:708] <对话>
+[译文] "没——{p15}没有啦……"
+
+[phoneconvo.mcro:710] <对话>
+[译文] "那就意味着这场审判{f}{c900}关系重大{c}。"
+
+[phoneconvo.mcro:711] <对话>
+[译文] "也许你的委托人并不是当年的那个连环杀手，{n}真正的{f}凶手至今还在逍遥法外{s 7 7}。"
+
+[phoneconvo.mcro:712] <对话>
+[译文] "那么对他来说最大的威胁……{p20} {n}就是{sfx/Ding.ogg}{f}{s 5 5}你。"
+
+[phoneconvo.mcro:713] <对话>
+[译文] "而且考虑到他是个连环杀手，{n}我不觉得他在{f}{s 7 7}除掉你这件事上{n}会有丝毫犹豫。"
+
+[phoneconvo.mcro:714] <对话>
+[译文] "不仅如此，除了凶手本人，{n}恐怕还有其他人不希望真相大白，{n}他们一样会对你不利。"
+
+[phoneconvo.mcro:716] <对话>
+[译文] "我——{p15}{s 5 5}我知道了……"
+
+[phoneconvo.mcro:718] <对话>
+[译文] "要是你因为自私决定在家里多留几天，"
+
+[phoneconvo.mcro:719] <对话>
+[译文] "而导致我没能和我这唯一的儿子相知相伴……"
+
+[phoneconvo.mcro:720] <对话>
+[译文] "……{p20} 我可不会{sfx/Ding.ogg}{f}原谅你的。"
+
+[phoneconvo.mcro:722] <对话>
+[译文] "……{p15}{sfx/Ding.ogg}{s 5 5}！……{p20} 我保证，{n}几天后我一定会平平安安抵达波尔吉尼亚！"
+
+[phoneconvo.mcro:723] <对话>
+[译文] "别担心……{p30}妈——{p15}{sfx/Key.ogg}{f}{s 5 5}妈妈。"
+
+[phoneconvo.mcro:725] <对话>
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}！"
+
+[phoneconvo.mcro:727] <对话>
+[译文] "{sfx/Smack.ogg}{f}{s 8 8}啊！"
+
+[phoneconvo.mcro:731] <对话>
+[译文] "{c090}咔哒{p30}{next}"
+
+[phoneconvo.mcro:733] <对话>
+[译文] "{c099}(我——{p15}我还以为那么叫不会觉得尴尬呢。{p20}{n}看来是我错得离谱……)"
+
+[phoneconvo.mcro:738] <对话>
+[译文] "{c099}(现在可不是跟家里人闲聊的时候……{p30}我得集中精力救出我的委托人。)"

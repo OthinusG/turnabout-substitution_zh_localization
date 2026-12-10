@@ -1,0 +1,127 @@
+================================================================================
+# 文件：scene14.script.txt（中英对照，共 31 条）
+================================================================================
+
+[scene14.script.txt:5] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s}I'll sue you! {sfx/Bwaaah.ogg}{s}And then I'll sue{n}the prosecutor! {sfx/Bwaaah.ogg}{s}And then the{n}prosecutor's prosecutor!"
+[译文] "{sfx/Bwaaah.ogg}{s}我要告你！{sfx/Bwaaah.ogg}{s}还要告{n}那个检察官！{sfx/Bwaaah.ogg}{s}再告{n}那个检察官的检察官！"
+
+[scene14.script.txt:6] <对话>
+[原文] "{sfx/Owned.ogg}{s}You don't know who{n}you're dealing with!"
+[译文] "{sfx/Owned.ogg}{s}你根本不知道{n}自己惹的是谁！"
+
+[scene14.script.txt:7] <对话>
+[原文] "{sfx/Key.ogg}Oh, it's just you."
+[译文] "{sfx/Key.ogg}哦，是你们啊。"
+
+[scene14.script.txt:12] <对话>
+[原文] "...Have we met?"
+[译文] "……我们见过吗？"
+
+[scene14.script.txt:14] <对话>
+[原文] "{sfx/oops.wav}No, but you look like my dog."
+[译文] "{sfx/oops.wav}没有，不过你长得像我的狗。"
+
+[scene14.script.txt:16] <对话>
+[原文] "...Not that I'm the kind of guy who{n}has conversations with his dog{n}cause he has no one else to talk to."
+[译文] "……我可不是那种没人聊天{n}就跟狗说话的人。"
+
+[scene14.script.txt:18] <对话>
+[原文] "That's just not true.{n}...At least not on Fridays."
+[译文] "胡说八道。{n}……至少周五不是。"
+
+[scene14.script.txt:20] <对话>
+[原文] "{c099}(...Right.)"
+[译文] "{c099}（……好吧。）"
+
+[scene14.script.txt:22] <对话>
+[原文] "{sfx/Smack.ogg}Anyway, you anyone important or{n}can I go back to work now?"
+[译文] "{sfx/Smack.ogg}总之，你们是什么大人物吗，{n}还是说我能回去干活了？"
+
+[scene14.script.txt:24] <对话>
+[原文] "I...we're Mr.Chambers lawyers."
+[译文] "我……我们是述之先生的律师。"
+
+[scene14.script.txt:26] <对话>
+[原文] "That old {sfx/Smack.ogg}rascal ?{n}I saw him do it, you know."
+[译文] "那个老{sfx/Smack.ogg}混蛋？{n}我可是亲眼看见他干的。"
+
+[scene14.script.txt:28] <对话>
+[原文] "{c099}(Ah! We finally meet...{n}whatever your name is who oh so{n}conviently witnessed the murder!)"
+[译文] "{c099}（啊！我们终于见面了……{n}不管你叫什么，那个哦——如此{n}凑巧地目击了谋杀的人！）"
+
+[scene14.script.txt:30] <对话>
+[原文] "Too bad he's not going{n}to the looney bin."
+[译文] "可惜没把他送进{n}疯人院。"
+
+[scene14.script.txt:31] <对话>
+[原文] "He and Budd "Bloodthirsty" First{n}would have been great cellmates!"
+[译文] "他跟杀人魔寂断 尸削{n}关一块儿，肯定能处成好狱友！"
+
+[scene14.script.txt:32] <对话>
+[原文] "You his lawyers you say?{n}Then we have nothing to talk about."
+[译文] "你们是他的律师？{n}那咱们没什么好谈的。"
+
+[scene14.script.txt:34] <对话>
+[原文] "{sfx/Smack.ogg}Please, give us five minutes!"
+[译文] "{sfx/Smack.ogg}拜托，就给我们五分钟！"
+
+[scene14.script.txt:36] <对话>
+[原文] "Give us five minutes and I'll...{p30}{n}{esmiling1}{sfx/Ding.ogg}{f}give you my phone number!"
+[译文] "就五分钟，我……{p30}{n}{esmiling1}{sfx/Ding.ogg}{f}就把电话号码给你！"
+
+[scene14.script.txt:38] <对话>
+[原文] "{c099}({s 8 8}Rhea! What the?!)"
+[译文] "{c099}（{s 8 8}政实！你搞什么鬼？！）"
+
+[scene14.script.txt:40] <对话>
+[原文] "Easy women, huh?{n}They're all the same."
+[译文] "随便的女人，是吧？{n}全都一个德行。"
+
+[scene14.script.txt:41] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene14.script.txt:42] <对话>
+[原文] "...{sfx/Key.ogg}Alright. But it's not like{n}I'm gonna tell you anything."
+[译文] "……{sfx/Key.ogg}行吧。不过我可{n}什么都不会告诉你们。"
+
+[scene14.script.txt:44] <对话>
+[原文] "Name's Shawn O. Fisher,{n}by the way."
+[译文] "顺便说一句，{n}我叫茗柏寺 栽户人。"
+
+[scene14.script.txt:46] <对话>
+[原文] "I'm a prison guard, so{n}all I can give you's three{n}minutes and thirty-four seconds."
+[译文] "我是精神病区的狱警，{n}只能给你们{n}三分三十四秒。"
+
+[scene14.script.txt:47] <对话>
+[原文] "That's when Ossie "I'm An Ostrich"{n}Rich's going to escape, see."
+[译文] "到那时候珍士 里奇就会说{n}"我是一只鸵鸟"然后要翻窗飞走了，{n}等着吧"
+
+[scene14.script.txt:49] <对话>
+[原文] "I keep telling him ostriches{n}can't fly, but he won't {sfx/Smack.ogg}listen!"
+[译文] "我一直跟他说鸵鸟{n}不会飞，他就是不{sfx/Smack.ogg}听！"
+
+[scene14.script.txt:50] <对话>
+[原文] "So every week I have{n}to save him, that's why I can't{p10}{next}"
+[译文] "所以我每周都得{n}去救他，害得我都没法……{p10}{next}"
+
+[scene14.script.txt:52] <对话>
+[原文] "{sfx/Ding.ogg}Mr.Fisher? I don't like to{n}be the bird of ill omen, but...{n}your time's up."
+[译文] "{sfx/Ding.ogg}茗柏寺先生？我不想{n}乌鸦嘴，但是……{n}你的时间已经到了。"
+
+[scene14.script.txt:53] <对话>
+[原文] "...{sfx/Shock.ogg}WAIT!{n}T-that doesn't mean...{n}H-he's not...{sfx/Key.ogg}in danger, is he?"
+[译文] "……{sfx/Shock.ogg}等等！{n}那、那不就意味着……{n}他、他会很……{sfx/Key.ogg}危险吗？"
+
+[scene14.script.txt:55] <对话>
+[原文] "{sfx/oops.wav}Nope, his cell's on the first floor."
+[译文] "{sfx/oops.wav}放心，他的牢房在一楼。"
+
+[scene14.script.txt:57] <对话>
+[原文] "Then I guess we can have{n}ourselves a real conversation now."
+[译文] "那我想现在可以{n}好好谈谈了。"
+
+[scene14.script.txt:59] <对话>
+[原文] "...S'pose so."
+[译文] "……好吧。"

@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene70ema.examine.txt（中英对照，共 10 条）
+================================================================================
+
+[scene70ema.examine.txt:13] <对话>
+[原文] "These detectives must have{n}a lot of work going{n}on with the case."
+[译文] "这帮刑警肯定为这案子{n}忙得团团转。"
+
+[scene70ema.examine.txt:14] <对话>
+[原文] "...{sfx/Key.ogg}This one's playing video games.{n}Axel... Through, was it?"
+[译文] "……{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
+
+[scene70ema.examine.txt:20] <对话>
+[原文] "So, I wonder if it's a mannequin{n}again today..."
+[译文] "所以我在想，今天该不会{n}又是个假人吧……"
+
+[scene70ema.examine.txt:22] <对话>
+[原文] "H-Hey! Don't poke me like that!"
+[译文] "喂、喂！别戳我啊！"
+
+[scene70ema.examine.txt:24] <对话>
+[原文] "O-Oh! Sorry, I thought...{n}Never mind. So you gave up{n}using that mannequin?"
+[译文] "啊、啊！抱歉，我还以为……{n}算了。那你不用那个假人了？"
+
+[scene70ema.examine.txt:26] <对话>
+[原文] "Well, not exactly...{n}He's having brunch with my{n}mother-in-law!"
+[译文] "呃，也不全是……{n}他正跟我岳母{n}吃早午餐呢！"
+
+[scene70ema.examine.txt:28] <对话>
+[原文] "...{n}{c099}(The mannequin is at brunch,{n}but the dummy is right here.)"
+[译文] "……{n}{c099}（人偶去吃早午餐了，{n}但笨蛋就在我眼前。）"
+
+[scene70ema.examine.txt:33] <对话>
+[原文] "The Blue Badger, police mascot,{n}defender of truth and justice."
+[译文] "逮捕君，警察局的吉祥物，{n}真相与正义的守护者。"
+
+[scene70ema.examine.txt:34] <对话>
+[原文] "Now that's unfair competition.{n}Normally I'm the one{n}badgering witnesses."
+[译文] "这也太不公平了吧。{n}平时可都是我这个律师{n}把证人追得满场跑啊。"
+
+[scene70ema.examine.txt:40] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

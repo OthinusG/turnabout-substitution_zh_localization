@@ -1,0 +1,121 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrance
+
+list scene10meekinstalk1
+li 你在此事中的职责
+flag somethingsignificant somethingsignificant
+label scene10meekinstalk2
+showlist
+menu scene10meekins
+label somethingsignificant
+li 重要的事情
+goto scene10meekinstalk2
+
+label 你在此事中的职责
+char Meekins
+"本官是个迷途的小小狱警，{n}就像一只迷途的小羔羊！"
+char apollo hide
+"{c099}（他已经把我搞糊涂了。）"
+char Meekins e=punch
+"本官只是在做本官{n}受训要做的事！"
+char apollo hide
+"那就是？"
+char Meekins e=thoughtful
+"本官的任务简单而艰巨。"
+char Meekins
+"想探视牢房的人{n}都得先过本官这一关！{sfx/Bwaaah.ogg}过本官这关！"
+"一般人不会这么干，因为这是{n}明令禁止的，也就是说{n}他们压根不被允许。"
+char apollo hide
+"{c099}（说白了你的工作就是{n}拿钱发呆。）"
+char Meekins e=punch
+"可昨天，长官，{n}出了件不可思议的事！"
+"本官看见一个可疑的家伙！{n}{sfx/Bwaaah.ogg}可疑的家伙！"
+"一个威风凛凛的生物，{n}胡子像棉花糖一样威严{n}脑袋像棒棒糖一样庄重！"
+char apollo hide
+"{c099}（那应该就是述之审判长了。）"
+char rhea e=surprised
+"那你{sfx/Ding.ogg}怎么还放他过去了？"
+char Meekins
+"说出来您可能不信，{n}所有狱警都{n}必须穿制服，"
+"这样本官才不会把他们{n}跟外科医生，或者……松鼠搞混！"
+"制服……就长这样！"
+sfx /evidenceshoop.wav
+ev uniform name=uniform x=185
+char Meekins
+"我们人人都穿，无一{n}例外，长官！"
+delete name=uniform
+char apollo hide
+"……"
+fg ObjectionAnimApollo
+"{sfx/Dunnn.ogg}{s}那你怎么没穿？"
+char Meekins e=yank
+"{sfx/Shock.ogg}啊啊啊啊啊！！！{p10}{next}"
+char Meekins e=sad
+"……{sfx/Key.ogg}说来话长。"
+char rhea e=mad
+"{sfx/Ding.ogg}这事还是别提了，法介。"
+"那这身{n}尊贵的制服又是怎么回事？"
+char Meekins e=punch
+"说出来您可能不信，长官，本官简直不敢相信{n}啊，被告先生……述之审判长……{n}没错，他当时就穿着一件！{sfx/Dunnn.ogg}{c900}狱警制服{c}！"
+char apollo hide
+"{sfx/Shock.ogg}什——————么？！！！！{p10}{next}"
+char game hide
+nt
+addev uniform
+"{sfx/evidence.wav}{c099}制服已归入法庭档案。"
+char Meekins
+"所以，本官别无{n}选择，只能服从他的命令！"
+"本官镇定自若，以无畏的姿态{n}穿梭于走廊之间，{n}还带了张地图！"
+"仅仅十分钟后，{n}本官的任务就完成了！"
+"虽然我没有目击到{n}犯罪的确切瞬间……"
+"但本官可以证明，案发时{n}述之审判长就在罪幸的{n}牢房里。"
+char apollo hide 
+"{c099}（真相 1，正义 0。{n}该死的，真相！）"
+char rhea
+"你还有什么{n}要补充的吗？"
+char Meekins e=thoughtful
+"{sfx/Key.ogg}嗯，其实嘛……"
+"如果您非要给本官贴个标签，{n}说本官是有重要的话要说，{n}还是没什么话要说的话，"
+"……{p60}那本官得说，{n}本官严重倾向于有重要的话{n}要说的那一边！"
+char apollo hide
+"什什{sfx/Shock.ogg}什——么——？！！！！{p10}{next}"
+"{c099}（我有种不祥的预感……）"
+setflag somethingsignificant
+char nothing
+goto top
+
+label 重要的事情
+char Meekins e=punch
+"{sfx/Smack.ogg}本官！本官想起来了！"
+"本官之所以认为述之审判长{n}是高级长官，{n}还有另一个原因！"
+char apollo hide
+"{c099}（高级长……官？）"
+char Meekins e=thoughtful
+"毕竟，看到{sfx/Dunnn.ogg}{c900}枪{c}的时候，{n}是绝对不会认错的，长官！"
+char apollo hide
+"什什什什什{n}{sfx/Shock.ogg}什——么——？！！！！{p10}{next}"
+"{c099}（我……我不敢相信……述之，{n}他……他把凶器带在身上……{n}这只能说明……不……）"
+"……{sfx/Key.ogg}等一下。"
+"你的意思是，你放他过去{n}{sfx/Ding.ogg}{c900}是因·为{c}他带着枪？"
+char Meekins e=punch
+"{sfx/Bwaaah.ogg}没错！就是这样！"
+char Meekins e=megaphone
+"{sfx/megaphone.wav}说得太对了，{n}一点没错！"
+char apollo hide
+"{c099}（这家伙真该把脑子{n}捐给科学研究。）"
+"谢谢你，原灰警官。{n}真是帮了大忙。"
+char Meekins
+"{sfx/Smack.ogg}不，该道谢的{n}是我才对！"
+char apollo hide
+"可我刚才就是这么做的……{n}算了，不说了。"
+char rhea e=sad
+"不管怎么说，这对我们的{n}委托人可是相当不利啊，法介。"
+"{sfx/Ding.ogg}要是原灰 进明天{n}站上证人席……"
+"……那检方就能{n}证明这起谋杀是{n}{sfx/Key.ogg}{c900}有预谋的{c}。"
+"……希望审判长别变成一条{n}独断专行、呆头呆脑的……{sfx/Owned.ogg}大笨龙。"
+char apollo hide
+"{c099}（最好还是去找他谈谈……）"
+setflag meekinsconversation
+char nothing
+goto top

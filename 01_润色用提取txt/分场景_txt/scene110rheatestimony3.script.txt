@@ -1,0 +1,167 @@
+================================================================================
+# 文件：scene110rheatestimony3.script.txt（中英对照，共 41 条）
+================================================================================
+
+[scene110rheatestimony3.script.txt:18] <对话>
+[原文] "{n}{c900}{center}-- Coup de Grace! --"
+[译文] "{n}{c900}{center}——致命一击！——"
+
+[scene110rheatestimony3.script.txt:22] <对话>
+[原文] "{tbon}Why did Erlenmeyer confess to being{n}the Mysterious Bust killer if I{n}am actually the criminal?"
+[译文] "{tbon}如果我才是真凶，{n}那罪幸为什么要承认自己是{n}神秘半身像杀手？"
+
+[scene110rheatestimony3.script.txt:27] <对话>
+[原文] "...{p30} {sfx/Key.ogg}{f}That's it?"
+[译文] "……{p30} {sfx/Key.ogg}{f}就这些？"
+
+[scene110rheatestimony3.script.txt:31] <对话>
+[原文] "{sfx/Ding.ogg}{f}Quality, not quantity, Apollo."
+[译文] "{sfx/Ding.ogg}{f}贵精不贵多，法介。"
+
+[scene110rheatestimony3.script.txt:35] <对话>
+[原文] "But we've {f}{s 10 10}already been through this!"
+[译文] "可这个我们{f}{s 10 10}早就讨论过了！"
+
+[scene110rheatestimony3.script.txt:39] <对话>
+[原文] "Yes, it's been mentioned.{p20} But{n}you've {sfx/Smack.ogg}{s 10 10}sidestepped this issue{n}every time!"
+[译文] "是，提过。{p20}可你{n}每次都{sfx/Smack.ogg}{s 10 10}绕开{n}这个问题！"
+
+[scene110rheatestimony3.script.txt:40] <对话>
+[原文] "Erlenmeyer spontaneously{n}confessed... {p30} no one {f}pressured or{n}{f}tortured him into it."
+[译文] "罪幸是主动{n}认罪的…… {p30} 没人{f}逼他，也{n}{f}没人折磨他。"
+
+[scene110rheatestimony3.script.txt:41] <对话>
+[原文] "If he had no reason to lie,{n}it is only logical that {f}{s 8 8}he{n}was not lying!"
+[译文] "他既然没有理由撒谎，{n}那按逻辑讲，{f}{s 8 8}他{n}就没撒谎！"
+
+[scene110rheatestimony3.script.txt:42] <对话>
+[原文] "You {f}{s 8 8}can't dispute this!"
+[译文] "你{f}{s 8 8}根本反驳不了！"
+
+[scene110rheatestimony3.script.txt:46] <对话>
+[原文] "We'll see about that.{p20} Let's{n}{f}start the cross-examination!"
+[译文] "那可不一定。{p20}让我们{n}{f}开始询问吧！"
+
+[scene110rheatestimony3.script.txt:50] <对话>
+[原文] "Actually, it's my job to say that."
+[译文] "这话该我来说才对。"
+
+[scene110rheatestimony3.script.txt:54] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 10 10}Then hurry up and say it!"
+[译文] "{sfx/Bwaaah.ogg}{s 10 10}那就快说啊！"
+
+[scene110rheatestimony3.script.txt:58] <对话>
+[原文] "O-{p15}{sfx/Ding.ogg}{f}{s 5 5}Oh, yes...{p5} You may begin the{n}cross-examination, Mr. Justice."
+[译文] "哦——{p15}{sfx/Ding.ogg}{f}{s 5 5}哦，是的……{p5} 王泥喜律师，{n}你可以开始询问了。"
+
+[scene110rheatestimony3.script.txt:67] <对话>
+[原文] "{n}{c900}{center}-- Coup de Grace! --"
+[译文] "{n}{c900}{center}——致命一击！——"
+
+[scene110rheatestimony3.script.txt:77] <对话>
+[原文] "Why did Erlenmeyer confess to being{n}the Mysterious Bust killer if I{n}am actually the criminal?"
+[译文] "如果我才是真凶，{n}那罪幸为什么要承认自己是{n}神秘半身像杀手呢？"
+
+[scene110rheatestimony3.script.txt:84] <对话>
+[原文] "{c099}(This will definitely be{n}the coup de grâce...{p20}{n}but {f}for whom?)"
+[译文] "{c099}（这绝对会是{n}致命一击……{p20}{n}但{f}是对谁而言呢？）"
+
+[scene110rheatestimony3.script.txt:85] <对话>
+[原文] "{c099}(Rhea's right: I've avoided{n}this issue in the past.)"
+[译文] "{c099}（安挞番说得对：我过去{n}一直在回避这个问题。）"
+
+[scene110rheatestimony3.script.txt:86] <对话>
+[原文] (原版无对应行)
+[译文] "{c099}（但现在我必须{s 5 5}全力以赴，{n}找出绍平{s 5 5}认罪的原因！）"
+
+[scene110rheatestimony3.script.txt:87] <对话>
+[原文] "{c099}(Because once I do...{p30}{n}it's {s 8 8}all over for Rhea!)"
+[译文] "{c099}（因为一旦我不再回避……{p30}{n}就轮到安挞番{s 8 8}彻底完蛋了！）"
+
+[scene110rheatestimony3.script.txt:88] <对话>
+[原文] (原版无对应行)
+[译文] "{c099}(我得想办法{n}翻出那份关于绍平的档案{n}{f}把真相查清楚！)"
+
+[scene110rheatestimony3.script.txt:100] <对话>
+[原文] "Under what exact condi-{p20}{next}"
+[译文] "具体是哪一条——{p20}{next}"
+
+[scene110rheatestimony3.script.txt:104] <对话>
+[原文] "I've said all I need to say.{p15} Now{n}{sfx/Smack.ogg}{s 10 10}present evidence, or {s 10 10}prepare to{n}repent for all your outrageous actions!"
+[译文] "我要说的都说完了。{p15}现在，{n}{sfx/Smack.ogg}{s 10 10}要么拿出证据，要么就{s 10 10}为你那些{n}荒唐行径好好忏悔吧！"
+
+[scene110rheatestimony3.script.txt:119] <对话>
+[原文] "In this psychological prof--{p20}{next}"
+[译文] "就在这份心理档——{p20}{next}"
+
+[scene110rheatestimony3.script.txt:123] <对话>
+[原文] "{sfx/Ding.ogg}{f}Page.{p10} {f}Sentence.{p15} Where exactly{n}in that {s 10 10}wall of text does{n}it shed {s 10 10}any"
+[译文] "{sfx/Ding.ogg}{f}哪一页？{p10} {f}哪一句？{p15} 在那{s 10 10}长篇大论里，{n}到底哪一处"
+
+[scene110rheatestimony3.script.txt:124] <对话>
+[原文] "light on why Erlenmeyer{n}would admit to being a{n}serial killer?"
+[译文] "写明了罪幸{n}为什么要承认自己是{n}连环杀手？"
+
+[scene110rheatestimony3.script.txt:128] <对话>
+[原文] "{c099}(I need to point to the {f}sentence{n}that shows why Erlenmeyer admitted{n}to the crimes..!)"
+[译文] "{c099}(我必须指出{f}那句话，{n}那句能解释罪幸为什么会{n}认罪的话……！)"
+
+[scene110rheatestimony3.script.txt:134] <对话>
+[原文] "{c099}(Which page should I look at...?)"
+[译文] "{c099}(该看哪一页呢……？)"
+
+[scene110rheatestimony3.script.txt:139] <选项·无result同步原标签>
+[原文] li Page 1
+[译文] li 第一页
+
+[scene110rheatestimony3.script.txt:140] <选项·无result同步原标签>
+[原文] li Page 2
+[译文] li 第二页
+
+[scene110rheatestimony3.script.txt:141] <选项·无result同步原标签>
+[原文] li Page 3
+[译文] li 第三页
+
+[scene110rheatestimony3.script.txt:142] <选项·无result同步原标签>
+[原文] li Page 4
+[译文] li 第四页
+
+[scene110rheatestimony3.script.txt:143] <选项>
+[原文] li Page 4+ result=page4extended
+[译文] li 第四页+ result=page4extended
+
+[scene110rheatestimony3.script.txt:168] <对话>
+[原文] "That doesn't mean anything{n}in relation to causing{n}Erlenmeyer to confess!"
+[译文] "这跟罪幸{n}认罪的原因{n}根本毫无关系！"
+
+[scene110rheatestimony3.script.txt:172] <对话>
+[原文] "{sfx/sfx general/sfx-stab2.wav}{s 10 10}Urk!"
+[译文] "{sfx/sfx general/sfx-stab2.wav}{s 10 10}呃！"
+
+[scene110rheatestimony3.script.txt:176] <对话>
+[原文] "If you said the reason was in{n}here, I at least expected you{n}to know where."
+[译文] "既然你说原因就在{n}这里面，我还以为你{n}至少知道在哪儿呢。"
+
+[scene110rheatestimony3.script.txt:183] <对话>
+[原文] "{c099}{s 10 10}(C'mon, Apollo...{p20} The reason{n}Erlenmeyer confessed must be{n}in here somewhere!)"
+[译文] "{c099}{s 10 10}(振作点，法介……{p20} 罪幸{n}认罪的原因一定{n}就藏在这里面的某个地方！)"
+
+[scene110rheatestimony3.script.txt:224] <选项·无result同步原标签>
+[原文] li Go Back
+[译文] li 返回
+
+[scene110rheatestimony3.script.txt:225] <选项·无result同步原标签>
+[原文] li Page 4B
+[译文] li 第四页附页
+
+[scene110rheatestimony3.script.txt:226] <选项·无result同步原标签>
+[原文] li Page 4C
+[译文] li 第四页第二附页
+
+[scene110rheatestimony3.script.txt:227] <选项·无result同步原标签>
+[原文] li Page 4D
+[译文] li 第四页第三附页
+
+[scene110rheatestimony3.script.txt:228] <选项·无result同步原标签>
+[原文] li Page 4E
+[译文] li 第四页第四附页

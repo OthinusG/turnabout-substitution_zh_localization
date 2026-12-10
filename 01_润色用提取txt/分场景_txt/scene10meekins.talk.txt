@@ -1,0 +1,239 @@
+================================================================================
+# 文件：scene10meekins.talk.txt（中英对照，共 59 条）
+================================================================================
+
+[scene10meekins.talk.txt:6] <选项·无result同步原标签>
+[原文] li Your role in the incident
+[译文] li 你在此事中的职责
+
+[scene10meekins.talk.txt:12] <选项·无result同步原标签>
+[原文] li Something significant
+[译文] li 重要的事情
+
+[scene10meekins.talk.txt:17] <对话>
+[原文] "I'm a lost little prison guard,{n}like a lost little lamb, sir!"
+[译文] "本官是个迷途的小小狱警，{n}就像一只迷途的小羔羊！"
+
+[scene10meekins.talk.txt:19] <对话>
+[原文] "{c099}(He already lost me.)"
+[译文] "{c099}（他已经把我搞糊涂了。）"
+
+[scene10meekins.talk.txt:21] <对话>
+[原文] "I was only doing what I{n}was trained to do, sir!"
+[译文] "本官只是在做本官{n}受训要做的事！"
+
+[scene10meekins.talk.txt:23] <对话>
+[原文] "Which is?"
+[译文] "那就是？"
+
+[scene10meekins.talk.txt:25] <对话>
+[原文] "My mission is simple yet formidable."
+[译文] "本官的任务简单而艰巨。"
+
+[scene10meekins.talk.txt:27] <对话>
+[原文] "Anyone who wants to visit a{n}cell has to go through me! {sfx/Bwaaah.ogg}Through!"
+[译文] "想探视牢房的人{n}都得先过本官这一关！{sfx/Bwaaah.ogg}过本官这关！"
+
+[scene10meekins.talk.txt:28] <对话>
+[原文] "Most people don't do it because it's{n}forbidden, sir, and so it means{n}they're not allowed to do it."
+[译文] "一般人不会这么干，因为这是{n}明令禁止的，也就是说{n}他们压根不被允许。"
+
+[scene10meekins.talk.txt:30] <对话>
+[原文] "{c099}(So basically you get paid{n}for daydreaming.)"
+[译文] "{c099}（说白了你的工作就是{n}拿钱发呆。）"
+
+[scene10meekins.talk.txt:32] <对话>
+[原文] "But yesterday, sir,{n}something incredible happened!"
+[译文] "可昨天，长官，{n}出了件不可思议的事！"
+
+[scene10meekins.talk.txt:33] <对话>
+[原文] "I saw a suspicious person, sir!{n}{sfx/Bwaaah.ogg}A suspicious person!"
+[译文] "本官看见一个可疑的家伙！{n}{sfx/Bwaaah.ogg}可疑的家伙！"
+
+[scene10meekins.talk.txt:34] <对话>
+[原文] "An awe-inspiring creature,{n}with august, candy-floss like beard{n}and stately, lolipop-like head!"
+[译文] "一个威风凛凛的生物，{n}胡子像棉花糖一样威严{n}脑袋像棒棒糖一样庄重！"
+
+[scene10meekins.talk.txt:36] <对话>
+[原文] "{c099}(That would be Chambers.)"
+[译文] "{c099}（那应该就是述之审判长了。）"
+
+[scene10meekins.talk.txt:38] <对话>
+[原文] "Then {sfx/Ding.ogg}why did you let him through?"
+[译文] "那你{sfx/Ding.ogg}怎么还放他过去了？"
+
+[scene10meekins.talk.txt:40] <对话>
+[原文] "Believe it or not, sir,{n}all prison guards are{n}required to wear a uniform,"
+[译文] "说出来您可能不信，{n}所有狱警都{n}必须穿制服，"
+
+[scene10meekins.talk.txt:41] <对话>
+[原文] "so that we don't confuse{n}them with surgeons, or... squirrels!"
+[译文] "这样本官才不会把他们{n}跟外科医生，或者……松鼠搞混！"
+
+[scene10meekins.talk.txt:42] <对话>
+[原文] "A uniform... like this!"
+[译文] "制服……就长这样！"
+
+[scene10meekins.talk.txt:46] <对话>
+[原文] "We all wear it, without{n}exception, sir!"
+[译文] "我们人人都穿，无一{n}例外，长官！"
+
+[scene10meekins.talk.txt:49] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene10meekins.talk.txt:51] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Then why aren't you wearing one?"
+[译文] "{sfx/Dunnn.ogg}{s}那你怎么没穿？"
+
+[scene10meekins.talk.txt:53] <对话>
+[原文] "{sfx/Shock.ogg}AAAAARGH!!!{p10}{next}"
+[译文] "{sfx/Shock.ogg}啊啊啊啊啊！！！{p10}{next}"
+
+[scene10meekins.talk.txt:55] <对话>
+[原文] "...{sfx/Key.ogg}It's a long story."
+[译文] "……{sfx/Key.ogg}说来话长。"
+
+[scene10meekins.talk.txt:57] <对话>
+[原文] "{sfx/Ding.ogg}Let's not go there, Apollo."
+[译文] "{sfx/Ding.ogg}这事还是别提了，法介。"
+
+[scene10meekins.talk.txt:58] <对话>
+[原文] "So, what about this{n}distinguished outfit?"
+[译文] "那这身{n}尊贵的制服又是怎么回事？"
+
+[scene10meekins.talk.txt:60] <对话>
+[原文] "Believe it or not, sir, I don't believe{n}it, Mr. Defendant... the chambers...{n}yes, he was wearing one! {sfx/Dunnn.ogg}Wearing!"
+[译文] "说出来您可能不信，长官，本官简直不敢相信{n}啊，被告先生……述之审判长……{n}没错，他当时就穿着一件！{sfx/Dunnn.ogg}{c900}狱警制服{c}！"
+
+[scene10meekins.talk.txt:62] <对话>
+[原文] "{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
+[译文] "{sfx/Shock.ogg}什——————么？！！！！{p10}{next}"
+
+[scene10meekins.talk.txt:66] <对话>
+[原文] "{sfx/evidence.wav}{c099}Uniform added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}制服已归入法庭档案。"
+
+[scene10meekins.talk.txt:68] <对话>
+[原文] "And that is why, sir, I had no{n}choice but to obey his orders!"
+[译文] "所以，本官别无{n}选择，只能服从他的命令！"
+
+[scene10meekins.talk.txt:69] <对话>
+[原文] "Imperturbable, I glided through the{n}corridors with fearless poise,{n}and a map!"
+[译文] "本官镇定自若，以无畏的姿态{n}穿梭于走廊之间，{n}还带了张地图！"
+
+[scene10meekins.talk.txt:70] <对话>
+[原文] "A mere ten minutes later,{n}my mission was completed, sir!"
+[译文] "仅仅十分钟后，{n}本官的任务就完成了！"
+
+[scene10meekins.talk.txt:71] <对话>
+[原文] "Though I didn't witness the{n}exact moment of the crime..."
+[译文] "虽然我没有目击到{n}犯罪的确切瞬间……"
+
+[scene10meekins.talk.txt:72] <对话>
+[原文] "I can certify that Mr. Chambers{n}was in Erlenmeyer's cell{n}when it happened."
+[译文] "但本官可以证明，案发时{n}述之审判长就在罪幸的{n}牢房里。"
+
+[scene10meekins.talk.txt:74] <对话>
+[原文] "{c099}(Truth 1, Justice 0.{n}Damn you, Truth!)"
+[译文] "{c099}（真相 1，正义 0。{n}该死的，真相！）"
+
+[scene10meekins.talk.txt:76] <对话>
+[原文] "Is there anything else{n}you'd like to add?"
+[译文] "你还有什么{n}要补充的吗？"
+
+[scene10meekins.talk.txt:78] <对话>
+[原文] "{sfx/Key.ogg}Well, actually, sir..."
+[译文] "{sfx/Key.ogg}嗯，其实嘛……"
+
+[scene10meekins.talk.txt:79] <对话>
+[原文] "If you had to label me as{n}having something significant to say{n}or not having anything to say"
+[译文] "如果您非要给本官贴个标签，{n}说本官是有重要的话要说，{n}还是没什么话要说的话，"
+
+[scene10meekins.talk.txt:80] <对话>
+[原文] "in particular...{p60}then I'd say{n}I lean heavily on the having{n}something significant to say side!"
+[译文] "……{p60}那本官得说，{n}本官严重倾向于有重要的话{n}要说的那一边！"
+
+[scene10meekins.talk.txt:82] <对话>
+[原文] "WHATWHAT{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
+[译文] "什什{sfx/Shock.ogg}什——么——？！！！！{p10}{next}"
+
+[scene10meekins.talk.txt:83] <对话>
+[原文] "{c099}(I have a bad feeling about this...)"
+[译文] "{c099}（我有种不祥的预感……）"
+
+[scene10meekins.talk.txt:90] <对话>
+[原文] "{sfx/Smack.ogg}Sir! Now I remember, sir!"
+[译文] "{sfx/Smack.ogg}本官！本官想起来了！"
+
+[scene10meekins.talk.txt:91] <对话>
+[原文] "There's another reason{n}why I thought Mr.Chambers{n}was a senior officer, sir!"
+[译文] "本官之所以认为述之审判长{n}是高级长官，{n}还有另一个原因！"
+
+[scene10meekins.talk.txt:93] <对话>
+[原文] "{c099}(A senior officer-cer?)"
+[译文] "{c099}（高级长……官？）"
+
+[scene10meekins.talk.txt:95] <对话>
+[原文] "After all, there's no mistaking{n}a {sfx/Dunnn.ogg}{c900}gun{c} when you see one, sir!"
+[译文] "毕竟，看到{sfx/Dunnn.ogg}{c900}枪{c}的时候，{n}是绝对不会认错的，长官！"
+
+[scene10meekins.talk.txt:97] <对话>
+[原文] "WHATWHATWHATWHATWHAT{n}{sfx/Shock.ogg}WHAAAAAAT?!!!!{p10}{next}"
+[译文] "什什什什什{n}{sfx/Shock.ogg}什——么——？！！！！{p10}{next}"
+
+[scene10meekins.talk.txt:98] <对话>
+[原文] "{c099}(I-I don't believe it... Chambers,{n}he... he brought the murder weapon{n}with him... this can only mean... no...)"
+[译文] "{c099}（我……我不敢相信……述之，{n}他……他把凶器带在身上……{n}这只能说明……不……）"
+
+[scene10meekins.talk.txt:99] <对话>
+[原文] "...{sfx/Key.ogg}Wait a minute."
+[译文] "……{sfx/Key.ogg}等一下。"
+
+[scene10meekins.talk.txt:100] <对话>
+[原文] "You mean you let him through{n}{sfx/Ding.ogg}{c900}because{c} he was carrying a gun?"
+[译文] "你的意思是，你放他过去{n}{sfx/Ding.ogg}{c900}是因·为{c}他带着枪？"
+
+[scene10meekins.talk.txt:102] <对话>
+[原文] "{sfx/Bwaaah.ogg}Exactly, sir! That's exactly it!"
+[译文] "{sfx/Bwaaah.ogg}没错！就是这样！"
+
+[scene10meekins.talk.txt:104] <对话>
+[原文] "{sfx/megaphone.wav}Nothing could be more exact, sir!{n}Nothing!"
+[译文] "{sfx/megaphone.wav}说得太对了，{n}一点没错！"
+
+[scene10meekins.talk.txt:106] <对话>
+[原文] "{c099}(This guy should really donate{n}his brain to science.)"
+[译文] "{c099}（这家伙真该把脑子{n}捐给科学研究。）"
+
+[scene10meekins.talk.txt:107] <对话>
+[原文] "Thank you, Mr.Meekins.{n}You've been more than helpful."
+[译文] "谢谢你，原灰警官。{n}真是帮了大忙。"
+
+[scene10meekins.talk.txt:109] <对话>
+[原文] "{sfx/Smack.ogg}No, sir, you should be{n}the one thanking me!"
+[译文] "{sfx/Smack.ogg}不，该道谢的{n}是我才对！"
+
+[scene10meekins.talk.txt:111] <对话>
+[原文] "But that's what I just did...{n}oh, nevermind."
+[译文] "可我刚才就是这么做的……{n}算了，不说了。"
+
+[scene10meekins.talk.txt:113] <对话>
+[原文] "In any case, this makes our{n}client look very bad, Apollo."
+[译文] "不管怎么说，这对我们的{n}委托人可是相当不利啊，法介。"
+
+[scene10meekins.talk.txt:114] <对话>
+[原文] "{sfx/Ding.ogg}If Mike Meekins takes the{n}witness stand tomorrow..."
+[译文] "{sfx/Ding.ogg}要是原灰 进明天{n}站上证人席……"
+
+[scene10meekins.talk.txt:115] <对话>
+[原文] "...then the prosecution will{n}be able to prove the{n}murder was {sfx/Key.ogg}{c900}premeditated{c}."
+[译文] "……那检方就能{n}证明这起谋杀是{n}{sfx/Key.ogg}{c900}有预谋的{c}。"
+
+[scene10meekins.talk.txt:116] <对话>
+[原文] "...Let's hope Judge doesn't{n}turn out to be a dictatorial,{n}duck billed... {sfx/Owned.ogg}diplodocus."
+[译文] "……希望审判长别变成一条{n}独断专行、呆头呆脑的……{sfx/Owned.ogg}大笨龙。"
+
+[scene10meekins.talk.txt:118] <对话>
+[原文] "{c099}(Better go talk to him...)"
+[译文] "{c099}（最好还是去找他谈谈……）"

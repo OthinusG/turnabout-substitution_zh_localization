@@ -1,0 +1,32 @@
+#-version-1
+label top
+bg aj/wrightanything
+
+list scene5rheatalk
+li 接下来该做什么
+li 有什么想法吗？
+showlist
+menu scene5rhea
+
+label 接下来该做什么
+char rhea
+char apollo hide
+"那么，接下来怎么办？"
+char Rhea
+"首先，我们该去犯罪现场{n}找线索。"
+char apollo hide
+"{sfx/Key.ogg}剑域凤芝监狱精神病区……{n}不知道罪幸的牢房{n}是什么样子。"
+char nothing
+goto top
+
+label 有什么想法吗?
+char rhea
+"如果不是述之干的，{n}那会是谁干的，又是为了什么？"
+char apollo hide
+"{c900}真凶{c}……罪幸肯定{n}有不少仇家。"
+char Rhea
+"那述之呢？{n}也许有人也想把他一并除掉。"
+"单从动机来看，{n}嫌疑人有成百上千个。"
+"可我们现在要的是证据，{n}不是推论。"
+char nothing 
+goto top

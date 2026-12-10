@@ -1,0 +1,121 @@
+bg courtroomHall fade
+
+
+pause 5 script
+"{c090}{center}{type}12月29日　下午2点11分{n}地方法院{n}第4被告人休息室"
+
+char apollo hide
+"{c089}（好了，最开始{n}发生的事情是……）"
+
+char Rhea fade
+"{sfx/Ding.ogg}{f}嗨，法介！"
+
+mus 30 - Search ~ Core 2002.ogg
+set _music_loop 30 - Search ~ Core 2002loop.ogg
+char apollo hide
+"{sfx/Smack.ogg}{s 8 8}安挞番！{p20} {s 8 8}你搞什么鬼，{n}怎么会在这里？！"
+
+char Rhea e=smiling1
+"{sfx/Ding.ogg}{f}哎呀，法介，真没想到{n}你居然还会发脾气呢。"
+
+char apollo hide
+"{sfx/Shock.ogg}{s 10 10}你怎么会在这里？！"
+
+char Rhea
+"我只是顺路过来看看{n}进展如何。"
+
+char apollo hide
+"进、{p20}{s 8 8}进展如何？！{p20} {n}我正要证明你是个{n}{s}{sfx/Smack.ogg}连环杀手！"
+
+char Rhea e=smiling1
+"哦，{sfx/Ding.ogg}{f}那件事啊。{p20}你是说我怎么{s 8 8}谋杀了{n}几十个受人尊敬{p10}{c666}（虽然{n}无聊透顶）{c}{p10}的人类，而且毫无"
+"理由吗？{p30} 别为了这事睡不着觉了。{p20}{n}{esmiling2}我照样会{f}逍遥{f}法外，{n}就像上次一样。"
+
+char apollo hide
+"{sfx/Dunnn.ogg}{s 10 10}！！{p12}"
+
+char Rhea
+"{sfx/Key.ogg}{f}怎么，被我的自白吓到了吗，{n}法介？{p30} 我们心里都清楚，就算你把这话说出去，{n}{f}在法庭上也根本没用。"
+"而且就算有用……{p30} 高旋草青晶{n}{f}已经被我玩弄于股掌之中，{n}直秤也绝不可能"
+"为了罪幸来找我麻烦。{p20} 现在是{s 5 5}你{n}和{s 5 5}我与全世界为敌……{p40} 只不过{n}我正用一把{sfx/Slash.ogg}{f}{s 10 10}刀抵着你的喉咙。"
+"{esmiling2}真{f}惊讶你居然想通了，{n}虽然这事{f}{delay2}根本就是显而易见。"
+
+char apollo hide
+"你……{p40} 你这个{sfx/Bwaaah.ogg}{s 12 12}怪物！{p20}{n}{s 10 10}你为什么要这么做？！"
+
+char Rhea
+"你是说{f}现在、在这里跟你说话{n}这件事吗？{p20} {esmiling1}因为我正在{sfx/Ding.ogg}{f}嘲弄你啊，{n}而且这很有趣。{p20} 这也能"
+"{s 8 8}动摇你的心神，让你{n}很快就{s 8 8}精神崩溃。{p20} {enormal}还是说{sfx/Key.ogg}{f}你{n}指的是杀人那档子事？"
+
+char apollo hide
+"{delay4}……"
+
+char Rhea e=smiling1
+"{sfx/Ding.ogg}{f}哦，瞧我这傻样！{p20} {enormal}好吧，你听了可能会{n}生气，但我要用一个问题来回答你的{n}问题："
+"{sfx/Key.ogg}{c900}你为什么这么怕死{c}？{p20}{n}为什么所有人都这么怕{n}死？！"
+"{delay2}……明明他们连活都还没活过……"
+
+char apollo hide
+"你——{p20}{sfx/Shock.ogg}{s 10 10}你说话的口气就好像我们是{n}不同的物种一样！{p20} {s 10 10}人命{n}对你来说就一文不值吗？"
+
+char Rhea
+"当然{s 10 10}不是！……{p30}我是说那些{n}有价值的生命。{p20}那些体验过{n}何为{f}{c900}活着{c}的人，是不会"
+"害怕{sfx/Key.ogg}{f}{c900}死亡{c}的。{p20}一个{sfx/Ding.ogg}{f}有趣的{n}悖论，你不觉得吗？{p20}{n}{s 8 8}恐怖分子、{s 8 8}电影明星、{s 8 8}寻求刺"
+"激的人……{p30}他们随时准备好{n}{f}从这个世界上消失。"
+"如果我被打败了，我也会……{p30}{n}不过，我{f}觉得那不太可能。"
+"如果真到了那一步，我会{f}欣然{n}接受死亡。"
+"{emad}可你要是随便{s 8 8}威胁一个普通人，{n}他立马就{s 8 8}跪地{n}求饶。"
+
+char apollo hide
+"{sfx/Smack.ogg}{s 10 10}不能因为你觉得{n}他们没活出精彩的人生，{n}{s 10 10}就代表他们"
+"{s 10 10}活该去死！"
+
+char Rhea
+"是啊，没人{sfx/Ding.ogg}{f}“活该”去死，{n}可话说回来，又有谁{sfx/Key.ogg}{f}“想”{n}死呢？{p30} 自杀先不算……"
+"不管是遇上{s 8 8}雪崩、感染{n}{s 8 8}细菌，还是被{s 8 8}别人杀了，{n}到头来都是{s 8 8}违背自己的意愿"
+"死掉。我不过是替{n}{f}大自然办事……{p30} 而且{n}{sfx/Ding.ogg}{f}手段还温和得多。"
+"不过开车从{n}审判长身上碾过去四次，{f}确实有点过分……{p30}{n}{esmiling1}{sfx/Ding.ogg}{f}我可没在玩双关哦。"
+"{emad}至少死在我手里，{s 10 10}他们每一个人的{n}死都没白费！"
+"{enormal}那种{s 10 10}纯粹的、从{s 8 8}杀戮{n}和{s 8 8}脱身中涌出的狂喜……{p40} {esmiling1}那才是{n}{sfx/Awe.ogg}{f}{s}{c900}我们活着的意义{c}，法介！"
+
+char apollo hide
+"你{sfx/Bwaaah.ogg}{s}有病吧！你打算{n}{s 8 8}对我长篇大论一整天吗，{n}因为我{s 10 10}压根不可能开始"
+"去理解你那{s 10 10}扭曲的脑子！"
+
+char Rhea
+"也许吧。{p30} 可{f}你听我说了{n}这么久"
+"就说明{esmiling1}你根本没时间{n}{f}准备辩护。"
+
+char apollo hide
+"……！{sfx/Ding.ogg}{p5}"
+
+char Rhea
+"{f}我做的每件事都有理由。{p30}{n}{esmiling2}你真以为我杀了{n}几十号人之后"
+"还会因为粗心大意被抓？"
+
+char apollo hide
+"{s 10 10}唔唔唔……"
+
+char Rhea e=smiling1
+"{sfx/Ding.ogg}{f}啊，你生气的样子真可爱。{p20}{n}等这事完了，我们去{f}约会怎么样？"
+
+char apollo hide
+"{sfx/Dunnn.ogg}{s}你给我适可而止！！"
+
+char Rhea e=smiling1
+"别这样嘛，你{f}也知道我厨艺很好的。{p30}{n}希望你会喜欢我为你{s 8 8}精心{n}准备的大餐。"
+"等你吃饱了，{esmiling2}我{n}就把{f}{s 10 10}你当晚餐吃掉。{p30} 那么，准备好享用{n}{sfx/Key.ogg}{f}{c900}最后一道菜{c}了吗？"
+
+char apollo hide
+"你逃不掉的。{p20}{n}我要{sfx/Smack.ogg}{s 10 10}亲手把你送进监狱！"
+
+char Rhea e=smiling1
+"{sfx/Smack.ogg}{s 10 10}哈哈，{s 8 8}那就祝你好运！{p20} 我{n}可是认真的……{p20} {esmiling2}因为我{s 8 8}越是{n}接近被捕，"
+"就越{s 8 8}有意思！{p20}{n}{sfx/Ding.ogg}{f}回头见啦，法介！"
+
+char nothing fade
+
+char apollo hide
+"{c089}({s 12 12}唔唔唔……{p30}你给我{f}等着，安挞番！{p30}{n}我一定会让你尝到应有的{n}{s 10 10}苦果！)"
+
+script scene103

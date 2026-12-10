@@ -1,0 +1,147 @@
+#-version-1
+label top
+bg ts/2cemeterycrimescenewithoutcar
+
+#menu
+list scene75pooletalk
+li 绍平案的庭审
+li 一条建议
+showlist
+menu scene75poole
+#end menu
+
+label 绍平案件的庭审
+char poole e=normal-outofcourt
+
+char apollo hide
+"我不明白……昨天你还说{n}因为自己在绍平庭审中的所作所为要辞职，"
+"现在又要再次起诉他？！"
+
+char poole e=normal-outofcourt
+"……情况变了。{n}包括我的想法。”
+
+char apollo hide
+"您是说审判长被杀那件事？"
+
+char poole e=normal-outofcourt
+"……这案子是我的私事。{n}先是卓佳，这回又是审判长。"
+"我不能就这么放他逍遥法外。{n}……绝不能再这样了。"
+"明明有机会接手这案子却袖手旁观，{n}我没法原谅自己。"
+"我要在法庭上亲手击败他！{n}这真的会是我的最后一案……"
+"我和杀害挚友的凶手，面对面。{n}我要亲手收拾自己留下的烂摊子，{n}以此结束我的职业生涯。"
+
+char apollo hide
+"就算考虑到你在他的第一次庭审中{n}对他做的那些事？"
+
+char poole e=normal-outofcourt
+"……这次会是一场公正的审判。{n}没有交易。{n}我会全力以赴，让真相站在我这边……"
+"{eserious-outofcourt}{s}把那个怪物送回他来的地方。{n}然后我会为自己的行为去坐牢。”
+
+char Rhea
+"……所以你还是认定绍平{n}就是那个神秘半身像连环杀手？"
+
+char poole e=normal-outofcourt
+"你有疑虑吗，政实小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
+"任何人相信绍平是无辜的，{n}更别说是……"
+
+char Rhea e=mad
+
+char poole hide
+"{sfx/Ding.ogg}她。{p30}"
+
+char poole e=normal-outofcourt
+"你得像可怜的高旋草 宗先那样疯了才行……{n}你会为一个像绍平那样的{n}精神病患者辩护，我倒不意外。"
+"你就喜欢那些不可能赢的案子，{n}哪怕真相就摆在你眼前！"
+
+char apollo hide
+"……事情没那么简单。"
+
+char poole e=normal-outofcourt
+"对你来说，就是这么简单。{n}你只要有个模糊的感觉或者直觉，{n}就会接下一个案子。"
+"你没有证据，没有计划，{n}只有信念。{n}这就是你明天会输的原因。"
+"这也是为什么你没有更多客户：{n}你不值得他们冒险。"
+
+char Rhea e=mad
+"喂——喂！法介从来没输过案子！"
+
+char poole e=normal-outofcourt
+"……哼。他又没接过多少案子。{n}你的导师也是运气好，只输过一次……"
+"但他也只执业了三年。{n}你真觉得如果他没有被吊销执照，"
+"他那个不败纪录能保持到今天？"
+"再说了，{n}就连亚内武文那种笑话般的人物，{n}职业生涯初期也走运连胜过一阵子。"
+
+flag ErlenmeyersTrialDone top
+setflag ErlenmeyersTrialDone
+flag ErlenmeyersTrialDone AND ASuggestionDone PooleLeaves
+goto top
+
+label 一条建议
+char poole e=normal-outofcourt
+"说实话，我有点担心。"
+
+char apollo hide
+"？"
+
+char poole e=sarcastic-outofcourt
+"这案子是我最后一战了，{n}我想来点真正的挑战……{n}不然赢你也赢得太轻松了。"
+
+char Rhea e=mad
+"{sfx/Smack.ogg}什么？！{s}你竟敢这么说！"
+
+char poole e=normal-outofcourt
+"我打赌你连该查的地方都没查对。"
+
+char apollo hide
+"{sfx/Smack.ogg}{s}我可是查过的！"
+"这又不是我第一次来墓园，{n}生物教室我也查过了。"
+
+char poole e=normal-outofcourt
+"……哼。果然不出我所料。"
+
+char Rhea
+"那我们还该查哪里？"
+
+char poole e=normal-outofcourt
+"你们两个真是可怜，{n}我都快同情你们了，"
+"所以我就帮你们一把吧。"
+
+mus
+"{eserious-outofcourt}想赢我的话……{n}就去查查{sfx/Key.ogg}{c900}审判长的官邸{c}吧，我准了。"
+
+char apollo hide
+"真的吗？"
+
+char poole e=normal-outofcourt
+"真的。那会彻底颠覆你们至今{n}对案子的所有认知。"
+
+char apollo hide
+"什——什么？！怎么会？"
+
+char poole e=normal-outofcourt
+"……我已经帮得够多了。{n}剩下的自己弄明白吧。"
+
+flag ASuggestionDone top
+setflag ASuggestionDone
+flag ErlenmeyersTrialDone AND ASuggestionDone PooleLeaves
+goto top
+
+label PooleLeaves
+char poole e=normal-outofcourt
+"……哼。{n}跟你耗的时间够多了。{n}再说，我还有个会要开。"
+"明天法庭上见……{n}前提是你有胆量来。"
+char nothing fade
+pause 120
+char apollo hide
+"……我不光会来，{n}{sfx/Smack.ogg}{s 10 10}我还会赢！"
+
+char Rhea fade e=mad
+"……你干嘛非得等她走远了才说这话？"
+
+char apollo hide
+"……{p30}{n}呃……"
+
+char Rhea e=mad
+"算了。{enormal}我们去审判长的官邸看看吧……{n}也许她说的倒是实话。"
+
+setflag openScene76
+menu scene75

@@ -1,0 +1,231 @@
+present
+label top
+bg policehq
+menu scene70ema
+
+#PRESENT ALARM
+label caralarm
+char Ema
+char apollo hide
+"你一定接到过很多报警电话……为什么这次特别重要？"
+char Ema e=hair
+"嗯，装那种警报器的人{n}本来就不多，{n}毕竟价格不菲……"
+"{enormal}但它贵也有贵的道理，{n}那可是最先进的系统。"
+"{eglasses}每套警报系统都会把{n}持有者的身份信息登记到{n}警方数据库里。"
+"所以警报一响，我们一查发现{n}是述之的车，{n}就立刻赶去查看情况。"
+"{eprofile}还好我们赶到了，不然{n}罪幸说不定又要{n}溜掉了……"
+char apollo hide
+"{c099}（……也就是说，如果是{n}像我这种人的车，{n}根本不会有人在意。）"
+goto top
+
+
+#PRESENT JUDGE
+label judgeupdated$
+char Ema e=profile
+"……我还是不敢相信他死了。"
+"我是说，前几天他还坐在{n}被告席上，紧张得满头大汗，{n}一心只想赶快回家……"
+"{emu}可人现在已经不在了。"
+"{ehair}我还记得第一次见到他的时候……{n}你要是研究过成步堂律师，{n}就一定知道SL-9事件。"
+"我就是在那起案子里第一次见到他。{n}所有人都想方设法{n}逼我开口……"
+"……但只有他关心的{n}是我这个人，{n}而不是我知道些什么。"
+"{eprofile}他也许不是我见过{n}最能干的法官，{n}但绝对是最温柔的。"
+"{emu}……现在不是沉湎回忆的时候。{n}我得把心思放在案子上，{n}把杀他的凶手送进监狱！{f}"
+goto top
+
+
+#PRESENT ERLENMEYER
+label erlenmeyerupdated$
+char Ema
+char apollo hide
+"打从一开始，就没人说得准{n}他的精神状况到底有多严重，{n}甚至连有没有问题都难说。"
+"我跟他聊过，{n}可他说的话我几乎{n}一句都听不懂。"
+"可你昨天明明说过，{n}他是能理解高旋草的计划的。"
+"现在又出了一起命案，{n}你现在的看法是{n}什么？"
+char Ema e=hair
+"他可比我想的{n}聪明多了。"
+"他之前那些犯罪，{n}都有时间事先谋划，{n}逃跑也只要照高旋草的指示做就行。"
+"{eprofile}可这次的犯罪{n}并不是预谋好的……"
+"他必须随机应变，利用{n}述之自己的车，{n}用最快的方式把人杀掉。"
+"{euninterested}要不是他昏了过去，{n}本来还能把尸体丢到别处，{n}然后逃之夭夭。"
+char apollo hide
+"可如果罪幸是无辜的、{n}只是被人栽赃，{n}现场也可能一模一样吧？"
+char Ema e=won't-share
+"对他不利的证据实在太多了。"
+"你不可能再像他第一次审判时那样，{n}靠他的精神异常{n}来证明他无罪。"
+char apollo hide
+"{c099}（那我就只能从证据里{n}找出{c900}矛盾点{c099}了……）"
+goto top
+
+
+#PRESENT GUM
+label gum
+char Ema
+char apollo hide
+"{c099}（这多半希望渺茫，不过……）"
+"嘿，宝月，{n}我调查现场的时候发现了这些口香糖。"
+char Ema e=adjusts
+"真的？我都没看见。"
+char apollo hide
+"嗯，埋在{n}雪底下了。"
+char Ema e=hair
+"埋在雪底下？{n}那就有意思了……"
+"{eglasses}我这儿有份{f}{sfx\Key.ogg}{c900}天气报告{c}，上面说{n}今天凌晨最后一场雪是{n}12:30到1:10之间下的。"
+flag gotWeather skipWeather
+
+#Add the Weather Report
+char game hide
+nt
+addev weatherreport
+ev weatherreport name=weatherreport x=185
+"{c099}{sfx\evidence.wav}天气报告已加入法庭记录"
+delete name=weatherreport
+setflag gotWeather
+goto skipWeather
+
+label skipWeather
+char apollo hide
+"{sfx\Ding.ogg}{f}啊……！这就说明，这些{n}口香糖碎块是在{c900}命案发生的{n}那一刻掉下来的{c}！"
+char Ema e=uninterested
+"别急着下结论。{n}这只能说明它们不是在{n}命案之后掉下来的。"
+"{esmirks}也可能是在命案发生前{n}很久就掉下来了。"
+char apollo hide
+"{c099}（……不对，这说不通！{n}它们可是夹在积雪层的中间{n}位置啊。）"
+"{c099}（也就是说，它们是在{n}开始下雪之后才掉下来的！）"
+"{c099}（……现在让她知道这点、{n}把我的底牌亮出来，{n}恐怕不是好主意。）"
+"哦，对哦……"
+char Ema e=profile
+"就算它们真的是在命案发生时{n}掉下来的，{n}对你也帮不上多大忙。"
+"{esmirks}要是罪幸的，{n}那也只是对他不利的证据；{n}要是述之的，那就毫无意义。"
+char apollo hide
+"但如果这些是第三个人留下的呢，{n}那个真凶？"
+char Ema e=hair
+"你打算怎么证明这些东西{n}属于这个人？{n}他又不会自己承认。"
+char apollo hide
+"也是……那去查{n}指纹呢？"
+char Ema
+"这些口香糖碎块掉在地上，{n}我看多半留不下指纹。"
+char apollo hide
+"哦，也是……"
+"{c099}（啊！我还以为我发现了什么线索呢！{n}（叹气）……{n}或许我能换个方式用上它们……）"
+setflag gumPresented
+flag gumPresented AND wheelPresented DialM
+goto top
+
+
+#PRESENT STEERING WHEEL
+label steeringwheel
+char Ema
+char apollo hide
+"宝月，你查过述之车子方向盘上的{n}指纹吗？"
+char Ema e=smirks
+"当然查过。{n}所以，你想知道我们查到了什么吗？"
+char apollo hide
+"……我有种不想知道的预感。"
+char Ema
+"……你这预感大概没错。我们找到了{n}两组指纹：一组是{n}述之审判长的，另一组是……"
+"{emu}{s}{f}罪幸绍平。"
+char apollo hide
+"罪幸的？！{n}{c099}（果然跟我担心的一样……）"
+char Ema e=hair
+"你知道这代表什么吧？{n}罪幸的指纹根本没理由{n}出现在那里……"
+"{eprofile}除非他就是{s}{sfx\Dunnn.ogg}犯人。"
+char apollo hide
+"{c099}（这……确实很有说服力……）"
+
+#Add Car Interior Photo
+flag wheelPresented skipInterior
+char Ema
+"这是警方拍的{n}车内照片。"
+delev steeringwheel
+addev carphoto
+ev carphoto name=carphoto x=185
+char game hide
+nt
+"{c099}{sfx\evidence.wav}车内照片已加入法庭记录。"
+delete name=carphoto
+char apollo hide
+"{c099}（这对罪幸来说实在很不妙……{n}但还是没有证据能证明{n}他不是被栽赃的。）"
+setflag wheelPresentedw
+goto skipInterior
+
+label skipInterior
+#IF YOU HAVE PRESENTED GUM
+flag gumPresented AND wheelPresented DialM
+
+#IF YOU HAVE GUM BUT NOT PRESENTED
+flag gotGum scene70reminder
+
+#IF YOU DON'T HAVE GUM
+"{c099}（也许我该回去{n}再多调查一下{n}案发现场？）"
+goto top
+
+label scene70reminder
+"{c099}（我找到的东西，{n}还是都拿给宝月看看吧……{n}以防万一。）"
+goto top
+
+
+#AFTER PRESENTING GUM AND STEERING WHEEL
+label DialM
+flag openScene71 top
+
+char Ema
+char apollo hide
+"{c099}（谁知道呢？那些口香糖碎块{n}说不定总能派上用场……{n}以某种方式。）"
+mus
+char Phone hide 
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+"{c090}*咔哒*"
+char Ema
+"{sfx\Phone.wav}这里是宝月刑警！{n}你哪位？"
+"{ewhoa}……{f}{sfx\Slash.ogg}什么？！你确定吗！？"
+"{emu}……可、可是这根本{n}说不通啊！"
+"{ewhoa}……还有，为什么是我？{sfx\Smack.ogg}{f}"
+"{euninterested}……好啦好啦，我知道了。{n}我会尽快赶过去。"
+char Phone hide
+delete name=superphone
+"{c090}*咔哒*"
+char apollo hide
+"怎么回事？"
+char Ema e=mu
+"……你肯定{n}不会相信这个。"
+"{ehair}警方刚刚接到来自{n}罪幸母校的电话……"
+"{eprofile}听说他以前的教室{n}被人闯入了。"
+char apollo hide
+"……所以呢？"
+char Ema e=profile
+"还遭到涂鸦破坏……{n}{c900}{s}上面有照片和乐谱，{n}乐谱署名是{f}查尔斯 {f}达尔文{c}"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+char apollo hide
+"{sfx\Shock.ogg}你是说……{n}和{c900}神秘半身像连环杀人案{c}那种一样？"
+char Ema e=mu
+"看起来就是这样。"
+"{eprofile}我上司认为这和述之的命案有关，{n}所以让我过去调查。"
+char apollo hide
+"如果不介意的话……{n}能让我跟你一起去吗？"
+"我可以装成{n}警察！"
+char Ema e=smirks
+"……你看着实在{n}不像。"
+char apollo hide
+"……"
+"{c099}(...我本来想说"你也不是"，{n}但后来我觉得这可能不是个好主意。)"
+char Ema
+"……好吧。多双眼睛多双手总没坏处。{n}走吧。"
+char apollo hide
+"{c099}（罪幸越狱了，然后第二天晚上{n}就发生了神秘半身像谋杀案……）"
+"{c099}（他真的会是凶手吗？）"
+setflag openScene71
+menu scene70
+
+
+#PRESENT NOTHING
+label none
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char Ema e=won't-share
+"你知道，我其实不是在嚼东西。{n}我只是装装样子，因为我不想跟你说话。"
+"……关于这个。"
+char apollo hide
+"{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+"{c099}(这段对话听起来似曾相识。)"
+goto top

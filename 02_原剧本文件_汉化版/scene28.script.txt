@@ -1,0 +1,38 @@
+#-version-1
+sfx /swoop.wav
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+bg aj/detentioncenter fade
+char Udgey y=22
+"那是圣诞夜……{n}我收到了罪幸寄来的一封信。"
+"他在信里说，只要我去见他，{n}就把一切{n}都解释清楚。"
+delete
+sfx /swoop.wav
+bg aj/detentioncenter fade
+char Udgey y=22
+"那把枪……那身制服……{n}都不是我的主意。"
+"我是在一个包裹里收到它们的，{n}和信放在一起。这些都是{n}罪幸提出的条件。"
+delete
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Ema
+set _judge G.Strings
+set _helper Rhea
+startcourt
+defense
+emo confident name=dc
+"整个布局就是个陷阱！"
+"真凶用枪把述之引到{n}罪幸的牢房，给他下了药，{n}再嫁祸给述之！"
+scrollprosecutor
+emo sarcastic name=pc
+"哎呀，多有趣的故事啊！"
+"当然，在我看来那{n}不过是个故事罢了，除非{n}你拿得出确凿的证据。"
+emo normal name=pc
+"那封信怎么了？"
+defense
+emo normal name=dc
+"这个嘛……"
+delete
+script scene29

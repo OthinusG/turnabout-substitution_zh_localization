@@ -1,0 +1,143 @@
+================================================================================
+# 文件：scene61.script.txt（中英对照，共 35 条）
+================================================================================
+
+[scene61.script.txt:5] <对话>
+[原文] "{c090}{center}{type}September 13, 10:00 AM{n}District Court{n}Courtroom No. 6"
+[译文] "{c090}{center}{type}9月13日 上午10:00{n}地方法院{n}第6法庭"
+
+[scene61.script.txt:10] <对话>
+[原文] "Court is now in session for the{n}trial of Robert Erlenmeyer."
+[译文] "现在开庭审理{n}罪幸绍平的案件。"
+
+[scene61.script.txt:14] <对话>
+[原文] "The prosecution is still ready,{n}Your Honor."
+[译文] "检方依然准备就绪，{n}审判长。"
+
+[scene61.script.txt:18] <对话>
+[原文] "The defense is ready, Your{n}Honor."
+[译文] "辩方准备完毕，{n}审判长。"
+
+[scene61.script.txt:21] <对话>
+[原文] "Yesterday, the defense chose to{n}change its plea from not guilty to{n}insanity due to"
+[译文] "昨天，辩方出于某些原因，{n}将主张从无罪改为了精神失常。"
+
+[scene61.script.txt:22] <对话>
+[原文] "conclusive evidence presented by{n}the prosecution."
+[译文] "检方提交的决定性证据。"
+
+[scene61.script.txt:23] <对话>
+[原文] "{ewarning}Miss Snow, please explain the{n}justification for this sudden change{n}in the defense's plea."
+[译文] "{ewarning}雪见律师，请解释一下{n}辩方为何突然改变主张。"
+
+[scene61.script.txt:27] <对话>
+[原文] "Yes, Your Honor. My client, Robert{n}Erlenmeyer, has been examined by{n}various well-respected psychiatrists"
+[译文] "好的，审判长。我的委托人绍平罪幸，{n}被捕后接受了多位各自领域内"
+
+[scene61.script.txt:28] <对话>
+[原文] "in their respective fields{n}since his arrest."
+[译文] "德高望重的精神科医生的检查。"
+
+[scene61.script.txt:29] <对话>
+[原文] "The majority concluded that he{n}suffers from psychosis, which is to{n}say, a loss of contact from reality,"
+[译文] "多数医生得出的结论是，他{n}患有精神病，也就是说，他已脱离现实，"
+
+[scene61.script.txt:30] <对话>
+[原文] "exhibiting all symptoms:{n}hallucinations, delusional beliefs,{n}and incoherent speech."
+[译文] "症状一应俱全：{n}幻觉、妄想，{n}还有语无伦次。"
+
+[scene61.script.txt:31] <对话>
+[原文] "His testimony yesterday did{n}nothing but corroborate this{n}diagnosis."
+[译文] "他昨天的证词，不过是{n}进一步印证了这一诊断。"
+
+[scene61.script.txt:33] <对话>
+[原文] "Therefore, it is a certain fact that{n}Erlenmeyer is unable to distinguish{n}reality from fiction,"
+[译文] "因此可以确定，{n}罪幸分不清{n}现实与虚幻，"
+
+[scene61.script.txt:34] <对话>
+[原文] "and therefore he cannot be{n}held responsible for his actions.{p25}{next}"
+[译文] "因此，他无法{n}为自己的行为负责。{p25}{next}"
+
+[scene61.script.txt:40] <对话>
+[原文] "Your Honor, the evidence presented{n}by Miss Snow is now outdated."
+[译文] "审判长，雪见律师提交的{n}证据已经过时了。"
+
+[scene61.script.txt:41] <对话>
+[原文] "The same psychiatrists were{n}asked to conduct various tests{n}just yesterday."
+[译文] "就在昨天，同一批精神科医生{n}应邀进行了{n}多项测试。"
+
+[scene61.script.txt:42] <对话>
+[原文] "The purpose of these tests was to{n}determine whether Erlenmeyer was{n}able to distinguish between"
+[译文] "这些测试的目的是{n}确定罪幸能否{n}分清"
+
+[scene61.script.txt:43] <对话>
+[原文] "what he did and did not do."
+[译文] "哪些事他做过，哪些事他没做过。"
+
+[scene61.script.txt:44] <对话>
+[原文] "The results of these tests can{n}be found in his updated{n}psychological profile."
+[译文] "测验结果{n}记录在他最新的{n}心理鉴定报告中。"
+
+[scene61.script.txt:47] <对话>
+[原文] "The court accepts this profile{n}into evidence."
+[译文] "法庭接受该报告{n}作为证据。"
+
+[scene61.script.txt:49] <对话>
+[原文] "{sfx/evidence.wav}{c099}Psychological Profile added{n}to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}心理鉴定报告已收录{n}至法庭档案。"
+
+[scene61.script.txt:53] <对话>
+[原文] "While these experts confirmed{n}that Erlenmeyer is indeed psychotic,"
+[译文] "专家们虽然确认了{n}罪幸确实患有精神疾病，"
+
+[scene61.script.txt:54] <对话>
+[原文] "the tests repeatedly showed that{n}he is not only capable of making{n}decisions,"
+[译文] "但测验反复表明，{n}他完全具备自主决策的{n}行为能力，"
+
+[scene61.script.txt:55] <对话>
+[原文] "but also aware of his own actions.{n}Therefore, it is Robert Erlenmeyer{n}himself, and not his mental state,"
+[译文] "并且完全清楚自己在做什么。{n}因此，应该由罪幸绍平{n}本人，而非他的精神状况，"
+
+[scene61.script.txt:56] <对话>
+[原文] "that is responsible for the{n}crimes he committed."
+[译文] "理应为自己的{n}罪行承担责任。"
+
+[scene61.script.txt:57] <对话>
+[原文] "Erlenmeyer knew what he was doing,{n}and these horrible crimes are{n}entirely his responsibility."
+[译文] "罪幸清楚自己在做什么，{n}这些令人发指的罪行{n}必须由他负全责。"
+
+[scene61.script.txt:58] <对话>
+[原文] "For this, he clearly deserves{n}to receive the death penalty."
+[译文] "所以，他必须{n}以死谢罪。"
+
+[scene61.script.txt:61] <对话>
+[原文] "Well, this does seem to rather{n}conclusively prove{n}Erlenmeyer's guilt,"
+[译文] "嗯，看来这已经{n}铁证如山地{n}证明了罪幸的罪行，"
+
+[scene61.script.txt:62] <对话>
+[原文] "as well as negate the{n}effectiveness of the{n}insanity plea.{p25}{next}"
+[译文] "同时也让基于精神障碍的{n}无罪辩护{n}彻底站不住脚了。{p25}{next}"
+
+[scene61.script.txt:69] <对话>
+[原文] "Your Honor, I object to the{n}{f}validity of this evidence."
+[译文] "审判长，我对这份证据的{n}{f}有效性提出异议。"
+
+[scene61.script.txt:70] <对话>
+[原文] "I have reason to believe that the{n}psych profile presented by the{n}prosecution has been {f}falsified!"
+[译文] "我有理由相信，{n}检方提交的这份心理侧写，{n}根本就是{f}伪造的！"
+
+[scene61.script.txt:76] <对话>
+[原文] "{sfx/sfx general/sfx-shock2.wav}{f}{s}WHAT!?"
+[译文] "{sfx/sfx general/sfx-shock2.wav}{f}{s}什么！？"
+
+[scene61.script.txt:79] <对话>
+[原文] "{sfx/sfx general/sfx-shock2.wav}{f}{s}WHAT!?{sfx/jury.ogg}"
+[译文] "{sfx/sfx general/sfx-shock2.wav}{f}{s}什么！？{sfx/jury.ogg}"
+
+[scene61.script.txt:83] <对话>
+[原文] "The defense demands that the{n}trial be stopped so that an{n}investigation can be made into"
+[译文] "辩方请求中止{n}本案审理，{n}以便展开调查。"
+
+[scene61.script.txt:84] <对话>
+[原文] "how this profile was obtained."
+[译文] "这份档案究竟是怎么弄到手的。"

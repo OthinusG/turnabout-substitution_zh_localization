@@ -1,0 +1,75 @@
+================================================================================
+# 文件：scene75poole.present.txt（中英对照，共 18 条）
+================================================================================
+
+[scene75poole.present.txt:10] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene75poole.present.txt:12] <对话>
+[原文] "...Yes?"
+[译文] "……什么事？"
+
+[scene75poole.present.txt:14] <对话>
+[原文] "N-Never mind!"
+[译文] "没、没什么！"
+
+[scene75poole.present.txt:15] <对话>
+[原文] "{c099}(I was going to ask what she was{n}doing last night, but I should{n}hide my intentions for now...)"
+[译文] "{c099}（我本来想问昨晚她在做什么，{n}但现在应该隐藏我的意图……）"
+
+[scene75poole.present.txt:53] <对话>
+[原文] "Actually, Mrs. Poole, I was{n}wondering...!{n}Er, no, nothing, never mind..."
+[译文] "其实，直秤女士，我{n}想问一下……！{n}呃，不，没什么，别问了……"
+
+[scene75poole.present.txt:56] <对话>
+[原文] "Something the matter?"
+[译文] "有事吗？"
+
+[scene75poole.present.txt:59] <对话>
+[原文] "N-No, I was... talking to myself."
+[译文] "不、不是，我是在……{n}自言自语。"
+
+[scene75poole.present.txt:62] <对话>
+[原文] "So you call yourself 'Mrs. Poole'?"
+[译文] "所以你自称『直秤女士』？"
+
+[scene75poole.present.txt:65] <对话>
+[原文] "{sfx/Smack.ogg}!{n}I was talking to myself...{n}about to talk to you..."
+[译文] "{sfx/Smack.ogg}！{n}我是在自言自语……{n}正想跟你说话……"
+
+[scene75poole.present.txt:66] <对话>
+[原文] "not talking to...{p30}{n}forget it."
+[译文] "不是在跟你说话……{p30}{n}算了。"
+
+[scene75poole.present.txt:69] <对话>
+[原文] "I know a very good psychiatrist,{n}and I'm sure she'd work wonders{n}for you, but until then I have"
+[译文] "我认识一位很不错的精神科医生，{n}我相信她一定能帮到你，不过在那之前，我"
+
+[scene75poole.present.txt:70] <对话>
+[原文] "a small request:{n}think before you open your mouth."
+[译文] "有个小小的请求：{n}说话之前，先动动脑子。"
+
+[scene75poole.present.txt:73] <对话>
+[原文] "{c099}(Idiot! Why would I show her{n}evidence I've found?)"
+[译文] "{c099}（笨蛋！我为什么要给她看{n}我找到的证据？）"
+
+[scene75poole.present.txt:76] <对话>
+[原文] "Come on, Polly!{n}That's like taking ice cream{n}to a recycling plant."
+[译文] "走吧，小王！{n}这简直就像把冰淇淋{n}送去回收站一样。"
+
+[scene75poole.present.txt:79] <对话>
+[原文] "Y-Yeah, sorry.{n}{c099}(...Wait, what?!)"
+[译文] "是、是的，抱歉。{c099}（……等等，什么？！）"
+
+[scene75poole.present.txt:86] <对话>
+[原文] "What do you think of this,{n}Mrs. Poole?"
+[译文] "直秤女士，{n}您觉得这个怎么样？"
+
+[scene75poole.present.txt:88] <对话>
+[原文] "I think nothing of it, Antennas.{n}{eserious-outofcourt}Don't waste my time by showing me{n}irrelevant things."
+[译文] "我觉得不怎么样，天线头。{n}{eserious-outofcourt}别拿些不相干的东西浪费我时间。"
+
+[scene75poole.present.txt:90] <对话>
+[原文] "S-Sorry!{n}{c099}(The only Poole is{n}definitely back.)"
+[译文] "抱歉！{c099}（那个直秤女士{n}绝对回来了。）"

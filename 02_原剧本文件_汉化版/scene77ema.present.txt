@@ -1,0 +1,127 @@
+#-version-1
+present
+label top
+bg policehq
+menu scene77ema
+
+
+#PRESENT ALARM
+label caralarm
+char Ema
+char apollo hide
+"你一定接到过很多报警电话……为什么这次特别重要？"
+char Ema e=hair
+"嗯，装那种警报器的人{n}本来就不多，{n}毕竟价格不菲……"
+"{enormal}但它贵也有贵的道理，{n}那可是最先进的系统。"
+"{eglasses}每套警报系统都会把{n}持有者的身份信息登记到{n}警方数据库里。"
+"所以警报一响，我们一查发现{n}是述之的车，{n}就立刻赶去查看情况。"
+"{eprofile}还好我们赶到了，不然{n}罪幸说不定又要{n}溜掉了……"
+char apollo hide
+"{c099}（……也就是说，如果是{n}像我这种人的车，{n}根本不会有人在意。）"
+goto top
+
+#PRESENT JUDGE
+label judgeupdated$
+char Ema e=profile
+"……我还是不敢相信他死了。"
+"我是说，前几天他还坐在{n}被告席上，紧张得满头大汗，{n}一心只想赶快回家……"
+"{emu}可人现在已经不在了。"
+"{ehair}我还记得第一次见到他的时候……{n}你要是研究过成步堂律师，{n}就一定知道SL-9事件。"
+"我就是在那起案子里第一次见到他。{n}所有人都想方设法{n}逼我开口……"
+"……但只有他关心的{n}是我这个人，{n}而不是我知道些什么。"
+"{eprofile}他也许不是我见过{n}最能干的法官，{n}但绝对是最温柔的。"
+"{emu}……现在不是沉湎回忆的时候。{n}我得把心思放在案子上，{n}把杀他的凶手送进监狱！{f}"
+goto top
+
+#PRESENT ERLENMEYER
+label erlenmeyerupdated$
+char apollo hide
+"打从一开始，就没人说得准{n}他的精神状况到底有多严重，{n}甚至连有没有问题都难说。"
+"我跟他聊过，{n}可他说的话我几乎{n}一句都听不懂。"
+"可你昨天明明说过，{n}他是能理解高旋草的计划的。"
+"现在又出了一起命案，{n}你现在的看法是{n}什么？"
+char Ema e=hair
+"他可比我想的{n}聪明多了。"
+"他之前那些犯罪，{n}都有时间事先谋划，{n}逃跑也只要照高旋草的指示做就行。"
+"{eprofile}可这次的犯罪{n}并不是预谋好的……"
+"他必须随机应变，利用{n}述之自己的车，{n}用最快的方式把人杀掉。"
+"{euninterested}要不是他昏了过去，{n}本来还能把尸体丢到别处，{n}然后逃之夭夭。"
+char apollo hide
+"可如果罪幸是无辜的、{n}只是被人栽赃，{n}现场也可能一模一样吧？"
+char Ema e=won't-share
+"对他不利的证据实在太多了。"
+"你不可能再像他第一次审判时那样，{n}靠他的精神异常{n}来证明他无罪。"
+char apollo hide
+"{c099}（那我就只能从证据里{n}找出{c900}矛盾点{c099}了……）"
+goto top
+
+#PRESENT GUM
+label gum
+char apollo hide
+"{c099}(这一招估计希望不大，不过……)
+"嘿，茜，我在现场调查时发现了这些{n}口香糖碎块。"
+char Ema e=adjusts
+"真的？我都没看见。"
+char apollo hide
+"嗯，埋在{n}雪底下了。"
+char Ema e=hair
+"埋在雪底下？{n}那就有意思了……"
+"{eglasses}我这儿有份{f}{sfx\Key.ogg}{c900}天气报告{c}，上面说{n}今天凌晨最后一场雪是{n}12:30到1:10之间下的。"
+char apollo hide
+"{sfx\Ding.ogg}{f}啊……！这就说明，这些{n}口香糖碎块是在{c900}命案发生的{n}那一刻掉下来的{c}！"
+char Ema e=uninterested
+"别急着下结论。{n}这只能说明它们不是在{n}命案之后掉下来的。"
+"{esmirks}它们也可能是早在命案发生之前就掉在那里的。"
+char apollo hide
+"{c099}（不对，这样说不通！它们夹在雪层中间，）"
+"{c099}（也就是说，它们是在{n}开始下雪之后才掉下来的！）"
+"{c099}（……现在让她知道这点、{n}把我的底牌亮出来，{n}恐怕不是好主意。）"
+"哦，对哦……"
+char Ema e=profile
+"就算它们真的是在命案发生时{n}掉下来的，{n}对你也帮不上多大忙。"
+"{esmirks}要是罪幸的，{n}那也只是对他不利的证据；{n}要是述之的，那就毫无意义。"
+char apollo hide
+"可如果它们属于第三个人——{n}真正的凶手呢？"
+char Ema e=hair
+"你打算怎么证明这些东西{n}属于这个人？{n}他又不会自己承认。"
+char apollo hide
+"也是……那去查{n}指纹呢？"
+char Ema
+"这些口香糖碎块掉在地上，{n}我看多半留不下指纹。"
+char apollo hide
+"哦，也是……"
+"{c099}（可恶！我还以为抓到{n}什么线索了！*叹气* 也许我还能{n}换个方式利用它们……）"
+goto top
+
+#PRESENT STEERING WHEEL
+label steeringwheel
+char apollo hide
+"宝月，你查过述之车子方向盘上的{n}指纹吗？"
+char Ema e=smirks
+"当然查过。{n}所以，你想知道我们查到了什么吗？"
+char apollo hide
+"……我有种不想知道的预感。"
+char Ema
+"……你这预感大概没错。我们找到了{n}两组指纹：一组是{n}述之审判长的，另一组是……"
+"{emu}{s}{sfx\Smack.ogg}罪幸绍平。"
+char apollo hide
+"罪幸的？！{n}{c099}（果然跟我担心的一样……）"
+char Ema e=hair
+"你知道这代表什么吧？{n}罪幸的指纹根本没理由{n}出现在那里……"
+"{eprofile}除非他就是{s}{sfx\Dunnn.ogg}犯人。"
+char apollo hide
+"{c099}（这……确实很有说服力……）"
+"这对绍平来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
+goto top
+
+#PRESENT NOTHING
+label none
+char Ema e=snacks
+"{c090}{sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓* {sfx/munch.wav}*咔嚓*"
+char Ema e=won't-share
+"你知道，我其实不是在嚼东西。{n}我只是装装样子，因为我不想跟你说话。"
+"……关于这个。"
+char apollo hide
+"{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+"{c099}(这段对话听起来似曾相识。)"
+goto top

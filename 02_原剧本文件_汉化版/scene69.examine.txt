@@ -1,0 +1,218 @@
+#-version-1
+label top
+bg ts/2cemeterycrimescene
+
+examine
+region 448 88 63 69 JudgeCar
+region 427 144 43 48 carTracks
+region 339 156 9 8 snowPile
+region 152 108 17 23 graveA
+region 322 68 74 56 graveB
+region 299 61 21 26 graveC
+region 294 89 33 47 ArthurGrave
+region 477 161 29 31 body
+menu scene69
+
+#EXAMINE CAR FIRST TIME
+label JudgeCar
+flag SeenCar SeenCar
+char apollo hide
+"所以这就是审判长的车……{n}严格来说，也是凶器。"
+"从车和尸体的位置来看，{n}凶手应该是倒车{n}碾过审判长的。"
+"目前看来，说得通……"
+char game hide
+addev judgescar
+ev judgescar name=judgescar x=185
+char game hide
+nt
+"{c099}{sfx\evidence.wav}"述之的车"{n}已加入法庭档案。"
+delete name=judgescar
+char apollo hide
+"我一直在想，这辆车一开始{n}怎么会停在这种地方，{n}停在墓碑中间。"
+"这儿怎么看也不像{n}正经停车位……"
+"也许是天太黑，{n}审判长没看清？"
+"嗯……等、等等！{n}{sfx\Ding.ogg}这辆车的{sfx/Key.ogg}{f}{c900}后视镜{c}{n}碎了！"
+"这样倒车肯定很费劲……{n}嗯，看地上的车辙{n}也能看出来。"
+"不过，这辆车恐怕{n}没表面看起来那么简单。{n}先查哪儿好呢？"
+setflag SeenCar
+goto SuperTimes
+#JUMP TO SUPERTIMES
+
+
+#EXAMINE CAR SECOND TIME
+label SeenCar
+char apollo hide
+"法官的车……后视镜{n}坏了。接下来该{n}查哪里？"
+goto SuperTimes
+#JUMP TO SUPERTIMES
+
+
+#SUPERTIMES
+label SuperTimes
+
+#OPTIONS THE FRONT THE BACK THE TRUNK
+list CarOptions
+li 车后
+li 后备箱
+li 车前
+showlist
+goto top
+
+#THE BACK
+label 车后
+char apollo hide
+"嗯……几包零食，几张散落的纸……{n}没什么异常，{n}也不重要。"
+goto SuperTimes
+
+#THE TRUNK
+label 后备箱
+char apollo hide
+"看看后备箱里……{n}{c900}{s}{sfx\Shock.ogg}花{c}？"
+"……要真有啥关键物证，{n}警方八成早就拿走了。"
+goto SuperTimes
+
+#THE FRONT
+label 车前
+char apollo hide
+"仔细看看车头吧……"
+#ZOOM INTO FRONT
+bg ts/carinterior stack fade
+JudgesCar
+
+#----- Judge's Car Zoom -----#
+macro JudgesCar
+label examineCar
+bg ts/carinterior
+examine
+region 198 167 59 20 buttons
+region 146 108 62 66 speedometer
+region 0 0 256 71 windshield
+region 3 69 157 123 steeringwheel
+script scene69menu
+
+#EXAMINE BUTTONS
+label buttons
+char apollo hide
+"卫星导航的控制器在这儿……{n}没钥匙用不了，{n}那肯定已经被警方拿走了。"
+goto examineCar
+
+#EXAMINE SPEEDOMETER
+label speedometer
+char apollo hide
+"我看看，里程表上显示……{n}差不多41300公里。"
+"而速度表……{n}每小时0公里。{n}真惊人。"
+goto examineCar
+
+#EXAMINE WINDSHIELD
+label windshield
+char apollo hide
+"……可能是我多想了，{n}但从这里望出去，{n}天空看着更让人压抑。"
+goto examineCar
+
+#EXAMINE STEERING WHEEL
+label steeringwheel
+char apollo hide
+"方向盘……{sfx\Ding.ogg}{f}等等！"
+"如果凶手用车撞了审判长，{n}那么方向盘上一定会有他的指纹！"
+"这就相当于他的指纹留在了凶器上！"
+"我最好记得告诉宝月这件事……"
+flag SteeringWheelNoted examineCar
+char game hide
+nt
+addev steeringwheel
+ev steeringwheel
+"{c099}{sfx\evidence.wav}已记下了方向盘的重要信息。"
+setflag SteeringWheelNoted
+goto examineCar
+
+#EXAMINE NOTHING
+label none
+char apollo hide
+"这里没有线索。"
+goto examineCar
+endmacro
+#--- End Judge's Car Zoom ---#
+
+#EXAMINE CAR TRACKS
+label carTracks
+char apollo hide
+"雪地上的这些车辙一直延伸到尸体那里……"
+"我想那就是他的死因，没错了。{n}但是车辙也太多了……"
+"他来回碾了述之好多遍？{n}……那他的车技应该还算可以。"
+"倒车的时候还得稍微打点方向，{n}因为尸体和车不在一条线上……"
+"那他干嘛不直接把尸体搬开？"
+"大概是警报响了他急着跑吧……"
+goto top
+
+#EXAMINE SNO PILE
+label snowPile
+char apollo hide
+"嘿，我想看看这下面是什么……{sfx\Hush.ogg}"
+"口香糖？{n}一颗是柠檬味的，{n}一颗是草莓味的……"
+"准是有人来扫墓的时候掉在这儿的。"
+"{sfx\Ding.ogg}{f}奇怪……{n}我从没见过一盒里{n}同时装着草莓和柠檬两种口味的口香糖。"
+"留着应该也没啥坏处。"
+flag gotGum top
+char game hide
+nt
+addev gum
+ev gum name=gun x=185
+"{c099}{sfx\evidence.wav}口香糖已添加到法庭记录。"
+delete name=gum
+setflag gotGum
+goto top
+
+#EXAMINE GRAVE A
+label graveA
+char apollo hide
+"“达斯汀·杜温长眠于此，{n}因为这里没地儿给他坐着了。”"
+"……好吧，我想还真是这么回事。"
+goto top
+
+#EXAMINE GRAVE B
+label graveB
+char apollo hide
+"哦，这上面有首诗..." #SILENT OR BEAUTIFUL MUSIC
+mus
+"{c090}解放你的身体与灵魂，{n}展开你有力的翅膀，{n}攀登最高的山峰，"
+"{c090}将你的双脚踢向空中。{n}你现在可以永生，{n}或者回到这片大地，"
+"{c090}除非你安于现状！"
+pause 120
+"……"
+bg ts\2cemeterycrimescene
+"……我本来以为会是些愚蠢或搞笑的东西。"
+mus 123 - Apollo Justice - Search Opening.ogg
+goto top
+
+#EXAMINE GRAVE C
+label graveC
+char apollo hide
+"“苏·弗莱……{n}她和丈夫一起生活了五十年，{n}死后怀着对来世更美好生活的坚定希望。”"
+"{c099}（……务必确保我将来安葬的墓园{n}不是这种笑话风格的。）"
+goto top
+
+#EXAMINE ARTHUR'S GRAVE
+label ArthurGrave
+char apollo hide
+"来看看这块墓碑上刻着什么字……"
+"“长眠于此的是……{c900}{f}{sfx\Slash.ogg}述之·卓佳{c}。”"
+"{sfx\Shock.ogg}{s}啊啊啊！！{n}审判长来墓园一定就是为了这个！"
+"……难道这就是他庭审后所说的{n}“要紧事”？"
+"可要真是这样，{n}他干嘛非得半夜三更跑这儿来？"
+"真是越来越蹊跷了……"
+goto top
+
+#EXAMINE BODY
+label body
+char apollo hide
+"审判长的人形轮廓，{n}是用粉笔画出来的。"
+"我知道警方得保护现场，{n}尸体不能一直搁在这儿，{n}可是……"
+"我实在受不了。{n}每看一眼，都在提醒我他死了……"
+"简直就像他{n}又死了一回。"
+goto top
+
+#EXAMINE NOTHING
+label none
+char apollo hide
+"这里没有线索。"
+goto top

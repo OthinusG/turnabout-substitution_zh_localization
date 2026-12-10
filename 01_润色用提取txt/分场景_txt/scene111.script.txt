@@ -1,0 +1,243 @@
+================================================================================
+# 文件：scene111.script.txt（中英对照，共 60 条）
+================================================================================
+
+[scene111.script.txt:19] <对话>
+[原文] "This psychological profile is{n}the key to understanding{n}Erlenmeyer's insanity..."
+[译文] "这份心理档案是{n}理解罪幸精神失常的{n}关键……"
+
+[scene111.script.txt:20] <对话>
+[原文] "and with it, the {sfx/Key.ogg}{f}whole case."
+[译文] "同时也是理解{sfx/Key.ogg}{f}整个案件的关键。"
+
+[scene111.script.txt:21] <对话>
+[原文] "As the court can read in the{n}psychological profile, when{n}Erlenmeyer was eight years old,"
+[译文] "正如法庭各位能在这份{n}心理档案中看到的，当{n}罪幸八岁的时候，"
+
+[scene111.script.txt:22] <对话>
+[原文] "his {f}cat Charles was run over{n}by a black car."
+[译文] "他的{f}猫查尔斯被一辆{n}黑色轿车撞死了。"
+
+[scene111.script.txt:23] <对话>
+[原文] "When Erlenmeyer witnessed his{n}parents burying Charles,"
+[译文] "当罪幸看着{n}父母把查尔斯埋进土里时，"
+
+[scene111.script.txt:24] <对话>
+[原文] "he believed he{n}was the{sfx/Key.ogg}{f}{c900} killer{c},"
+[译文] "他认定{n}自己{sfx/Key.ogg}就是{f}{c900}凶手{c}，"
+
+[scene111.script.txt:25] <对话>
+[原文] "even though he had done{n}{f}{s 10 10}{c900}absolutely nothing{c}!"
+[译文] "可他{n}{f}{s 10 10}{c900}什——么都没做{c}！"
+
+[scene111.script.txt:27] <对话>
+[原文] "Now {f}what if something happened{n}that caused Erlenmeyer to {s 8 8}remember{n}this trauma?"
+[译文] "那么，{f}要是发生了某件事，{n}让罪幸{s 8 8}想起了{n}这段创伤呢？"
+
+[scene111.script.txt:28] <对话>
+[原文] "And {sfx/Ding.ogg}{f}what if this something led{n}him to believe he was the{n}Mysterious Bust killer,"
+[译文] "而且，{sfx/Ding.ogg}{f}要是这件事让他{n}认定自己就是{n}神秘半身像杀手，"
+
+[scene111.script.txt:29] <对话>
+[原文] "{f}{s 8 8}just as he thought he killed{n}Charles?"
+[译文] "{f}{s 8 8}就像他当年以为是自己害死了{n}查尔斯一样呢？"
+
+[scene111.script.txt:34] <对话>
+[原文] "{f}Wh-{p15}{s 8 8}What do you mean?"
+[译文] "{f}什——{p15}{s 8 8}你这话什么意思？"
+
+[scene111.script.txt:38] <对话>
+[原文] "I believe history has {f}{s 10 10}repeated{n}itself!"
+[译文] "我认为，历史{f}{s 10 10}重演{n}了！"
+
+[scene111.script.txt:39] <对话>
+[原文] "Erlenmeyer is driving during{n}the night, and gets into an{n}accident..."
+[译文] "罪幸夜里开车，{n}结果出了{n}事故……"
+
+[scene111.script.txt:40] <对话>
+[原文] "...{p40}{f}like the one that killed Charles."
+[译文] "……{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
+
+[scene111.script.txt:41] <对话>
+[原文] "After that he comes upon Rhea{n}{s 10 10}burying a victim,"
+[译文] "之后，他碰巧撞见安挞番{n}{s 10 10}正在埋一具尸体，"
+
+[scene111.script.txt:42] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 10 10}just as he witnessed{n}his parents bury his cat!"
+[译文] "{sfx/Shing.ogg}{f}{s 10 10}正如他当年亲眼看着{n}父母埋葬他的猫一样！"
+
+[scene111.script.txt:43] <对话>
+[原文] "The impression was just too strong{n}for Erlenmeyer."
+[译文] "这个画面给罪幸的冲击{n}太强烈了。"
+
+[scene111.script.txt:44] <对话>
+[原文] "In his mind, {s 10 10}everything was{n}connected, and {sfx/Owned.ogg}{f}he was the{n}one responsible."
+[译文] "在他脑子里，{s 10 10}一切{n}都串了起来，{sfx/Owned.ogg}{f}认定自己就是{n}该负责的那个人。"
+
+[scene111.script.txt:45] <对话>
+[原文] "He lost his {s 10 10}sanity, and was{n}{s 10 10}convinced that he had killed the{n}person being buried!"
+[译文] "他彻底{s 10 10}失去了理智，{n}{s 10 10}深信是自己杀了那个{n}正被埋葬的人！"
+
+[scene111.script.txt:46] <对话>
+[原文] "Normally, Rhea would have {f}killed{n}a witness like that,"
+[译文] "换作平时，安挞番会{f}把这种目击者{n}灭口，"
+
+[scene111.script.txt:47] <对话>
+[原文] "just as she did with Judge, but{n}this time something{n}unusual happened..."
+[译文] "就像她对审判长下手那样。但{n}这一次，发生了{n}不寻常的事……"
+
+[scene111.script.txt:54] <对话>
+[原文] "I'm {f}sorry.{p30} I {f}knew I shouldn't{n}have killed him. I've been{n}a {f}very bad boy."
+[译文] "我{f}很抱歉。{p30}我{f}知道我不该{n}杀他的。我是个{n}{f}非常坏的孩子。"
+
+[scene111.script.txt:55] <对话>
+[原文] "I {f}promise, I'm telling {f}everything{n}to the police, Mommy!"
+[译文] "我{f}保证，会把{f}所有事{n}都告诉警察的，妈妈！"
+
+[scene111.script.txt:70] <对话>
+[原文] "Rhea understood what he{n}meant...{p40} {sfx/Key.ogg}{f}Insane minds think{n}alike."
+[译文] "安挞番明白了他的{n}意思……{p40} {sfx/Key.ogg}{f}疯子之间总是{n}心有灵犀。"
+
+[scene111.script.txt:71] <对话>
+[原文] "She {s 10 10}fed his fantasy, and told{n}him {s 10 10}details of the murder only the{n}killer would know!"
+[译文] "她{s 10 10}顺着他的妄想往下说，告诉{n}他{s 10 10}只有凶手才可能知道的{n}谋杀细节！"
+
+[scene111.script.txt:72] <对话>
+[原文] "Erlenmeyer then turned himself{n}into the police...{p40} and I think we {f}all{n}know the rest."
+[译文] "罪幸随后就向警方{n}自首了……{p40}后面的事，我想我们{f}都{n}清楚。"
+
+[scene111.script.txt:74] <对话>
+[原文] "And {sfx/Shing.ogg}{f}{s 12 12}that, ladies and gentlemen{n}of the jury, is how{n}{f}Rhea Wits,"
+[译文] "以上，{sfx/Shing.ogg}{f}{s 12 12}就是辩方对陪审团{n}各位的全部陈述——{n}{f}安挞番 政实，"
+
+[scene111.script.txt:75] <对话>
+[原文] "the woman you see now,{n}{s 10 10}murdered a dozen people,{n}{s 10 10}tricked Robert Erlenmeyer"
+[译文] "也就是各位眼前这位女性，{n}{s 10 10}她杀害了十二个人，{n}{s 10 10}还骗过了罪幸 绍平，"
+
+[scene111.script.txt:76] <对话>
+[原文] "into believing he was the{n}Mysterious Bust killer, and{n}then"
+[译文] "让他相信自己就是{n}“神秘半身像杀手”，{n}然后——"
+
+[scene111.script.txt:77] <对话>
+[原文] "{s 10 10}killed Judge Chambers to{n}protect her secret!!"
+[译文] "{s 10 10}为了守住自己的秘密，{n}杀害了述之审判长！！"
+
+[scene111.script.txt:79] <对话>
+[原文] "{enormal-nobrac}...{p50} The defense {f}rests its case."
+[译文] "{enormal-nobrac}……{p50}辩方，{f}陈述完毕。"
+
+[scene111.script.txt:83] <对话>
+[原文] "{f}{sfx/Awe.ogg}{delay2}...{p60}{next}"
+[译文] "{f}{sfx/Awe.ogg}{delay2}……{p60}{next}"
+
+[scene111.script.txt:87] <对话>
+[原文] "{f}{sfx/Awe.ogg}{delay2}...{p60}{next}"
+[译文] "{f}{sfx/Awe.ogg}{delay2}……{p60}{next}"
+
+[scene111.script.txt:92] <对话>
+[原文] "{f}{s 10 10}Hee hee...{p30} {f}{s 12 12}Ha ha ha ha!!"
+[译文] "{f}{s 10 10}嘻嘻……{p30} {f}{s 12 12}哈哈哈哈！！"
+
+[scene111.script.txt:105] <对话>
+[原文] "You're {sfx/Ding.ogg}{f}{s 8 8}resting your case,{n}Apollo?{p20} At that?{p20}{n}{sfx/Smack.ogg}{s 10 10}Aha ha ha!"
+[译文] "你就{sfx/Ding.ogg}{f}{s 8 8}陈述完毕了，{n}法介？{p20}就凭这些？{p20}{n}{sfx/Smack.ogg}{s 10 10}啊哈哈哈哈！"
+
+[scene111.script.txt:109] <对话>
+[原文] "Wh-{p20}{s 10 10}What do you mean?"
+[译文] "你——{p20}{s 10 10}你这是什么意思？"
+
+[scene111.script.txt:113] <对话>
+[原文] "A {f}fascinating narrative{n}you wove, Apollo!"
+[译文] "你编的这个故事{f}可真精彩啊，{n}法介！"
+
+[scene111.script.txt:114] <对话>
+[原文] "Sure there are no contradictions,{n}but there are still your {s 10 10}leaps in{n}logic and crazy assertions!"
+[译文] "确实没什么矛盾，{n}可你的论述里全是{s 10 10}逻辑跳跃{n}和荒唐的断言！"
+
+[scene111.script.txt:115] <对话>
+[原文] "And you can only psychoanalyze{n}to divert us from the truth{n}so much."
+[译文] "你也就只能靠心理分析{n}来转移我们对真相的{n}注意力了。"
+
+[scene111.script.txt:116] <对话>
+[原文] "{f}How much can we truly understand{n}the human mind?"
+[译文] "{f}人类的心灵，我们又能真正{n}理解多少呢？"
+
+[scene111.script.txt:117] <对话>
+[原文] "And do you have {s 10 10}reports of this{n}alleged accident Erlenmeyer{n}got into before meeting me?"
+[译文] "还有，罪幸在遇见我之前{n}遭遇的那场所谓的事故，{s 10 10}你有报告吗？"
+
+[scene111.script.txt:118] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Everything you have is{n}circumstantial!"
+[译文] "{sfx/Smack.ogg}{s 10 10}你手里全是{n}旁证！"
+
+[scene111.script.txt:119] <对话>
+[原文] "You still lack the most important{n}part...{p40}{sfx/Key.ogg}{f} decisive evidence."
+[译文] "你还缺了最关键的{n}一环……{p40}{sfx/Key.ogg}{f}决定性证据。"
+
+[scene111.script.txt:126] <对话>
+[原文] "{f}Ah...!"
+[译文] "{f}啊……！"
+
+[scene111.script.txt:130] <对话>
+[原文] "And you've {f}rested your case,{n}meaning you have shown us{n}{f}everything you have..."
+[译文] "而且你已经{f}陈述完毕了，{n}也就是说，你的{n}{f}底牌已经全亮出来了……"
+
+[scene111.script.txt:131] <对话>
+[原文] "but {f}{s 10 10}none of it was decisive!"
+[译文] "但{f}{s 10 10}这些没有一样是决定性的！"
+
+[scene111.script.txt:132] <对话>
+[原文] "I'll admit, I may look suspicious...{p30}{n}but you can twist it around onto{n}almost {f}{s 10 10}anyone!"
+[译文] "我承认，我或许看起来很可疑……{p30}{n}可这种事，栽赃到{n}几乎{f}{s 10 10}任何人头上都行！"
+
+[scene111.script.txt:133] <对话>
+[原文] "{f}How about Detective Marshall?{p20}{n}{sfx/Ding.ogg}{f}Why did he suddenly come back?{p20}{n}{sfx/Ding.ogg}{f}How did he know so much?"
+[译文] "{f}那罪门刑警呢？{p20}{n}{sfx/Ding.ogg}{f}他为什么突然回来？{p20}{n}{sfx/Ding.ogg}{f}他怎么会知道那么多？"
+
+[scene111.script.txt:134] <对话>
+[原文] "{sfx/Ding.ogg}{f}Where did those {f}drops of{n}whiskey at the crime scene come{n}from?"
+[译文] "{sfx/Ding.ogg}{f}那犯罪现场那些{f}威士忌{n}酒滴又是从哪儿来的？"
+
+[scene111.script.txt:138] <对话>
+[原文] "Uh,{p20} he...{p20}{next}"
+[译文] "呃，{p20}他……{p20}{next}"
+
+[scene111.script.txt:142] <对话>
+[原文] "You're a {sfx/Smack.ogg}{s 10 10}crook, Apollo,{n}you know that?"
+[译文] "你可真是个{sfx/Smack.ogg}{s 10 10}无赖啊，法介，{n}你知道吗？"
+
+[scene111.script.txt:143] <对话>
+[原文] "{s 10 10}Accusing me when you've known{n}from the start that you {s 10 10}don't{n}have decisive evidence!"
+[译文] "{s 10 10}明明从一开始就知道自己{s 10 10}没有{n}决定性证据，{n}还敢来指控我！"
+
+[scene111.script.txt:144] <对话>
+[原文] "I'm sure the {f}press is going{n}to love hearing about this..."
+[译文] "我相信{f}媒体肯定{n}很乐意报道这件事……"
+
+[scene111.script.txt:145] <对话>
+[原文] "{f}{c090}"Desperate Defender Accuses{n}Innocent Woman of Serial Killing!"{c}"
+[译文] "{f}{c090}“走投无路的辩护律师{n}诬陷无辜女性是连环杀手！”{c}"
+
+[scene111.script.txt:146] <对话>
+[原文] "Even if you're not {s 10 10}disbarred,{n}like your {s 10 10}{f}{c900}rotten mentor{c}, I doubt{n}you'll get many cases for a while."
+[译文] "就算你没像你那个{s 10 10}{f}{c900}腐败的师父{c}一样{n}被{s 10 10}吊销执照，我估计{n}你短时间内也接不到什么案子了。"
+
+[scene111.script.txt:150] <对话>
+[原文] "I wouldn't go so far to say that,{n}little lady..."
+[译文] "话可不能说得这么满啊，{n}小姑娘……"
+
+[scene111.script.txt:154] <对话>
+[原文] "{c099}(...{p30}If I {f}do have decisive evidence,{n}I can turn this all around{n}for sure.)"
+[译文] "{c099}(……{p30}只要我{f}真能拿出决定性证据，{n}就一定能扭转整个{n}局面。)"
+
+[scene111.script.txt:155] <对话>
+[原文] "{ehandsondesk}{c099}(But I'd better {s 10 10}figure it out,{n}quickly!)"
+[译文] "{ehandsondesk}{c099}(但我最好{s 10 10}快点把它{n}找出来！)"
+
+[scene111.script.txt:160] <选项·无result同步原标签>
+[原文] li Decisive Evidence
+[译文] li 关键证据
+
+[scene111.script.txt:161] <选项·无result同步原标签>
+[原文] li No Decisive Evidence
+[译文] li 没有

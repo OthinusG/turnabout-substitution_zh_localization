@@ -1,0 +1,39 @@
+#-version-1
+pause 60 script
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+"那么，如果没有异议，{n}我想是时候让陪审团{n}做出裁决了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+prosecutor
+emo serious name=pc
+"{sfx/Ding.ogg}{f}别。就……别这样。"
+judge
+"好了，你们现在可以退庭{n}去进行审议了。"
+mus
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+notguilty
+pause 30 script
+sfx /gallerycheer.wav
+pause 160 script
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+script scene52

@@ -1,0 +1,64 @@
+#-version-1
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+witness
+pause 60 script
+scrollprosecutor
+"那么，证人，{n}请陈述你的{n}姓名和职业。"
+scrollwitness
+emo salutes1 name=wc
+sfx /swoop.wav
+pause 30 script
+mus 126 - Apollo Justice - Eccentric.ogg
+emo normal name=wc
+"本官的名字是{sfx/Smack.ogg}{s 10 10}原灰监狱！{n}本官是一名{sfx/Smack.ogg}{s 10 10}看守进，长官……！"
+emo punch name=wc
+"……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，长官！"
+emo thoughtful name=wc
+"本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰 进，长官！"
+scrollprosecutor
+"……"
+scrollwitness
+emo normal name=wc
+"{sfx/Key.ogg}{f}呃……{p30}我能重来一次吗？"
+judge
+emo sarcastic name=jc
+"可以。我看你还是{n}重来一次比较好。"
+"请将证人刚才的{n}发言从记录中删除。"
+witness
+"谢谢！……咳咳……"
+"本官的名字是{sfx/Smack.ogg}{s 10 10}原灰监狱！{n}本官我是一名{sfx/Smack.ogg}{s 10 10}看守进，女士……！"
+emo punch name=wc
+"……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，女士！"
+emo thoughtful name=wc
+"本、本官是说{sfx/Ding.ogg}{f}说反了，{n}本官是监狱看守，{n}本官叫原灰进，女士！"
+defense
+emo sweats name=dc
+set _speaking dc
+"……"
+judge
+set _speaking jc
+"……"
+prosecutor
+set _speaking pc
+"……"
+defense
+set _speaking dc
+"{c099}（老实说，我真没想到会这样……{n}没想到他能笨到这个地步。）"
+prosecutor
+emo serious name=pc
+"那就赶紧作证吧。{n}早点开始，{n}早点收场……"
+mus
+witness
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+nt
+"{n}{c900}{center}——这是有预谋的，女士！——"
+script scene31meekinstestimony1

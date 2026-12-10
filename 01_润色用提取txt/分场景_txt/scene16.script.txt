@@ -1,0 +1,47 @@
+================================================================================
+# 文件：scene16.script.txt（中英对照，共 11 条）
+================================================================================
+
+[scene16.script.txt:8] <对话>
+[原文] "Ah, Mr.Justice. I am terribly{n}sorry to have kept you waiting."
+[译文] "啊，王泥喜先生。让你久等了，{n}实在是非常抱歉。"
+
+[scene16.script.txt:9] <对话>
+[原文] "Please accept my{n}most humble apologies."
+[译文] "请接受我{n}最诚挚的歉意。"
+
+[scene16.script.txt:14] <对话>
+[原文] "{sfx/Smack.ogg}Mr. Chief Justice!{n}It is an honor to be here, sir."
+[译文] "{sfx/Smack.ogg}王泥喜先生！{n}能来到这里是我的荣幸，先生。"
+
+[scene16.script.txt:16] <对话>
+[原文] "Thank you. And who, might I ask,{n}is the pulchritudinous princess{n}partaking in your probe?"
+[译文] "谢谢。请问，{n}这位参与你调查的美丽公主{n}是哪位？"
+
+[scene16.script.txt:18] <对话>
+[原文] "{sfx/Ding.ogg}{f}Ah! I'm Rhea Wits.{n}Very pleased to meet you, sir."
+[译文] "{sfx/Ding.ogg}{f}啊！我是安挞番 政实。{n}非常荣幸见到您，先生。"
+
+[scene16.script.txt:20] <对话>
+[原文] "...I summoned you here today{n}to urge you not to defend{n}Mr. Chambers in court tomorrow."
+[译文] "……我今天叫你来，{n}是想劝你明天别在法庭上{n}为述之审判长辩护。"
+
+[scene16.script.txt:21] <对话>
+[原文] "This is one case you're{n}not going to win, Mr.Justice."
+[译文] "这个案子，你赢不了的，{n}王泥喜先生。"
+
+[scene16.script.txt:22] <对话>
+[原文] "I have been in politics{n}long enough to know that{n}reputation means everything."
+[译文] "我在政界混了这么久，{n}很清楚声誉就是一切。"
+
+[scene16.script.txt:24] <对话>
+[原文] "{sfx/Smack.ogg}I don't care about my reputation !{n}{sfx/Smack.ogg}I know that Chambers is innocent!"
+[译文] "{sfx/Smack.ogg}我不在乎什么声誉！{n}{sfx/Smack.ogg}我知道述之审判长是无辜的！"
+
+[scene16.script.txt:26] <对话>
+[原文] "...I thought you might say{n}something like that."
+[译文] "……我就知道你会{n}这么说。"
+
+[scene16.script.txt:28] <对话>
+[原文] "...{p30}Very well, then. For better or{n}for worse, I have some information{n}for you regarding the case."
+[译文] "……{p30}那好吧。既然这样，{n}我这儿有些关于本案的{n}情报要给你。"

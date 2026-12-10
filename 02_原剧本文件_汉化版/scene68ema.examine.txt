@@ -1,0 +1,29 @@
+#-version-1
+label top
+bg ts/2cemetery
+
+examine
+region 38 0 159 52 sky
+region 35 57 174 117 gate
+menu scene68ema
+
+#EXAMINE SKY
+label sky
+char apollo hide
+"为什么墓地永远见不着阳光？"
+"我是说，我知道这里埋着很多死人，很庄严，但……"
+"我敢打赌，只要往回走10步离开这里，外面就是晴空万里。"
+"……并没有。"
+goto top
+
+#EXAMINE GATE
+label gate
+"大门……灵魂之地的入口，就像地狱之门……"
+"……是我的错觉吗，还是突然变暖和了？"
+goto top
+
+#EXAMINE NOTHING
+label none
+char apollo hide
+"这里没有线索。"
+goto top

@@ -1,0 +1,113 @@
+#-version-1
+label top
+bg records fade
+
+list scene59talk
+li 罪幸的下落
+li 你的第一次审判
+li 关于你的父亲
+showlist
+menu scene59
+
+label 罪幸的下落
+char G.Strings fade e=normal-outofcourt
+"安挞番小姐，比起我，{n}你更有可能知道罪幸的下落吧？"
+"安挞番小姐，比起我，{n}你更有可能知道罪幸的下落吧："
+char Rhea fade e=sad
+"遗憾的是，我毫无头绪。{n}如果我知道的话，早就告诉{n}警察了。"
+"毕竟他在法庭上也没说过{n}越狱后会逃去哪里。"
+"真的，他压根没说什么{n}有用的话。"
+"再说，我也在尽量{n}忘掉那场审判——"
+"那绝对算不上我人生中{n}最开心的时光。"
+char G.Strings fade e=normal-outofcourt
+"这倒也是，不过我一直{n}在想一件事。"
+char G.Strings e=normal-outofcourt
+"如果他当时是想告诉法庭某件事，{n}只是没人听懂他在说什么呢？"
+"罪幸无疑是个{n}极具吸引力的案例："
+"他的疯狂让他执着于{n}几个小细节，却忽视了{n}显而易见的事实。"
+"也许这些细节和他早年的{n}生活有什么联系？"
+"看看他的证词，你就会{n}发现他一直在重复同样的话……"
+"尽管他说的话完全{n}能让人听得懂。"
+"依我看，{n}他肯定非常清楚{n}自己越狱后要去哪里。"
+"不管那是什么地方，他去那里{n}并不是因为警察找不到他，"
+"而是因为在他心里，{n}除了那里他别无去处。"
+char apollo hide
+"可我们都知道他很擅长{n}隐蔽和保命。"
+"你不觉得他现在{n}很可能躲在乡下的{n}某个地方吗？"
+char G.Strings e=normal-outofcourt
+"嗯，是啊，确实很容易这样想。{n}这完全取决于你怎么看待{n}他的思维方式。"
+"他到底是有着那种毫无理智的{n}野兽般不屈的韧性……"
+"还是说，他也有身为人类{n}那复杂脆弱的一面？"
+"这两者的区别，会让他{n}藏身的地方截然不同。"
+setflag erlenmeyerslocation
+char nothing
+goto top
+
+
+label 你的第一次审判
+char G.Strings fade e=normal-outofcourt
+"唉，我哪想得到{n}我的第一次审判会是这样{n}收场的。"
+"毕竟我一天二十四小时{n}都在为这一天做准备，"
+"我读遍了案件的每一个细节，{n}还对着镜子{n}练习讲话。"
+"我最怕的就是{n}毫无准备地上阵，毕竟大家都指望我"
+"拿出十足的专业水准，{n}把工作干得漂亮。"
+char Rhea fade e=normal
+"我懂你的意思。我自己{n}也是这样。"
+char apollo hide
+"我也想做好准备，{n}但好像我总是在开庭的{n}前一天才接到案子，"
+"所以每次都只能{n}临场发挥。"
+char G.Strings fade e=normal-outofcourt
+"可后来，当我走进{n}错误的法庭时，{n}我突然感到一阵冲动。"
+char G.Strings e=shocked-outofcourt
+"碰上那种突发状况，{n}我实在不知道该怎么办，所以……{p40}{n}就即兴发挥了。"
+"可后来，我走进{n}法庭时才发现走错了，{n}心里突然涌起一股冲动。"
+"我可能犯了些错，{n}不过都过去了。"
+char G.Strings e=normal-outofcourt
+"我得承认，当法官{n}比我想象的难多了。"
+"也许我犯了些错，{n}但都过去了。"
+"我得承认，当法官{n}比我想象的难多了。"
+"不然案子就会变成{n}互相人身攻击，不知不觉间，{n}辩护方和"
+"检方只顾着吵{n}谁是草包、谁是蠢中之蠢，{n}正事一点没干。"
+char apollo hide
+"说真的，第一次能做到这样，{n}我觉得你表现相当不错了。"
+char G.Strings e=shocked-outofcourt
+"检方只顾着争{p25}谁是草包、谁是蠢货中的蠢货，{n}正事一点没干。"
+char apollo hide
+"说真的，作为第一次，{sfx/oops.wav}我觉得你表现得相当不错了。"
+setflag yourfirsttrial
+char nothing
+goto top
+
+label 关于你的父亲
+char G.Strings fade e=normal-outofcourt
+char apollo hide
+"我想，首席法官的案子，{n}应该不会交给你来审吧？"
+char G.Strings e=shocked-outofcourt
+"当然不会。他既然已经被捕，{n}案件的调查权就已经移交给了"
+"联邦政府。这也说明{n}他们正盯着这个案子不放。"
+"考虑到明显的利益冲突，{n}要是我来审他的案子，"
+"我想怎么也说不过去。"
+char apollo hide
+"{sfx/shock.ogg}{s}但这根本就不公平。"
+"述之审判长的弟弟{n}死在罪幸手里，可他居然{n}还能审罪幸的案子！"
+char G.Strings e=normal-outofcourt
+"你把我们的政府想得{n}太高尚了，事实可不是这样。"
+"那个案子里，政府的目标{n}就是确保罪幸{n}被判最高刑罚。"
+"述之和联邦政府的{n}利益完全一致。"
+"再加上述之赢得了公众的同情，{n}他们破坏起规则来就更放得开了。"
+"可这个案子不一样。他们怕我{n}篡改证据、操控审判走向，"
+"好让我父亲{n}脱罪。"
+"也许他们没想错——"
+"我确实巴不得我父亲{n}被判无罪。为了这个，{n}我什么都愿意做。"
+"他是世上最伟大的人，{n}我实在无法想象他{n}会去违法。"
+char apollo hide
+"那法庭上出示的{n}证据呢？这个你总没法{n}怀疑吧。"
+char G.Strings e=shocked-outofcourt
+"我想……{p30}我也说不准。{n}我知道他做的事违法，{n}可是……{p30}我敢肯定他这么做"
+"这都是为了更崇高的利益！"
+"他为真理的事业牺牲了自己，{n}就像苏格拉底一样。"
+"这是我能想到的{n}唯一解释。不，是唯一{n}说得通的解释。"
+setflag yourfather
+char nothing
+goto top
+

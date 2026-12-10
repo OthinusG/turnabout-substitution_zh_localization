@@ -1,0 +1,431 @@
+================================================================================
+# 文件：scene38meekinstestimony2.script.txt（中英对照，共 107 条）
+================================================================================
+
+[scene38meekinstestimony2.script.txt:16] <对话>
+[原文] "When I left the victim's cell,{n}only Erlenmeyer, Chambers and{n}Fisher were there, ma'am!"
+[译文] "本官离开被害人牢房时，{n}在场的只有罪幸、述之和{n}茗柏寺，长官！"
+
+[scene38meekinstestimony2.script.txt:17] <对话>
+[原文] "Between Chambers and Fisher,{n}the culprit must be the former!"
+[译文] "述之和茗柏寺之间，{n}凶手肯定是前者！"
+
+[scene38meekinstestimony2.script.txt:18] <对话>
+[原文] "Not only do the fingerprints{n}on the murder weapon and the{n}blood on the robe point to him..."
+[译文] "不光凶器上的指纹{n}和长袍上的血迹{n}都指向他……"
+
+[scene38meekinstestimony2.script.txt:20] <对话>
+[原文] "But I also have evidence proving{n}Fisher isn't the killer!"
+[译文] "本官还有证据能证明{n}茗柏寺不是凶手！"
+
+[scene38meekinstestimony2.script.txt:22] <对话>
+[原文] "First, the missed shot{n}means the murderer is{n}inexperienced with shooting!"
+[译文] "首先，那发打偏的子弹{n}说明凶手是个{n}没开过枪的新手！"
+
+[scene38meekinstestimony2.script.txt:24] <对话>
+[原文] "But more importantly, why would{n}Fisher use Chambers's gun{n}instead of his own?"
+[译文] "但更重要的是，茗柏寺{n}为什么不用自己的枪，{n}偏要用述之的枪呢？"
+
+[scene38meekinstestimony2.script.txt:26] <对话>
+[原文] "That's why there is no doubt{n}Chambers was the true perpetrator{n}of this crime, ma'am!"
+[译文] "所以毫无疑问，述之{n}就是这起案件的真凶，{n}长官！"
+
+[scene38meekinstestimony2.script.txt:30] <对话>
+[原文] "Hmm... This is more of a deduction{n}than a witness' account."
+[译文] "嗯……这更像是推论，{n}而不是目击者的陈述。"
+
+[scene38meekinstestimony2.script.txt:31] <对话>
+[原文] "No matter, you may begin{n}your cross-examination."
+[译文] "没关系，你可以开始{n}询问了。"
+
+[scene38meekinstestimony2.script.txt:35] <对话>
+[原文] "{n}{c900}{center}-- It Had To Be Him, Ma'am! --"
+[译文] "{n}{c900}{center}——一定是他干的，长官！——"
+
+[scene38meekinstestimony2.script.txt:45] <对话>
+[原文] "When I left the victim's cell,{n}only Erlenmeyer, Chambers and{n}Fisher were there, ma'am!"
+[译文] "本官离开被害人牢房时，{n}在场的只有罪幸、述之和{n}茗柏寺，长官！"
+
+[scene38meekinstestimony2.script.txt:49] <对话>
+[原文] "Between Chambers and Fisher,{n}the culprit must be the former!"
+[译文] "述之和茗柏寺之间，{n}凶手肯定是前者！"
+
+[scene38meekinstestimony2.script.txt:53] <对话>
+[原文] "Not only do the fingerprints{n}on the murder weapon and the{n}blood on the robe point to him..."
+[译文] "不光凶器上的指纹{n}和长袍上的血迹{n}都指向他……"
+
+[scene38meekinstestimony2.script.txt:58] <对话>
+[原文] "But I also have evidence proving{n}Fisher isn't the killer!"
+[译文] "本官还有证据能证明{n}茗柏寺不是凶手！"
+
+[scene38meekinstestimony2.script.txt:64] <对话>
+[原文] "First, the missed shot{n}means the murderer is{n}inexperienced with shooting!"
+[译文] "首先，那发打偏的子弹{n}说明凶手是个{n}没开过枪的新手！"
+
+[scene38meekinstestimony2.script.txt:70] <对话>
+[原文] "But more importantly, why would{n}Fisher use Chambers's gun{n}instead of his own?"
+[译文] "但更重要的是，茗柏寺{n}为什么不用自己的枪，{n}偏要用述之的枪呢？"
+
+[scene38meekinstestimony2.script.txt:75] <对话>
+[原文] "That's why there is no doubt{n}Chambers was the true perpetrator{n}of this crime, ma'am!"
+[译文] "所以毫无疑问，述之{n}就是这起案件的真凶，{n}长官！"
+
+[scene38meekinstestimony2.script.txt:82] <对话>
+[原文] "This testimony is just stuff{n}that's been brought up before."
+[译文] "这份证词不过是把之前{n}说过的东西又重复了一遍。"
+
+[scene38meekinstestimony2.script.txt:85] <对话>
+[原文] "And we still don't have{n}a way to counter it..."
+[译文] "而且我们依然{n}没法反驳……"
+
+[scene38meekinstestimony2.script.txt:87] <对话>
+[原文] "This is all old and{n}circumstantial, so it won't{n}advance Poole's case."
+[译文] "全是些老掉牙的间接证据，{n}对直秤的案子{n}根本毫无帮助。"
+
+[scene38meekinstestimony2.script.txt:90] <对话>
+[原文] "But if we squeeze out some{n}new info, {sfx/Ding.ogg}{f}maybe we can use{n}it to further ours?"
+[译文] "但要是能榨出些{n}新情报，{sfx/Ding.ogg}{f}说不定能借此{n}推进我们的调查呢？"
+
+[scene38meekinstestimony2.script.txt:97] <对话>
+[原文] "We don't know the time of{n}death, since we don't have{n}Erlenmeyer's body."
+[译文] "因为找不到罪幸的遗体，{n}所以我们无法确认{n}死亡时间。"
+
+[scene38meekinstestimony2.script.txt:99] <对话>
+[原文] "Therefore, we do not know how{n}long after you left the{n}cell the crime took place!"
+[译文] "所以，你离开牢房之后过了多久{n}案子才发生，{n}我们根本无从得知！"
+
+[scene38meekinstestimony2.script.txt:101] <对话>
+[原文] "H-{sfx/Ding.ogg}{f}{s 5 5}Huh? B-But... Uh..."
+[译文] "哎——{sfx/Ding.ogg}{f}{s 5 5}哎？但、但是……呃……"
+
+[scene38meekinstestimony2.script.txt:105] <对话>
+[原文] "We know from Mr. Fisher's testimony{n}that the gun was first shot{n}soon after the witness left."
+[译文] "从茗柏寺的证词可知，{n}这位证人离开后不久，{n}便响起了第一声枪响。"
+
+[scene38meekinstestimony2.script.txt:106] <对话>
+[原文] "I believe we can infer that the second{n}gunshot -- and murder -- took place{n}immediately after the first."
+[译文] "可以推断，第二声枪响{n}——也就是谋杀发生的时候——{n}就紧接在第一声枪响之后。"
+
+[scene38meekinstestimony2.script.txt:107] <对话>
+[原文] "Thus we know that the murder{n}took place shortly after{n}the witness left."
+[译文] "由此可知，谋杀就发生在{n}这位证人离开后不久。"
+
+[scene38meekinstestimony2.script.txt:109] <对话>
+[原文] "Mr. Meekins, please tell{n}Mr. Justice what that means..."
+[译文] "原灰警官，请告诉{n}王泥喜律师，这意味着什么……"
+
+[scene38meekinstestimony2.script.txt:117] <对话>
+[原文] "But Fisher lied in his testimony.{n}That's pretty incriminating,{n}don't you think?"
+[译文] "但茗柏寺在证词里撒了谎。{n}这听起来相当可疑，{n}难道不是吗？"
+
+[scene38meekinstestimony2.script.txt:119] <对话>
+[原文] "Well..."
+[译文] "这个嘛……"
+
+[scene38meekinstestimony2.script.txt:121] <对话>
+[原文] "He tried to streamline the trial,{n}not to save his skin."
+[译文] "他是想让审判顺利进行下去，{n}可不是为了明哲保身。"
+
+[scene38meekinstestimony2.script.txt:122] <对话>
+[原文] "Besides, the evidence still{n}points to the defendant. Please{n}continue the testimony."
+[译文] "再说了，证据依然指向被告。{n}请继续作证。"
+
+[scene38meekinstestimony2.script.txt:133] <对话>
+[原文] "But the fingerprints got on the{n}murder weapon while he was holding{n}the gun, before the murder occurred!"
+[译文] "可指纹是他拿着那把枪的时候，{n}也就是谋杀发生之前{n}沾上凶器的！"
+
+[scene38meekinstestimony2.script.txt:137] <对话>
+[原文] "Yes, his fingerprints definitely{n}got on the murder weapon{n}before the murder occurred."
+[译文] "没错，他的指纹确实是{n}在谋杀发生之前{n}印在凶器上的。"
+
+[scene38meekinstestimony2.script.txt:138] <对话>
+[原文] "But that doesn't mean he{n}didn't fire the gun!"
+[译文] "但这并不代表他{n}没开过枪！"
+
+[scene38meekinstestimony2.script.txt:143] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Exactly! The fingerprints don't prove{n}he fired the gun, so he might{n}not have fired the gun!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}没错！指纹证明不了{n}他开过枪，所以他{n}可能压根没开枪！"
+
+[scene38meekinstestimony2.script.txt:146] <对话>
+[原文] "You're repeating yourself. You just{n}can't confront the new information in{n}this testimony. Please continue."
+[译文] "你只是在重复自己的话。你只是{n}无法面对这段证词中的{n}新信息而已。请继续。"
+
+[scene38meekinstestimony2.script.txt:150] <对话>
+[原文] "{c099}(What new information? You're{n}the one repeating yourself...)"
+[译文] "{c099}（哪来的新信息？你才是{n}那个复读机吧……）"
+
+[scene38meekinstestimony2.script.txt:158] <对话>
+[原文] "When you say "I", you mean{n}"Mrs. Poole", right?"
+[译文] "你说的“我”，其实是指{n}“直秤女士”吧？"
+
+[scene38meekinstestimony2.script.txt:160] <对话>
+[原文] "If I would have to say that I have the{n}evidence or that she has the evidence{n}I would have to say the {sfx/Ding.ogg}{f}{s 5 5}latter, sir!"
+[译文] "要说本官有证据{n}还是她有证据，{n}那本官只能回答{sfx/Ding.ogg}{f}{s 5 5}是后者，长官！"
+
+[scene38meekinstestimony2.script.txt:163] <对话>
+[原文] "Well, we might as well have{n}her take the stand!"
+[译文] "那好，干脆{n}让她上证人席！"
+
+[scene38meekinstestimony2.script.txt:165] <对话>
+[原文] "This is the witness' own deduction!"
+[译文] "这不过是证人自己的推论！"
+
+[scene38meekinstestimony2.script.txt:167] <对话>
+[原文] "...{p30}Even if I did {sfx/Key.ogg}{f}guide{n}him through it, a little."
+[译文] "……{p30}就算我确实稍微{n}{sfx/Key.ogg}{f}引导了他一下。"
+
+[scene38meekinstestimony2.script.txt:169] <对话>
+[原文] "Just carry on with{n}the testimony."
+[译文] "继续{n}作证吧。"
+
+[scene38meekinstestimony2.script.txt:177] <对话>
+[原文] "How do you know Fisher is so much{n}more experienced than Chambers?"
+[译文] "你怎么知道茗柏寺比{n}述之有经验得多？"
+
+[scene38meekinstestimony2.script.txt:179] <对话>
+[原文] "Well, he used to be a cop, so he had{n}experience with guns there."
+[译文] "这个嘛，他以前当过警察，所以{n}对枪支很熟悉。"
+
+[scene38meekinstestimony2.script.txt:181] <对话>
+[原文] "{sfx/Smack.ogg}{s 5 5}Also, prison guards receive training{n}in the issued firearms, sir!"
+[译文] "{sfx/Smack.ogg}{s 5 5}再说，狱警配枪前都要接受{n}使用训练的，长官！"
+
+[scene38meekinstestimony2.script.txt:183] <对话>
+[原文] "And the defendant confessed that{n}he had never handled a{n}gun before the murder."
+[译文] "而且被告也承认了，{n}在谋杀发生之前，{n}他从没碰过枪。"
+
+[scene38meekinstestimony2.script.txt:185] <对话>
+[原文] "Well, how do you know that the{n}first shot was an accident?"
+[译文] "那么，你怎么知道{n}第一枪是走火？"
+
+[scene38meekinstestimony2.script.txt:187] <对话>
+[原文] "Maybe Fisher missed it {sfx/Key.ogg}{f}{c900}on purpose{c}{n}so it wouldn't look like it was him."
+[译文] "也许是茗柏寺{sfx/Key.ogg}{f}{c900}故意打偏的{c}，{n}好让嫌疑不落到自己头上。"
+
+[scene38meekinstestimony2.script.txt:190] <对话>
+[原文] "Oh please. Are you trying to turn{n}a high school dropout who can't{n}even give a coherent testimony"
+[译文] "得了吧。你难道想把一个{n}连证词都说不连贯的{n}高中辍学生"
+
+[scene38meekinstestimony2.script.txt:191] <对话>
+[原文] "into a criminal mastermind?{n}He {sfx/Dunnn.ogg}{s 7 7}doesn't even have{n}a motive or opportunity!"
+[译文] "当成犯罪主谋吗？{n}他{sfx/Dunnn.ogg}{s 7 7}连动机{n}和作案机会都没有！"
+
+[scene38meekinstestimony2.script.txt:194] <对话>
+[原文] "Er..."
+[译文] "呃……"
+
+[scene38meekinstestimony2.script.txt:196] <对话>
+[原文] "Witness! Continue the testimony."
+[译文] "呃……"
+
+[scene38meekinstestimony2.script.txt:204] <对话>
+[原文] "Simple: to {sfx/Dunnn.ogg}{f}{s 7 7}{c900}frame{c} Chambers!"
+[译文] "理由很简单：为了{sfx/Dunnn.ogg}{f}{s 7 7}{c900}栽赃{c}述之！"
+
+[scene38meekinstestimony2.script.txt:208] <对话>
+[原文] "Let's not go through this again. If{n}Fisher used Chambers's gun, then{n}Chambers had to be unconscious."
+[译文] "别再绕回去了。如果{n}茗柏寺用了述之的枪，{n}那述之当时肯定是不省人事了。"
+
+[scene38meekinstestimony2.script.txt:209] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 10 10}But we found no chemical{n}substance in him!"
+[译文] "{sfx/Shing.ogg}{f}{s 10 10}可我们在他体内{n}没查出任何药物成分！"
+
+[scene38meekinstestimony2.script.txt:210] <对话>
+[原文] "Besides, it would've taken too{n}long to get Chambers's gun -{n}Erlenmeyer would've had more than"
+[译文] "再说，去拿述之的枪{n}也太费时间了——{n}罪幸本来有充足的时间"
+
+[scene38meekinstestimony2.script.txt:211] <对话>
+[原文] "enough time to{n}attack Fisher."
+[译文] "袭击茗柏寺。"
+
+[scene38meekinstestimony2.script.txt:213] <对话>
+[原文] "Yes, it seems highly illogical for{n}Fisher to have used the{n}defendant's gun."
+[译文] "没错，茗柏寺用了{n}被告的枪，这听起来{n}相当不合逻辑。"
+
+[scene38meekinstestimony2.script.txt:214] <对话>
+[原文] "Objection sustained - please{n}continue, Mr. Meekins."
+[译文] "反对有效——请继续，{n}原灰先生。"
+
+[scene38meekinstestimony2.script.txt:222] <对话>
+[原文] "Mrs. Poole, you said this testimony{n}would "remove all doubt", but it's{n}nothing more than {sfx/Dunnn.ogg}{s 10 10}conjecture!"
+[译文] "直秤女士，你说这番证词{n}能“消除所有疑点”，可这{n}充其量不过是{sfx/Dunnn.ogg}{s 10 10}推测罢了！"
+
+[scene38meekinstestimony2.script.txt:224] <对话>
+[原文] "It's not conjecture.{n}It's logic."
+[译文] "这不是推测。{n}这是逻辑。"
+
+[scene38meekinstestimony2.script.txt:227] <对话>
+[原文] "Well it's not evidence.{econfident}Weren't{n}you the one who kept on{n}telling us how important it is?"
+[译文] "可这不是证据。{econfident}一直跟我们{n}强调证据有多重要的，{n}难道不是你吗？"
+
+[scene38meekinstestimony2.script.txt:230] <对话>
+[原文] "I'll admit that it isn't a{n}decisive eyewitness account..."
+[译文] "我承认，这算不上{n}决定性的目击证词……"
+
+[scene38meekinstestimony2.script.txt:231] <对话>
+[原文] "...But {sfx/Shing.ogg}{f}{s 10 10}every single{n}piece of evidence points{n}towards the defendant!"
+[译文] "……但{sfx/Shing.ogg}{f}{s 10 10}每一件证据{n}都指向了被告！"
+
+[scene38meekinstestimony2.script.txt:235] <对话>
+[原文] "Eh... actually... I have {sfx/Key.ogg}{f}{c900}another{n}reason{c}, and if I were to say it{n}is decisive or not decisive..."
+[译文] "呃……实际上……本官还有{sfx/Key.ogg}{f}{c900}另一个{n}理由{c}，要说它{n}算不算决定性的话……"
+
+[scene38meekinstestimony2.script.txt:237] <对话>
+[原文] "...{sfx/Smack.ogg}{s 10 10}I would have to{n}say the former!"
+[译文] "……{sfx/Smack.ogg}{s 10 10}本官只能{n}说是前者了！"
+
+[scene38meekinstestimony2.script.txt:239] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 12 12}What?! Why didn't you{n}tell me about it?"
+[译文] "{sfx/Bwaaah.ogg}{s 12 12}什么？！那你为什么{n}不告诉我？"
+
+[scene38meekinstestimony2.script.txt:242] <对话>
+[原文] "You said those two reasons{n}would be enough..."
+[译文] "是你说那两个理由{n}就够了的……"
+
+[scene38meekinstestimony2.script.txt:245] <对话>
+[原文] "{sfx/Dunnn.ogg}{s 12 12}Tell us the reason, already!"
+[译文] "{sfx/Dunnn.ogg}{s 12 12}赶紧把理由说出来！"
+
+[scene38meekinstestimony2.script.txt:247] <对话>
+[原文] "{c099}(Of course, I'm probably going to{n}regret saying that...)"
+[译文] "{c099}（当然，我可能会{n}后悔说出那句话的……）"
+
+[scene38meekinstestimony2.script.txt:249] <对话>
+[原文] "A-{sfx/Ding.ogg}{f}Are you sure?{n}You won't like it..."
+[译文] "那、{sfx/Ding.ogg}{f}你确定吗？{n}你不会喜欢这个的……"
+
+[scene38meekinstestimony2.script.txt:252] <对话>
+[原文] "{sfx/Gavel.ogg}{s 5 5}Out with it, man! Add it to{n}your testimony at once!"
+[译文] "{sfx/Gavel.ogg}{s 5 5}快说！立刻把它{n}加进你的证词里！"
+
+[scene38meekinstestimony2.script.txt:255] <对话>
+[原文] "A-Alright..."
+[译文] "好、好吧……"
+
+[scene38meekinstestimony2.script.txt:268] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene38meekinstestimony2.script.txt:271] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene38meekinstestimony2.script.txt:272] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene38meekinstestimony2.script.txt:273] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene38meekinstestimony2.script.txt:274] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene38meekinstestimony2.script.txt:277] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene38meekinstestimony2.script.txt:280] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}当然不是。"
+
+[scene38meekinstestimony2.script.txt:281] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene38meekinstestimony2.script.txt:287] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene38meekinstestimony2.script.txt:298] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene38meekinstestimony2.script.txt:303] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene38meekinstestimony2.script.txt:305] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene38meekinstestimony2.script.txt:308] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene38meekinstestimony2.script.txt:311] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene38meekinstestimony2.script.txt:312] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene38meekinstestimony2.script.txt:315] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene38meekinstestimony2.script.txt:317] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene38meekinstestimony2.script.txt:327] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene38meekinstestimony2.script.txt:329] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene38meekinstestimony2.script.txt:331] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene38meekinstestimony2.script.txt:337] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"
+
+[scene38meekinstestimony2.script.txt:350] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene38meekinstestimony2.script.txt:351] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene38meekinstestimony2.script.txt:352] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene38meekinstestimony2.script.txt:356] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene38meekinstestimony2.script.txt:359] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene38meekinstestimony2.script.txt:363] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene38meekinstestimony2.script.txt:366] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene38meekinstestimony2.script.txt:367] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene38meekinstestimony2.script.txt:369] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene38meekinstestimony2.script.txt:370] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene38meekinstestimony2.script.txt:371] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

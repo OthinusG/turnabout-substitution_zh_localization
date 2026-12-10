@@ -1,0 +1,78 @@
+set nophoneincourt 1
+draw_off
+penalty 100
+draw_on
+mus
+bg courtroomHall fade
+pause 5 script
+"{c090}{center}{type}12月29日 上午9:37{n}地方法院{n}第四被告休息室"
+mus 106 - Apollo Justice - Courtroom Lobby.ogg
+set _music_loop 106 - Apollo Justice - Courtroom Lobbyloop.ogg
+pause 20 script
+char apollo hide
+"{c099}（就是今天了……{p30}我要为一个连环杀手{n}辩护，罪名是谋杀审判长……）"
+char erlenmeyer e=normal(blink) fade
+pause 50 script
+"{delay2}.........."
+char apollo hide
+"{sfx /Ding.ogg}{f}你好！{p30}您感觉好点了吗？"
+char erlenmeyer e=normal
+"……{p30}我……{p30}罪幸绍平，我……{p30}很好……{p40}"
+pause 60 script
+char apollo hide
+"{c099}（……这场景怎么这么眼熟。）"
+char erlenmeyer e=normal
+"我只是需要……{p40} 少喝点{n}水……{p30}"
+char apollo hide
+"看来不只是脱水那么简单。{n}{p40}真是那样吗？"
+char erlenmeyer e=normal(blink)
+"{delay2}……"
+char apollo hide
+"那天晚上发生了什么？{n}{p40}您真的是凶手吗？{n}{p30}还是别人？"
+char erlenmeyer e=normal
+"{p60}……是书房里的士丽嘉小姐。"
+char apollo hide
+"{sfx /Smack.ogg}{s}士丽嘉小姐！？{p30}{sfx /Smack.ogg}{f}那是谁？！"
+char erlenmeyer e=normal
+"{p30}……那是能量棒……{p30}{n}不是磨牙棒。"
+char apollo hide
+"{c099}（呃……{p30}我就怕这个。{n}{p40}又回到了我们认识的那个{n}无法理解的罪幸绍平。）"
+pause 60 script
+char Rhea e=normal fade
+pause 30 script
+"嘿，法介。{n}情况怎么样？"
+char apollo hide
+"跟我预想的一样好。"
+char Rhea e=normal
+"真伤人。"
+"{emad}{sfx /Smack.ogg}{s}拜托，罪幸绍平先生！{n}{p30}您还记得什么吗？"
+char erlenmeyer e=sad fade
+"{p40}……桃子小姐以前不在这儿。"
+char Rhea e=sad fade
+"{p30}……真是伤脑筋。"
+char apollo hide
+"我不知道该怎么办了，政实。{n}{p30}我对那天晚上发生了什么一无所知"
+"也不知道在法庭上该怎么办。{p30}{n}每当我开始觉得{n}罪幸绍平可能是无辜的……{p40}"
+char erlenmeyer e=normal fade
+"我无聊了……{p40}我们玩点别的吧。"
+pause 40 script
+char apollo hide
+"就会这样。{p50} 我……{p30} 我甚至不确定{n}自己能不能撑下去。"
+char Rhea e=normal fade
+"{sfx /Smack.ogg}{s}别这么说，法介！{n}{p40}要说现在谁必须{n}抱有希望，那就是你。"
+char apollo hide
+"{p50}……我想罪幸绍平的精神状态{n}也产生不了这种感情吧……{p40}"
+char Rhea e=mad
+"{sfx /Smack.ogg}{s}我是认真的，法介。{p40}{enormal}{n}你必须坚持到底！我相信你{n}能证明罪幸绍平是无辜的。"
+"毕竟，你已经发现警方推论中{n}的好几处错误了。"
+"现在可不是放弃的时候，{n}法介！"
+char apollo hide
+"{delay3}{p30}……我——{p15}我想是吧。"
+char Rhea e=normal
+"{sfx /Ding.ogg}{f}这才像话！{p40}{n}审判马上就要开始了。"
+char apollo hide
+"嗯。{p30}{n}让我们彻底了结这一切吧……{n}{p60}为了审判长。"
+pause script 50
+mus
+clear
+script scene82

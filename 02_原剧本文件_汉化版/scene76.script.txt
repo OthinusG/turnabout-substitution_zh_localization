@@ -1,0 +1,35 @@
+#-version-1
+mus
+bg ts/judgesbedroom fade
+
+flag scene76repeat scene76menu
+setflag scene76repeat
+nt
+"{c090}{center}{type}12月28日{n}审判长官邸{n}审判长的卧室"
+
+char apollo hide
+"真没想到审判长{n}会住在这种官邸里……"
+
+char Rhea
+"他的职业生涯漫长而辉煌，{n}而且很清楚该把钱投在哪里。"
+
+char apollo hide
+"……搞不好{n}他还跟黑手党有来往呢。"
+
+char Rhea e=mad
+"{s}{sfx/Smack.ogg}喂！不许这么侮辱他！{n}他才不会干那种事！"
+
+char apollo hide
+"我——我开玩笑的！不过……{n}你说得对，对不起。"
+
+char Rhea
+"……没事。{n}我知道你不是那个意思。"
+
+char apollo hide
+"总之，{n}要是审判长死亡的秘密真藏在这儿，{n}那咱们最好赶紧开始调查！"
+mus 123 - Apollo Justice - Search Opening.ogg
+menu scene76
+
+label scene76menu
+mus 123 - Apollo Justice - Search Opening.ogg
+menu scene76

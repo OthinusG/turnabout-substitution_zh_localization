@@ -1,0 +1,55 @@
+================================================================================
+# 文件：scene11rhea.move.txt（中英对照，共 13 条）
+================================================================================
+
+[scene11rhea.move.txt:6] <选项·无result同步原标签>
+[原文] li Detention Center
+[译文] li 看守所
+
+[scene11rhea.move.txt:7] <选项·无result同步原标签>
+[原文] li Clooney Prison's Asylum
+[译文] li 剑域凤芝监狱 精神病区
+
+[scene11rhea.move.txt:8] <选项·无result同步原标签>
+[原文] li Criminal Affairs Dept.
+[译文] li 警察局 刑事科
+
+[scene11rhea.move.txt:15] <选项·无result同步原标签>
+[原文] li Chief Justice's Office
+[译文] li 首席法官 办公室
+
+[scene11rhea.move.txt:18] <选项·无result同步原标签>
+[原文] li Chief Justice's Office
+[译文] li 首席法官 办公室
+
+[scene11rhea.move.txt:19] <选项·无result同步原标签>
+[原文] li Rhea's Office
+[译文] li 安挞番 办公室
+
+[scene11rhea.move.txt:31] <对话>
+[原文] "{c099}(Whoops! I'll come back later.)"
+[译文] "{c099}（哎呀！还是晚点再来吧。）"
+
+[scene11rhea.move.txt:57] <对话>
+[原文] "{c090}{center}{type}December 26{n}Police Department{n}Criminal Affairs"
+[译文] "{c090}{center}{type}12月26日{n}警察局{n}刑事科"
+
+[scene11rhea.move.txt:62] <对话>
+[原文] "If you're looking for{n}Detective Skye, she's{n}in the questioning room."
+[译文] "你们要找{n}宝月刑警的话，她{n}在讯问室里。"
+
+[scene11rhea.move.txt:63] <对话>
+[原文] "Oh, and don't worry if you{n}hear chimpanzee-like shrieking.{n}It's probably the witness."
+[译文] "哦对了，要是你们{n}听到像黑猩猩一样的尖叫声，别在意。{n}那大概是目击者发出来的。"
+
+[scene11rhea.move.txt:64] <对话>
+[原文] "She's... not in the best of moods."
+[译文] "她……心情不太好。"
+
+[scene11rhea.move.txt:66] <对话>
+[原文] "{c099}(This can't be good.)"
+[译文] "{c099}（感觉不妙啊。）"
+
+[scene11rhea.move.txt:67] <对话>
+[原文] "{c099}(We'll come back...{n}if we really have to.)"
+[译文] "{c099}（还是晚点再来吧……{n}如果非来不可的话。）"

@@ -1,0 +1,99 @@
+================================================================================
+# 文件：scene75poole.examine.txt（中英对照，共 24 条）
+================================================================================
+
+[scene75poole.examine.txt:16] <对话>
+[原文] "{c099}(These tracks in the snow run all{n}the way to the body... I guess{n}there's no doubt that's how he"
+[译文] "{c099}（雪地上的这些脚印一直延伸到{n}尸体旁边……我想毫无疑问他是"
+
+[scene75poole.examine.txt:17] <对话>
+[原文] "{c099}died. But there's so many{n}tracks... Did he run over Chambers{n}a bunch of times? ...He had to be"
+[译文] "{c099}这样死的。但脚印好多……{n}他反复碾压述之吗？……他一定是个"
+
+[scene75poole.examine.txt:18] <对话>
+[原文] "{c099}a reasonably skilled driver. He{n}had to turn a bit while reversing,{n}since the body wasn't in line with"
+[译文] "{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+
+[scene75poole.examine.txt:19] <对话>
+[原文] "{c099}the car... Why didn't he just move{n}the body? I guess he was in a{n}hurry from the alarm...)"
+[译文] "{c099}……他为什么不移动尸体？{n}我想他是被警报催促，时间紧迫……）"
+
+[scene75poole.examine.txt:24] <对话>
+[原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
+[译文] "「此处长眠达斯汀·杜威恩，{n}只因座位不够。」"
+
+[scene75poole.examine.txt:26] <对话>
+[原文] "...Well it's true."
+[译文] "……好吧，确实如此。"
+
+[scene75poole.examine.txt:31] <对话>
+[原文] "Oh, this one has a poem..."
+[译文] "哦，这个有首诗……"
+
+[scene75poole.examine.txt:33] <对话>
+[原文] "{c090}Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"
+[译文] "{c090}解放你的身体与灵魂，{n}展开你有力的翅膀，{n}攀登最高的山峰，"
+
+[scene75poole.examine.txt:34] <对话>
+[原文] "{c090}Kick your feet up in the air.{n}You may now live forever,{n}Or return to this earth,"
+[译文] "{c090}将你的双脚踢向空中。{n}你现在可以永生，{n}或者回到这片大地，"
+
+[scene75poole.examine.txt:35] <对话>
+[原文] "{c090}Unless you feel good{n}where you are!'"
+[译文] "{c090}除非你觉得{n}现在这地方挺不错！』"
+
+[scene75poole.examine.txt:36] <对话>
+[原文] "...I was expecting something{n}stupid or funny."
+[译文] "……我还以为会是{n}什么又蠢又好笑的东西。"
+
+[scene75poole.examine.txt:38] <对话>
+[原文] "Something has always seemed...{n}off to me about this grave, but{n}I could never put my finger on it."
+[译文] "这个墓地总让我觉得{n}哪里不对劲，可我{n}一直说不清楚。"
+
+[scene75poole.examine.txt:45] <对话>
+[原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
+[译文] ""述  复雷...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+
+[scene75poole.examine.txt:46] <对话>
+[原文] "of a better life.'"
+[译文] "来世会更好。’"
+
+[scene75poole.examine.txt:47] <对话>
+[原文] "{c099}(...Note to self: Ensure cemetery{n}in which I am buried is not{n}joke-based.)"
+[译文] "{c099}（……自我提醒：确保我被埋的墓地{n}不是基于笑话的。）"
+
+[scene75poole.examine.txt:49] <对话>
+[原文] "You'd be amazed at how much more{n}comedic tombstones cost than{n}regular ones, Polly."
+[译文] "小王，你要是知道搞笑墓碑{n}比普通墓碑贵多少，准得吓一跳。"
+
+[scene75poole.examine.txt:54] <对话>
+[原文] "{c099}(Let's see what pun is on this{n}grave... 'Here lies...{n}{sfx/Key.ogg}{c900}Arthur Chambers{c}.'"
+[译文] "{c099}（让我看看这块墓碑上的双关语……{n}『此处长眠……{sfx/Key.ogg}{c900}述之 卓佳{c}。』"
+
+[scene75poole.examine.txt:55] <对话>
+[原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
+[译文] "{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+
+[scene75poole.examine.txt:56] <对话>
+[原文] "{c099}mentioned after the trial? And if{n}it was, why did he come in the{n}middle of the night?"
+[译文] "{c099}？如果是的话，{n}他为什么非得深更半夜来？"
+
+[scene75poole.examine.txt:57] <对话>
+[原文] "{c099}Curiouser and curiouser...)"
+[译文] "{c099}越来越奇怪了……）"
+
+[scene75poole.examine.txt:62] <对话>
+[原文] "{c099}(Judge's outline, in chalk. I know{n}the police need to preserve the{n}crime scene and they can't just"
+[译文] "{c099}（审判长的人形轮廓，用粉笔画着。{n}我知道警方需要保护犯罪现场"
+
+[scene75poole.examine.txt:63] <对话>
+[原文] "{c099}keep the body here, but still...{n}I don't like it. It's a constant{n}reminder of his death..."
+[译文] "{c099}，他们不能就把尸体留在这儿，可还是……{n}我不喜欢这样。这不断提醒着他的死……"
+
+[scene75poole.examine.txt:64] <对话>
+[原文] "{c099}like he's been killed once more.)"
+[译文] "{c099}就像他再次被杀了一样。）"
+
+[scene75poole.examine.txt:69] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

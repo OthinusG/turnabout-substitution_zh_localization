@@ -1,0 +1,36 @@
+#-version-1
+bg nothing
+nt
+"{c090}{center}{type}12月26日 上午9:02{n}看守所{n}会面室"
+bg aj/detentioncenter fade
+pause 60
+char Udgey fade y=22
+sfx /Key.ogg
+char apollo hide
+"{c099}（这……怎么可能……！！）"
+sfx /swoop.wav
+bg aj/judgeseat fade
+char Udgey e=warning nametag=Judge
+"因此，关于谋杀的指控，{n}本庭在此宣布对{c900}我本人{c}的判决……{p30}{next}"
+guilty
+sfx /Key.ogg
+char Udgey e=surprised nametag=Judge
+"王泥喜律师……"
+"有什么不对劲吗？"
+char nothing
+sfx /swoop.wav
+bg aj/detentioncenter fade
+char Udgey e=surprised y=22
+pause 60 script
+char Udgey y=22
+char apollo hide
+"没……没……没什么。我很好。{n}我是说，对不起。"
+"那、那……您叫我来这里是为了什么，{n}审判长？"
+char Udgey y=22 nametag=Judge
+"{f}{sfx/Awe.ogg}我什么都没干！{sfx/Smack.ogg}我发誓！"
+pause 30 script
+addev judge$
+"……顺便说一下，我的名字是{n}述之  审判长。不过你叫我{n}审判长就好。"
+char apollo hide
+"好吧……审判长……那咱们{n}先从几个问题开始。"
+script scene3menu

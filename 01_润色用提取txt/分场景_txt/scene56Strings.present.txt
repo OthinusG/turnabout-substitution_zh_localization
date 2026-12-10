@@ -1,0 +1,371 @@
+================================================================================
+# 文件：scene56Strings.present.txt（中英对照，共 92 条）
+================================================================================
+
+[scene56Strings.present.txt:10] <对话>
+[原文] "You want to know about me, Mr.{n}Justice? A man wrapped up in himself{n}makes a very small bundle,"
+[译文] "您想听我的故事吗，王泥喜{n}先生？一个人只顾自己，{n}眼界自然就窄，"
+
+[scene56Strings.present.txt:11] <对话>
+[原文] "Benjamin Franklin once said."
+[译文] "本杰明·富兰克林说过这么一句话。"
+
+[scene56Strings.present.txt:13] <对话>
+[原文] "{c099}(That's sort of ironic, coming from{n}someone so wrapped up in himself.)"
+[译文] "{c099}（这话从他这种自我中心到极点{n}的人嘴里说出来，还真是讽刺。）"
+
+[scene56Strings.present.txt:15] <对话>
+[原文] "Contrary to what you may expect, I{n}came from a poor, uneducated{n}working-class family."
+[译文] "跟您想的正相反，我{n}出身在一个穷得叮当响、也没读过什么书的{n}工人家庭。"
+
+[scene56Strings.present.txt:16] <对话>
+[原文] "I was almost entirely self-made{n}and self-taught."
+[译文] "我几乎全靠自学{n}、自己打拼，才走到今天这一步。"
+
+[scene56Strings.present.txt:17] <对话>
+[原文] "I was regularly beaten by my father."
+[译文] "我父亲经常打我，下手很狠。"
+
+[scene56Strings.present.txt:19] <对话>
+[原文] "...{p40} {c099}(I want to feel sorry for him,{n}but I can't do it...)"
+[译文] "……{p40} {c099}（我很想同情他，{n}可实在是同情不起来……）"
+
+[scene56Strings.present.txt:21] <对话>
+[原文] "I chose to read books in order to{n}escape from my troubles. In them, I{n}discovered a fascinating world"
+[译文] "我就靠读书{n}来逃避现实的苦闷。在书里，{n}我发现了一个迷人的世界，"
+
+[scene56Strings.present.txt:22] <对话>
+[原文] "of ancient, civilized cultures{n}so different from the one I{n}inhabited."
+[译文] "满是古老而灿烂的文明，{n}跟我身处的这个世界{n}完全是两回事。"
+
+[scene56Strings.present.txt:23] <对话>
+[原文] "I was filled with awe by the greatness{n}of these ancient civilizations."
+[译文] "那些伟大古文明的辉煌，{n}让我打心底里敬畏。"
+
+[scene56Strings.present.txt:24] <对话>
+[原文] "I do not know what I may appear to{n}the world- but to myself I seem to{n}have been only like a boy"
+[译文] "别人眼里我是什么样，我不知道，{n}但在我看来，自己不过是个"
+
+[scene56Strings.present.txt:25] <对话>
+[原文] "playing on the seashore, while the{n}great ocean of truth lay all{n} undiscovered before me,"
+[译文] "在海边玩耍的男孩，{n}而眼前是浩瀚无垠、{n}尚未探明的真理之海。"
+
+[scene56Strings.present.txt:26] <对话>
+[原文] "Isaac Newton once said."
+[译文] "正如艾萨克·牛顿说过的那样。"
+
+[scene56Strings.present.txt:27] <对话>
+[原文] "What I found truly fascinating about{n}these stories was this world of pure{n}ideas: concepts such as truth,"
+[译文] "真正让我着迷的，{n}是那个纯粹由思想构成的世界：{n}真理、"
+
+[scene56Strings.present.txt:28] <对话>
+[原文] "justice, and honor. Amicus Plato,{n}amicus Aristoteles, magis amica{n}veritas."
+[译文] "正义、荣誉，这些概念。{n}吾爱柏拉图，吾爱亚里士多德，{n}吾更爱真理。"
+
+[scene56Strings.present.txt:30] <对话>
+[原文] "{c099}(What's all this Latin?)"
+[译文] "{c099}（怎么还拽上拉丁文了？）"
+
+[scene56Strings.present.txt:32] <对话>
+[原文] "The reason I became a judge was to{n}feel the reality of these notions.{n}At least,"
+[译文] "我之所以当法官，{n}就是想亲手在现实里践行这些理念。{n}至少，"
+
+[scene56Strings.present.txt:33] <对话>
+[原文] "that is what I believed."
+[译文] "我以前是这么想的。"
+
+[scene56Strings.present.txt:34] <对话>
+[原文] "But now I must wonder, was I merely{n}attracted by power, fame, and{n}fortune?"
+[译文] "但现在我不禁怀疑，{n}我是不是仅仅被权力、名誉和{n}财富迷住了眼？"
+
+[scene56Strings.present.txt:35] <对话>
+[原文] "Was it that I actually wanted to{n}show my father my worth?"
+[译文] "难道我其实只是想{n}向父亲证明自己的价值？"
+
+[scene56Strings.present.txt:36] <对话>
+[原文] "Perhaps if that was my goal, then I{n}have failed."
+[译文] "如果真是那样，{n}那我恐怕早就一败涂地了。"
+
+[scene56Strings.present.txt:38] <对话>
+[原文] "Why would you need to be worthy{n}of such a despicable person!?"
+[译文] "你何必非得向那种{n}卑鄙小人证明自己！？"
+
+[scene56Strings.present.txt:40] <对话>
+[原文] "Nonsense. My father was a good{n}man- how could my father be {n}anything else?"
+[译文] "一派胡言。我父亲是个好人——{n}除了好人，他还能是什么？"
+
+[scene56Strings.present.txt:41] <对话>
+[原文] "Even in his violence, he was{n}being good to me."
+[译文] "即便在他施暴的时候，{n}他也是为了我好。"
+
+[scene56Strings.present.txt:42] <对话>
+[原文] "It was his way of being honest,{n}however brutal. Though he never{n}read about the concept of truth,"
+[译文] "那就是他表达诚实的方式，{n}虽然粗暴得很。尽管他从来没{n}琢磨过什么真理的概念，"
+
+[scene56Strings.present.txt:43] <对话>
+[原文] "he never lied to me."
+[译文] "但他从未对我撒过谎。"
+
+[scene56Strings.present.txt:44] <对话>
+[原文] "But what have I done, but lie?{n}Lying is all I have done, all{n}of it to advance my career."
+[译文] "可我又做了些什么？除了撒谎还是撒谎。{n}我所做的一切都是在撒谎，{n}全都是为了往上爬。"
+
+[scene56Strings.present.txt:45] <对话>
+[原文] "My ambitions for greatness have{n}brought me to ruin. I believe that{n}my father recognized that in me,"
+[译文] "我想成就一番伟业的野心，{n}到头来毁了我自己。我相信{n}我父亲早就从我身上看出了这一点，"
+
+[scene56Strings.present.txt:46] <对话>
+[原文] "and he tried to warn me in his own{n}way. But now, finally, I have changed."
+[译文] "他一直在用自己的方式警告我。{n}而现在，我终于脱胎换骨了。"
+
+[scene56Strings.present.txt:47] <对话>
+[原文] "I've chosen to sacrifice all of{n}my ill-gotten power in order to do{n}what I knew was right."
+[译文] "为了做我认为正确的事，{n}我甘愿舍弃所有{n}来路不正的权力。"
+
+[scene56Strings.present.txt:48] <对话>
+[原文] "Though I may never again be{n}powerful, I will no longer be cursed{n}with misery."
+[译文] "也许我再也没法{n}掌权了，但我也终于摆脱了{n}苦难的诅咒。"
+
+[scene56Strings.present.txt:49] <对话>
+[原文] "Finally, though I am imprisoned,{n}I feel that I am free for the first time."
+[译文] "如今身陷囹圄，{n}我却平生第一次感到自由。"
+
+[scene56Strings.present.txt:51] <对话>
+[原文] "{c099}(He does seem to have changed a{n}little. Maybe Strings isn't really our{n}enemy after all...)"
+[译文] "{c099}（他看起来确实变了{n}不少。也许高旋草终究不是{n}我们的敌人……）"
+
+[scene56Strings.present.txt:53] <对话>
+[原文] "But I have rambled on too long{n}already about myself."
+[译文] "不过关于我自己，{n}我已经扯得太远了。"
+
+[scene56Strings.present.txt:54] <对话>
+[原文] "The secret of being a bore{n}is to tell everything, Voltaire{n}once said."
+[译文] "伏尔泰说过，{n}让人无聊的秘诀{n}就是把一切都和盘托出。"
+
+[scene56Strings.present.txt:61] <对话>
+[原文] "Such a brilliant and accomplished{n}young man, and he's my own son. I{n}could not possibly be"
+[译文] "这么聪明又有出息的{n}年轻人，还是我的亲生儿子。我{n}实在不可能"
+
+[scene56Strings.present.txt:62] <对话>
+[原文] "more proud of him."
+[译文] "比现在更为他骄傲了。"
+
+[scene56Strings.present.txt:63] <对话>
+[原文] "I realize now that he may not{n}know that. But maybe he doesn't{n}need to know."
+[译文] "我现在才意识到，他或许{n}并不知道这一点。不过，也许他根本{n}不需要知道。"
+
+[scene56Strings.present.txt:64] <对话>
+[原文] "At any rate, his truly remarkable{n}property is his insatiable curiosity."
+[译文] "不管怎么说，他最引人注目的{n}地方，就是那股永无止境的好奇心。"
+
+[scene56Strings.present.txt:65] <对话>
+[原文] "Just about anything may take{n}his interest, whether or not it is truly{n}worthy of his attention."
+[译文] "几乎什么事都能勾起{n}他的兴趣，也不管那到底{n}值不值得关注。"
+
+[scene56Strings.present.txt:66] <对话>
+[原文] "No matter whether it is eighteenth{n}century mathematics, or intellectual{n}property law, or"
+[译文] "不管是18世纪的{n}数学，还是知识{n}产权法，还是"
+
+[scene56Strings.present.txt:67] <对话>
+[原文] "the sexuality of insects,"
+[译文] "昆虫的繁殖，"
+
+[scene56Strings.present.txt:68] <对话>
+[原文] "or merely the newest video game, he{n}will take to them all with equal fervor.{n}In his mind, it seems, learning and"
+[译文] "还是最新款的电子游戏，他{n}都一视同仁，投入同样的热情。{n}在他看来，学习和"
+
+[scene56Strings.present.txt:69] <对话>
+[原文] "having fun are one and the same,{n}a property that is as beneficial as it is{n}remarkable. Education,"
+[译文] "娱乐根本就是一回事。{n}这既是优点，{n}也让人叹服。教育，"
+
+[scene56Strings.present.txt:70] <对话>
+[原文] "Socrates once said, is the{n}kindling of a flame, not{n}the filling of a vessel.
+[译文] "正如苏格拉底所言，{n}是点燃火焰，{n}而非填充容器。
+
+[scene56Strings.present.txt:73] <对话>
+[原文] "{c099}(I wish I could say the same of{n}myself... but I can't.)"
+[译文] "{c099}（我要是也能这么评价{n}自己就好了……可惜不能。）"
+
+[scene56Strings.present.txt:75] <对话>
+[原文] "Then again, his learning can{n}sometimes become so excessive{n}as to be troublesome."
+[译文] "不过话说回来，他钻研起来有时{n}也会过了头，反倒{n}成了麻烦。"
+
+[scene56Strings.present.txt:76] <对话>
+[原文] "He's often so busy enjoying himself{n}with these intellectual pursuits that{n}he neglects the"
+[译文] "他常常一头扎进这些智力游戏{n}的乐趣里，把"
+
+[scene56Strings.present.txt:77] <对话>
+[原文] "social aspects of his life."
+[译文] "自己的社交生活抛在脑后。"
+
+[scene56Strings.present.txt:79] <对话>
+[原文] "To be rather frank, this worries{n}me on occasion. Neither abstinence{n}nor excess ever renders man happy,"
+[译文] "说实话，我有时真替他担心。{n}伏尔泰说过：{n}“节欲也好，纵欲也罢，都换不来幸福。”"
+
+[scene56Strings.present.txt:80] <对话>
+[原文] "Voltaire once said. Attending parties,{n}seducing women, these activities are{n}necessary to lead a"
+[译文] "参加派对、结交女伴，{n}这些活动对过上"
+
+[scene56Strings.present.txt:81] <对话>
+[原文] "happy and successful life."
+[译文] "幸福成功的人生来说，必不可少。"
+
+[scene56Strings.present.txt:82] <对话>
+[原文] "But he has such low self-esteem,{n}it pains me to say. He's shy and{n}awkward, and even when he's"
+[译文] "可遗憾的是，{n}他自尊心太低了。{n}又害羞又笨拙，就算他自己"
+
+[scene56Strings.present.txt:83] <对话>
+[原文] "comfortable with himself, others{n}are surprised by his eccentricity."
+[译文] "觉得自在了，旁人也会{n}被他的古怪吓一跳。"
+
+[scene56Strings.present.txt:85] <对话>
+[原文] "{c099}(Don't you also put people off with{n}your eccentricity? If I spend too{n}much longer with this guy,"
+[译文] "{c099}（你自己不也因为古怪{n}而让人避之不及吗？要是我跟{n}这家伙待的时间再长一点，）"
+
+[scene56Strings.present.txt:86] <对话>
+[原文] "{c099}(I'll find myself quoting famous{n}people and speaking Latin in{n}everyday conversation.)"
+[译文] "{c099}（再跟他待下去，我迟早也会{n}满嘴名言、张口就是拉丁语。）"
+
+[scene56Strings.present.txt:88] <对话>
+[原文] "I want society to accept my son, but{n}he just doesn't seem to care whether{n}they do or not."
+[译文] "我希望社会能接纳我儿子，{n}可他好像压根不在乎{n}别人接不接纳他。"
+
+[scene56Strings.present.txt:89] <对话>
+[原文] "That's why I had to help him in that{n}regard, though I often think that I{n}ought to leave him be."
+[译文] "所以我才不得不在这一点上帮他，{n}尽管我常常觉得，{n}也许该随他去。"
+
+[scene56Strings.present.txt:90] <对话>
+[原文] "Now I can't help but think that he{n}might not have even wanted to be a{n}judge."
+[译文] "如今我不禁怀疑，{n}他可能根本就不想当{n}法官。"
+
+[scene56Strings.present.txt:91] <对话>
+[原文] "He seems to be missing a certain{n}concept of justice."
+[译文] "他好像缺了点什么——{n}缺了那种对正义的信念。"
+
+[scene56Strings.present.txt:92] <对话>
+[原文] "He enjoys a criminal case because he{n}views it as a puzzle to be solved, but{n}he doesn't seem"
+[译文] "他喜欢刑事案件，是因为{n}把它当成待解的谜题，可他似乎"
+
+[scene56Strings.present.txt:93] <对话>
+[原文] "to have a full grasp of the{n}human consequences of his{n}decisions."
+[译文] "从没真正明白，{n}自己的判决对当事人来说{n}到底意味着什么。"
+
+[scene56Strings.present.txt:94] <对话>
+[原文] "Four things belong to a judge:{n}to hear courteously, to answer{n}wisely, to consider soberly,"
+[译文] "苏格拉底说过，法官有四德：{n}耐心倾听，明智回应，{n}冷静思考，"
+
+[scene56Strings.present.txt:95] <对话>
+[原文] "and to decide impartially,{n}Socrates once said."
+[译文] "以及公正判决。"
+
+[scene56Strings.present.txt:97] <对话>
+[原文] "{c099}(Even though he keeps criticizing his{n}son, it's abundantly clear that he{n}loves him. Wait... {sfx/sfx general/sfx-realization.wav}abundantly?)"
+[译文] "{c099}（尽管他一直在批评自己的{n}儿子，但深爱着他这一点却显而易见。{n}等等……{sfx/sfx general/sfx-realization.wav}显而易见？）"
+
+[scene56Strings.present.txt:99] <对话>
+[原文] "{c099}(Shoot, I am starting to think{n}like him!)"
+[译文] "{c099}（糟了，我开始变得{n}像他一样思考了！）"
+
+[scene56Strings.present.txt:106] <对话>
+[原文] "What is the real significance{n}of this thing?"
+[译文] "这东西{n}到底有什么实际意义？"
+
+[scene56Strings.present.txt:108] <对话>
+[原文] "Oh, Gerald offered that to me. It's{n}a private joke between us, you see,{n}like the hedgehog in Montaigne."
+[译文] "哦，这是青晶送我的。你看，{n}这是我们俩之间的私房笑话，{n}就像蒙田的刺猬一样。"
+
+[scene56Strings.present.txt:109] <对话>
+[原文] "Think of it as a sort of common{n}ground between our schools of{n}thought that we can enjoy sharing."
+[译文] "你可以把它看作{n}我们两个思想流派之间的{n}某种共同点，我们乐在其中。"
+
+[scene56Strings.present.txt:110] <对话>
+[原文] "For example, Gerald and I love{n}to joke about the Battle of{n}Thermopylae..."
+[译文] "比如说，青晶和我{n}特别喜欢拿温泉关战役{n}开玩笑……"
+
+[scene56Strings.present.txt:111] <对话>
+[原文] (原版无对应行)
+[译文] "你明白我的意思吧，{n}王泥喜律师？"
+
+[scene56Strings.present.txt:113] <对话>
+[原文] "Oh, y-yes,{p20} of course. Just{n}like all fathers and sons..."
+[译文] "哦，是、是的，{p20}当然。{n}就像所有的父子一样……"
+
+[scene56Strings.present.txt:120] <对话>
+[原文] "Justice Strings, I was wondering{n}if you could tell us how this phone{n}really works."
+[译文] "高旋草法官，我想知道{n}您能不能告诉我们，这部手机{n}到底是怎么运作的。"
+
+[scene56Strings.present.txt:122] <对话>
+[原文] "Hm? I'm sorry, but I'm afraid{n}that is quite impermissible."
+[译文] "嗯？很抱歉，这恐怕{n}绝对不行。"
+
+[scene56Strings.present.txt:124] <对话>
+[原文] "{sfx/sfx general/sfx-realization.wav}What?{sfx/shock.ogg} Why?"
+[译文] "{sfx/sfx general/sfx-realization.wav}什么？{sfx/shock.ogg}为什么？"
+
+[scene56Strings.present.txt:126] <对话>
+[原文] "The most logical reason is that{n}the contacts and messages stored{n}on this phone must not be"
+[译文] "最合理的理由是，{n}这部手机里存的联系人和信息{n}绝不能"
+
+[scene56Strings.present.txt:127] <对话>
+[原文] "revealed to the public."
+[译文] "向公众泄露。"
+
+[scene56Strings.present.txt:128] <对话>
+[原文] "They contain information that is{n}irrelevant to the trial, but the{n}publication of which could"
+[译文] "里面含有与本案{n}无关的信息，可一旦公开，{n}就可能"
+
+[scene56Strings.present.txt:129] <对话>
+[原文] "jeopardize the interests of{n}the state."
+[译文] "损害国家利益。"
+
+[scene56Strings.present.txt:131] <对话>
+[原文] "We have no interest in that{n}information. Even if we had it,{n}we would keep it"
+[译文] "我们对那些信息{n}没兴趣。就算看到了，{n}也"
+
+[scene56Strings.present.txt:132] <对话>
+[原文] "completely confidential."
+[译文] "绝对保密。"
+
+[scene56Strings.present.txt:134] <对话>
+[原文] "Yes, the police told me the same{n}thing, thinking they could make some{n}kind of deal. But of course"
+[译文] "是啊，警察也这么跟我说，{n}以为能谈成什么交易。{n}可当然了"
+
+[scene56Strings.present.txt:135] <对话>
+[原文] "I did not trust them."
+[译文] "我不信他们。"
+
+[scene56Strings.present.txt:136] <对话>
+[原文] "I have too many enemies in law{n}enforcement who would be all too{n}willing to use"
+[译文] "我在执法部门仇家太多，{n}他们巴不得拿"
+
+[scene56Strings.present.txt:137] <对话>
+[原文] "this information against me."
+[译文] "这些信息来对付我。"
+
+[scene56Strings.present.txt:139] <对话>
+[原文] "But we're not with the police!"
+[译文] "可我们又不是警察！"
+
+[scene56Strings.present.txt:141] <对话>
+[原文] "But you could profit from selling that{n}information, or perhaps share it{n}with the police in exchange for"
+[译文] "但你们可以靠出售这些信息获利，{n}或者和警方共享，换取"
+
+[scene56Strings.present.txt:142] <对话>
+[原文] "information about the case."
+[译文] "案件相关的情报。"
+
+[scene56Strings.present.txt:143] <对话>
+[原文] "No, I'm sorry, but I cannot{n}tell you."
+[译文] "不行，很抱歉，我不能{n}告诉你们。"
+
+[scene56Strings.present.txt:151] <对话>
+[原文] "Mr. Chief Justice! What do you{n}know about this evidence?
+[译文] "审判长！关于这份证据，{n}您知道些什么？
+
+[scene56Strings.present.txt:153] <对话>
+[原文] "Well, as for me, all I know{n}is that I know nothing...{n}Socrates once said."
+[译文] "至于我嘛，苏格拉底有句话：{n}“我唯一知道的，{n}就是我一无所知……”"
+
+[scene56Strings.present.txt:155] <对话>
+[原文] "{c099}(Yeah, and maybe he wouldn't{n}have been sentenced to death{n}if he hadn't been so clueless.)"
+[译文] "{c099}（是啊，他要不是那么“一无所知”，{n}说不定就不会被判死刑了。）"

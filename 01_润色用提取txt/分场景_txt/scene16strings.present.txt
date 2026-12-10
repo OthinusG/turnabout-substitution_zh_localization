@@ -1,0 +1,15 @@
+================================================================================
+# 文件：scene16strings.present.txt（中英对照，共 3 条）
+================================================================================
+
+[scene16strings.present.txt:10] <对话>
+[原文] "Mr.Chief Justice! What do you{n}know about this evidence?
+[译文] "审判长！关于这份证据，{n}您知道些什么？
+
+[scene16strings.present.txt:12] <对话>
+[原文] "Well, as for me, all I know{n}is that I know nothing...{n}Socrates once said."
+[译文] "至于我嘛，苏格拉底有句话：{n}“我唯一知道的，{n}就是我一无所知……”"
+
+[scene16strings.present.txt:14] <对话>
+[原文] "{c099}(Yeah, and maybe he wouldn't{n}have been sentenced to death{n}if he hadn't been so clueless.)"
+[译文] "{c099}（是啊，他要不是那么“一无所知”，{n}说不定就不会被判死刑了。）"

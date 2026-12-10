@@ -1,0 +1,115 @@
+================================================================================
+# 文件：scene16strings.talk.txt（中英对照，共 28 条）
+================================================================================
+
+[scene16strings.talk.txt:6] <选项·无result同步原标签>
+[原文] li The judge
+[译文] li 术之审判长
+
+[scene16strings.talk.txt:7] <选项·无result同步原标签>
+[原文] li The prosecutor
+[译文] li 关于检察官
+
+[scene16strings.talk.txt:13] <对话>
+[原文] "The Chambers case has been{n}handed to a novice judge."
+[译文] "述之的案子已经{n}交给一位新手法官了。"
+
+[scene16strings.talk.txt:14] <对话>
+[原文] "Don't let appearances deceive you,{n}however. He is brilliant - one might{n}be tempted to call him a genius."
+[译文] "不过，别被外表骗了。{n}他才华横溢——甚至可以说{n}是个天才。"
+
+[scene16strings.talk.txt:15] <对话>
+[原文] "Driven by his libido sciendi, he{n}shall ascertain that the jurors{n}fully grasp the facts of the case"
+[译文] "凭着那股求知欲，{n}他一定会让陪审员们{n}把案情吃透，"
+
+[scene16strings.talk.txt:16] <对话>
+[原文] "before sending a man to prison.{n}...{p30}{ethinking}He rather reminds me of your{n}client, as a matter of fact."
+[译文] "再把犯人送进监狱。{n}……{p30}{ethinking}说起来，他倒让我想起了{n}你的委托人。"
+
+[scene16strings.talk.txt:21] <对话>
+[原文] "{c099}(Judge Chambers, a genius?)"
+[译文] "{c099}（述之审判长，是个天才？）"
+
+[scene16strings.talk.txt:23] <对话>
+[原文] "I see doubt in your eyes, Mr.Justice,{n}but what I speak is the truth."
+[译文] "王泥喜先生，我从你眼里看到了怀疑，{n}但我说的是事实。"
+
+[scene16strings.talk.txt:24] <对话>
+[原文] "Erstwhile sagacious, yet impetuous,{n}nowadays wise, yet forgetful,{n}Mr. Chambers would hardly"
+[译文] "述之先生从前睿智而冲动，{n}如今聪慧却健忘，{n}他几乎都快认不出镜中的自己了。"
+
+[scene16strings.talk.txt:25] <对话>
+[原文] "recognize his former self in{n}the mirror. All is flux, nothing{n}stays still, Heraclitus once said."
+[译文] "万物皆流，{n}无物常住，{n}赫拉克利特曾经这么说过。"
+
+[scene16strings.talk.txt:29] <对话>
+[原文] "...But you will not save him from{n}decay, Mr.Justice. Nor will you{n}save him from conviction."
+[译文] "……可你救不了他，{n}王泥喜先生。你也没法{n}让他免于定罪。"
+
+[scene16strings.talk.txt:30] <对话>
+[原文] "As I already said, this is one{n}case you are not going to win."
+[译文] "我说过了，这个案子{n}你赢不了。"
+
+[scene16strings.talk.txt:32] <对话>
+[原文] "{c099}(Thank you so much, Mr. Chief{n}Justice. Your negativity is{n}really helping me right now.)"
+[译文] "{c099}（真是太谢谢你了，首席法官先生。{n}你的消极态度现在可真是{n}帮了我大忙了。）"
+
+[scene16strings.talk.txt:40] <对话>
+[原文] "Your opponent in tomorrow's{n}trial will be Jessica Poole.{n}...Prosecuting legend."
+[译文] "明天庭审上你的对手{n}将是直秤 秀。{n}……检察界的传奇人物。"
+
+[scene16strings.talk.txt:41] <对话>
+[原文] "At 67, she has the universal wisdom{n}of a bicentennial oak, and the{n}passionate heart of an erupting"
+[译文] "她现年67岁，拥有两百岁橡树般的{n}普世智慧，以及一颗如喷发中火山般{n}热情的心。"
+
+[scene16strings.talk.txt:42] <对话>
+[原文] "volcano. Although she lived abroad{n}for many years, she is still{n}considered to be the best attorney"
+[译文] "虽然她旅居海外多年，{n}但她仍被认为是她那一代人中{n}最优秀的律师。"
+
+[scene16strings.talk.txt:43] <对话>
+[原文] "of her generation. One single{n}faux-pas will not only cost you a {n}guilty verdict, but it will also tarnish"
+[译文] "哪怕一个微小的失误，{n}不仅会让你输掉官司，{n}还会玷污你未来多年的名声。"
+
+[scene16strings.talk.txt:44] <对话>
+[原文] "your name for years to come.{n}However talented you might be, you{n}don't stand a chance against her."
+[译文] "无论你多么有才华，{n}在她面前都毫无胜算。"
+
+[scene16strings.talk.txt:45] <对话>
+[原文] "Humility is the foundation{n}of all the other virtues,{n}Saint Augustine once said."
+[译文] "谦逊是所有其他美德的基础，{n}圣奥古斯丁曾经这么说过。"
+
+[scene16strings.talk.txt:46] <对话>
+[原文] "...Which is why I strongly{n}advise you not to take this case."
+[译文] "……所以我强烈建议你{n}不要接这个案子。"
+
+[scene16strings.talk.txt:47] <对话>
+[原文] "You have nothing to win,{n}and everything to lose."
+[译文] "你不会赢得任何东西，{n}却会输掉一切。"
+
+[scene16strings.talk.txt:49] <对话>
+[原文] "He sure warned us, Apollo."
+[译文] "他确实警告过我们了，法介。"
+
+[scene16strings.talk.txt:51] <对话>
+[原文] "{c099}(Whatever. I'm still going for it.{n}I know Judge is innocent, after all.)"
+[译文] "{c099}（管他呢。我还是要放手一搏。{n}毕竟，我知道审判长是无辜的。）"
+
+[scene16strings.talk.txt:52] <对话>
+[原文] "{c099}(...Tomorrow's trial is going{n}to be sink or swim!)"
+[译文] "{c099}（……明天的庭审，{n}只能背水一战了！）"
+
+[scene16strings.talk.txt:61] <对话>
+[原文] "{sfx/Key.ogg}Well, I believe this is about{n}all the information we're{n}going to gather for today."
+[译文] "{sfx/Key.ogg}嗯，今天能查到的线索，{n}差不多也就这些了。"
+
+[scene16strings.talk.txt:63] <对话>
+[原文] "Yeah... there are still a lot of grey{n}areas, but at least we made some{n}progress in our investigation."
+[译文] "是啊……虽然还有不少谜团没解开，{n}但调查总算有点进展了。"
+
+[scene16strings.talk.txt:65] <对话>
+[原文] "{c099}(...To be honest, today has been{n}kind of a crazy day.)"
+[译文] "{c099}（……说实话，今天真是{n}够乱的。）"
+
+[scene16strings.talk.txt:66] <对话>
+[原文] "{c099}(Tomorrow is my only chance to{n}show them what I'm really made of!)"
+[译文] "{c099}（明天是我唯一的机会，{n}一定要让他们看看我的真本事！）"

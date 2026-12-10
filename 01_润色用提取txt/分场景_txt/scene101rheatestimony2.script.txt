@@ -1,0 +1,731 @@
+================================================================================
+# 文件：scene101rheatestimony2.script.txt（中英对照，共 182 条）
+================================================================================
+
+[scene101rheatestimony2.script.txt:15] <对话>
+[原文] "{n}{c900}{center}-- The Fatal Moment --"
+[译文] "{n}{c900}{center}—— 致命的一瞬间 ——"
+
+[scene101rheatestimony2.script.txt:19] <对话>
+[原文] "Erlenmeyer seemed to have{n}trouble starting the car."
+[译文] "罪幸似乎{n}很难把车发动起来。"
+
+[scene101rheatestimony2.script.txt:20] <对话>
+[原文] "The body wasn't perfectly aligned{n}with the car, so he turned a{n}little to the right as he backed up."
+[译文] "尸体和车并没有完全{n}对齐，所以他倒车时{n}稍微往右打了一点方向。"
+
+[scene101rheatestimony2.script.txt:21] <对话>
+[原文] "Backing up was also hard for him.{n}He kept looking behind him outside{n}the window to see what was going on."
+[译文] "对他来说倒车也很吃力。{n}他一直把头探出车窗，{n}看着后面的情况。"
+
+[scene101rheatestimony2.script.txt:22] <对话>
+[原文] "He backed up enough, stopped{n}for a moment, and then went{n}forward."
+[译文] "他倒够了距离，停顿了{n}一下，然后就{n}向前冲了过去。"
+
+[scene101rheatestimony2.script.txt:23] <对话>
+[原文] "{witness}{esad}Then he did it again.{p20}{n}And {s}again.{p20}{n}{delay2}At least four times..."
+[译文] "{esad}接着他又来了一遍。{p20}{n}又{s}一遍。{p20}{n}{delay2}至少来回轧了四次……"
+
+[scene101rheatestimony2.script.txt:24] <对话>
+[原文] "{witness}{esad}And he was screaming, a scream of{n}pain and victory... {emad}I'll never{n}forgive that animal for what he did!"
+[译文] "{esad}他还在尖叫，那声音里{n}混杂着痛苦与狂喜……{emad}我永远不会{n}原谅那个畜生犯下的恶行！"
+
+[scene101rheatestimony2.script.txt:29] <对话>
+[原文] "Are you {sfx/Ding.ogg}{f}satisfied, Polly?{p30} Are you{n}really going to make me relive{n}this {f}{s 5 5}nightmare again and again?"
+[译文] "你{sfx/Ding.ogg}{f}满意了吗，法介？{p30}你当真非要{n}让我一遍又一遍地{n}重温这场{f}{s 5 5}噩梦吗？"
+
+[scene101rheatestimony2.script.txt:32] <对话>
+[原文] "I won't be satisfied until{n}I get the {f}truth, Rhea."
+[译文] "在查明{f}真相之前，{n}我是绝不会罢休的，安挞番。"
+
+[scene101rheatestimony2.script.txt:35] <对话>
+[原文] "Until you get the real truth,{n}or the {sfx/Key.ogg}{f}truth you want to hear?"
+[译文] "到底是查明真正的真相，{n}还是{sfx/Key.ogg}{f}查出你一心想听的“真相”？"
+
+[scene101rheatestimony2.script.txt:38] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Please, stop this needless{n}bickering!{p30} Mr. Justice,{n}finding the truth is fine,"
+[译文] "{sfx/Smack.ogg}{s 10 10}请二位立刻停止无谓的{n}争执！{p30}王泥喜律师，{n}探寻真相固然可嘉，"
+
+[scene101rheatestimony2.script.txt:39] <对话>
+[原文] "but harassing the witness{n}is not.{p20} If you badger her,{n}I will {sfx/Ding.ogg}{c900}penalize you severely{c}."
+[译文] "但无理纠缠证人{n}绝不可取。{p20}如果你继续咄咄逼人，{n}我将对你{sfx/Ding.ogg}{c900}处以严厉惩罚{c}。"
+
+[scene101rheatestimony2.script.txt:41] <对话>
+[原文] "Now then, you may begin{n}your cross-examination."
+[译文] "那么，你可以开始{n}你的寻问了。"
+
+[scene101rheatestimony2.script.txt:52] <对话>
+[原文] "{n}{c900}{center}-- The Fatal Moment --"
+[译文] "{n}{c900}{center}—— 致命的一瞬间 ——"
+
+[scene101rheatestimony2.script.txt:62] <对话>
+[原文] "Erlenmeyer seemed to have{n}trouble starting the car."
+[译文] "罪幸似乎{n}很难把车发动起来。"
+
+[scene101rheatestimony2.script.txt:67] <对话>
+[原文] "The body wasn't perfectly aligned{n}with the car, so he turned a{n}little to the right as he backed up."
+[译文] "尸体和车并没有完全{n}对齐，所以他倒车时{n}稍微往右打了一点方向。"
+
+[scene101rheatestimony2.script.txt:72] <对话>
+[原文] "Backing up was also hard for him.{n}He kept looking behind him outside{n}the window to see what was going on."
+[译文] "对他来说倒车也很吃力。{n}他一直把头探出车窗，{n}看着后面的情况。"
+
+[scene101rheatestimony2.script.txt:77] <对话>
+[原文] "He backed up enough, stopped{n}for a moment, and then went{n}forward."
+[译文] "他倒够了距离，停顿了{n}一下，然后就{n}向前冲了过去。"
+
+[scene101rheatestimony2.script.txt:82] <对话>
+[原文] "Then he did it again.{p20}{n}And {s}again.{p20}{n}{delay2}At least four times..."
+[译文] "接着他又来了一遍。{p20}{n}又{s}一遍。{p20}{n}{delay2}至少来回轧了四次……"
+
+[scene101rheatestimony2.script.txt:87] <对话>
+[原文] "And he was screaming, a scream of{n}pain and victory... {emad}I'll never{n}forgive that animal for what he did!"
+[译文] "他还在尖叫，那声音里{n}混杂着痛苦与狂喜……{emad}我永远不会{n}原谅那个畜生犯下的恶行！"
+
+[scene101rheatestimony2.script.txt:98] <对话>
+[原文] "Why do you suppose that is?"
+[译文] "你觉得为什么会这样？"
+
+[scene101rheatestimony2.script.txt:101] <对话>
+[原文] "Well, I was kind of far away...{p30}{n}I suppose the cold and his anxiety{n}just made it more difficult."
+[译文] "嗯，我当时离得有点远……{p30}{n}我猜是天寒地冻加上他心里慌乱，{n}所以开起来就更吃力了吧。"
+
+[scene101rheatestimony2.script.txt:102] <对话>
+[原文] "And it wasn't really the{n}newest model."
+[译文] "而且那辆车本来也不是什么{n}新款式。"
+
+[scene101rheatestimony2.script.txt:105] <对话>
+[原文] "That car was an old wreck...{p30}{n}Judge was never too good at{n}getting up to date."
+[译文] "那辆车根本就是个老古董……{p30}{n}审判长他老人家一向{n}不太跟得上时代。"
+
+[scene101rheatestimony2.script.txt:108] <对话>
+[原文] "Yes, everyone would have{n}difficulty starting the car{n}under those conditions."
+[译文] "确实，那种境况下换作任何人，{n}发动车子{n}恐怕都会很费劲。"
+
+[scene101rheatestimony2.script.txt:109] <对话>
+[原文] "Mr. Justice, if you have anything{n}to say, say it now.{p20} Is there a{n}problem with the statement the"
+[译文] "王泥喜律师，你若有什么想说的，{n}现在就请直说。{p20}对于证人刚才的补充证言，"
+
+[scene101rheatestimony2.script.txt:110] <对话>
+[原文] "witness just made?"
+[译文] "可有任何异议？"
+
+[scene101rheatestimony2.script.txt:114] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:115] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:122] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:125] <对话>
+[原文] "Very well. {p20}Please continue,{n}witness."
+[译文] "很好。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:132] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}Yes, I do! Those are {f}{s 10 10}no reasons{n}for Erlenmeyer to have difficulty{n}starting the car!"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}当然有！那些{f}{s 10 10}根本不足以{n}让罪幸发动不了{n}汽车！"
+
+[scene101rheatestimony2.script.txt:135] <对话>
+[原文] "{delay2}...Yes, they are."
+[译文] "{delay2}……不，足够了。"
+
+[scene101rheatestimony2.script.txt:141] <对话>
+[原文] "{p5}...O-{p15}{sfx/oops.wav}{f}Oh.{p20} Oops..."
+[译文] "{p5}……哦——{p15}{sfx/oops.wav}{f}哦。{p20}呃……"
+
+[scene101rheatestimony2.script.txt:143] <对话>
+[原文] "Oops is right.{p20} Please continue,{n}witness."
+[译文] "确实是“呃”了。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:153] <对话>
+[原文] "If he moved the body anyway,{n}{s 8 8}why didn't he move it so it{n}was aligned?"
+[译文] "既然他都挪过尸体了，{n}{s 8 8}为什么不干脆把它{n}摆正对齐呢？"
+
+[scene101rheatestimony2.script.txt:156] <对话>
+[原文] "{sfx/Smack.ogg}{s}I don't know! Ask him, not me.{p20}{n}{enormal}Of course it was dark and he{n}was under a lot of stress, so"
+[译文] "{sfx/Smack.ogg}{s}我哪知道！你去问他，别问我。{p20}{n}{enormal}当然了，当时天那么黑，{n}他又压力山大，所以"
+
+[scene101rheatestimony2.script.txt:157] <对话>
+[原文] "he could have just misjudged{n}the angle."
+[译文] "他可能只是没摆准{n}角度而已。"
+
+[scene101rheatestimony2.script.txt:160] <对话>
+[原文] "That is indeed possible.{p20} Mr.{n}Justice, if you have anything{n}to say, say it now.{p20} Is there"
+[译文] "确实有这种可能。{p20}王泥喜{n}律师，你要是有话想说，{n}现在就请讲。{p20}关于证人"
+
+[scene101rheatestimony2.script.txt:161] <对话>
+[原文] "a problem with the statement{n}the witness just made?"
+[译文] "刚才的证言，{n}有什么问题吗？"
+
+[scene101rheatestimony2.script.txt:165] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:166] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:173] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:176] <对话>
+[原文] "Very well.{p20} Please continue,{n}witness."
+[译文] "很好。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:183] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}Even if it was dark, it {f}{s 10 10}still{n}shouldn't be difficult to{n}align a body with a car!"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}就算天黑，{f}{s 10 10}把尸体{n}和汽车对齐{n}也不该有多难吧！"
+
+[scene101rheatestimony2.script.txt:186] <对话>
+[原文] "Well it apparently was.{p20} You {sfx/Smack.ogg}{s 8 8}can't{n}use rational logic to try and{n}understand the actions of someone"
+[译文] "但事实显然就是很难。{p20}你{sfx/Smack.ogg}{s 8 8}不能{n}用正常的逻辑去试图{n}理解一个像"
+
+[scene101rheatestimony2.script.txt:187] <对话>
+[原文] "like Erlenmeyer!{p20} Besides, {sfx/Ding.ogg}{f}what{n}does this have to do with{n}anything?{p20} {f}How would the fact"
+[译文] "罪幸那种人的行为！{p20}再说，{sfx/Ding.ogg}{f}这{n}跟案子又有什么关系？{p20}{f}就算"
+
+[scene101rheatestimony2.script.txt:188] <对话>
+[原文] "that the body wasn't aligned{n}prove I'm the murderer?"
+[译文] "尸体没对齐，{n}这又能证明我就是凶手吗？"
+
+[scene101rheatestimony2.script.txt:191] <对话>
+[原文] "Uh...{p30} I {sfx/oops.wav}{f}hadn't thought{n}that far ahead yet..."
+[译文] "呃……{p30}我{sfx/oops.wav}{f}还没{n}想到那么远……"
+
+[scene101rheatestimony2.script.txt:194] <对话>
+[原文] "Please think before you speak so{n}that you don't waste the court's{n}time, Mr. Justice."
+[译文] "王泥喜律师，发言前请先想清楚，{n}别浪费法庭的{n}时间。"
+
+[scene101rheatestimony2.script.txt:198] <对话>
+[原文] "Please continue, witness."
+[译文] "证人，请继续。"
+
+[scene101rheatestimony2.script.txt:208] <对话>
+[原文] "{f}Why did he look outside instead{n}of at the rear-view mirror?"
+[译文] "{f}他为什么不看后视镜，{n}偏要往外看？"
+
+[scene101rheatestimony2.script.txt:211] <对话>
+[原文] "It was {sfx/Ding.ogg}{f}broken, remember?"
+[译文] "{sfx/Ding.ogg}{f}后视镜坏了，你忘了？"
+
+[scene101rheatestimony2.script.txt:214] <对话>
+[原文] "...{p30}{sfx/oops.wav}{f}Oh yeah. {p20}Sorry."
+[译文] "……{p30}{sfx/oops.wav}{f}哦，对哦。{p20}抱歉。"
+
+[scene101rheatestimony2.script.txt:217] <对话>
+[原文] "If that's that, let's move on.{p20}{n}Unless Mr. Justice believes{n}there is something wrong with"
+[译文] "没问题的话，我们就继续吧。{p20}{n}除非王泥喜律师认为"
+
+[scene101rheatestimony2.script.txt:218] <对话>
+[原文] "the witness' statement...?"
+[译文] "证人的证言还有什么问题……？"
+
+[scene101rheatestimony2.script.txt:222] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:223] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:230] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:233] <对话>
+[原文] "Very well.{p20} Please continue,{n}witness."
+[译文] "很好。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:244] <对话>
+[原文] "{sfx/Ding.ogg}'{c900}A moment{c}'?"
+[译文] "{sfx/Ding.ogg}“{c900}一会儿{c}”？"
+
+[scene101rheatestimony2.script.txt:247] <对话>
+[原文] "A few seconds.{p20} He probably{n}realized Judge might still{n}be alive."
+[译文] "就是几秒钟的事。{p20}他大概是{n}意识到审判长可能还{n}活着。"
+
+[scene101rheatestimony2.script.txt:250] <对话>
+[原文] "Not exactly the most {sfx/Key.ogg}{f}shrewd{n}and meticulous killer..."
+[译文] "看来他也不是个{sfx/Key.ogg}{f}精明{n}又细致的杀手嘛……"
+
+[scene101rheatestimony2.script.txt:252] <对话>
+[原文] "I guess even the {f}best have{n}off-days...{p30} Thank God..."
+[译文] "我猜再{f}厉害的人也{n}有失手的时候……{p30}谢天谢地……"
+
+[scene101rheatestimony2.script.txt:255] <对话>
+[原文] "Yes, and let's continue.{p20} Unless{n}Mr. Justice believes there is{n}something wrong with"
+[译文] "是的，我们继续吧。{p20}除非{n}王泥喜律师认为"
+
+[scene101rheatestimony2.script.txt:256] <对话>
+[原文] "the witness' statement...?"
+[译文] "证人的证言还有什么问题……？"
+
+[scene101rheatestimony2.script.txt:260] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:261] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:268] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:271] <对话>
+[原文] "Very well.{p20} Please continue,{n}witness."
+[译文] "很好。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:278] <对话>
+[原文] "{sfx/Ding.ogg}{f}Why didn't Erlenmeyer just{n}check Chambers' pulse, or{n}even if he was breathing?"
+[译文] "{sfx/Ding.ogg}{f}为什么罪幸不直接{n}去探述之审判长的脉搏，{n}或者看看他还有没有气？"
+
+[scene101rheatestimony2.script.txt:280] <对话>
+[原文] "Because he was panicked, and the{n}last person you'd expect to have{n}rational thoughts like that."
+[译文] "因为他当时慌了神，你压根儿{n}就不该指望他{n}还能保持理智。"
+
+[scene101rheatestimony2.script.txt:282] <对话>
+[原文] "Although those arguments would{n}work for a regular person at a{n}normal time, I do not think"
+[译文] "这些说法，放在一个正常人身上{n}倒也说得通，{n}可我认为——"
+
+[scene101rheatestimony2.script.txt:283] <对话>
+[原文] "they apply to a psychotic serial{n}killer under tons of stress."
+[译文] "它们套不到一个{n}精神失常、压力山大的连环杀手头上。"
+
+[scene101rheatestimony2.script.txt:287] <对话>
+[原文] "Please continue, witness."
+[译文] "证人，请继续。"
+
+[scene101rheatestimony2.script.txt:297] <对话>
+[原文] "Isn't four times a bit{delay2}...{n}{delay1}{f}excessive?"
+[译文] "连碾四次，是不是有点{delay2}……{n}{delay1}{f}太过了？"
+
+[scene101rheatestimony2.script.txt:301] <对话>
+[原文] "What can I say?{p20} We're dealing with{n}a complete {s 8 8}animal here...{p20} Maybe he{n}was {f}angry at Judge that he would"
+[译文] "我能说什么呢？{p20}咱们面对的{n}可是个彻头彻尾的{s 8 8}畜生……{p20}也许他是恨审判长{n}害他{f}暴露了，"
+
+[scene101rheatestimony2.script.txt:302] <对话>
+[原文] "cause him to get caught, or was{n}releasing all his {s 8 8}anger from being{n}locked up in prison.{p20} I can only"
+[译文] "又或者是在发泄{n}蹲监狱攒下的{s 8 8}一肚子火。{p20}我只能"
+
+[scene101rheatestimony2.script.txt:303] <对话>
+[原文] "tell you Erlenmeyer's actions,{n}not his reasons."
+[译文] "告诉你罪幸干了什么，{n}至于他为什么这么干，我可答不上来。"
+
+[scene101rheatestimony2.script.txt:306] <对话>
+[原文] "Yes, that is true.{p20} Mr. Justice, if{n}you have anything to say, say it{n}now.{p20} Is there a problem with the"
+[译文] "嗯，确实如此。{p20}王泥喜律师，{n}你要是有话想说，现在{n}请讲。{p20}关于证人刚才的证言——"
+
+[scene101rheatestimony2.script.txt:307] <对话>
+[原文] "statement the witness just made?"
+[译文] "可有任何异议？"
+
+[scene101rheatestimony2.script.txt:311] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:312] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:319] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:322] <对话>
+[原文] "Very well.{p20} Please continue,{n}witness."
+[译文] "很好。{p20}证人，{n}请继续。"
+
+[scene101rheatestimony2.script.txt:329] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}{s 8 8}Running over Chambers four times{n}doesn't make sense!{p30} Even he knew{n}the police were on their way,"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}{s 8 8}开车碾了述之四次，{n}这根本说不通！{p30}连他也该知道{n}警察已经在路上了，"
+
+[scene101rheatestimony2.script.txt:330] <对话>
+[原文] "so {sfx/Shing.ogg}{f}{s 10 10}why not try to get out of{n}there as quickly as possible?"
+[译文] "那 {sfx/Shing.ogg}{f}{s 10 10}为什么不赶紧{n}逃离现场呢？"
+
+[scene101rheatestimony2.script.txt:333] <对话>
+[原文] "He wasn't {sfx/Smack.ogg}{s 19 19}thinking straight,{n}Apollo!{p30} Can't you get that{n}through {s 10 10}your thick skull?"
+[译文] "他当时{sfx/Smack.ogg}{s 19 19}脑子不清醒，{n}法介！{p30}你那榆木脑袋{n}就想不明白{s 10 10}这点吗？"
+
+[scene101rheatestimony2.script.txt:335] <对话>
+[原文] "{c089}(Well, he couldn't be {f}that stupid{n}if he supposedly got away with a{n}{s 8 8}dozen murders before!)"
+[译文] "{c089}（嗯，他要是真背着{n}十几条人命还能一直逍遥法外，{n}那绝不可能{f}蠢到这种地步！）"
+
+[scene101rheatestimony2.script.txt:337] <对话>
+[原文] "If he was concerned with getting{n}away, I doubt he would have run{n}over Chambers with the car at all."
+[译文] "要是他一心只想着跑，{n}我看他压根儿就不会{n}开车去碾述之。"
+
+[scene101rheatestimony2.script.txt:341] <对话>
+[原文] "Anyway, please continue,{n}witness."
+[译文] "总之，请继续吧，{n}证人。"
+
+[scene101rheatestimony2.script.txt:351] <对话>
+[原文] "And yet a little while ago, you{n}were {sfx/Ding.ogg}{f}standing next to me,{n}trying to get him acquitted."
+[译文] "可就在刚才，你还{n}{sfx/Ding.ogg}{f}站在我这边，{n}想让他无罪释放呢。"
+
+[scene101rheatestimony2.script.txt:354] <对话>
+[原文] "The truth is I never wanted to{n}defend Erlenmeyer...{p30} {esad}I just{n}{sfx/Key.ogg}{f}{s 8 8}didn't want to lose you, Polly!"
+[译文] "实话告诉你，我从没想过要{n}替罪幸辩护……{p30} {esad}我只是{n}{sfx/Key.ogg}{f}{s 8 8}不想失去你，法介！"
+
+[scene101rheatestimony2.script.txt:356] <对话>
+[原文] "{eheadshakes-nobrac}{p11}{enormal-nobrac}So your relationship with me,{n}which has lasted for a few days,{n}is {f}{s 10 10}more important to you than"
+[译文] "{eheadshakes-nobrac}{p11}{enormal-nobrac}这么说，这几天你和我之间的交情，{n}对你来说比……{n}{f}{s 10 10}还重要？"
+
+[scene101rheatestimony2.script.txt:357] <对话>
+[原文] "putting away the murderer of{n}your brother and one of your{n}close friends?"
+[译文] "比把杀害你哥哥和你一位{n}挚友的凶手{n}绳之以法还重要？"
+
+[scene101rheatestimony2.script.txt:360] <对话>
+[原文] "{sfx/Bwaaah.ogg}{s 10 10}Of course not!{p30} I haven't told{n}you everything yet. {enormal}Testifying{n}against Erlenmeyer..."
+[译文] "{sfx/Bwaaah.ogg}{s 10 10}当然不是！{p30}我还没把{n}所有事都告诉你呢。{enormal}出庭指证{n}罪幸……"
+
+[scene101rheatestimony2.script.txt:361] <对话>
+[原文] "was my {sfx/Ding.ogg}{c900}plan all along{c}!{p20} But I{n}waited until you called me to{n}testify. {esad}I didn't want it"
+[译文] "这本来就一直是我的{sfx/Ding.ogg}{c900}计划{c}！{p20}但我{n}一直等到你传唤我出庭{n}作证。{esad}我不希望"
+
+[scene101rheatestimony2.script.txt:362] <对话>
+[原文] "to look like I wanted you to lose{n}the trial, or else you would have{n}gotten mad at me.{p30} {emad}Of course,"
+[译文] "看起来像是我巴不得你输掉{n}这场审判，不然你肯定会{n}生我的气。{p30}{emad}当然了，"
+
+[scene101rheatestimony2.script.txt:363] <对话>
+[原文] "I {f}never thought you'd interpret{n}the gum as a sign that I was{n}{sfx/Smack.ogg}{s}the {c900}killer{c}!"
+[译文] "我{f}从没想过你会把那块口香糖{n}当成我是{n}{sfx/Smack.ogg}{s}{c900}凶手{c}的证据！"
+
+[scene101rheatestimony2.script.txt:366] <对话>
+[原文] "Empty threats and cheap{n}intimidation tricks won't{n}work, Antennas."
+[译文] "空口威胁、耍些廉价的{n}吓唬人的把戏，是没用的，{n}天线头。"
+
+[scene101rheatestimony2.script.txt:367] <对话>
+[原文] "Either attack her with{n}tangible evidence, or {f}give up."
+[译文] "要么拿实打实的证据{n}来攻她，要么就{f}趁早放弃。"
+
+[scene101rheatestimony2.script.txt:370] <对话>
+[原文] "Exactly, Mr. Justice.{p30} {enormal}If you have{n}something to say about Ms. Wits'{n}statement, please say it now."
+[译文] "没错，王泥喜律师。{p30}{enormal}如果你对{n}安挞番小姐的证词有什么异议，{n}请现在提出。"
+
+[scene101rheatestimony2.script.txt:374] <选项·无result同步原标签>
+[原文] li No problem
+[译文] li 没问题
+
+[scene101rheatestimony2.script.txt:375] <选项·无result同步原标签>
+[原文] li Yes, and a big one
+[译文] li 有，而且问题很大
+
+[scene101rheatestimony2.script.txt:382] <对话>
+[原文] "...{p30}{f}No, Your Honor."
+[译文] "……{p30}{f}没有，审判长。"
+
+[scene101rheatestimony2.script.txt:385] <对话>
+[原文] "Very well. Please continue,{n}witness."
+[译文] "很好。请继续，{n}证人。"
+
+[scene101rheatestimony2.script.txt:392] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}So you mean you {sfx/Key.ogg}{f}{c900}planted{c} the gum?{n}Because a moment ago you reasoned{n}it fell out of your pocket"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}所以你的意思是，那块口香糖是你{sfx/Key.ogg}{f}{c900}故意放{c}的？{n}可你刚才还推断说，{n}那是从你口袋里掉出来的"
+
+[scene101rheatestimony2.script.txt:393] <对话>
+[原文] "while you were unconscious."
+[译文] "就在你昏迷的时候。"
+
+[scene101rheatestimony2.script.txt:396] <对话>
+[原文] "{delay2}...{sfx/Ding.ogg}{f}!"
+[译文] "{delay2}……{sfx/Ding.ogg}{f}！"
+
+[scene101rheatestimony2.script.txt:398] <对话>
+[原文] "Face it:{p20} you didn't plant{n}anything.{p30} {econfident}You messed up,{n}plain and simple, and now"
+[译文] "承认吧：{p20}你根本什么都没{n}放。{p30}{econfident}你搞砸了，{n}就这么简单，现在"
+
+[scene101rheatestimony2.script.txt:399] <对话>
+[原文] "you're {f}trapped."
+[译文] "你{f}已经无路可逃了。"
+
+[scene101rheatestimony2.script.txt:401] <对话>
+[原文] "{delay2}N-{p15}{s 5 5}No, I...{p30} {delay1}While I was hiding{n}behind the tombstone, I saw the{n}gum..."
+[译文] "{delay2}不—{p15}{s 5 5}不是的，我……{p30}{delay1}我躲在{n}墓碑后面的时候，看到了那块{n}口香糖……"
+
+[scene101rheatestimony2.script.txt:402] <对话>
+[原文] "{enormal}And I {s 5 5}thought I could{n}use it like that!"
+[译文] "{enormal}然后我就{s 5 5}想，我可以{n}那样利用它！"
+
+[scene101rheatestimony2.script.txt:405] <对话>
+[原文] "Oh, {sfx/Smack.ogg}{s}come on!{p30} You're {s 8 8}making{n}this up on the spot!"
+[译文] "哦，{sfx/Smack.ogg}{s}得了吧！{p30}你这完全是{s 8 8}现场{n}瞎编的！"
+
+[scene101rheatestimony2.script.txt:408] <对话>
+[原文] "{s 10 10}Please, Mr. Justice! Unless you{n}have evidence that she is lying,{n}don't be so harsh!"
+[译文] "{s 10 10}王泥喜律师，请注意！除非你{n}有证据证明她在说谎，{n}否则请不要这么咄咄逼人！"
+
+[scene101rheatestimony2.script.txt:420] <对话>
+[原文] "{c089}(She's giving a lot of details...{p30}{n}But maybe, just maybe, I can use{n}that against her!)"
+[译文] "{c089}（她给出了很多细节……{p30}{n}但也许，只是也许，我可以利用{n}这一点来反击她！）"
+
+[scene101rheatestimony2.script.txt:432] <对话>
+[原文] "{defense}{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}There's a {f}{s 10 10}BIG{p5} problem with what{n}you just said, Rhea. You're right{n}in that the rear-view mirror is"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}你刚才说的话有个{f}{s 10 10}大{p5}问题，{n}安挞番。你说后视镜坏了，{n}这点没错"
+
+[scene101rheatestimony2.script.txt:433] <对话>
+[原文] "broken, but...{p30} {sfx/Key.ogg}{f}{c900}how could you know{n}that{c}?{p30} {enormal-nobrac}I initially investigated{n}the scene on my own, and the car"
+[译文] "是坏了，但是……{p30}{sfx/Key.ogg}{f}{c900}你怎么会知道{n}这件事{c}？{p30}{enormal-nobrac}我一开始是自己调查{n}现场的，那辆车"
+
+[scene101rheatestimony2.script.txt:434] <对话>
+[原文] "was {f}{s 8 8}gone by the time you joined{n}me!{p30} Given the fact that it was{n}so dark, and the color of"
+[译文] "在你加入我的时候已经{f}{s 8 8}不见了！{p30}{n}考虑到当时天那么黑，而且那辆车的颜色是白色的"
+
+[scene101rheatestimony2.script.txt:435] <对话>
+[原文] "Chambers' car, you had to be {f}very{n}close to the car or {f}inside it to{n}see that the mirror was broken."
+[译文] "要跟雪融为一体，{n}你必须离车{f}非常近，或者{f}待在车里，{n}才能看到后视镜坏了。"
+
+[scene101rheatestimony2.script.txt:436] <对话>
+[原文] "{defense}{econfident}{s 8 8}Get it now?{p30} By telling us about{n}the mirror, you revealed that{n} {sfx/Shing.ogg}{s 12 12}{f}{c900}you were driving the car{c} and"
+[译文] "{econfident}{s 8 8}明白了吗？{p30}你告诉我们后视镜的事，{n}就暴露了{n} {sfx/Shing.ogg}{s 12 12}{f}{c900}开车的人是你{c}，而且"
+
+[scene101rheatestimony2.script.txt:437] <对话>
+[原文] "murdered Chambers!"
+[译文] "是你谋杀了述之！"
+
+[scene101rheatestimony2.script.txt:440] <对话>
+[原文] "You're right that in order to see{n}the rear-view mirror was broken,{n}I needed to be next to or inside"
+[译文] "你说得对，要看到{n}后视镜坏了，{n}我确实得靠近车或者待在车里才行。"
+
+[scene101rheatestimony2.script.txt:441] <对话>
+[原文] "the car.{p30} But {sfx/Ding.ogg}{f}{s 8 8}why did it have to{n}be on the night of the murder?{p30} I{n}could've sworn you were there"
+[译文] "{p30} 但{sfx/Ding.ogg}{f}{s 8 8}为什么一定得{n}是在案发当晚呢？{p30} 我{n}敢肯定你当时也在场"
+
+[scene101rheatestimony2.script.txt:442] <对话>
+[原文] "when Judge said this..."
+[译文] "当审判长说这话的时候……"
+
+[scene101rheatestimony2.script.txt:446] <对话>
+[原文] "Rhea... is a friend of mine.{n}We met at the trial."
+[译文] "安挞番……是我的一个朋友。{n}我们是在法庭上认识的。"
+
+[scene101rheatestimony2.script.txt:447] <对话>
+[原文] "I had severe back pains at the time,{n}and she was kind enough to"
+[译文] "当时我背痛得很厉害，{n}她人很好，"
+
+[scene101rheatestimony2.script.txt:448] <对话>
+[原文] "give me a ride home{n}every evening."
+[译文] "每天晚上{n}都开车送我回家。"
+
+[scene101rheatestimony2.script.txt:462] <对话>
+[原文] "I knew about the rear-view mirror{n}from driving the car then.{p30} I saw{n}Erlenmeyer looking back through"
+[译文] "我就是那时候开车，才直到后视镜的事。{p30} 我看到{n}罪幸透过"
+
+[scene101rheatestimony2.script.txt:463] <对话>
+[原文] "the window, and inferred that{n}was the reason."
+[译文] "窗户往后看，就推断出{n}是这个原因。"
+
+[scene101rheatestimony2.script.txt:466] <对话>
+[原文] "But that was {sfx/Smack.ogg}{s 10 10}months ago!{p20} Would{n}Chambers really drive around{n}with a {s 10 10}broken rear-view mirror"
+[译文] "但那可是{sfx/Smack.ogg}{s 10 10}几个月前的事了！{p20} 术之{n}真的会开着一辆{n}后视镜{s 10 10}坏了的车"
+
+[scene101rheatestimony2.script.txt:467] <对话>
+[原文] "for months without getting it{n}fixed?"
+[译文] "好几个月都不去修吗？"
+
+[scene101rheatestimony2.script.txt:471] <对话>
+[原文] "There's {sfx/Ding.ogg}{f}no point in arguing over{n}this. There are plenty of people,{n}like Chambers' grandchildren,"
+[译文] "在这件事上争论{sfx/Ding.ogg}{f}没有意义。{n}有很多位，比如术之的{n}孙子孙女们，"
+
+[scene101rheatestimony2.script.txt:472] <对话>
+[原文] "who can testify about whether the{n}rear-view mirror was fixed. If we{n}find out it was..."
+[译文] "可以就后视镜是否修好了{n}作证。如果我们{n}发现它修好了……"
+
+[scene101rheatestimony2.script.txt:473] <对话>
+[原文] "{eserious}{delay2}...you're in {sfx/Key.ogg}{f}trouble, little lady."
+[译文] "{eserious}{delay2}……你的麻烦就{sfx/Key.ogg}{f}大了，小姑娘。"
+
+[scene101rheatestimony2.script.txt:478] <对话>
+[原文] "{sfx/Awe.ogg}{s}!!{p20}"
+[译文] "{sfx/Awe.ogg}{s}！！{p20}"
+
+[scene101rheatestimony2.script.txt:479] <对话>
+[原文] "Since {s 8 8}when has the prosecution{n}joined the defense and started{n}{s 8 8}going after innocent people"
+[译文] "检方{s 8 8}什么时候和辩方{n}站到一边，开始{n}{s 8 8}攻击无辜的人了"
+
+[scene101rheatestimony2.script.txt:480] <对话>
+[原文] "like me? First Judge, and now{n}myself...{p30} {emad}{s 8 8}Didn't you stand for{n}justice before?"
+[译文] "像我这样的人？{n}先是审判长，现在又是我……{n}{p30} {emad}{s 8 8}你以前不是为正义而战的吗？"
+
+[scene101rheatestimony2.script.txt:483] <对话>
+[原文] "I stand for the {f}victims, and{n}certainly not for Mr. Justice.{p30}{n}But I don't want you to say"
+[译文] "我代表的是{f}受害者，{n}当然不是王泥喜律师。{p30}{n}但我不想让你说出"
+
+[scene101rheatestimony2.script.txt:484] <对话>
+[原文] "anything you might...{p30} {sfx/Key.ogg}{f}regret.{n}{p20}I'm still convinced Erlenmeyer{n}is guilty, but I'll be frank:"
+[译文] "任何你可能回……{p30} {sfx/Key.ogg}{f}后悔的话。{n}{p20}我仍然确信罪幸{n}有罪，但恕我直言："
+
+[scene101rheatestimony2.script.txt:485] <对话>
+[原文] "you {sfx/Ding.ogg}{f}aren't helping.{p20} I don't know{n}what you {s 5 5}have or {s 5 5}haven't done,{n}but you obviously have something"
+[译文] "你{sfx/Ding.ogg}{f}这是在帮倒忙。{p20}我不知道{n}你{s 5 5}做了什么、{s 5 5}又没做什么，{n}但你显然有事"
+
+[scene101rheatestimony2.script.txt:486] <对话>
+[原文] "to hide.{p30} If it's not a literal{n}{f}skeleton in your closet, {sfx/Smack.ogg}{s 10 10}speak{n}up already!{p30} It'll save many"
+[译文] "瞒着我们。{n}{p30}你要是柜子里真没藏着什么见不得人{f}的东西，{n}{sfx/Smack.ogg}{s 10 10}就赶紧说{n}出来！"
+
+[scene101rheatestimony2.script.txt:487] <对话>
+[原文] "innocent people."
+[译文] "{p30}这样能救很多无辜的人。"
+
+[scene101rheatestimony2.script.txt:490] <对话>
+[原文] "But I {s 10 10}don't have anything{n}to hide, I swear!"
+[译文] "可我{s 10 10}真没什么好隐瞒的，{n}我发誓！"
+
+[scene101rheatestimony2.script.txt:492] <对话>
+[原文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}Then {f}{s 10 10}how did you know{n}about the mirror!"
+[译文] "{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}那{f}{s 10 10}你又是怎么知道{n}后视镜那档子事的！"
+
+[scene101rheatestimony2.script.txt:495] <对话>
+[原文] "I-{p20}{s 5 5}I...{p30} I {s 5 5}don't remember, Apollo!{p20}{n}{esmiling1}{delay2}Do you know what a {sfx/Ding.ogg}{f}petunia is?"
+[译文] "我——{p20}{s 5 5}我……{p30}我{s 5 5}不记得了，法介！{p20}{n}{esmiling1}{delay2}你知道{sfx/Ding.ogg}{f}矮牵牛是什么吗？"
+
+[scene101rheatestimony2.script.txt:497] <对话>
+[原文] "{delay2}O-{p20}Of course, a flower.{p30} {enormal-nobrac}{delay1}But what{n}does that have to do with this?"
+[译文] "{delay2}当——{p20}当然知道，是一种花。{p30}{enormal-nobrac}{delay1}可这{n}跟本案有什么关系？"
+
+[scene101rheatestimony2.script.txt:500] <对话>
+[原文] "{f}When, {f}where, and {f}how did you{n}learn that a petunia is a flower?"
+[译文] "你是在{f}何时、{f}何地、{f}又是怎么{n}知道矮牵牛是一种花的？"
+
+[scene101rheatestimony2.script.txt:503] <对话>
+[原文] "...{p30}{f}Uh...{p30}"
+[译文] "……{p30}{f}呃……{p30}"
+
+[scene101rheatestimony2.script.txt:505] <对话>
+[原文] "{sfx/Ding.ogg}{f}Exactly.{p30} Can't you see I'm{n}{s 8 8}confused, and under a {f}ton of{n}stress?{p20} I instinctively said"
+[译文] "{sfx/Ding.ogg}{f}就是这样。{p30}你看不出来我{n}{s 8 8}又困惑、压力{f}又{n}大吗？{p20}我只是凭直觉说出"
+
+[scene101rheatestimony2.script.txt:506] <对话>
+[原文] "the rear-view mirror was broken,{n}but I {s 8 8}can't remember where I{n}learned it!{p30} I thought it was from"
+[译文] "后视镜坏了，{n}可我{s 8 8}不记得是从哪儿{n}知道的！{p30}我还以为是"
+
+[scene101rheatestimony2.script.txt:507] <对话>
+[原文] "driving Judge before, but {s 8 8}maybe it{n}was something else! {esad}I'm sorry, I{n}just can't remember... {p30}{emad}However,"
+[译文] "以前给审判长开车的时候知道的，但{s 8 8}事实{n}是别的原因！{esad}对不起，我{n}就是想不起来了…… {p30}{emad}但是，"
+
+[scene101rheatestimony2.script.txt:508] <对话>
+[原文] "the fact of the matter is the{n}mirror in {sfx/Smack.ogg}{s 10 10}no way proves I'm the{n}murderer!{p20} Why are you doing this,"
+[译文] "事实就是，后视镜{n}这事{sfx/Smack.ogg}{s 10 10}根本证明不了我就是{n}凶手！{p20}你这么做到底图什么，"
+
+[scene101rheatestimony2.script.txt:509] <对话>
+[原文] "to {f}buy more time?{p30} {enormal}If Erlenmeyer is{n}the protagonist, it's simple to{n}make a {f}coherent, {f}evidence-based"
+[译文] "为了{f}拖延时间吗？{p30}{enormal}如果凶手是{n}罪幸，{n}那要编出一条{f}前后连贯、{f}有证据撑腰的"
+
+[scene101rheatestimony2.script.txt:510] <对话>
+[原文] "narrative of the murder. {esmiling2}But with{n}me, you're {f}{s 10 10}bound to run into a{n}contradiction at some point!"
+[译文] "谋杀故事线，简直轻而易举。{esmiling2}可要是换成{n}我，你{f}{s 10 10}迟早会撞上{n}矛盾！"
+
+[scene101rheatestimony2.script.txt:514] <对话>
+[原文] "...{p30}{sfx/Key.ogg}{f}Okay, I accept."
+[译文] "……{p30}{sfx/Key.ogg}{f}好，我接受。"
+
+[scene101rheatestimony2.script.txt:517] <对话>
+[原文] "...{p20}{sfx/Ding.ogg}{f}Excuse me?"
+[译文] "……{p20}{sfx/Ding.ogg}{f}好，我接受。"
+
+[scene101rheatestimony2.script.txt:519] <对话>
+[原文] "A {s 8 8}{f}'{c900}coherent, evidence-based{n}narrative{c}' where you are the{n}murderer!{p30} {sfx/Shing.ogg}{f}{s 12 12}{eobjects-nobrac}{p7}{epointing-nobrac}I'll make it!"
+[译文] "一条{s 8 8}{f}由你来当{n}凶手的“{c900}前后连贯、有证据撑腰的{n}故事线{c}”！{p30}{sfx/Shing.ogg}{f}{s 12 12}{eobjects-nobrac}{p7}{epointing-nobrac}我就编给你看！"
+
+[scene101rheatestimony2.script.txt:520] <对话>
+[原文] "{enormal-nobrac}I would just like a 30-minute{n}recess to gather my thoughts."
+[译文] "{enormal-nobrac}我请求休庭30分钟{n}，让我理理思路。"
+
+[scene101rheatestimony2.script.txt:523] <对话>
+[原文] "...{p40}{f}Very well.{p30} But you'd better{n}have evidence when we reconvene,{n}or {f}else...{p40} well, I'll leave that"
+[译文] "……{p40}{f}好吧。{p30}不过复庭时你最好{n}拿出证据来，{n}否{f}则……{p40}哼，后果"
+
+[scene101rheatestimony2.script.txt:524] <对话>
+[原文] "up to your imagination.{p20}{n}Court is adjourned!"
+[译文] "就留给你自己想象吧。{p20}{n}现在休庭！"
+
+[scene101rheatestimony2.script.txt:544] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Your Honor!{n}That statement contradicts{n}the evidence!"
+[译文] "{sfx/Dunnn.ogg}{s}审判长！{n}这番发言与证据{n}相互矛盾！"
+
+[scene101rheatestimony2.script.txt:546] <对话>
+[原文] "...{sfx/Key.ogg}{f}Really? Let me see that..."
+[译文] "……{sfx/Key.ogg}{f}真的吗？拿来让我看看……"
+
+[scene101rheatestimony2.script.txt:547] <对话>
+[原文] "...{sfx/Ding.ogg}{f}! Why, you're right!"
+[译文] "……{sfx/Ding.ogg}{f}！哎呀，你说得还真没错！"
+
+[scene101rheatestimony2.script.txt:548] <对话>
+[原文] "This is... unheard of{n}in this courtroom!"
+[译文] "像这种事……在本法庭上{n}简直前所未闻！"
+
+[scene101rheatestimony2.script.txt:549] <对话>
+[原文] "You single-handedly turned{n}the case around with{n}this one piece of evidence!"
+[译文] "你仅凭这一件证物，{n}就一手逆转了{n}整个案件的局势！"
+
+[scene101rheatestimony2.script.txt:552] <对话>
+[原文] "Didn't I? Didn't I?"
+[译文] "对吧？对吧？"
+
+[scene101rheatestimony2.script.txt:554] <对话>
+[原文] "...{sfx/oops.wav}Of course you didn't."
+[译文] "……{sfx/oops.wav}那当然是不可能的。"
+
+[scene101rheatestimony2.script.txt:555] <对话>
+[原文] "What IS unheard of in this courtroom{n}is your credulity, Mr.Justice.{n}You deserve this penalty."
+[译文] "在本法庭上前所未闻的，{n}是你那愚蠢的轻信，王泥喜律师。{n}理应受罚！"
+
+[scene101rheatestimony2.script.txt:561] <对话>
+[原文] "{c099}(My ego... it hurts...)"
+[译文] "{c099}（我的自尊心……好痛……）"
+
+[scene101rheatestimony2.script.txt:571] <对话>
+[原文] "{sfx/Dunnn.ogg}{s}Penalty!"
+[译文] "{sfx/Dunnn.ogg}{s}惩罚！"
+
+[scene101rheatestimony2.script.txt:576] <对话>
+[原文] "{sfx/Shing.ogg}{f}What?!{n}I haven't said anything yet!"
+[译文] "{sfx/Shing.ogg}{f}什么？！{n}我可什么都还没说啊！"
+
+[scene101rheatestimony2.script.txt:578] <对话>
+[原文] "But you were definitely going{n}to say something{n}ridiculous, weren't you?"
+[译文] "但你刚才绝对是{n}打算说些{n}蠢话对吧？"
+
+[scene101rheatestimony2.script.txt:581] <对话>
+[原文] "{c099}(Actually, he's right...)"
+[译文] "{c099}（实际上……还真被他说中了……）"
+
+[scene101rheatestimony2.script.txt:583] <对话>
+[原文] "Which is why I decided{n}to prevent you from{n}further embarrassing yourself."
+[译文] "所以我才当机立断，{n}阻止你继续{n}丢人现眼。"
+
+[scene101rheatestimony2.script.txt:584] <对话>
+[原文] "You should be grateful."
+[译文] "你该感谢我才对。"
+
+[scene101rheatestimony2.script.txt:587] <对话>
+[原文] "Thank you, Your Honor."
+[译文] "谢谢您，审判长。"
+
+[scene101rheatestimony2.script.txt:589] <对话>
+[原文] "{c099}(Though I AM embarrassed now.)"
+[译文] "{c099}（虽然我现在就已经够尴尬的了……）"
+
+[scene101rheatestimony2.script.txt:599] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene101rheatestimony2.script.txt:601] <对话>
+[原文] "{sfx/oops.wav}Please give me a penalty, Your{n}Honor. I swear I was going{n}to say something stupid."
+[译文] "{sfx/oops.wav}请处分我吧，审判长。{n}我发誓我刚才确实打算说{n}蠢话来着。"
+
+[scene101rheatestimony2.script.txt:603] <对话>
+[原文] "...You sure do learn fast, Mr.Justice.{n}Alright, I'd be glad to."
+[译文] "……你学得倒挺快嘛，王泥喜律师。{n}好吧，我很乐意成全你。"
+
+[scene101rheatestimony2.script.txt:609] <对话>
+[原文] "{c099}(I a-bso-lu-tely need{n}to remember to{n}forget that moment.)"
+[译文] "{c099}（我·绝·对·必·须{n}想办法把{n}刚才那一幕忘掉。）"

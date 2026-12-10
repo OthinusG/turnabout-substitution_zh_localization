@@ -1,0 +1,47 @@
+================================================================================
+# 文件：gameover.script.txt（中英对照，共 11 条）
+================================================================================
+
+[gameover.script.txt:7] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[gameover.script.txt:8] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[gameover.script.txt:9] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[gameover.script.txt:13] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[gameover.script.txt:16] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[gameover.script.txt:20] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[gameover.script.txt:23] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[gameover.script.txt:24] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[gameover.script.txt:26] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[gameover.script.txt:27] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[gameover.script.txt:28] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

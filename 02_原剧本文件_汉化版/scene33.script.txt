@@ -1,0 +1,30 @@
+#-version-1
+clear
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+witness
+pause 60 script
+scrollprosecutor
+"姓名和职业。"
+scrollwitness
+"茗柏寺 栽户人。我是{n}剑域凤芝监狱疯人院的狱警。"
+judge
+"我了解到你{n}目击了谋杀案……？"
+witness
+emo boastful name=wc
+"确实如此。"
+judge
+"那么就请你{n}就此作证吧……"
+mus
+witness
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+nt
+"{n}{c900}{center}—— 我目击到的情况 ——"
+script scene34fishertestimony1

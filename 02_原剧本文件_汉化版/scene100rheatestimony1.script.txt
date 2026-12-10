@@ -1,0 +1,811 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper nothing
+set _witness Rhea
+startcourt    Mr. Justice
+
+witness
+pause 60
+
+prosecutor
+"请证人报上姓名与职业。"
+witness
+"正如法介先生刚才提到的，{n}我的名片上写着‘安挞番·政实，{n}入殓师’。"
+judge
+"案发当晚，被告企图对你行凶，{n}随后你便目击到了他杀害被害人的场面，对吗？"
+witness
+"是——{p15}{s 5 5}是的……{p30} 我——{p15}{s 5 5}回想起来真的很痛苦，{n}但是……{p30}{emad}但是我{f}必须站出来主持公道！"
+judge
+"真是太勇敢了！{p20} 质证时可千万别给她施加太大压力啊，{n}王泥喜君。"
+defense
+"知——{p15}知道了，裁判长。{p30}{n}{esweats-nobrac}{c089}（这老糊涂完全被她牵着鼻子走啊！）"
+judge
+"那么，请向本庭陈述案发当晚的经过。"
+witness
+"好——{p15}{f}好的……"
+
+# RHEA'S STATEMENT
+witness
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+nt
+"{n}{c900}{center}-- 我目击到的一切 --"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+witness
+"{tbon}那晚我偷偷溜出法介的事务所，{n}回我住处拿点东西。"
+"我走在街上的时候，{n}突然被人从背后偷袭，失去了意识。"
+"等我醒来时，人已经在{n}森骨墓园了。"
+emo surprised name=wc
+"我惊恐地看着述之{n}和罪幸绍平扭打在一起！"
+"罪幸绍平把述之狠狠撞在车上，{n}直接把他撞晕了过去。"
+emo sweating name=wc
+"撞击触发了汽车防盗警报……{n}那声音简直太可怕了！"
+emo normal name=wc
+"罪幸绍平慌了神，急得来回踱步，{n}然后决定偷走车钥匙。"
+emo mad name=wc
+"接着罪幸绍平就开着车，{n}反复碾过了述之。"
+"罪幸绍平下车看到自己的{n}所作所为后，直接吓晕了过去。"
+"这正好给了我逃跑的机会。"
+emo normal name=wc
+"我装作若无其事的样子回到了{n}你的事务所。{esmiling1}能重新回到你的怀抱，{n}我当时可真是松了一大口气！"
+
+mus
+prosecutor
+"真是何等的{f}讽刺啊。{p30}你指控了自己的助手，{n}换来的却是能够证明委托人"
+"有罪的决定性证据。{p20}连我都忍不住有点{n}同情你了，大角头。{p20}{n}{esarcastic}{delay2}不过也就那么一点点而已。"
+defense
+emo handsondesk-nobrac name=dc
+"{c089}（少{s 5 5}猫哭耗子了，直秤检事！{n}我是绝对{f}不会放弃的！）"
+"{c089}（该被可怜的是安挞番才对，因为我马上就要{s 8 8}撕下她的{n}真面目了！）"
+judge
+"证人的证言听上去相当无懈可击，{n}不过你这次倒是显得格外自信呢……{p30}"
+"那就让我们看看你的表现是否{n}配得上这份自信吧。{p20}辩方，你可以开始{n}寻问了。"
+
+
+# SETTING UI FOR CROSS EXAMINATION
+set wrongevidence1
+
+# BEGIN CROSS EXAMINATION
+witness
+fg Cross-ExaminationAnim fade
+nt
+"{n}{c900}{center}-- 我目击到的一切 --"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+label start
+startcourt
+cross rheatestimony1
+
+statement rhea1A
+witness
+emo normal name=wc
+"那晚我偷偷溜出法介的事务所，{n}回我住处拿点东西。"
+
+statement rhea1B
+witness
+emo normal name=wc
+"我走在街上的时候，{n}突然被人从背后偷袭，失去了意识。"
+
+statement rhea1C
+witness
+emo normal name=wc
+"等我醒来时，人已经在{n}森骨墓园了。"
+
+statement rhea1L test=addRhea1L
+witness
+emo sad name=wc
+"我是被塞在罪幸绍平的汽车{n}后备箱里运过去的，{n}他本来是打算在那儿杀了我。"
+
+statement rhea1D
+witness
+emo surprised name=wc
+"我惊恐地看着述之{n}和罪幸绍平扭打在一起！"
+
+statement rhea1M test=addRhea1M
+witness
+emo normal name=wc
+"他们看不见我，因为我躲在{n}几米外的墓碑后面。"
+
+statement rhea1E
+witness
+emo mad name=wc
+"罪幸绍平把述之狠狠撞在车上，{n}直接把他撞晕了过去。"
+
+statement rhea1F
+witness
+emo sweating name=wc
+"撞击触发了汽车防盗警报……{n}那声音简直太可怕了！"
+
+statement rhea1G
+witness
+emo normal name=wc
+"罪幸绍平慌了神，急得来回踱步，{n}然后决定偷走车钥匙。"
+
+statement rhea1H
+witness
+emo mad name=wc
+"接着罪幸绍平就开着车，{n}反复碾过了述之。"
+
+statement rhea1I
+witness
+emo mad name=wc
+"罪幸绍平下车看到自己的{n}所作所为后，直接吓晕了过去。"
+
+statement rhea1J
+witness
+emo normal name=wc
+"这正好给了我逃跑的机会。"
+
+statement rhea1K
+witness
+emo normal name=wc
+"我装作若无其事的样子回到了{n}你的事务所。{esmiling1}能重新回到你的怀抱，{n}我当时可真是松了一大口气！"
+goto comments
+endcross
+
+# PRESS POINTS
+
+label press rhea1A
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo thinking-nobrac name=dc
+"你那晚没留下来……{p30}{n}只是{f}为了不让我怀疑你，{n}对吧？"
+judge
+emo shocked name=jc
+"你{sfx/Shock.ogg}{s}和自己的助手{n}睡在一起？！"
+defense
+emo ohshit-nobrac name=dc
+"{p15}{esweats-nobrac}{s 8 8}她、她只是过夜！{p30}{n}我们没……"
+prosecutor
+emo normal name=pc
+"我还以为你们才刚认识不久。{esarcastic}没想到{n}你居然是个"
+"花花公子。{eserious}不过，{n}你难道不觉得自己在指控这个女人时，"
+"有点{f}{c900}感情用事{c}吗？"
+witness
+emo normal name=wc
+"直秤女士，我想我可以回答。{n}法介，如果有一件事{n}我想让你知道，那就是……{p15}"
+"我真的很{sfx/Ding.ogg}{f}喜欢{p10}你。{n}{p30}我真的不希望这场审判毁掉{n}我们之间的羁绊。"
+"对了，我回办公室拿的东西……{p40}是{sfx/Key.ogg}{f}{esad}礼物。{p20}{n}{c900}给{f}{s 5 5}你{c}的，法介。"
+emo wink name=wc
+pause 40 script
+defense
+emo handsondesk-nobrac name=dc
+"你……{p30}你……{p30}{esweats-nobrac}{sfx/Shock.ogg}{s 10 10}啊！"
+prosecutor
+emo sarcastic name=pc
+"{f}这声“啊！”说得对。"
+judge
+emo serious name=jc
+"你感谢女性爱意的方式{n}可真够奇怪的，正义小弟。"
+"你可以继续作证了，{n}政实女士。"
+resume
+
+label press rhea1B
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"你看到袭击者的脸了吗？"
+witness
+emo normal name=wc
+"别这么{s 5 5}说话，{s 5 5}傻不傻！我是从{n}背后被袭击的，{esmiling2}{f}我的两只眼睛长在哪，{n}你总该知道吧。"
+"{enormal}不过我也只能猜{n}是罪幸绍平干的。"
+defense
+emo normal-nobrac name=dc
+"我觉得有点{sfx/Key.ogg}{f}奇怪——我{n}没在你身上看到任何{n}被袭击的痕迹。"
+witness
+emo mad name=wc
+"我后脑勺挨了一下。我以为这{n}很明显，毕竟我是从背后被袭击的，"
+"但显然{sfx/Ding.ogg}{f}不是所有人都看得出来。{p20} {esmiling2}好吧，{n}真抱歉我长了头发。"
+judge
+emo normal name=jc
+"你还有别的问题想问吗，{n}正义小弟？"
+defense
+emo thinking-nobrac name=dc
+"没——{p15}没有……{p30}至少目前{f}没有……"
+judge
+emo normal name=jc
+"那么请继续，证人。"
+resume
+
+label press rhea1C
+flag addRhea1L altRhea1C
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"你是怎么被运到那里的？{n}为什么？"
+witness
+emo normal name=wc
+"……{p30}怕你忘了，{n}{delay2}我当时可是{f}不省人事。"
+defense
+emo sheepish-nobrac name=dc
+"呃——{p15}这个，{p20}{enormal-nobrac}那你觉得{n}是怎么被运去的？为什么？"
+witness
+emo normal name=wc
+"嗯……{p30} 我想我是被塞进{f}罪幸绍平的车{n}后备箱里运去的。{p30} {emad}他{n}大概觉得那是"
+"杀我的理想地点吧。"
+judge
+emo normal name=jc
+"我认为这些都是重要的细节。{n}请将其补充到你的证词中。"
+setflag addRhea1L
+resume
+# AFTER PRESSING THIS POINT ONCE
+label altRhea1C
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"你醒来时明白{n}发生了什么吗？"
+witness
+emo sad name=wc
+"是——{p20}{s 5 5}是的……{p30}我{s 8 8}{f}害怕极了！{n}我以为我要……{p30}{n}{s 8 8}{f}要死了！"
+"我——{p20}{s 5 5}我甚至吓得{n}不敢求救……"
+judge
+emo normal name=jc
+"是的，可以理解。{n}{eserious}正义小弟，{sfx/Smack.ogg} {s 8 8}请加快诘问速度，"
+"好让这可怜的女孩{n}尽快离开证人席！"
+defense
+emo sweats-nobrac name=dc
+"{c089}（拜托了法官大人，请您{n}尽量保持{f}不偏不倚的态度！）"
+resume
+
+label press rhea1L
+fg HoldItAnimApollo
+pause 5 script
+flag carContradictionFound altRhea1L
+defense
+emo normal-nobrac name=dc
+"他为什么要杀你？"
+witness
+emo normal name=wc
+"我晚上独自步行，他{n}可能觉得我是个容易下手的目标。"
+prosecutor
+emo normal name=pc
+"……{p30}别忘了，我们讨论的{n}可是个丧心病狂的{s 5 5}疯子。{n}他随便找个理由就能对任何人痛下杀手。"
+judge
+emo normal name=jc
+"确实……{p30} 请继续，政实女士。"
+resume
+# PRESENT JUDGE'S CAR ON THIS POINT
+label judgescar_rhea1L
+fg ObjectionAnimApollo
+pause 5 script
+scrolldefense
+emo objects-nobrac name=dc
+pause 7 script
+mus
+"{p20}{enormal-nobrac}你说罪幸绍平把你关进了他车的{f}后备箱里，{n}但这{sfx/Shing.ogg}{f}{s 10 10}根本说不通！"
+"述之是被他自己的{f}车碾死的。{p30} {n}如果罪幸绍平自己的车也在案发现场，{n}那他何必{s 8 8}还要费这番功夫……"
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+"去偷{f}被害人的车钥匙呢？{n}他明明有自己车的钥匙！{n}{sfx/Ding.ogg}{f}而且不仅如此……{p30}"
+"他在墓地被人发现时已经不省人事了。{p20} {n}这意味着他的车{c900}应该{s 8 8}还在那儿才对。{c}"
+"{sfx/Shing.ogg}{s 10 10}{f}可现场只发现了述之的车！"
+mus
+witness
+emo mad name=wc
+"……{p30}{sfx/Key.ogg}{f}拜托，法介。{p20} 我只是在推测，{n}又没说那一定发生了。{p20} {f}是你"
+"认定我那么做的。{n}{p30} {enormal}再说，墓地可没那么小。{n}如果罪幸绍平把车停在普通停车场，"
+"那还不如直接偷述之的钥匙{n}来得快。{n}{f}{p20} 也许罪幸绍平的车{f}还停在那个停车场里呢。"
+"{p20} 你得记住，警报响了之后，{n}他肯定很{s 5 5}匆忙。"
+judge
+emo normal name=jc
+"是的，我认为这确实能解释这个{n}矛盾。"
+"既然这只是证人的猜测，我想我们{n}不必在这上面深究了。"
+"请继续作证。"
+defense
+emo normal-nobrac name=dc
+"{c089}（我{s 8 8}差点就抓到她的把柄了！我需要{n}比猜测更确凿的证据……）"
+setflag carContradictionFound
+flag carContradictionFound AND gumContradictionFound AND wheelContradictionFound OnceMoreWithFeeling
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+resume
+
+# PRESS AFTER FINDING CONTRADICTION
+label altRhea1L
+defense
+emo headshakes-nobrac name=dc
+"{p15}{enormal-nobrac}……{p30}{sfx/Ding.ogg}我还是不相信{n}罪幸绍平是开车去墓地的。{p20} {f}他的车"
+"究竟是从哪儿弄来的？{p20} 肯定是在{n}他家附近……{p30} 而那里是{n}{f}{s 8 8}警方搜查的第一站！"
+prosecutor
+emo normal name=pc
+"我们已经讨论过这一点了。{p20} 罪幸绍平{n}只是比警方快了一步，仅此而已。"
+judge
+"而且我们甚至无法确定他开的是{n}自己的车。{p20} 也许他是偷了{n}别人的车。"
+"此外，我认为比起他是如何去墓地的，政实女士实际{n}目睹的事情更为关键。"
+"该怎么去墓地的细节反而次要。"
+resume
+
+label press rhea1D
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"{c089}（她说得很模糊……我必须{n}{s 5 5}追问细节，才能{f}抓住{n}她的把柄！）"
+set _list_back_button false
+# LIST OPTIONS TO PRESS
+list pressRhea1D
+li 他们是在哪儿打的？
+li 你当时站在哪儿？
+li 他们是什么时候开始打架的？
+showlist
+# WHERE WERE THEY FIGHTING?
+label 他们在哪里打架？
+set _list_back_button true
+defense
+emo normal-nobrac name=dc
+"被害人和被告是在哪里发生争执的？"
+witness
+emo normal name=wc
+"离述之的车很近……{p30}{n}大概{sfx/Ding.ogg}{f}也就五六米吧？"
+defense
+"我明白了……{p20}那你之后做了什么？"
+setflag AskedAboutFighting
+resume
+# WHEN DID THEY START FIGHTING?
+label 他们什么时候开始打架的？
+set _list_back_button true
+defense
+emo normal-nobrac name=dc
+"打架是什么时候开始的？"
+witness
+emo normal name=wc
+"在我醒来之前。如果他们是{n}因为述之看见罪幸绍平{n}扛着我才打起来的话，"
+"那就说得通了。"
+defense
+"没错……{p30} 然后呢？"
+resume
+# WHERE WERE YOU STANDING?
+label 你当时站在哪里？
+set _list_back_button true
+flag addRhea1M altRhea1M
+defense
+emo normal-nobrac name=dc
+"那天你曾给我一个建议……{p20} {n}试着想象一下，如果有{f}第二个证人{n}在场会是什么情况。"
+"有时候，证人并不仅仅是中立的{n}旁观者，光是其存在本身，"
+"也会{s 8 8}影响事情的经过……"
+"所以，{f}你当时站在哪儿{n}看这场打斗的？"
+"{c089}（显然是在某个隐蔽的地方……{p20}{n}不然他们发现她在场{n}肯定会有反应的……）"
+witness
+emo normal name=wc
+"{delay2}哦，对……{delay1}我躲在墓碑后面，{n}离他们几米远，所以他们看不见我。"
+"{esad}我——{p15}{s 8 8}我当时怕自己会死，{n}又亲眼看到述之被杀，整个人都懵了……"
+"对——{p15}{s 5 5}对不起，我忘了说这个。"
+judge
+emo normal name=jc
+"没关系，我们理解。{n}请用这些新信息{n}修正你的证词。"
+setflag addRhea1M
+resume
+# WHERE WERE YOU STANDING 2ND+ TIME
+label altRhea1M
+defense
+emo normal-nobrac name=dc
+"那么，你当时站在哪儿？"
+resume
+
+label press rhea1M
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"哦，{sfx/Smack.ogg}{s 10 10}得了吧！这种事{n}哪是说忘就能忘的！{n}{p20}倒更像是你{f}当场编出来的吧。"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+emo normal name=pc
+"这姑娘亲眼看着好友被杀，{n}自己也差点被{f}{s 8 8}灭口，{n}精神上受到的{f}{s 8 8}创伤有多大！"
+"你觉得经历了那种压力和惊吓，{n}她还能记住每个细节吗？"
+judge
+emo normal name=jc
+"是啊……{p30}我父亲常说，{n}“能给出{f}完美详尽、{f}按时间顺序"
+"清清楚楚的证词的证人，{n}最有可能在撒谎。”"
+defense
+"好——{p15}好吧，继续……{p20}{n}{c089}（趁他还没更像他爹，{n}先别说了……）"
+resume
+# PRESENT GUM AND ASKED WHERE THEY WERE FIGHTING
+label gum_rhea1M
+noflag AskedAboutFighting noDice
+fg ObjectionAnimApollo
+pause 5 script
+mus
+defense
+emo normal-nobrac name=dc
+"“几米远”，嗯？{p30}{n}{eheadshakes-nobrac}{p11}{enormal-nobrac}要真是这样{sfx/Key.ogg}{f}就好了。"
+witness
+emo mad name=wc
+"就是真的。{p20}我总该比你清楚{s 8 8}自己站在{n}哪里吧，法介。"
+defense
+"{sfx/Ding.ogg}{f}显然不是。{p20}你刚刚作证说{n}打斗发生在车附近，而你离打斗地点"
+"有好几米远，对吧？"
+witness
+"这地方是有{s 8 8}回声还是怎么着？"
+defense
+"……{p30}我就当你是{f}同意了吧。{p20}{n}总之，那意味着你{n}离车也有{f}{s 8 8}好几米远！"
+prosecutor
+"说重点，触角头。"
+sfx /evidenceshoop.wav
+ev gum name=gum x=185
+defense
+emo document-nobrac name=dc
+"你还记得这块{f}口香糖吧？{p20}{n}它不仅证明了你当时{n}在案发现场……"
+sfx /evidenceshoop.wav
+delete name=gum
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+"还证明了你站在案发现场的{s 8 8}{f}具体位置！{n}口香糖是在车旁边的空地附近发现的，{n}这意味着你当时——"
+"就站在车旁的空地附近……{p30}{n} 你根本不是在{f}{s 5 5}旁观打斗，{n}{ehandsondesk-nobrac}而是在{s 10 10}{f}{c900}亲自参与{c}打斗！"
+"{sfx/Shing.ogg}{eobjects-nobrac}{p7}{epointing-nobrac}安挞番，{f}{s 12 12}袭击述之的人就是你，{n}是你{sfx/Dunnn.ogg}{f}{s 12 12}杀了他！"
+"这是唯一{f}{c900}说得通的解释{c}！"
+witness
+"不，不对。{p30} 我真没想到你会{f}这样{n}对我，但这大概也说明了……"
+"你到底有多{f}走投无路。{p30} {n}我还以为你会更看重我们之间的{sfx/Ding.ogg}{f}交情，{n}不至于这样咬着我不放，"
+"看来是我错了。{p30} {esmiling2}菜鸟律师啊……{p30}{n}{sfx/Key.ogg}{f}你拿他们能有什么办法呢，{n}直秤，你说对吧？"
+defense
+emo handsondesk-nobrac name=dc
+"{p5}解释。{sfx/Table Slam.ogg}{edeskslam-nobrac}{s 8 8}{p16}现在就给我解释。"
+mus
+witness
+emo normal name=wc
+"好好好。{p30} 我没想到居然还得{f}给你{n}解释得这么明白。"
+"在述之来之前，{n}罪幸绍平扛着我走过那块地方的时候呢？"
+"口香糖大概就是那时候不小心从{n}我口袋里掉出来的，{sfx/Ding.ogg}{f}纯属偶然。"
+defense
+emo normal-nobrac name=dc
+"那可真是个{f}妙不可言的巧合啊。"
+judge
+"或许如此，但你无法否认。{p20}{n}口香糖充其量只能证明她在某个时刻{n}去过那里，但我们"
+"根本不知道具体是{f}什么时间。"
+prosecutor
+emo serious name=pc
+"你还不明白吗，{n}正义小弟？{p20}单凭那块{sfx/Smack.ogg}{s 8 8}口香糖{n}，你的推论充其量也只能走到这一步！"
+"你可以随意争论潜在的{f}‘地点’和{f}‘手段’，{n}但现有的证据只把"
+"{f}罪幸绍平与真正的凶行联系在一起！{p20}{n}请不要再{s 5 5}用毫无意义的推论{n}纠缠证人了。"
+defense
+emo thinking name=dc
+"{c089}（自从我指控安挞番以来，{n}直秤就有些反常。{n}{p20}难道她……{p30} {f}也开始怀疑起自己的案子了吗？）"
+"{c089}（另一方面，青晶似乎完全{n}没察觉到安挞番的可疑之处，{n}反倒一味质疑我的逻辑……）"
+"{c089}{esweats-nobrac}（这家伙是不是对她{s 5 5}有意思还是{n}怎么着？{p20}亏他还说什么保持公正呢。）"
+setflag gumContradictionFound
+flag carContradictionFound AND gumContradictionFound AND wheelContradictionFound OnceMoreWithFeeling
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+resume
+
+label noDice
+goto none
+
+label press rhea1E
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"具体是怎么发生的？"
+witness
+emo normal name=wc
+"罪幸绍平比述之更强壮，{n}一步步把他{s 8 8}往后推向车边……"
+"等述之退无可退时，{n}罪幸绍平一把抓住了他的法袍，"
+"{sfx/sfx-thud4.wav}{s 8 8}猛地把他撞在车上。"
+judge
+emo normal name=jc
+"然后呢？"
+resume
+
+label press rhea1F
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"你确定是那一下撞车触发了警报？"
+witness
+emo normal name=wc
+"我和确定其他事一样肯定。{p20}{n}警报正好就在那一刻响起，{n}而且当时看起来也没有别的东西能触发警报。"
+defense
+"但如果警报是述之自己{sfx/Key.ogg}{f}触发的呢？"
+witness
+"唔……{p20} {sfx/Ding.ogg}{f}那他要怎么触发？"
+defense
+"我不知道……{p30} 也许车上有个{sfx/Ding.ogg}{f}按钮{n}可以按？"
+prosecutor
+emo normal name=pc
+"我仔细看过所有的警方报告，{n}自己也检查过那辆车。{p20}{n}根本就没有{f}那种按钮。"
+witness
+"就算有，又能改变什么？"
+defense
+"如果他真能做到，他就能给我们{n}留下指认凶手的{f}{s 8 8}临终留言！"
+"一条我们至今还没发现的留言！"
+witness
+"……{p30}这倒没错，但警报分明只是撞击{n}触发的，所以我表示怀疑。"
+judge
+emo normal name=jc
+"我认为假定是撞击触发了警报{n}要简单得多。{p20} 那么接下来发生了什么？"
+resume
+
+label press rhea1G
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"难道就没有{sfx/Key.ogg}{f}更好的{n}选择了吗？"
+witness
+emo normal name=wc
+"更好的选择？比如{f}什么？"
+defense
+"你看，{s 5 5}杀死述之、{s 5 5}处理尸体，{n}然后在警察赶到前{s 5 5}逃跑，{n}那几乎是不可能办到的。{p20} {sfx/Ding.ogg}{f}"
+"他为什么不干脆直接逃跑？{p15}{n} 虽说述之事后能指证他，"
+"但到那时他早就逃出好几里远了。"
+witness
+"你觉得当时的{s 8 8}罪幸绍平能{n}做出那么理智的判断吗？"
+"他看起来吓坏了……{p30}{n}换作大多数正常人，那种情况下根本不可能想那么多。"
+defense
+"我想也是。但话说回来：多一份证词{s 8 8}{f}{n}对罪幸绍平来说根本不痛不痒，{n}反正他已经是"
+"一名在逃的连环杀手了！{n}然而，直到现在可都没有任何人怀疑过{f}你……{p30}"
+"要是述之目睹了你{n}试图杀害罪幸绍平还活了下来，{n}那可是会彻底{sfx/Smack.ogg}{s 10 10}毁掉{n}你所做的一切！"
+witness
+"所以只要你假定我是凶手……{p30}{n}{esmiling2}那从逻辑上讲{f}我自然就是凶手了。{delay2}真是精彩。"
+defense
+"呃……"
+witness
+emo normal name=wc
+"这套说辞可以套在{n}在场的任何人身上……{p30} {f}{s 8 8}甚至包括你！{n}{p20} 要是述之看到的是{f}你，法介"
+"正企图杀害罪幸绍平，他的证词{n}就{sfx/Shing.ogg}{f}{s 10 10}足以毁掉你的人生！{n}{p20} 我承认这听上去确实挺说得通……"
+"{emad}但我真没想到你会{n}使出这种{sfx/Smack.ogg}{s 10 10}卑鄙的手段，{n}{s 8 8}尤其是对我！"
+judge
+emo normal name=jc
+"他是辩护律师嘛。{p20}{n}{f}你还能指望他怎样？"
+defense
+"{c089}（什——{p15}{sfx/Shock.ogg}{s 10 10}什么？！{n}{p20} {esweats-nobrac}{c089}您好歹也{s 8 8}装出一副公正的样子来吧？）{c}"
+judge
+"总之，请继续吧。"
+resume
+
+label press rhea1H
+fg HoldItAnimApollo
+pause 5 script
+flag wheelContradictionFound DontBelieveIt
+defense
+emo thinking-nobrac name=dc
+"{f}等等……{p30}如果述之是被{s 8 8}撞到车上{n}撞晕的，那他当时一定"
+"离车非常近……{p30}{n}{enormal-nobrac}那就意味着根本没有{s 8 8}足够的空间，{n}也就没有{s 8 8}足够的{n}车速去{f}碾过他！"
+"这意味着罪幸绍平{f}{s 10 10}必须先搬动尸体！{p30}"
+"尸体被发现时离车有好几米远，{n}也证实了这一点。"
+prosecutor
+"但如果真是那样，他难道不会{n}留下{sfx/Ding.ogg}{f}指纹吗？{p20}"
+"显然，要是述之的法袍上{n}发现了罪幸绍平的指纹，{n}我一开始就{f}提出来了！"
+defense
+"{sfx/Ding.ogg}{f}没错。{p20} 安挞番一直坚称罪幸绍平{n}和被害人之间发生过{s 8 8}打斗，"
+"但我们在他的衣服上却没发现任何{f}{s 10 10}指纹！{n}这根本说不通——{p20}{next}"
+scrollwitness
+emo normal name=wc
+"除非罪幸绍平当时戴着{sfx/Key.ogg}{f}手套。{n}{p20} 我不记得他到底{f}戴没戴……{p30}"
+"可我也没印象他{f}没戴。{esad}我——{p20}{s 5 5}对不起，{n}我没看清他的手……"
+judge
+emo normal name=jc
+"没关系，在那种{n}情况下谁也不会苛求你把一切都看清的！"
+"……{p30}不过这似乎是眼下唯一{n}合理的解释了。{n}你怎么看，正义小弟？"
+defense
+emo thinking-nobrac name=dc
+"{c089}（唔……{p30} 安挞番提出的{n}‘罪幸绍平当时戴着手套’这一说法，到底怎么样？）"
+# LIST OPTIONS TO PRESS
+set _list_back_button false
+list pressRhea1H
+li 可以接受
+li 有矛盾
+showlist
+# IT'S FINE
+label 可以接受
+set _list_back_button true
+defense
+emo normal name=dc
+"嗯，我想这也说得通。"
+judge
+"然后呢？"
+resume
+# IT'S CONTRADICTORY
+label 有矛盾
+set _list_back_button true
+defense
+mus
+"罪幸绍平{f}{s 8 8}绝不可能戴着手套！{p20} {n}因为这与{f}{s 8 8}这份证据相矛盾……！"
+# PRESENT EVIDENCE
+set _cr_back_button false
+present fail=TimeWaster
+# CORRECT ANSWER
+label carphoto
+set _cr_back_button true
+mus
+fg TakeThatAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"要是罪幸绍平当时戴着手套，{n}他就绝不可能在{f}方向盘{n}和车钥匙上留下{sfx/Shing.ogg}{f}{s 10 10}指纹！"
+mus 113 - Apollo Justice - Objection.ogg
+set _music_loop 113 - Apollo Justice - Objectionloop.ogg
+"{p20}安挞番，是你与述之发生搏斗并碾死了他，{n}但正因为你当时戴着手套，所以你的"
+"{s 8 8}指纹才没有留在任何地方！{p30} {epointing-nobrac}然后你{s 8 8}把"
+"{f}罪幸绍平的指纹栽赃到了钥匙和方向盘上，{n}但你慌乱之中{s 8 8}却忘了在"
+"{f}述之的法袍上也留下指纹！"
+mus
+witness
+emo normal name=wc
+"{sfx/Ding.ogg}{f}你为什么总是这么急着下结论呢，法介？{p20} {n}万一罪幸绍平是在去拿钥匙之前{n}摘掉了手套呢？"
+defense
+emo normal-nobrac name=dc
+"他{s 5 5}平白无故为什么要那么做？"
+witness
+"不戴手套拿这种小钥匙要方便得多嘛。{n}{p20} 后来他只是忘了"
+"在开车时重新戴上而已。{p15}……{s}哎——{p15}{sfx/Ding.ogg}{f}{s 5 5}呀！{p15} 我差点忘了！{n}{p15}虽然我没看到他摘下来，"
+"但我看到他在拿钥匙前，{n}把手套{sfx/Key.ogg}{f}塞进了口袋里。{p20}{n}{delay1}嗯…… {esmiling2}{delay2}没错。"
+judge
+emo normal name=jc
+"原来如此。看来那个矛盾{n}终究算不上决定性的破绽啊。"
+defense
+emo sweats-nobrac name=dc
+"{c089}（{s 10 10}什么？！{p20} 她这分明是在{f}当场现编啊！）"
+judge
+"请继续作证，政实女士。"
+setflag wheelContradictionFound
+flag carContradictionFound AND gumContradictionFound AND wheelContradictionFound OnceMoreWithFeeling
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+goto rhea1I
+
+# WRONG ANSWER
+label TimeWaster
+set _cr_back_button true
+mus
+witness
+"{sfx/Smack.ogg}{s 10 10}得了吧，法介。{p20} 这根本不能算作{n}罪幸绍平没戴手套的理由。"
+judge
+emo serious name=jc
+"请不要继续浪费{n}法庭的时间。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+judge
+emo normal name=jc
+"后来发生了什么，政实女士？"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+goto rhea1I
+# FOUND THE CONTRADICTION
+
+label DontBelieveIt
+defense
+emo handsondesk-nobrac name=dc
+"我{f}{s 8 8}绝不相信罪幸绍平{n}会在那种情况下摘掉手套！"
+prosecutor
+"你有相反的证据吗？"
+defense
+emo normal-nobrac name=dc
+"呃，没有，可是——{p20}"
+prosecutor
+"那就{sfx/Smack.ogg}{s 10 10}闭嘴，让证人{n}接着说。"
+goto rhea1I
+
+label press rhea1I
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo normal-nobrac name=dc
+"“凶手”因为自己的举动{f}晕过去了，{n}这未免也太巧了吧？{p20}我忍不住"
+"注意到这{f}{s 10 10}和两天前那场审判中{n}检方的说辞简直一模一样！"
+witness
+emo normal name=wc
+"但那次只是推测，而这次可是我{f}{s 8 8}亲眼所见！"
+"我{f}当时吓坏了，但也松了一口气。{p20}{n}毕竟……"
+resume
+
+label press rhea1J
+fg HoldItAnimApollo
+pause 5 script
+defense
+emo handsondesk-nobrac name=dc
+"如果警报都响了，警察马上就到，{n}{sfx/Smack.ogg}{s 8 8}你为什么不留下来作证？！"
+prosecutor
+emo normal name=pc
+"也许从道义和法律上来说，{n}她确实该留下，但{s 8 8}万一"
+"罪幸绍平醒过来了呢？{p30} {f}死人可不会告密。{n}{p20}{eserious}难道你宁愿看着她被杀吗？"
+defense
+emo sheepish-nobrac name=dc
+"{c089}（……{p30}{f}这问题还是别答为妙。）"
+witness
+emo normal name=wc
+"她说得对……{p30} 我并不以此为荣，{n}但我当时确实把保命放在了调查前面。"
+"我太害怕罪幸绍平会醒过来{sfx/Slash.ogg}{f}{s 10 10}杀了我灭口！所以……"
+resume
+
+label press rhea1K
+fg HoldItAnimApollo
+pause 5 script
+mus
+defense
+emo sheepish-nobrac name=dc
+"真、{sfx/Ding.ogg}{f}{s 5 5}真的吗？"
+witness
+emo smiling1 name=wc
+"没错，法介。{p20} 你就是我的{f}{s 8 8}白马王子！{p20}{n} 只要看到你，"
+"我就能从那场目击惨状的阴影中走出来，{n}法介……{p30} 只要{f}{s 8 8}一见到你，就让我{n}重新找到了活下去的意义！"
+defense
+"啊，{p15}呃，{p15} 那还真……{p30}{n}{sfx/Shock.ogg}{s 10 10}{eohshit-nobrac}{p15}{esweats-nobrac}{c089}（哇啊！不能再被她忽悠了！）{c}{n}{epointing-nobrac}{s 10 10}那{s}纯粹是一派胡言！"
+judge
+"{s 10 10}肃静，你们两个。{p20} 打情骂俏留到审判结束之后{n}再说。{n}……{p30}{sfx/Ding.ogg}{f}如果这案子还能审得完的话……"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+goto comments
+
+# COMMENTS BETWEEN CROSS LOOPS
+label comments
+defense
+emo normal-nobrac name=dc
+set _speaking dc
+"{c089}（我现在终于清楚安挞番{n}究竟做了些什么了……{p30} 可是{f}{s 5 5}为什么？{esweats-nobrac}{f}{s 5 5}{n}我怎么会被她耍得团团转？！）"
+"{c089}（明明三天前才认识她，{n}却{f}{s 5 5}搞得像是认识了多年的挚友一样信任她！{n}{p30} 这下可长记性了……）"
+"{c089}{enormal-nobrac}（但现在我必须集中精神，{n}彻底{s 10 10}击溃她的证词，{n}{s 10 10}当庭揭穿她的真面目！）"
+"{c089}（为了述之……{p30}也为了{f}被这个恶魔{n}伤害过的每一个人！）"
+goto start
+
+# AFTER FINDING 3 CONTRADICTIONS
+label OnceMoreWithFeeling
+clearcross
+mus
+defense
+emo normal-nobrac name=dc
+"{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}审判长大人！"
+judge
+emo shocked name=jc
+"在——{p15}在？"
+defense
+emo normal-nobrac name=dc
+"虽然这份证词中没有任何{n}决定性的矛盾……{p30}{n}但是这{sfx/Dunnn.ogg}{f}{s 10 10}整整三处不一致，"
+"难道还不足以让人对政实女士{n}心生{f}怀疑吗？"
+judge
+emo normal name=jc
+"话虽如此……{p30}{n}可是，{sfx/Ding.ogg}{f}我们又能怎么办呢？"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+defense
+emo normal-nobrac name=dc
+"{sfx/Shing.ogg}{s 10 10}{eobjects-nobrac}{p7}{epointing-nobrac}让她提供第二份证词！{n}{p30}一份关于案发{s 10 10}确切瞬间{n}的{f}详细证词！"
+"{enormal-nobrac}我认为这样法庭就能判断出，{n}她究竟是目击了这起罪行……{p30}{n}还是{sfx/Key.ogg}{f}亲手犯下了罪行！"
+judge
+"看来你已经彻底问透了{n}这第一份证词……"
+"那么第二份证词也将有助于{n}确立她的可信度。{p30}政实女士，辩方的请求你也{n}听到了："
+"请成就被告撞击被害人的{n}那一刻进行作证！"
+mus
+witness
+"{delay2}……好吧。"
+script scene101rheatestimony2
+
+# TOO MANY PENALTIES
+label gameover
+script gameover
+
+# PRESENT SOMETHING WRONG
+label none
+mus 
+prosecutor
+emo normal name=pc
+"{sfx/Bwaaah.ogg}{s 10 10}鬼扯淡！"
+defense
+emo normal-nobrac name=dc
+"呃……{p20}{sfx/Key.ogg}{f}什么？"
+prosecutor
+emo sarcastic name=pc
+"我想着，既然你要在这儿{f}信口开河，{n}那我不妨也奉陪两句。"
+judge
+emo normal name=jc
+"请不要浪费法庭的时间，{n}王泥喜君。"
+sfx /Bwaaah.ogg
+penalty -25
+is penalty 0 gameover
+"后来发生了什么，政实女士？"
+mus 111 - Apollo Justice - Examination moderate.ogg
+set _music_loop 111 - Apollo Justice - Examination moderateloop.ogg
+resume

@@ -1,0 +1,27 @@
+#-version-1
+label top
+bg aj/detentioncenter
+
+examine
+region 30 40 20 20 securitycamera
+region 200 80 25 70 guard
+menu scene3judge
+
+label securitycamera 
+char apollo hide
+"笑一个！老大哥在看着你哦！"
+"话说回来，真的会有人{n}去看这些录像数据吗？"
+"不过，还是有点吓人。"
+"看到这个我总会想……{n}如果我的人生其实是一部{n}电视剧之类的节目呢？"
+"……不过连环漫画可能{n}更适合我一点。"
+goto top
+
+label guard
+char apollo hide
+"这名警卫看起来没什么{n}干劲啊……换作是我，绝对不会{n}让他来保管我宝贵的发胶。"
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

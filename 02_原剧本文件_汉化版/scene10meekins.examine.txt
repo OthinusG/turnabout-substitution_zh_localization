@@ -1,0 +1,47 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumentrance
+
+examine
+region 155 110 10 45 stepladder
+region 85 165 25 15 wig
+menu scene10meekins
+
+label stepladder
+char apollo hide
+"看，一个梯子。"
+char rhea
+pause 60
+char rhea
+"……其实，严格来说，{n}这算是个{sfx/Key.ogg}{c900}梯子{c}。"
+char apollo hide
+"……我知道。我刚说过了。"
+char Rhea e=surprised
+"……{sfx/Ding.ogg}哦。你说得对。是我搞错了。"
+char nothing
+goto top
+
+label wig
+char apollo hide
+"这儿怎么会有个假发？"
+"更奇怪的是，一个人怎么会{n}掉了假发都没发现？"
+char rhea e=sad
+"{sfx/Key.ogg}奇怪……我发誓我好像{n}在哪儿见过这东西……"
+noflag wig nowig
+flag wig wig
+label nowig
+char game hide
+nt 
+addev wig
+"{sfx/evidence.wav}{c099}假发已加入法庭档案。"
+setflag wig
+char nothing 
+goto top
+label wig
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

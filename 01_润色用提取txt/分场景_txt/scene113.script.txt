@@ -1,0 +1,67 @@
+================================================================================
+# 文件：scene113.script.txt（中英对照，共 16 条）
+================================================================================
+
+[scene113.script.txt:13] <对话>
+[原文] "So, Mr. Justice, {f}which of these{n}pieces of evidence is so crucial?"
+[译文] "那么，王泥喜律师，{f}你说的{n}关键证据是哪一个？"
+
+[scene113.script.txt:20] <选项·无result同步原标签>
+[原文] li The bracelet
+[译文] li 手镯
+
+[scene113.script.txt:21] <选项·无result同步原标签>
+[原文] li The drug
+[译文] li 药物
+
+[scene113.script.txt:22] <选项·无result同步原标签>
+[原文] li The file
+[译文] li 文件
+
+[scene113.script.txt:29] <对话>
+[原文] "It's this bracelet!{p30}{n}This bracelet belongs to...{p20}{next}"
+[译文] "就是这个手镯！{p30}{n}这个手镯是……{p20}{next}"
+
+[scene113.script.txt:33] <选项·无result同步原标签>
+[原文] li Me!
+[译文] li 我的!
+
+[scene113.script.txt:34] <选项·无result同步原标签>
+[原文] li You!
+[译文] li 你的!
+
+[scene113.script.txt:35] <选项·无result同步原标签>
+[原文] li Erlenmeyer!
+[译文] li 罪幸绍平的！
+
+[scene113.script.txt:55] <对话>
+[原文] "{epointing-nobrac}It's these {f}drugs!{p30}{n}You used these drugs on...{p20}{next}"
+[译文] "{epointing-nobrac}是这些{f}药物！{p30}{n}你用这些药对……{p20}{next}"
+
+[scene113.script.txt:59] <选项·无result同步原标签>
+[原文] li Erlenmeyer
+[译文] li 罪幸绍平
+
+[scene113.script.txt:60] <选项·无result同步原标签>
+[原文] li Chambers
+[译文] li 术之审判长
+
+[scene113.script.txt:61] <选项·无result同步原标签>
+[原文] li Your Other Victims
+[译文] li 你杀害的被害人
+
+[scene113.script.txt:79] <对话>
+[原文] "It's the computer file!{p30}{n}Rhea, this computer file was{n}part of your research on...{p20}{next}"
+[译文] "是这份电脑文件！{p30}{n}安达番，这份电脑文件{n}是你研究……的一部分……{p20}{next}"
+
+[scene113.script.txt:83] <选项·无result同步原标签>
+[原文] li Your Victims?
+[译文] li 你杀害的被害人？
+
+[scene113.script.txt:84] <选项·无result同步原标签>
+[原文] li Erlenmeyer?
+[译文] li 罪幸绍平？
+
+[scene113.script.txt:85] <选项·无result同步原标签>
+[原文] li Judge Chambers?
+[译文] li 术之审判长?

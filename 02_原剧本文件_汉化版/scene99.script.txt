@@ -1,0 +1,242 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+
+# Reenabling the back button and evidence presentation
+setvar _cr_back_button true
+setvar _allow_present_evidence true
+setvar _allow_present_profiles true
+
+# Continuing the script
+mus
+sfx apollobjection.ogg
+fg ObjectionAnimApollo
+pause 5 script
+
+defense
+emo handsondesk-nobrac name=dc
+"{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}你给我回来，安挞番。{p30}我{sfx/Key.ogg}{f}说真的。"
+
+judge
+"{s 8 8}正义小弟，我已经——{p30}{next}"
+
+scrolldefense
+emo normal-nobrac name=dc
+"{sfx/Smack.ogg}{s 10 10}法官大人，请给我一个解释的机会！{n}{p30}{n}{s 10 10}求您了！"
+
+helper
+emo aide name=hc
+"……{p30}{sfx/Ding.ogg}{f}什么事，法介？{p30}{n}最好{f}真是要紧事。"
+
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+defense
+"一定会是要紧事的，安挞番。{p20} 我说啊，{n}你撒谎这么{f}在行……{p40}{n}今天可真是{econfident-nobrac}{sfx/Ding.ogg}马虎得离谱。"
+
+helper
+emo aideserious name=hc
+"{delay2}……"
+
+defense
+"今天早些时候，你提到过把{f}草莓味和{f}柠檬味{n}的口香糖装在同一个盒子里。"
+"我当时没多想……{p30}直到{s 8 8}{f}现在。"
+
+prosecutor
+emo sarcastic name=pc
+"{sfx/Smack.ogg}{s 10 10}口香糖？你就凭一句关于{s 8 8}口香糖的{n}随口一提，就想指控谋杀？"
+
+defense
+emo document-nobrac name=dc
+sfx /evidenceshoop.wav
+ev gum name=gum x=186
+"我手上有两块口香糖，是在被害人{n}汽车旁找到的。"
+"一块草莓味，{n}一块柠檬味。"
+sfx /evidenceshoop.wav
+delete name=gum
+"{enormal-nobrac}这跟你之前说的{n}话{f}完全对得上，安挞番。"
+
+helper
+emo aide name=hc
+"……{p30}{sfx/Ding.ogg}{f}那又怎样？{p20}{n}这能证明什么？"
+
+defense
+"两块糖挨得这么近，{f}可以推断它们来自同一个{n}盒子。{n}{p30} {s 8 8}你觉得有多少人"
+"{sfx/Shing.ogg}{f}{s 10 10}会把不同口味的口香糖{n}放进同一个盒子，{n}更别说是{s 8 8}{f}草莓味和{s 8 8}{f}柠檬味了？"
+
+judge
+"说实话，会这么干的人可不多。"
+
+helper
+emo aideserious name=hc
+"所——{p20}{sfx/Smack.ogg}{f}{s 8 8}那又怎样？"
+
+defense
+"你该不会真要{s 10 10}否认{n}这些口香糖是{f}你的吧，安挞番？！"
+
+helper
+emo aide name=hc
+"……法介，{sfx/Key.ogg}{f}我什么时候{n}否认过这种事？"
+
+defense
+emo thinking-nobrac name=dc
+"……{p30}{f}诶？"
+
+helper
+"我说了这证明不了任何事。{p30}{n}我可没说这不是我的。"
+
+defense
+emo normal-nobrac name=dc
+"可——{p20}{s 8 8}可如果这是你的……{n}那不就等于{s 10 10}{f}承认了吗！"
+
+helper
+"……{p30}{sfx/Key.ogg}{f}动动脑子，法介。{p30}看来我{n}有点太高估你了。"
+"还记得咱们第一次见面时{n}我给你的那张{f}名片吗？"
+
+defense
+"嗯——{p15}{s 5 5}嗯，我带着呢……"
+
+helper
+"你能{sfx/Ding.ogg}{f}读一下{n}上面写的是什么吗？"
+
+defense
+sfx /evidenceshoop.wav
+ev rheabusinesscard name=card x=186
+"“安挞番·政实……{p30} {f}葬礼负责人。”"
+sfx /evidenceshoop.wav
+delete name=card
+
+helper
+"没错：葬礼负责人。{p30}{n}我是在去那个墓地的{f}很多次{n}探访中的某一次掉的口香糖。"
+"仅此而已。"
+
+defense
+"{sfx/Ding.ogg}{f}哦，不，不止如此。"
+
+helper
+emo aideserious name=hc
+"{sfx/Smack.ogg}{s 10 10}你到底在玩什么把戏，{n}法介？！"
+
+defense
+"这叫{sfx/Key.ogg}{f}“{c900}查明真相{c}”。"
+"{c089}（就算没了手镯，{n}我也能看出她在{f}隐瞒{n}什么！）"
+"那些口香糖是你案发时掉的……{p30} {n}而且{s 8 8}{f}我能证明！"
+goto StartPresent
+
+# PRESENT EVIDENCE TO PROVE GUM'S RELEVANCE
+label StartPresent
+setvar _cr_back_button false
+present fail=SnowBigDeal
+
+# PRESENT WEATHER REPORT
+label weatherreport
+setvar _cr_back_button true
+mus
+defense
+"证据……{p40} 就是{sfx/Key.ogg}{f}天气。"
+
+helper
+"什么意思？"
+
+prosecutor
+"你刚才说因为口香糖她是凶手，{n}现在又说因为天气她是凶手。"
+"{esarcastic}我猜她要是接下来一分钟内{sfx/Smack.ogg}{s 10 10}打了个喷嚏，{n}那也算决定性证据了？"
+
+defense
+"让我解释一下……我发现这些口香糖时，{n}它们上面{sfx/Ding.ogg}{c900}覆盖着雪{c}，所以它们是在"
+"雪停{sfx/Key.ogg}{f}{c900}之前{c}掉的。{p30}{n}然而，它们并不在积雪层的最底部，"
+"这意味着它们是在开始下雪{sfx/Key.ogg}{f}{c900}之后{c}{n}才掉的！"
+sfx /evidenceshoop.wav
+ev weatherreport name=report x=186
+emo document-nobrac name=dc
+"这份天气报告显示，{n}当天凌晨{f}12:30 到 {f}1:10 之间在下雪，{n}之后就没再下过。"
+sfx /evidenceshoop.wav
+delete name=report
+emo normal-nobrac name=dc
+"这意味着这些口香糖一定是{n}在那段时间之间掉的……{p30} {n}也就是{sfx/Shing.ogg}{f}{s 10 10}{c900}案发时间{c}！"
+"你刚刚承认了{n}这些是你的，安挞番。"
+"这只能说明一件事：{p30}{n}你在案发时间{n}出现在了案发现场！"
+"{sfx/Table Slam.ogg}{edeskslam-nobrac}{p15}{ehandsondesk-nobrac}你一直在隐瞒什么，{n}这就是证据！"
+"{eobjects-nobrac}{p15}{epointing-nobrac}{sfx/Dunnn.ogg}{f}{s 15 15}你就是那第三个人，{n}杀害述之审判长的凶手！"
+
+scrollprosecutor
+emo serious name=pc
+"{sfx/Shock.ogg}{s 10 10}!!{p30}"
+"你最好对此有个合理的解释，{n}这位小姐……"
+
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+scrollhelper
+"……{p20}{sfx/Ding.ogg}{f}好吧，我认了。"
+
+defense
+emo normal-nobrac name=dc
+"{sfx/Ding.ogg}!{p30}"
+
+helper
+emo aide name=hc
+"可是——{p15}{s 5 5}我撒谎是为了{n}保护你啊，法介，{n}你得相信我。"
+
+defense
+"{c089}（是啊，说得好听。{p20} 你这是在{f}认罪！）"
+
+helper
+"案发现场的{f}第三个人，{n}法官因为{f}看到了什么{n}而被杀……{p30}你说的很多事"
+"都没错，法介。{p30}{n}不过有一点{n}你说错了。"
+
+defense
+"哪件事……？"
+
+helper
+"你好几次说罪幸绍平是{n}预定的目标，可事实并非如此。"
+"那天晚上，预定的目标……{n}{p40}{sfx/Ding.ogg}{delay2}{c900}是我{c}。"
+
+defense
+"{sfx/Smack.ogg}{eohshit-nobrac}{p30}{esweats-nobrac}{sfx/Bwaaah.ogg}{s}什么——？！"
+
+helper
+emo aide name=hc
+"我只是……{p30}太{s 5 5}害怕了{n}所以什么都没说。我——{p15}{s 8 8}我……{p30}{n}对不起，法介。"
+
+defense
+emo normal-nobrac name=dc
+"{c666}如果你觉得我会相信这种话，{n}那你比我想象的还蠢。"
+
+helper
+emo aideserious name=hc
+"{c666}如果你觉得你能抓到我，{n}那你比我想象的还蠢，{n}这话可有分量了。"
+
+judge
+emo shocked name=jc
+"这可真是{f}惊人的转折。{n}{enormal}不过，看来我们{n}有了一位新的谋杀案目击者……"
+"政实女士，{n}请上证人席！"
+
+script scene100rheatestimony1
+
+# PRESENT ANYTHING BUT WEATHER REPORT
+label SnowBigDeal
+setvar _cr_back_button true
+helper
+emo aide-normal name=hc
+"得了吧，法介。{p20}这只能证明{n}你根本不知道自己在说什么。"
+judge
+emo normal name=jc
+"我同意，那份证据{n}什么都证明不了。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+helper
+"我只是某次去的时候{n}掉了口香糖而已。{p20}{f}你至于这么大惊小怪吗？"
+defense
+emo normal-nobrac name=dc
+"{sfx/Smack.ogg}{s 10 10}因为你根本不是那时候掉的！"
+"我{s 8 8}确实有证据能证明{f}你是在{n}案发时掉的！"
+goto StartPresent
+
+# TOO MANY PENALTIES
+label gameover
+script gameover

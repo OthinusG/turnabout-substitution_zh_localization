@@ -1,0 +1,15 @@
+#-version-1
+label top
+bg policehq
+
+list scene58move
+li 成步堂万能事务所
+li 证物室
+showlist
+menu scene58
+
+label 成步堂万能事务所
+script scene55menu
+
+label 证物室
+script scene59

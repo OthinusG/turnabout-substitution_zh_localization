@@ -1,0 +1,71 @@
+================================================================================
+# 文件：scene60.script.txt（中英对照，共 17 条）
+================================================================================
+
+[scene60.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 27{n}District Court{n}Defendant Lobby No. 4"
+[译文] "{c090}{center}{type}12月27日{n}地方法院{n}第4被告人休息室"
+
+[scene60.script.txt:9] <对话>
+[原文] "{c099}(This is pretty intimidating. Poole{n}wanted to talk to me alone, so{n}I assume it's important...)"
+[译文] "{c099}（这气氛还挺压抑的。直秤{n}想跟我单独谈谈，{n}看来事情不小……）"
+
+[scene60.script.txt:10] <对话>
+[原文] "{c099}(Does it have something to do with{n}the case?)"
+[译文] "{c099}（会跟{n}案子有关吗？）"
+
+[scene60.script.txt:14] <对话>
+[原文] "Ah, you finally came, Mr. Justice.{esarcastic-outofcourt} I've{n}been waiting for quite a while, you{n}know."
+[译文] "啊，你终于来了，王泥喜律师。{esarcastic-outofcourt} 我都{n}等你半天了呢。"
+
+[scene60.script.txt:16] <对话>
+[原文] "I was rather busy with the{n}Erlenmeyer situation..."
+[译文] "我一直在忙罪幸{n}那边的事……"
+
+[scene60.script.txt:18] <对话>
+[原文] "You mean his escape from Paul's{n}office?Don't concern yourself."
+[译文] "你是说他从宗先事务所{n}逃跑的事？别操心了。"
+
+[scene60.script.txt:19] <对话>
+[原文] "I've been working with the{n}police since I received the{n}news of that incident"
+[译文] "自从我得知这起事件后，{n}就一直在配合警方，"
+
+[scene60.script.txt:20] <对话>
+[原文] "to make sure he's arrested before{n}he commits another crime."
+[译文] "确保在他再次犯案之前{n}将他逮捕归案。"
+
+[scene60.script.txt:21] <对话>
+[原文] "The area where he lives is surrounded{n}by policemen. Airports, train{n}stations, taxi cabs,"
+[译文] "他的住处周围已经布满了{n}警察。机场、火车站、{n}出租车，"
+
+[scene60.script.txt:22] <对话>
+[原文] "even stupid teenagers that pick up{n}hitchhikers...{p40} they've all been duly{n}warned about him."
+[译文] "就连那些爱让搭便车客上车的{n}蠢小鬼……{p40}他们也都已经收到了{n}关于他的妥善警告。"
+
+[scene60.script.txt:23] <对话>
+[原文] "His face is now everywhere on{n}television, and by extension, so is{n}Fisher's."
+[译文] "他的脸现在电视上随处可见，{n}顺带一提，茗柏寺的也是。"
+
+[scene60.script.txt:24] <对话>
+[原文] "But quite frankly, that's not what{n}we're here to talk about, Apollo."
+[译文] "但说实话，法介，{n}我们今天不是来谈这个的。"
+
+[scene60.script.txt:25] <对话>
+[原文] "{enormal-outofcourt}Oh, do you mind if I call you{n}by your first name? You can call{n}me Jessica if you want."
+[译文] "{enormal-outofcourt}哦，你介意我直接叫你{n}名字吗？你要愿意，{n}也可以叫我秀。"
+
+[scene60.script.txt:27] <对话>
+[原文] "Er...{p30} no, not at all.{c099} (What's with{n}this weird change in her personality?{n}Suddenly, she's being nice.)"
+[译文] "呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？突然对我这么客气。）"
+
+[scene60.script.txt:29] <对话>
+[原文] "Coffee?"
+[译文] "来杯咖啡？"
+
+[scene60.script.txt:31] <对话>
+[原文] "Uh, sure, thank you. {c099}(I'm not sure{n}why, but I have a bad feeling {n}about this conversation.)"
+[译文] "呃，好的，谢谢。{c099}（不知道为什么，{n}但我总觉得这场谈话不太妙。）"
+
+[scene60.script.txt:32] <对话>
+[原文] "So, what were we going to talk{n}about?"
+[译文] "那么，我们打算{n}谈什么？"

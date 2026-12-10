@@ -1,0 +1,335 @@
+# 《逆转替代》文本润色提取件（UTF-8）
+# 规则：只修改 [译文] 后的文本；不要修改 [文件名:行号] 头部；尽量保留 {n}/{p60}/{c900}/{sfx...}/{next} 等控制码。
+# 润色完成后可使用 ../回导工具/apply_polished_text.py 一键回写到 PSP 工程。
+
+================================================================================
+# 文件：evidence.txt（中英对照，共 82 条）
+================================================================================
+
+[evidence.txt:3] <证物/人物名: attorneybadge_name>
+[原文] Attorney's Badge
+[译文] 律师徽章
+
+[evidence.txt:5] <证物/人物说明: attorneybadge_desc>
+[原文] How long did I yearn for one of these? Just putting it on makes me feel... ready.
+[译文] 只要戴上它，我就会感到……{n}“没问题！”
+
+[evidence.txt:7] <证物/人物名: bracelet_name>
+[原文] Bracelet
+[译文] 手镯
+
+[evidence.txt:9] <证物/人物说明: bracelet_desc>
+[原文] Inherited from the Gramarye family. Lets me see people's nervous habits.
+[译文] 继承自或真敷一族，{n}能看穿人们紧张时的小动作。
+
+[evidence.txt:11] <证物/人物名: chambersrequest_name>
+[原文] Chambers's Request
+[译文] 述之审判长的委托
+
+[evidence.txt:13] <证物/人物说明: chambersrequest_desc>
+[原文] Judge Chambers wants me to represent him in court. He must be out of his mind.
+[译文] 审判长居然想让我为他辩护，{n}他一定是疯了。
+
+[evidence.txt:15] <证物/人物名: rheabusinesscard_name>
+[原文] Rhea's Business Card
+[译文] 安挞番的名片
+
+[evidence.txt:17] <证物/人物说明: rheabusinesscard_desc>
+[原文] Rhea's business card. This might very well be the cutest skeleton I've ever seen.
+[译文] 殡葬服务公司的入殓师名片。{n}这骷髅图案倒是我见过最可爱的了。
+
+[evidence.txt:19] <证物/人物名: gun_name>
+[原文] Gun
+[译文] 手枪
+
+[evidence.txt:21] <证物/人物说明: gun_desc>
+[原文] The murder weapon, and... that's about all we know.
+[译文] 凶器……{n}我们目前掌握的就只有这些。
+
+[evidence.txt:23] <证物/人物名: blood_name>
+[原文] Blood
+[译文] 血迹
+
+[evidence.txt:25] <证物/人物说明: blood_desc>
+[原文] Was found at the crime scene, and... that's about all we know.
+[译文] 在现场发现的血迹……{n}我们目前掌握的就只有这些。
+
+[evidence.txt:27] <证物/人物名: gunupdated_name>
+[原文] Gun
+[译文] 手枪
+
+[evidence.txt:29] <证物/人物说明: gunupdated_desc>
+[原文] The murder weapon. Was fired twice. Has Chambers's fingerprints on it.
+[译文] 凶器，曾开过两枪。{n}上面附有述之审判长的指纹。
+
+[evidence.txt:31] <证物/人物名: bloodupdated_name>
+[原文] Blood
+[译文] 血迹
+
+[evidence.txt:33] <证物/人物说明: bloodupdated_desc>
+[原文] The victim's blood. Was found at the crime scene. No traces outside the cell. How did the criminal dispose of the body?
+[译文] 被害人的血迹。{n}在案发现场发现。{n}牢房外没有留下任何痕迹。{n}凶手到底是如何处理尸体的？
+
+[evidence.txt:35] <证物/人物名: wig_name>
+[原文] Wig
+[译文] 假发
+
+[evidence.txt:37] <证物/人物说明: wig_desc>
+[原文] A riddle wrapped in a mystery inside an enigma. Was found at the asylum - but what was it doing there?
+[译文] 谜团之中叠着谜团的谜案。{n}在精神病院里发现的——{n}但这东西怎么会掉在那儿？
+
+[evidence.txt:39] <证物/人物名: uniform_name>
+[原文] Uniform
+[译文] 制服
+
+[evidence.txt:41] <证物/人物说明: uniform_desc>
+[原文] All prison guards are required to wear it. Chambers used it to disguise himself as Meekins's superior officer.
+[译文] 所有看守都必须穿的制服。{n}述之审判长曾用它伪装成原灰警官的上级。
+
+[evidence.txt:43] <证物/人物名: letter_name>
+[原文] Letter
+[译文] 信件
+
+[evidence.txt:45] <证物/人物说明: letter_desc>
+[原文] Proves Chambers was following instructions from ???. Though technically it doesn't exist, I'm sure it'll be useful... somehow.
+[译文] 能证明述之审判长在听从？？？的指示。{n}虽说严格来讲它并不存在，{n}但我坚信它总会……派上用场的。
+
+[evidence.txt:47] <证物/人物名: goldenplate_name>
+[原文] Golden Plate
+[译文] 金盘子
+
+[evidence.txt:49] <证物/人物说明: goldenplate_desc>
+[原文] Was found at Strings's office. The inscription says, "480 is real putsch! Hes a culprits!". According to Rhea, it's an anagram for Pleistarchus, King Leonidas's son.
+[译文] 在高旋草先生的办公室里发现。{n}上面的铭文提到了“480”。{n}按政实的说法，这是一个谜题，{n}谜底是列奥尼达的儿子。
+
+[evidence.txt:51] <证物/人物名: bust_name>
+[原文] Bust
+[译文] 半身像
+
+[evidence.txt:53] <证物/人物说明: bust_desc>
+[原文] Bust of King Leonidas. Also a sophisticate phone. Strings received a threatening call from ???.
+[译文] 列奥尼达的半身像。{n}同时也是一部精巧的电话。{n}高旋草先生曾接到过来自？？？的恐吓电话。
+
+[evidence.txt:55] <证物/人物名: wigupdated_name>
+[原文] Wig
+[译文] 假发
+
+[evidence.txt:57] <证物/人物说明: wigupdated_desc>
+[原文] Belonged to Robert Erlenmeyer. The victim dropped it near the crime scene.
+[译文] 属于罪幸 绍平。{n}是被害人在案发现场附近遗落的。
+
+[evidence.txt:59] <证物/人物名: photograph_name>
+[原文] Photo of Rhea and Nathan
+[译文] 政实与宾飞的照片
+
+[evidence.txt:61] <证物/人物说明: photograph_desc>
+[原文] Was found at Rhea's office. Actually a fake.
+[译文] 在政实的办公室里发现。{n}实际上是一张合成的伪造照片。
+
+[evidence.txt:63] <证物/人物名: phone_name>
+[原文] Phone
+[译文] 手机
+
+[evidence.txt:65] <证物/人物说明: phone_desc>
+[原文] My cell phone. Contact list: Phoenix, Thalassa, Trucy.
+[译文] 我的手机。{n}通讯录里存着：龙一、优海、美贯。
+
+[evidence.txt:68] <证物/人物名: fisherstestimony_name>
+[原文] Fisher's Testimony
+[译文] 茗柏寺的证词
+
+[evidence.txt:70] <证物/人物说明: fisherstestimony_desc>
+[原文] "I was attacked as soon as I walked into the cell. I heard a gunshot right before passing out."
+[译文] “我刚一走进牢房就遭到了袭击。{n}在失去意识之前，我听到了枪声。”
+
+[evidence.txt:72] <证物/人物名: letterupdated_name>
+[原文] Letter
+[译文] 信件
+
+[evidence.txt:74] <证物/人物说明: letterupdated_desc>
+[原文] Proves Chambers was following instructions from Paul Strings.
+[译文] 能证明述之审判长{n}在听从高旋草 宗先的指示。
+
+[evidence.txt:76] <证物/人物名: bustupdated_name>
+[原文] Bust
+[译文] 半身像
+
+[evidence.txt:78] <证物/人物说明: bustupdated_desc>
+[原文] Bust of King Leonidas. Also a sophisticate phone. Strings received a threatening call from Fisher.
+[译文] 列奥尼达的半身像。{n}同时也是一部精巧的电话。{n}高旋草先生曾接到过来自茗柏寺的恐吓电话。
+
+[evidence.txt:80] <证物/人物名: ht5files_name>
+[原文] HT5 Files
+[译文] HT-5号案件案卷
+
+[evidence.txt:82] <证物/人物说明: ht5files_desc>
+[原文] The case files for the trial of Robert Erlenmeyer.
+[译文] 罪幸 绍平案的审判卷宗。
+
+[evidence.txt:85] <证物/人物名: ht5files2_name>
+[原文] HT5 Files
+[译文] HT-5号案件案卷
+
+[evidence.txt:87] <证物/人物说明: ht5files2_desc>
+[原文] The case files for the trial of Robert Erlenmeyer.
+[译文] 罪幸 绍平案的审判卷宗。
+
+[evidence.txt:90] <证物/人物名: awfulrequest_name>
+[原文] Strange Defense Request
+[译文] 奇怪的辩护委托
+
+[evidence.txt:92] <证物/人物说明: awfulrequest_desc>
+[原文] Erlenmeyer's request asking me to be his attorney... I can only guess. Has a cat drawn on it.
+[译文] 罪幸先生委托我担任辩护律师的申请……{n}我猜大概是吧。{n}上面画着一只猫。
+
+[evidence.txt:94] <证物/人物名: caralarm_name>
+[原文] Car Alarm
+[译文] 汽车警报器
+
+[evidence.txt:96] <证物/人物说明: caralarm_desc>
+[原文] The car's alarm system was set off at 1 AM and contacted the police as a result of the struggle between the killer and his victim.
+[译文] 凌晨1点，{n}凶手与被害人发生扭打，{n}从而触发了汽车的防盗警报，{n}并自动报了警。
+
+[evidence.txt:98] <证物/人物名: autopsy_name>
+[原文] Autopsy Report
+[译文] 解剖记录
+
+[evidence.txt:100] <证物/人物说明: autopsy_desc>
+[原文] The victim was hit multiple times with a car. Time of death: 1 AM
+[译文] 被害人曾遭车辆多次撞击。{n}死亡时间：凌晨1点。
+
+[evidence.txt:102] <证物/人物名: judgescar_name>
+[原文] Chambers' Car
+[译文] 述之审判长的车
+
+[evidence.txt:104] <证物/人物说明: judgescar_desc>
+[原文] The victim's car. An old model. Rear-view mirror broken.
+[译文] 被害人的车。{n}一辆白色老款车。后视镜损坏了。
+
+[evidence.txt:106] <证物/人物名: steeringwheel_name>
+[原文] Steering Wheel
+[译文] 方向盘
+
+[evidence.txt:108] <证物/人物说明: steeringwheel_desc>
+[原文] Could the killer's fingerprints be on the steering wheel of Judge's car?
+[译文] 审判长座驾的方向盘上，{n}会不会留有凶手的指纹呢？
+
+[evidence.txt:110] <证物/人物名: gum_name>
+[原文] Pieces of Gum
+[译文] 几块口香糖
+
+[evidence.txt:112] <证物/人物说明: gum_desc>
+[原文] One lemon, the other strawberry. Found in the middle of a pile of snow at the crime scene.
+[译文] 一块柠檬味，一块草莓味。{n}是在案发现场的雪堆里发现的。
+
+[evidence.txt:114] <证物/人物名: weatherreport_name>
+[原文] Weather Report
+[译文] 天气预报
+
+[evidence.txt:116] <证物/人物说明: weatherreport_desc>
+[原文] Snowed between 12:30 and 1:10 AM the morning of the crime.
+[译文] 案发当天凌晨12:30到{n}1:10之间下过雪。
+
+[evidence.txt:118] <证物/人物名: carphoto_name>
+[原文] Car Interior Photo
+[译文] 车内照片
+
+[evidence.txt:120] <证物/人物说明: carphoto_desc>
+[原文] Two sets of prints were found on the steering wheel: Chambers', and Erlenmeyer's.
+[译文] 在方向盘上发现了两组指纹：{n}述之审判长和罪幸的。
+
+[evidence.txt:123] <证物/人物名: sheetmusic_name>
+[原文] Sheet Music
+[译文] 乐谱
+
+[evidence.txt:125] <证物/人物说明: sheetmusic_desc>
+[原文] One of the famous clues left by the serial killer. Not a fake.
+[译文] 连环杀手留下的著名线索之一。{n}并非赝品。
+
+[evidence.txt:127] <证物/人物名: erlenmeyerphotos_name>
+[原文] Photos of Erlenmeyer
+[译文] 罪幸的照片
+
+[evidence.txt:129] <证物/人物说明: erlenmeyerphotos_desc>
+[原文] One of the famous clues left by the serial killer. Usually photos of the victim.
+[译文] 连环杀手留下的著名线索之一。{n}通常是被害人的照片。
+
+[evidence.txt:131] <证物/人物名: mice_name>
+[原文] Laboratory Mice
+[译文] 实验用小白鼠
+
+[evidence.txt:133] <证物/人物说明: mice_desc>
+[原文] Found at the biology classroom. Laboratory mice of a strange color. I've never seen anything like that before...
+[译文] 在生物教室发现的{n}毛色诡异的实验用小白鼠。{n}我从没见过这种东西……
+
+[evidence.txt:135] <证物/人物名: postit_name>
+[原文] Post-It Note
+[译文] 便利贴
+
+[evidence.txt:137] <证物/人物说明: postit_desc>
+[原文] Says '12/27 Forest Bones.' Could be an important clue.
+[译文] 12/27 森骨墓园。{n}可能是个重要线索。
+
+[evidence.txt:139] <证物/人物名: tranquilizer_name>
+[原文] Tranquilizer
+[译文] 镇定剂
+
+[evidence.txt:141] <证物/人物说明: tranquilizer_desc>
+[原文] Bottle of tranquilizer pills belonging to Chambers.
+[译文] 一瓶镇定剂药片，{n}是述之审判长的。
+
+[evidence.txt:143] <证物/人物名: soporific_name>
+[原文] Soporific
+[译文] 安眠药
+
+[evidence.txt:145] <证物/人物说明: soporific_desc>
+[原文] Bottle of soporific pills belonging to Chambers.
+[译文] 一瓶安眠药，{n}是述之审判长的。
+
+[evidence.txt:147] <证物/人物名: virus_name>
+[原文] MLJ5 virus
+[译文] 五号病毒
+
+[evidence.txt:149] <证物/人物说明: virus_desc>
+[原文] Reacts with animals' pigment and paralyzes their muscles. Contagious for human beings.
+[译文] 会与动物体内的色素发生反应，{n}并麻痹其肌肉。{n}对人类具有传染性，{n}但具体危害尚未明确。
+
+[evidence.txt:151] <证物/人物名: miceupdated_name>
+[原文] Laboratory Mice
+[译文] 实验用小白鼠
+
+[evidence.txt:153] <证物/人物说明: miceupdated_desc>
+[原文] Found at the biology classroom. Infected with the MLJ5 virus.
+[译文] 在生物教室被发现。{n}感染了五号病毒。
+
+[evidence.txt:155] <证物/人物名: psychprofile_name>
+[原文] Psychological Profile
+[译文] 心理档案
+
+[evidence.txt:157] <证物/人物说明: psychprofile_desc>
+[原文] The psychological report of Robert Erlenmeyer.
+[译文] 罪幸 绍平的心理评估报告。
+
+[evidence.txt:160] <证物/人物名: drug_name>
+[原文] Sleeping Drug
+[译文] 安眠药
+
+[evidence.txt:162] <证物/人物说明: drug_desc>
+[原文] A strong sleeping drug. Found in Rhea's office.
+[译文] 强效安眠药。在安挞番的办公室里被发现。
+
+[evidence.txt:164] <证物/人物名: computerfile_name>
+[原文] Computer File
+[译文] 电脑文件
+
+[evidence.txt:166] <证物/人物说明: computerfile_desc>
+[原文] A computer file with information on Arthur Chambers. Found in Rhea's office.
+[译文] 记录了述之 卓佳信息的电脑文件。{n}在安挞番的办公室里发现。
+
+[evidence.txt:169] <证物/人物名: rippedphoto_name>
+[原文] Ripped Photo
+[译文] 撕碎的照片
+
+[evidence.txt:171] <证物/人物说明: rippedphoto_desc>
+[原文] Sir Not-Appearing-In-This-Game
+[译文] 查无此人爵士

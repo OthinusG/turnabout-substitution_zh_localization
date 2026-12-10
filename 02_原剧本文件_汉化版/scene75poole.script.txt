@@ -1,0 +1,49 @@
+#-version-1
+mus
+bg ts/2cemeterycrimescenewithoutcar fade
+
+flag scene75repeat scene75menu
+setflag scene75repeat
+
+char game hide
+nt
+"{c090}{center}{type}12月28日{n}森骨墓园"
+
+char apollo hide
+"嘿，法官的车{n}不在这里了……"
+"{c099}（我猜警方把它拖走了。）"
+
+char poole e=normal-outofcourt fade
+
+char apollo hide
+"哦！直秤秀女士！"
+
+char poole e=serious-outofcourt
+"{sfx/Smack.ogg}{s}谁准你{n}直呼我名字的？"
+
+char apollo hide
+"抱歉，直秤女士！{n}{c099}（……是你允许的。昨天。在法院里。）"
+"所以……呃，你在这儿干什么？"
+
+char poole e=normal-outofcourt
+"这还不明显吗？{n}我在收集指控罪幸绍平的证据。"
+
+char apollo hide
+"……嗯？你不是说{n}要辞职退休了吗？"
+
+char poole e=sarcastic-outofcourt
+"你肯定记错了，{n}小弟。"
+
+char Rhea
+"她这分明是{n}在刻意回避现实啊，法介。"
+
+char poole e=normal-outofcourt
+"有话就快说。{n}我可不像某些人，{n}没那么多闲工夫。"
+mus 145 - Turnabout Substitution - Jessica Poole - To the Bitter End.ogg
+set _music_loop 145 - Turnabout Substitution - Jessica Poole - To the Bitter Endloop.ogg
+menu scene75poole
+
+label scene75menu
+mus 145 - Turnabout Substitution - Jessica Poole - To the Bitter End.ogg
+set _music_loop 145 - Turnabout Substitution - Jessica Poole - To the Bitter Endloop.ogg
+menu scene75poole

@@ -1,0 +1,35 @@
+================================================================================
+# 文件：scene1.script.txt（中英对照，共 8 条）
+================================================================================
+
+[scene1.script.txt:26] <对话>
+[原文] "{sound /null}He's at the end of{n}the corridor...{p70}{next}"
+[译文] "{sound /null}他就站在走廊{n}尽头……{p70}{next}"
+
+[scene1.script.txt:44] <对话>
+[原文] "{sound /null}{c900}Robert Erlenmeyer,{n}I presume...?{p60}{next}"
+[译文] "{sound /null}{c900}你就是罪幸绍平，{n}对吧……？{p60}{next}"
+
+[scene1.script.txt:49] <对话>
+[原文] "{sound /null}...Yes?{p60}{next}"
+[译文] "{sound /null}……请问有何贵干？{p60}{next}"
+
+[scene1.script.txt:51] <对话>
+[原文] "{sound /null}{c900}I assume you know why{n}I'm here?{p60}{next}"
+[译文] "{sound /null}{c900}我想你应该清楚，{n}我为什么会来这里吧？{p60}{next}"
+
+[scene1.script.txt:53] <对话>
+[原文] "{sound /null}...I do.{p60}{next}"
+[译文] "{sound /null}……我知道了。{p60}{next}"
+
+[scene1.script.txt:55] <对话>
+[原文] "{sound /null}{c900}Then...{p40}Goodbye.{p60}{next}"
+[译文] "{sound /null}{c900}那么……{p40}永别了。{p60}{next}"
+
+[scene1.script.txt:61] <对话>
+[原文] "{sound /null}{delay 2}......{p60}{next}"
+[译文] "{sound /null}{delay 2}……{p60}{next}"
+
+[scene1.script.txt:78] <对话>
+[原文] "{sound /null}{c900}I...{p30} feel...{p30} faint...{p70}{next}"
+[译文] "{sound /null}{c900}我……{p30}感觉……{p30}要晕过去了……{p70}{next}"

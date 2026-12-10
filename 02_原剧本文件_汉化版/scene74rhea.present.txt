@@ -1,0 +1,95 @@
+#-version-1
+present
+label top
+bg ts/1deekayandcooffice
+menu scene74rhea
+
+label rhea$
+char Rhea e=sad
+"……我真不敢相信，这么久以来我可能一直恨错了人。"
+"如果我……的话，宾飞会对我很生气的……"
+char apollo hide
+"不，不是那样的！"
+"我很不想承认，但针对罪幸的案件确实很有说服力……"
+"我也不想承认，但针对罪幸的案子确实很有说服力……而且你刚失去弟弟，想找个人怪罪，这很正常。"
+char Rhea e=sad
+"真……真的吗？{enormal}谢谢……"
+goto top
+
+label erlenmeyerupdated$
+char Rhea
+"我始终认为，只有他可能干出这种事。他认了罪，而且知道"
+"宾飞的纹身……"
+char apollo hide
+"好吧，那些照片基本上已经证明他是清白的了。"
+"他一定是通过其他途径知道那些事的……"
+goto top
+
+label ht5files2
+char Rhea
+nt
+char apollo hide
+"安挞番，受害者都是未婚的这个事实，在审判中提到过吗？"
+char Rhea
+"是的，但警方想不通这意味着什么。"
+"罪幸是未婚的，但他们只能得出这个结论……"
+"但考虑到他受害者的数量，这绝非巧合。"
+char apollo hide
+"当然，法官是已婚的。嗯，他是鳏夫，但……总之。"
+char Rhea
+"那么，真正的连环杀手杀他，一定另有{c900}理由{c}。"
+"尤其是如果照片里的人确实是罪幸的话。"
+goto top
+
+label Strange Defense Request
+goto DidntSahwit
+
+label Car Alarm
+goto DidntSahwit
+
+label Chambers' Autopsy Report
+goto DidntSahwit
+
+label Chambers' Car
+goto DidntSahwit
+
+label Pieces of Gum
+goto DidntSahwit
+
+label Weather Report
+goto DidntSahwit
+
+label Car Interior Photo
+goto DidntSahwit
+
+label sheetmusic
+goto DidntSahwit
+
+label erlenmeyerphotos
+goto DidntSahwit
+
+label mice
+goto DidntSahwit
+
+label DidntSahwit
+char Rhea e=sad
+"……抱歉，你发现这个的时候我不在。{n}{enormal}这是我第一次看到这份证据，所以"
+"这方面你肯定比我懂得多！"
+goto top
+
+label none
+char rhea
+char apollo hide
+"安挞番……你对{n}这件证据怎么看？"
+char Rhea e=smiling2
+"你要是想打听我私生活里{n}什么劲爆的细节，{n}就直截了当地问嘛。"
+pause 30 script
+"{enormal}……顺便说一下，我讨厌加拿大口音，"
+"还有我咀嚼的习惯{n}绝对非常迷人。"
+char apollo hide
+"{c099}（谁来管管她啊。）"
+char Rhea e=normal
+"我还很迷占星术。{esmiling1}小王，你是狮子座吗？{n}还是……处女座？"
+char apollo hide
+"嘘！{n}……让他们继续猜吧。"
+goto top

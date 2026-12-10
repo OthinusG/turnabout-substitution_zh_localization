@@ -1,0 +1,66 @@
+#-version-1
+label top
+bg records
+
+examine
+region 0 3 71 189 shelves
+region 86 43 30 46 shelvesinback
+region 177 5 77 182 glasscase
+menu scene59
+
+label shelves
+char apollo hide
+"我看看。嗯，这里{n}没有其他HT5的副本了。"
+char Rhea fade e=normal
+"这是什么？D……{p20} L……{p25} 6号事件？{n}法介，你看看这份卷宗。"
+char G.Strings fade e=normal-outofcourt
+"……"
+mus
+char apollo hide
+"等等……{p40} {sfx/Shing.ogg}{f}不许动！{n}把手举起来，放到我看得见的地方！"
+char G.Strings e=shocked-outofcourt
+"{s}{sfx/shock.ogg}噢，天哪！{eembarrassed-outofcourt}{sfx/sfx general/sfx-whoops.wav}哎呀，我的文件{n}全掉地上了。"
+char apollo hide
+"噢，抱歉，高旋草先生。不知怎么的，{n}我还以为你要掏武器呢。"
+char G.Strings e=shocked-outofcourt
+"你到底为什么会{n}这么想？"
+"我又得花好几个小时，{n}才能把这些重要的审判文件{n}按案件编号重新整理好！"
+char apollo hide
+"抱歉，是我的错。{c099}（这种事不能交给他的{n}秘书去做吗？）"
+mus 123 - Apollo Justice - Search Opening.ogg
+char nothing
+goto top
+
+label shelvesinback
+char Rhea fade e=normal
+"看看这些卷宗。这么多{n}旧案摆在这儿……{p40}你不觉得有这种"
+"可能吗？有些被定罪的人其实是无辜的，{n}真凶却还逍遥法外？"
+"谁说得准呢？只要{n}犯一个小错就够了。难道{n}你不觉得害怕吗，法介？"
+char apollo hide
+"呃，是啊……{p40}确实挺吓人的。"
+char nothing
+goto top
+
+label glasscase
+char apollo hide
+"我有点好奇，为什么这些卷宗{n}都放在玻璃柜里，而{n}其他的却摆在架子上。"
+"它们有什么特别的吗？"
+char Rhea fade e=normal
+"我看看……{p40}拜托，{n}开啊！怎么打不开？"
+char G.Strings fade e=shocked-outofcourt
+"噢，那个……{p40}你们看到的这些{n}卷宗只是幻觉！"
+char Rhea fade e=normal
+"啥？"
+char G.Strings fade e=shocked-outofcourt
+"这些卷宗是，呃……最高机密。{n}就当它们不存在吧。"
+"大家继续工作吧，这儿没什么{n}好看的。"
+char apollo hide
+"{c099}（不知道那些卷宗里有什么，{n}他居然不想让我们看到。{n}只能靠猜了……）"
+char nothing
+goto top
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top
+

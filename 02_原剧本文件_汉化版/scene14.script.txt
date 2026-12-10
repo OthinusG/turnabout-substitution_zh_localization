@@ -1,0 +1,61 @@
+#-version-1
+mus
+bg policehq fade
+char ??? hide
+"{sfx/Bwaaah.ogg}{s}我要告你！{sfx/Bwaaah.ogg}{s}还要告{n}那个检察官！{sfx/Bwaaah.ogg}{s}再告{n}那个检察官的检察官！"
+"{sfx/Owned.ogg}{s}你根本不知道{n}自己惹的是谁！"
+"{sfx/Key.ogg}哦，是你们啊。"
+char fisher fade
+sfx /Ding.ogg
+pause 120 script
+char apollo hide
+"……我们见过吗？"
+char fisher nametag=???
+"{sfx/oops.wav}没有，不过你长得像我的狗。"
+char fisher nametag=???
+"……我可不是那种没人聊天{n}就跟狗说话的人。"
+char fisher nametag=???
+"胡说八道。{n}……至少周五不是。"
+char apollo hide
+"{c099}（……好吧。）"
+char fisher nametag=???
+"{sfx/Smack.ogg}总之，你们是什么大人物吗，{n}还是说我能回去干活了？"
+char apollo hide
+"我……我们是述之先生的律师。"
+char fisher nametag=???
+"那个老{sfx/Smack.ogg}混蛋？{n}我可是亲眼看见他干的。"
+char apollo hide
+"{c099}（啊！我们终于见面了……{n}不管你叫什么，那个哦——如此{n}凑巧地目击了谋杀的人！）"
+char fisher nametage=???
+"可惜没把他送进{n}疯人院。"
+"他跟杀人魔寂断 尸削{n}关一块儿，肯定能处成好狱友！"
+"你们是他的律师？{n}那咱们没什么好谈的。"
+char apollo hide
+"{sfx/Smack.ogg}拜托，就给我们五分钟！"
+char rhea
+"就五分钟，我……{p30}{n}{esmiling1}{sfx/Ding.ogg}{f}就把电话号码给你！"
+char apollo hide
+"{c099}（{s 8 8}政实！你搞什么鬼？！）"
+char fisher nametag=???
+"随便的女人，是吧？{n}全都一个德行。"
+"……"
+"……{sfx/Key.ogg}行吧。不过我可{n}什么都不会告诉你们。"
+char fisher
+"顺便说一句，{n}我叫茗柏寺 栽户人。"
+addev fisher$
+"我是精神病区的狱警，{n}只能给你们{n}三分三十四秒。"
+"到那时候珍士 里奇就会说{n}"我是一只鸵鸟"然后要翻窗飞走了，{n}等着吧"
+char fisher e=complaining
+"我一直跟他说鸵鸟{n}不会飞，他就是不{sfx/Smack.ogg}听！"
+"所以我每周都得{n}去救他，害得我都没法……{p10}{next}"
+char apollo hide
+"{sfx/Ding.ogg}茗柏寺先生？我不想{n}乌鸦嘴，但是……{n}你的时间已经到了。"
+"……{sfx/Shock.ogg}等等！{n}那、那不就意味着……{n}他、他会很……{sfx/Key.ogg}危险吗？"
+char fisher
+"{sfx/oops.wav}放心，他的牢房在一楼。"
+char apollo hide
+"那我想现在可以{n}好好谈谈了。"
+char fisher e=complaining
+"……好吧。"
+setflag firstfisher
+script scene14menu

@@ -1,0 +1,323 @@
+================================================================================
+# 文件：scene54Ema.present.txt（中英对照，共 80 条）
+================================================================================
+
+[scene54Ema.present.txt:9] <对话>
+[原文] "We completely underestimated{n}Erlenmeyer. He's even more{n}dangerous than we thought."
+[译文] "我们完全低估了{n}罪幸。他比我们想的{n}还要危险得多。"
+
+[scene54Ema.present.txt:11] <对话>
+[原文] "How so?"
+[译文] "怎么说？"
+
+[scene54Ema.present.txt:13] <对话>
+[原文] "Think about it this way, Apollo.{n}Erlenmeyer is completely insane, so{n}we figured he would be acting"
+[译文] "法介，你想想。{n}罪幸是个彻头彻尾的疯子，所以我们原本以为{n}他的行为"
+
+[scene54Ema.present.txt:14] <对话>
+[原文] "irrationally, without reason."
+[译文] "毫无逻辑，完全失去理智。"
+
+[scene54Ema.present.txt:15] <对话>
+[原文] "And yet, he was able not only to{n}comprehend but also to execute{n}Strings's plan, and he managed to"
+[译文] "可他不但能{n}理解高旋草的计划，甚至还能付诸实施，{n}而且还成功地"
+
+[scene54Ema.present.txt:16] <对话>
+[原文] "escape right out from under our{n}noses."
+[译文] "就在我们眼皮子底下{n}跑了。"
+
+[scene54Ema.present.txt:18] <对话>
+[原文] "Maybe Erlenmeyer has just been{n}pretending to be insane, like they said{n}in the trial. He could have been"
+[译文] "也许罪幸只是{n}在装疯，就像法庭上{n}他们说的那样。他可能一直"
+
+[scene54Ema.present.txt:19] <对话>
+[原文] "faking it all this time, just so that the{n}police would underestimate{n}him when he made his escape."
+[译文] "都在伪装，就为了逃跑时{n}让警察低估{n}他。"
+
+[scene54Ema.present.txt:21] <对话>
+[原文] "Whether he's really insane or not,{n}he's a serial killer. Someone is going{n}to die unless we catch him, soon."
+[译文] "不管他是不是真疯，{n}他都是个连环杀手。再不快点抓住他，{n}还会有人死。"
+
+[scene54Ema.present.txt:23] <对话>
+[原文] "Speaking of which, I've been{n}wondering what Erlenmeyer did with{n}the bodies of his victims."
+[译文] "说起来，我一直在想{n}罪幸到底把被害人的尸体{n}藏哪儿去了。"
+
+[scene54Ema.present.txt:24] <对话>
+[原文] "Don't you find it strange that none{n}of them have ever been found?"
+[译文] "一具尸体都没找到，{n}你不觉得奇怪吗？"
+
+[scene54Ema.present.txt:26] <对话>
+[原文] "I don't know. Throws them{n}in a river, I guess?"
+[译文] "不知道。可能{n}扔进河里了吧？"
+
+[scene54Ema.present.txt:28] <对话>
+[原文] "But then they would eventually wash{n}up on a beach somewhere, right? And{n}yet not one of them has turned up."
+[译文] "可那样的话，最后总会被冲到{n}某处的岸上吧？然而{n}到现在一具都没出现。"
+
+[scene54Ema.present.txt:30] <对话>
+[原文] "I've never really given much{n}thought to it."
+[译文] "我倒没怎么往深处想。"
+
+[scene54Ema.present.txt:32] <对话>
+[原文] "Whatever he does with them, you've{n}got to admit there's a certain mad{n}genius in his methods."
+[译文] "不管他是怎么处理的，你都得{n}承认，他这手法里有一种疯狂的{n}天才。"
+
+[scene54Ema.present.txt:33] <对话>
+[原文] "It's enough to send shivers down{n}your spine, eh Apollo? Thinking that{n}if he kills you, your body"
+[译文] "这够让你背脊发凉了吧，{n}对吧，法介？想想看，{n}要是他杀了你，你的尸体"
+
+[scene54Ema.present.txt:34] <对话>
+[原文] "will never ever be found."
+[译文] "就再也找不到了。"
+
+[scene54Ema.present.txt:36] <对话>
+[原文] "Jeez, Rhea, I'm scared enough{n}without you making matters worse.{n}Why are you always doing that?"
+[译文] "天哪，安挞番，我自己已经够害怕了，{n}别再吓我了行不行。{n}你干嘛老这样？"
+
+[scene54Ema.present.txt:38] <对话>
+[原文] "Oh, sorry. I guess it's just{n}a bit of a bad habit."
+[译文] "噢，抱歉。大概就是{n}一点坏习惯吧。"
+
+[scene54Ema.present.txt:45] <对话>
+[原文] "What I want to know is, why would{n}Strings have risked his career as a{n}Supreme Court Justice to break some"
+[译文] "我想不通的是，高旋草为什么要冒着毁掉{n}最高法院法官生涯的风险，{n}去把一个"
+
+[scene54Ema.present.txt:46] <对话>
+[原文] "serial killer out of jail?"
+[译文] "连环杀手从监狱里弄出来？"
+
+[scene54Ema.present.txt:47] <对话>
+[原文] "I mean, I understand that he{n}wanted to frame Chambers{n}for his son's benefit, but why{n}"
+[译文] "我是说，我明白他为了儿子{n}想嫁祸给述之，{n}但为什么要"
+
+[scene54Ema.present.txt:48] <对话>
+[原文] "go to such an extreme?{n}It doesn't make any sense."
+[译文] "做到这种地步？{n}这根本说不通啊。"
+
+[scene54Ema.present.txt:50] <对话>
+[原文] "Well, he said that he did it for{c900} justice.{c}{n}Maybe he thinks that Erlenmeyer is{n}innocent."
+[译文] "呃，他说他这么做是为了{c900}正义{c}。{n}也许他觉得罪幸是{n}无辜的。"
+
+[scene54Ema.present.txt:51] <对话>
+[原文] "Or perhaps he wanted to interrogate{n}Erlenmeyer himself."
+[译文] "又或者，他想亲自{n}审问罪幸。"
+
+[scene54Ema.present.txt:53] <对话>
+[原文] "If he really was innocent, then why{n}would he escape? Maybe it's really{n}Strings who is insane."
+[译文] "他要是真无辜，那{n}跑什么跑？说不定真正疯掉的是{n}高旋草。"
+
+[scene54Ema.present.txt:59] <对话>
+[原文] "You know, Erlenmeyer really does{n}look like Fisher without the wig{n}and mustache."
+[译文] "说起来，罪幸摘了假发{n}和胡子，跟茗柏寺{n}长得真像。"
+
+[scene54Ema.present.txt:60] <对话>
+[原文] "Now that you mentioned it, we{n}probably should have picked up on it{n}when we first met."
+[译文] "你这么一说，我们{n}第一次见面的时候{n}就该注意到的。"
+
+[scene54Ema.present.txt:61] <对话>
+[原文] "I mean, we already knew what{n}Erlenmeyer looked like, and we{n}had found that wig..."
+[译文] "我是说，我们已经知道{n}罪幸长什么样，而且我们{n}还找到了那顶假发……"
+
+[scene54Ema.present.txt:66] <对话>
+[原文] "Me, I'm the underdog."
+[译文] "我啊，就是个弱势群体。"
+
+[scene54Ema.present.txt:67] <对话>
+[原文] "You know when you was a kid,{n}there was this job you really wanted{n}to do?"
+[译文] "你知道吧，小时候{n}总有个你特别想干的{n}工作？"
+
+[scene54Ema.present.txt:69] <对话>
+[原文] "{c099}(That would be: lawyer, like{c900}{n}Damion Shard!)"
+[译文] "{c099}（那就是：律师，就像{c900}{n}达米安·沙德一样！）"
+
+[scene54Ema.present.txt:73] <对话>
+[原文] "I don't think that's how that went."
+[译文] "我觉得事情不是那样的。"
+
+[scene54Ema.present.txt:75] <对话>
+[原文] "Oh. Well, remember that detective{n}who worked there, the one that was{n}playing a game?"
+[译文] "噢。那个，还记得在那儿工作的{n}那个刑警吗，就是打游戏{n}的那位？"
+
+[scene54Ema.present.txt:79] <对话>
+[原文] "These detectives must have a lot{n}of work going on with the case."
+[译文] "为了这起案子，这些刑警{n}肯定有一堆活儿要忙。"
+
+[scene54Ema.present.txt:81] <对话>
+[原文] "This one's playing video games."
+[译文] "这位在打电子游戏呢。"
+
+[scene54Ema.present.txt:83] <对话>
+[原文] "{c900}Damion Shard: Ace Attorney?{c} What{n}a stupid name!"
+[译文] "{c900}达米安·沙德：逆转裁判？{c} 真是个{n}蠢名字！"
+
+[scene54Ema.present.txt:87] <对话>
+[原文] "That isn't how that went either!{n}Something must be wrong with your{n}memory, Apollo!"
+[译文] "事情根本不是那样的！{n}你的记忆一定出什么问题了，{n}法介！"
+
+[scene54Ema.present.txt:92] <对话>
+[原文] "I'm sorry! I don't know what's{n}come over me.{p100}What were we talking{n}about?"
+[译文] "抱歉！我都不知道自己{n}是怎么了。{p100}咱们刚才说到哪儿了？"
+
+[scene54Ema.present.txt:94] <对话>
+[原文] "We were talking about how Fisher{n}and Erlenmeyer look the same{n}without that wig and mustache."
+[译文] "我们在说茗柏寺和罪幸{n}摘掉假发和胡子后{n}长得有多像。"
+
+[scene54Ema.present.txt:97] <对话>
+[原文] "Oh yeah! Say, do you think it's{n}possible that they might have...{p40}{n}{c900}switched places?"
+[译文] "噢，对了！你说，他们有没有可能……{n}{p40}{n}{c900}互换了身份？"
+
+[scene54Ema.present.txt:99] <对话>
+[原文] "We already have Fisher under arrest{n}and in custody."
+[译文] "茗柏寺已经被我们逮捕{n}并羁押了。"
+
+[scene54Ema.present.txt:100] <对话>
+[原文] "They couldn't possibly{n}have made the swap{n}in the current situation."
+[译文] "眼下这种情况，{n}他们根本不可能{n}互换身份。"
+
+[scene54Ema.present.txt:102] <对话>
+[原文] "Oh...{p50} {c099}(How many times am I{n}going to get shot down!?)
+[译文] "哦……{p50} {c099}(我到底还要{n}被驳倒多少次啊！？)
+
+[scene54Ema.present.txt:108] <对话>
+[原文] "You know, Erlenmeyer really does{n}look like Fisher without the wig{n}and mustache."
+[译文] "说起来，罪幸摘了假发{n}和胡子，跟茗柏寺{n}长得真像。"
+
+[scene54Ema.present.txt:109] <对话>
+[原文] "Now that you mentioned it, we{n}probably should have picked up on it{n}when we first met."
+[译文] "你这么一说，我们{n}第一次见面的时候{n}就该注意到的。"
+
+[scene54Ema.present.txt:110] <对话>
+[原文] "I mean, we already knew what{n}Erlenmeyer looked like, and we{n}had found that wig..."
+[译文] "我是说，我们已经知道{n}罪幸长什么样，而且我们{n}还找到了那顶假发……"
+
+[scene54Ema.present.txt:114] <对话>
+[原文] "Me, I'm the underdog."
+[译文] "我啊，就是个弱势群体。"
+
+[scene54Ema.present.txt:115] <对话>
+[原文] "You know when you was a kid,{n}there was this job you really wanted{n}to do?"
+[译文] "你知道吧，小时候{n}总有个你特别想干的{n}工作？"
+
+[scene54Ema.present.txt:117] <对话>
+[原文] "{c099}(That would be: lawyer, like{c900}{n}Damion Shard!)"
+[译文] "{c099}（那就是：律师，就像{c900}{n}达米安·沙德一样！）"
+
+[scene54Ema.present.txt:121] <对话>
+[原文] "I don't think that's how that went."
+[译文] "我觉得事情不是那样的。"
+
+[scene54Ema.present.txt:123] <对话>
+[原文] "Oh. Well, remember that detective{n}who worked there, the one that was{n}playing a game?"
+[译文] "噢。那个，还记得在那儿工作的{n}那个刑警吗，就是打游戏{n}的那位？"
+
+[scene54Ema.present.txt:127] <对话>
+[原文] "These detectives must have a lot{n}of work going on with the case."
+[译文] "为了这起案子，这些刑警{n}肯定有一堆活儿要忙。"
+
+[scene54Ema.present.txt:129] <对话>
+[原文] "This one's playing video games."
+[译文] "这位在打电子游戏呢。"
+
+[scene54Ema.present.txt:131] <对话>
+[原文] "{c900}Damion Shard: Ace Attorney?{c} What{n}a stupid name!"
+[译文] "{c900}达米安·沙德：逆转裁判？{c} 真是个{n}蠢名字！"
+
+[scene54Ema.present.txt:135] <对话>
+[原文] "That isn't how that went either!{n}Something must be wrong with your{n}memory, Apollo!"
+[译文] "事情根本不是那样的！{n}你的记忆一定出什么问题了，{n}法介！"
+
+[scene54Ema.present.txt:138] <对话>
+[原文] "I'm sorry! I don't know what's{n}come over me.{p100}What were we talking{n}about?"
+[译文] "抱歉！我都不知道自己{n}是怎么了。{p100}咱们刚才说到哪儿了？"
+
+[scene54Ema.present.txt:140] <对话>
+[原文] "We were talking about how Fisher{n}and Erlenmeyer look the same{n}without that wig and mustache."
+[译文] "我们在说茗柏寺和罪幸{n}摘掉假发和胡子后{n}长得有多像。"
+
+[scene54Ema.present.txt:143] <对话>
+[原文] "Oh yeah! Say, do you think it's{n}possible that they might have...{p40} {n}switched places?"
+[译文] "哦对！话说，你觉得他们有没可能……{p40}{n}互换了身份？"
+
+[scene54Ema.present.txt:145] <对话>
+[原文] "We already have Fisher under arrest{n}and in custody."
+[译文] "茗柏寺已经被我们逮捕{n}并羁押了。"
+
+[scene54Ema.present.txt:146] <对话>
+[原文] "They couldn't possibly{n}have made the swap{n}in the current situation."
+[译文] "眼下这种情况，{n}他们根本不可能{n}互换身份。"
+
+[scene54Ema.present.txt:148] <对话>
+[原文] "Oh...{p50} {c099}(How many times am I{n}going to get shot down!?)
+[译文] "哦……{p50} {c099}(我到底还要{n}被驳倒多少次啊！？)
+
+[scene54Ema.present.txt:157] <对话>
+[原文] "Have you checked the phone? Er...{p40}{n}the bust? It's possible that someone{n}called Erlenmeyer and warned him"
+[译文] "你们查过电话了吗？呃……{p40}{n}那个半身像？说不定有人{n}给罪幸打过电话警告他"
+
+[scene54Ema.present.txt:158] <对话>
+[原文] "that he needed to escape."
+[译文] "告诉他得赶紧跑。"
+
+[scene54Ema.present.txt:159] <对话>
+[原文] "They might even have left a message{n}on the phone itself!"
+[译文] "说不定还在电话里{n}留了言！"
+
+[scene54Ema.present.txt:161] <对话>
+[原文] "Yeah, well...{p40} we still haven't been{n}able to figure out how this device{n}works."
+[译文] "查是查了，不过……{p40} 我们还没搞明白{n}这玩意儿{n}该怎么用。"
+
+[scene54Ema.present.txt:164] <对话>
+[原文] "What? You mean, you can't figure{n}out how this phone... bust... thing...{n}works? I mean, you're a detective..."
+[译文] "什么？你是说，你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
+
+[scene54Ema.present.txt:165] <对话>
+[原文] "forensic scientist... person."
+[译文] "科学搜查官……大人。"
+
+[scene54Ema.present.txt:167] <对话>
+[原文] "Well, we haven't been able to figure{n}out how to check the last number{n}that was called."
+[译文] "嗯，我们还没搞明白{n}怎么查最后拨出的号码。"
+
+[scene54Ema.present.txt:168] <对话>
+[原文] "Perhaps it's not even possible.{n}At any rate, we'll have to interrogate{n}Strings to figure it out."
+[译文] "也许压根就查不了。{n}总之，得先审问高旋草{n}才能弄清楚。"
+
+[scene54Ema.present.txt:170] <对话>
+[原文] "I don't know. Strings seemed pretty{n}uncooperative. You may have to{n}resort to {c900}{sfx/sfx general/sfx-realization.wav}enhanced interrogation."
+[译文] "不好说。高旋草好像很不配合。{n}你们恐怕得动用{c900}{sfx/sfx general/sfx-realization.wav}强化审讯了。"
+
+[scene54Ema.present.txt:172] <对话>
+[原文] "... That's not even funny, Apollo!"
+[译文] "……一点都不好笑，法介！"
+
+[scene54Ema.present.txt:174] <对话>
+[原文] "Heh. Yeah, Apollo! Only an sick,{n}twisted, evil person would think that{n}insensitive joke was funny!"
+[译文] "呵。是啊，法介！只有病态、{n}扭曲、邪恶的人才会觉得这种{n}没心没肺的笑话好笑！"
+
+[scene54Ema.present.txt:175] <对话>
+[原文] "How can you laugh at the expense{n}of innocent torture victims whose{n}plight has been concealed"
+[译文] "你怎么能拿那些饱受折磨、{n}苦难被掩盖在公众视线之外的{n}无辜受害者开玩笑！"
+
+[scene54Ema.present.txt:176] <对话>
+[原文] "from the public eye!"
+[译文] "从公众视线之外！"
+
+[scene54Ema.present.txt:179] <对话>
+[原文] "{c099}(But, you're the one who laughed!)"
+[译文] "{c099}（可明明笑的人是你啊！）"
+
+[scene54Ema.present.txt:186] <对话>
+[原文] "What is that? Is that{n}going to help us{n}find Erlenmeyer?"
+[译文] "那是什么？那东西{n}能帮我们{n}找到罪幸吗？"
+
+[scene54Ema.present.txt:188] <对话>
+[原文] "Um, no. It's just, uh...a thing."
+[译文] "呃，不能。这就只是个……东西。"
+
+[scene54Ema.present.txt:191] <对话>
+[原文] "Then why don't you just go away,{n}and take your thing with you. I need{n}to focus on locating Erlenmeyer."
+[译文] "那你走开吧，{n}带上你的东西。我得{n}专心追踪罪幸的下落。"
+
+[scene54Ema.present.txt:193] <对话>
+[原文] "Yeah, Apollo. How can you be{n}so thoughtless?"
+[译文] "是啊，法介。你怎么能{n}这么不顾别人的感受？"

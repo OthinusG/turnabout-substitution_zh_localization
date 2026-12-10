@@ -1,0 +1,67 @@
+================================================================================
+# 文件：scene115.script.txt（中英对照，共 16 条）
+================================================================================
+
+[scene115.script.txt:14] <对话>
+[原文] "{ehandsondesk-nobrac}At the biology classroom in{n}Larry Butz High School,{p20}{n}when you met Erlenmeyer..."
+[译文] "{ehandsondesk-nobrac}在矢张政志高校的{n}生物教室里，{p20}{n}你见到罪幸的时候……"
+
+[scene115.script.txt:15] <对话>
+[原文] "{epointing-nobrac}You {sfx/Shing.ogg}{f}{s 5 5}used this drug to make{n}him unconscious so you could{n}easily transfer and {f}{s 5 5}kill him!"
+[译文] "{epointing-nobrac}你{sfx/Shing.ogg}{f}{s 5 5}用这种药让他{n}失去意识，这样你就能{n}轻易地转移并{f}{s 5 5}杀害他！"
+
+[scene115.script.txt:17] <对话>
+[原文] "Oh come on, Apollo.{p20}{n}Now you're contradicting {sfx/Key.ogg}{f}{c900}yourself{c}."
+[译文] "别逗了，法介。{p20}{n}现在自相矛盾的{sfx/Key.ogg}{f}{c900}是你自己{c}。"
+
+[scene115.script.txt:19] <对话>
+[原文] "{ethinking-nobrac}{sfx/Ding.ogg}{f}{s 5 5}Eh?"
+[译文] "{ethinking-nobrac}{sfx/Ding.ogg}{f}{s 5 5}诶？"
+
+[scene115.script.txt:21] <对话>
+[原文] "Remember what you were saying{n}about the {f}MLJ5 virus{n}he was infected with?"
+[译文] "还记得你之前说的吗？{n}关于他感染的{f}五号病原体。"
+
+[scene115.script.txt:22] <对话>
+[原文] "The {f}{s 10 10}{sfx/Key.ogg}convulsions it caused prevented{n}him from absorbing the drug."
+[译文] "它引起的{f}{s 10 10}{sfx/Key.ogg}抽搐，{n}会让他没法吸收药物。"
+
+[scene115.script.txt:24] <对话>
+[原文] "I see:{p15} so that couldn't{n}have been the case."
+[译文] "我明白了：{p15}看来情况{n}并非如此。"
+
+[scene115.script.txt:26] <对话>
+[原文] "This court does not take bluffing{n}too kindly,{p10} Mr. Justice."
+[译文] "本法庭对于虚张声势{n}可不会宽容，{p10}王泥喜律师。"
+
+[scene115.script.txt:29] <对话>
+[原文] "Honestly, why should I get arrested{n}as a murderer just because{n}I have a {f}{s 5 5}sleep disorder?"
+[译文] "说真的，凭什么就因为{n}我有点{f}{s 5 5}睡眠障碍，{n}就要被当成杀人犯抓起来？"
+
+[scene115.script.txt:31] <对话>
+[原文] "{ehandsondesk-nobrac}...{sfx/Ding.ogg}{f}! W-{p20}{s 5 5}{f}Wait, Your Honor!"
+[译文] "{ehandsondesk-nobrac}……{sfx/Ding.ogg}{f}！等、{p20}{s 5 5}{f}等等，审判长！"
+
+[scene115.script.txt:33] <对话>
+[原文] "What is it now?"
+[译文] "这回又出什么事了？"
+
+[scene115.script.txt:37] <对话>
+[原文] "What Rhea said just now...{p40} is a{n}{sfx/Key.ogg}{s 5 5}{f}{c900}giant contradiction{c}!"
+[译文] "安挞番刚才说的话……{p40}有一个{n}{sfx/Key.ogg}{s 5 5}{f}{c900}天大的矛盾{c}！"
+
+[scene115.script.txt:40] <对话>
+[原文] "Wh-{p20}{s}{sfx/Shock.ogg}What?!"
+[译文] "什——{p20}{s}{sfx/Shock.ogg}什么？！"
+
+[scene115.script.txt:42] <对话>
+[原文] "{econfident-nobrac}You've just undone yourself!"
+[译文] "{econfident-nobrac}你刚才那句话，已经把自己埋进坑里了！"
+
+[scene115.script.txt:44] <对话>
+[原文] "{c099}(This is it,{p15} the break{n}I've been waiting for!)"
+[译文] "{c099}（就是这里，{p15}我一直在等的{n}突破口！）"
+
+[scene115.script.txt:46] <对话>
+[原文] "{epointing-nobrac}What you've just said, coupled{n}with this piece of evidence,{n}{s 5 5}{f}exposes you as the killer!"
+[译文] "{epointing-nobrac}你刚才说的话，{n}再加上这件证物，{n}{s 5 5}{f}就足以证明你就是凶手！"

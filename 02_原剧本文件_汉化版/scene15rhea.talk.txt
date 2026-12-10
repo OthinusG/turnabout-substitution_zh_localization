@@ -1,0 +1,139 @@
+#-version-1
+label top
+bg ts/1deekayandcooffice
+
+list scene15rheatalk1
+li 安挞番 政实，葬礼负责人
+flag nathan nathan
+label scene15rheatalk2
+showlist
+menu scene15rhea
+label nathan
+li 安挞番 宾飞
+goto scene15rheatalk2
+
+label 安挞番 政实,葬礼负责人
+char rhea
+char apollo hide
+"那个……你当葬礼负责人……{n}是把它当成天职呢，还是{n}只当成一份工作？我有点好奇。"
+char Rhea
+"天职？那倒不是——其实我{n}大学里学的是法律。"
+"你想想看，{n}我本来也有可能成为{n}成步堂先生的同事呢。"
+"可后来，{n}有个工作机会找上了门。"
+"跟你说实话吧，法介。{n}这个职位，是我爸托关系{n}帮我弄到的。"
+"不过，我是在男人堆里{n}打拼的女人。想证明自己，就得付出双倍的{n}努力。"
+pause 60 script
+mus
+char Rhea e=sad
+"……{sfx/Key.ogg}你大概觉得，我到现在应该{n}早就看惯死尸了吧。"
+"但当死者是你亲近的人时，{n}你总会像个学走路的婴儿{n}第一次摔破脑袋。"
+"这让我忍不住想。{n}你兄弟的命，就比他们兄弟的命{n}更值钱吗？"
+pause 60 script
+mus 141 - Turnabout Substitution - Rhea Wits - Under Six Feet.ogg
+set _music_loop 141 - Turnabout Substitution - Rhea Wits - Under Six Feetloop.ogg
+char Rhea
+"是啊，我知道。{n}真扫兴，对吧？"
+char Rhea e=smiling1
+"……{sfx/Ding.ogg}来块巧克力吗？{n}哦，{sfx/Smack.ogg}好啊，政实！"
+char apollo hide
+"既然你都这么说了。{n}{c099}（嗯~~~~~。巧克力。）"
+char nothing
+goto top
+
+label 安挞番 宾飞
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+char rhea e=sad
+"宾飞被从我……从我们家{n}夺走的时候，才25岁。"
+"他本该前途无量。{n}年轻、聪明、英俊……{n}还是个技术高超的电脑工程师。"
+"虽然有点孤僻，但他需要{n}关爱——也值得被关爱。"
+addev nathan$
+"……那天是周二。我像往常一样{n}去看他。"
+"我按了门铃，没人应。{n}门没锁，我就{n}干脆进去等他了。"
+pause 60 script
+"……当我看到那张乐谱上的{n}查尔斯·达尔文时……我就知道{n}我再也见不到他了。"
+addev nathan$
+pause 60 script
+char Rhea
+"……你知道吗，宾飞他{n}很讨厌拍照。"
+"我找不到任何一张{n}我们俩的合照，{n}只好自己做了一张。"
+"不过，虚假的记忆也比{n}完全没有记忆要好，{n}你同意吗？"
+char apollo hide
+"{c099}（哇，她真厉害。我简直{n}可以发誓那是一张真的照片……）"
+nt 
+addev photograph
+"{sfx/evidence.wav}{c099}“政实与宾飞的照片”{n}已加入法庭档案。"
+mus
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+char apollo hide
+"失陪一下。"
+char nothing fade
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+sfx /evidenceshoop.wav
+ev phoenix
+mus 06 - Phoenix Wright - Objection! 2001.ogg
+set _music_loop 06 - Phoenix Wright - Objection! 2001loop.ogg
+char Phoenix hide
+"{sfx/Bwaaah.ogg}{s}法介？你还好吗？"
+"他们说你的航班三个小时前就到了，{n}可我们在机场哪儿都找不到你！"
+char apollo hide
+"{c099}（糟糕！我把他们忘得一干二净了。）"
+addev phoenix$
+"那个，我，呃，算是没赶上飞机，所以{p10}{next}"
+char Phoenix hide
+"{sfx/Shock.ogg}{s}什——么——？！"
+char apollo hide
+"{sfx/Smack.ogg}等等等！{sfx/Smack.ogg}我可以解释！"
+mus
+clear
+char apollo hide
+"{c099}（我把案子的事{n}一五一十地告诉了成步堂先生。）"
+bg ts/1deekayandcooffice fade
+ev phoenix name=phoenix x=185
+char Phoenix hide
+"……我明白了。"
+pause 60 script
+"嗯，从案情来看，{n}答案现在应该相当明显了。"
+"那个{sfx/Key.ogg}{c900}真正的犯人{c}的身份{n}就是……{p60}{next}"
+mus 143 - Turnabout Substitution - That's the Way I NickRoll.ogg
+set _music_loop 143 - Turnabout Substitution - That's the Way I NickRollloop.ogg
+pause 300
+char apollo hide
+"{c099}（哦不，不会又来吧。）"
+mus
+char Phoenix hide
+"张三。凶手的名字{n}叫张三。"
+char apollo hide
+"{sfx/Ding.ogg}{f}？"
+char Phoenix hide
+"……{p40}或者{sfx/Key.ogg}{f}说，是吗？"
+char apollo hide
+"{c099}（我的天。）"
+char Phoenix hide
+"总之，到午饭时间了。"
+"听说城里有家餐厅{n}做的波鲁吉尼亚糖很好吃，{n}所以我们准备过去了。"
+char apollo hide
+"{c099}（那根本不是一道菜！）"
+char Phoenix hide
+"遇到麻烦的话，{n}你知道该打给谁。"
+char apollo hide
+"{c099}（我可不这么觉得。）"
+sfx /evidenceshoop.wav
+delete name=phoenix
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+nt 
+addev phone
+"{sfx/evidence.wav}{c099}手机已加入法庭档案。"
+pause 60 script
+char rhea
+"{sfx/Ding.ogg}嗯，听起来现在正是{n}继续我们调查的好时机，{n}不是吗？"
+char apollo hide
+"是啊……"
+setflag stringsin
+char nothing
+goto top

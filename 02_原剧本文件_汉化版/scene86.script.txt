@@ -1,0 +1,127 @@
+mus
+clearcross
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Jake
+startcourt
+mus 107 - Apollo Justice - Trial.ogg
+set _music_loop 107 - Apollo Justice - Trialloop.ogg
+judge
+char G.Strings
+"{enormal}很好。"
+"非常感谢你的{n}证词，刑警。"
+"看来其他事项就不必{n}劳你作证了。"
+witness
+char Jake 
+"{emad}真正的警长从不离开{n}证人席……{p40}{enormal}除非是去{n}吃顿美味的午餐牛排。"
+char Jake 
+"{emad}{sfx/gunshot.wav}{f}后会有期！"
+defense
+char apollo
+set _speaking dc
+"{esweats-nobrac}{c099}（再见，太空牛仔……）"
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+judge
+"那么，本庭相信{n}检方还有第二位{n}证人。"
+prosecutor
+"是的，法官阁下。"
+mus
+"{sfx /Ding.ogg}{f}{s 5 5}呃，我是说，其实没有了。"
+judge
+"{eshocked}{sfx /Shock.ogg}{f}{s 10 10}什么？！{p30}{eserious}可你之前告诉本庭，{n}绍平的精神科医生会{n}就他的作案动机作证！"
+prosecutor
+"嗯，是的，可她{n}家里临时出了{f}丧事，{n}来不了了。"
+"对此我深表歉意，{n}法官阁下。"
+"不过，虽然比不上她{n}专业的证词，"
+"但我认为，被害者曾{n}把被告送进监狱，这一{n}众所周知的事实，就足以构成动机了。"
+judge
+"{ethinking}我明白了……{p30}{enormal}{sfx /Key.ogg}{f}{n}那么，{f}没有第二位证人了？"
+prosecutor
+"没有了，法官阁下。"
+"因此，检方不得不{c900}{sfx /Key.ogg}{f}结束举证{c}。"
+"但我相信，我已提供了{n}{s 5 5}充分的证据证明被告有罪，"
+"而辩方未能对此进行反驳。"
+defense
+"{ehandsondesk-nobrac(blink)}{sfx /Ding.ogg}{f}！{p40}{n}{c099}（所以这是个陷阱……{p40}我{n}{f}{s 5 5}完全中计了。）"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+prosecutor
+"{f}动机：{p40}将他送进监狱。"
+"{f}机会：{p40}他们在墓园的会面。"
+"{f}决定性证据：{p40}指纹，{n}以及发现绍平时的现场状况。"
+mus
+"{sfx /Dunnn.ogg}{f}{s 10 10}绍平的罪行显而易见！"
+judge
+"{p30}……那么，我想我们已经{n}得出了{f}结论。"
+"各位陪审员，你们已经{n}听取了所有证据，以及{n}控辩双方的陈述。"
+"现在，我将就相关法律{n}向各位进行说明。"
+defense
+"{ehandsondesk-nobrac(blink)}{c099}（对不起，绍平……{p30}）"
+clear
+clearcourt
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness nothing
+startcourt
+pause 180 script
+fg HoldItAnim
+pause 5 script
+defense
+"{sfx/Dunnn.ogg}{f}!"
+prosecutor
+"{sfx/Dunnn.ogg}{f}!"
+judge
+pause 20 script
+"嗯……{p50}是……{p50}{c900}是{sfx/Key.ogg}{f}我{c}。"
+defense
+"{ehandsondesk-nobrac(blink)}{sfx /Shock.ogg}{f}{s 15 15}{c099}（什么？！）"
+helper
+emo aideserious name=hc
+"{sfx /Smack.ogg}{f}别多管闲事，法介。"
+judge
+mus 115 - Apollo Justice - Tell the Truth.ogg
+set _music_loop 115 - Apollo Justice - Tell the Truthloop.ogg
+"抱歉，直秤女士，但这次{n}你骗不了我。"
+"如果正义小弟知道{n}在罪门刑警之后{n}就再没有其他证人了，"
+"我相信他不会这么轻易{n}就放弃的。"
+"我们处理的是关乎人命的事，{n}不能为了目的不择手段。"
+"{eserious}{sfx/ Smack.ogg}{s 8 8}说真的，正义小弟，{n}你刚才没有提出异议，{n}让我很失望！"
+"如果我们要进行公正的审判，{n}就必须表现出更多的专业精神……{p40}{n}我是说{f}你们俩。"
+prosecutor
+"{p20}{sfx /Ding.ogg}{f}..!"
+judge
+"{enormal}我就再给你{f}{c900}最后一次机会{c}，{n}正义小弟。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+"{eserious}{f}传唤一位证人，或者{f}出示证据，{n}拿出能让我相信{n}你的当事人是无辜的东西。"
+"否则，陪审团将{n}做出{s 8 8}真正的裁决，"
+"我想我们都清楚，{n}就目前情况他们会怎么判。"
+defense
+"{enormal-nobrac}我明白，法官阁下。"
+"{enormal-nobrac(blink)}{c099}({s 8 8}呼，好险！但我还不能{n}放松……{p40}要是这次搞砸了，{n}案子就真的完了！)"
+"{c099}（我得拿出点东西——{s 5 5}什么都行{n}——能证明绍平是无辜的！）"
+"{c099}（那么，我是出示证据，{n}还是传唤证人？）"
+
+list evidenceorwitness
+li 出示证据
+li 传唤证人
+showlist
+scene86
+
+label 出示证据
+script scene86-presentevidence
+
+label 传唤证人
+script scene86-witnesscall

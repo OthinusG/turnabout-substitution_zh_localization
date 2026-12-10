@@ -1,0 +1,39 @@
+================================================================================
+# 文件：scene8.examine.txt（中英对照，共 9 条）
+================================================================================
+
+[scene8.examine.txt:12] <对话>
+[原文] "Look, a ladder."
+[译文] "看，一个梯子。"
+
+[scene8.examine.txt:16] <对话>
+[原文] "...Actually, it's technically{n}a {sfx/Key.ogg}{c900}ladder{c}."
+[译文] "……其实，严格来说，{n}这算是个{sfx/Key.ogg}{c900}梯子{c}。"
+
+[scene8.examine.txt:18] <对话>
+[原文] "...I know. I just said it."
+[译文] "……我知道。我刚说过了。"
+
+[scene8.examine.txt:20] <对话>
+[原文] "...{f}{sfx/Ding.ogg}Oh. You're right. My bad."
+[译文] "……{f}{sfx/Ding.ogg}哦，你说得对。是我的错。"
+
+[scene8.examine.txt:26] <对话>
+[原文] "What's a wig doing here?"
+[译文] "这儿怎么会有个假发？"
+
+[scene8.examine.txt:27] <对话>
+[原文] "More importantly, how can you{n}lose your wig without noticing it?"
+[译文] "更奇怪的是，一个人怎么会{n}掉了假发都没发现？"
+
+[scene8.examine.txt:29] <对话>
+[原文] "{sfx/Key.ogg}Strange... I could swear I've{n}seen this somewhere before..."
+[译文] "{sfx/Key.ogg}奇怪……我发誓我好像{n}在哪儿见过这东西……"
+
+[scene8.examine.txt:37] <对话>
+[原文] "{sfx/evidence.wav}{c099}Wig added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}假发已加入法庭档案。"
+
+[scene8.examine.txt:46] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

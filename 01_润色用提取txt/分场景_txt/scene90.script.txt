@@ -1,0 +1,155 @@
+================================================================================
+# 文件：scene90.script.txt（中英对照，共 38 条）
+================================================================================
+
+[scene90.script.txt:15] <对话>
+[原文] "{defense}{enormal-nobrac}Mr. Erlenmeyer, when you{n}mention mice, do you, by{n}any chance..."
+[译文] "{enormal-nobrac}罪幸绍平先生，您刚才{n}提到小白鼠的时候，是不是……"
+
+[scene90.script.txt:18] <对话>
+[原文] "{p40}...{sfx /Key.ogg}{f}mean these?"
+[译文] "{p40}……{sfx /Key.ogg}{f}指的是这个？"
+
+[scene90.script.txt:23] <对话>
+[原文] "{witness}{enormal-witness}{sfx /Ding.ogg}{f}! How did you...."
+[译文] "{enormal-witness}{sfx /Ding.ogg}{f}！你怎么……"
+
+[scene90.script.txt:28] <对话>
+[原文] "{defense}{econfident-nobrac}I've done my homework."
+[译文] "{econfident-nobrac}我提前做过功课。"
+
+[scene90.script.txt:29] <对话>
+[原文] "{ehandsondesk}As the court can plainly{n}see, this is a mouse."
+[译文] "{ehandsondesk}正如本庭所见，{n}这是一只小白鼠。"
+
+[scene90.script.txt:30] <对话>
+[原文] "However, there are two...{p40}{sfx /Key.ogg}{f}{enormal-nobrac} interesting{n}characteristics of this mouse."
+[译文] "不过，这只小白鼠身上有两个……{p40}{sfx /Key.ogg}{f}{enormal-nobrac}很有意思的{n}特征。"
+
+[scene90.script.txt:31] <对话>
+[原文] "First, it is infected{n}with a {sfx /Key.ogg}{f}{c900}rare virus{c}."
+[译文] "第一，它感染了{sfx /Key.ogg}{f}{c900}一种罕见病毒{c}。"
+
+[scene90.script.txt:32] <对话>
+[原文] "And second, it was found in a{n}very specific location..."
+[译文] "第二，它被发现的地点{n}非常具体……"
+
+[scene90.script.txt:33] <对话>
+[原文] "{econfident-nobrac}{sfx /Dunnn.ogg}{c900}Erlenmeyer's old biology classroom{n}{c}at Larry Butz High School!"
+[译文] "{econfident-nobrac}{sfx /Dunnn.ogg}{c900}矢张育才高中{n}罪幸绍平以前待过的生物教室{c}！"
+
+[scene90.script.txt:34] <对话>
+[原文] "We can determine from Erlenmeyer's{n}reaction just now that this is the{n}same mouse in his testimony."
+[译文] "从罪幸绍平刚才的反应{n}可以断定，这就是他{n}证词中提到的那只小白鼠。"
+
+[scene90.script.txt:35] <对话>
+[原文] "{ethinking-nobrac}So if he had been spending{n}"quality time" with this{n}mouse..."
+[译文] "{ethinking-nobrac}所以，如果他一直在和这只{n}小白鼠共度“美好时光”……"
+
+[scene90.script.txt:36] <对话>
+[原文] "{sfx /Shing.ogg}{f}{s 10 10}{epointing-nobrac}he had to have been{n}in that classroom!"
+[译文] "{sfx /Shing.ogg}{f}{s 10 10}{epointing-nobrac}那他当时一定{n}就在那间教室里！"
+
+[scene90.script.txt:39] <对话>
+[原文] "{p30}...{sfx /Key.ogg}{f}And?{n}That doesn't change anything."
+[译文] "{p30}……{sfx /Key.ogg}{f}那又怎样？{n}这改变不了什么。"
+
+[scene90.script.txt:42] <对话>
+[原文] "{defense}{ehandsondesk-nobrac}It changes {sfx /Key.ogg}{f}{c900}everything{c}."
+[译文] "{ehandsondesk-nobrac}这改变了{sfx /Key.ogg}{f}{c900}一切{c}。"
+
+[scene90.script.txt:43] <对话>
+[原文] "I have a piece of evidence{n}that, when coupled with{n}this discovery,"
+[译文] "我手上有一份证据，{n}再结合这个发现——"
+
+[scene90.script.txt:44] <对话>
+[原文] "{epointing-nobrac}will lead to a {sfx /Shing.ogg}{f}{s 10 10}radical change{n}in the court's interpretation{n}of the events of that night!"
+[译文] "{epointing-nobrac}足以让本庭对当晚事件的{n}解读发生{sfx /Shing.ogg}{f}{s 10 10}根本性的改变！"
+
+[scene90.script.txt:47] <对话>
+[原文] "{prosecutor}{sfx /Ding.ogg}Ambitious today, aren't we?"
+[译文] "{sfx /Ding.ogg}今天口气不小啊？"
+
+[scene90.script.txt:48] <对话>
+[原文] "This panacean evidence had better{n}not be...{p40} {sfx/Ding.ogg}{f}disappointing."
+[译文] "这份万能证据最好别是……{n}{p40} {sfx/Ding.ogg}{f}让人空欢喜一场的东西。"
+
+[scene90.script.txt:49] <对话>
+[原文] "If you're going to work up all{n}this hype, you need to be{n}prepared for"
+[译文] "既然你要搞这么大阵仗，{n}就得做好承担"
+
+[scene90.script.txt:50] <对话>
+[原文] "the {f}consequences for when you{n}don't deliver."
+[译文] "拿不出东西的{f}后果。"
+
+[scene90.script.txt:51] <对话>
+[原文] "{sfx /Ding.ogg}{f}Right, Your Honor?"
+[译文] "{sfx /Ding.ogg}{f}对吧，法官大人？"
+
+[scene90.script.txt:54] <对话>
+[原文] "{judge}{eserious}Yes. If you're just{n}bluffing, a simple penalty{n}won't satisfy me."
+[译文] "{eserious}没错。如果你只是{n}在虚张声势，光靠简单的处罚{n}可没法让我满意。"
+
+[scene90.script.txt:57] <对话>
+[原文] "{defense}{enormal-nobrac(blink)}{c099}(Not a problem.{n}I have just what I need!)"
+[译文] "{enormal-nobrac(blink)}{c099}（没问题。{n}我正好有我需要的东西！）"
+
+[scene90.script.txt:58] <对话>
+[原文] "{c099}(If Erlenmeyer was really{n}in the classroom, they are{n}going to need to deal with this...!)"
+[译文] "{c099}（要是罪幸绍平真在{n}那间教室里，他可得好好解释这个……！）"
+
+[scene90.script.txt:75] <对话>
+[原文] "{prosecutor}{p30}...Hmph. Seems like your elixir{n}of life is rather a poison{n}of death...{p40} for your client."
+[译文] "{p30}……哼。看来你的生命之泉{n}，对你当事人来说更像是{n}死亡之毒啊……{p40}"
+
+[scene90.script.txt:80] <对话>
+[原文] "{judge}{eserious}I really thought you{n}had something."
+[译文] "{eserious}我还以为您真有什么{n}真本事呢。"
+
+[scene90.script.txt:84] <对话>
+[原文] "{defense}{ehandsondesk}I-{p15}I do!{p40}{n}Let me try again..."
+[译文] "{ehandsondesk}我——{p15}我当然有！{p40}{n}让我再试一次……"
+
+[scene90.script.txt:94] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene90.script.txt:95] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene90.script.txt:96] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene90.script.txt:100] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene90.script.txt:103] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene90.script.txt:107] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene90.script.txt:110] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene90.script.txt:111] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene90.script.txt:113] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene90.script.txt:114] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene90.script.txt:115] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

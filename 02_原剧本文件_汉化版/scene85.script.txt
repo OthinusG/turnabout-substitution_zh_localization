@@ -1,0 +1,50 @@
+fg ani-judge-gavel
+pause 30 script
+clear
+label court
+set _defense Apollo
+set _prosecutor Poole
+set _judge G.Strings
+set _helper Rhea
+set _witness Jake
+startcourt
+judge
+char G.Strings
+"{eserious}正义小弟，你这询问{n}也拖得够久了。"
+"这份证词里有没有你觉得{n}异常或矛盾的地方？"
+"如果有，最好现在就{n}提出来，并说明理由。"
+"再拖下去，我们就继续往下进行。"
+prosecutor
+char poole
+"我同意，法官阁下。"
+helper
+char Rhea e=aideserious
+"{sfx /Ding.ogg}{f}天哪，这才刚开始你就{n}被逼到死角了！"
+defense
+char apollo
+"{ehandsondesk-nobrac(blink)}{c099}（我完全没看出{n}哪里矛盾……）"
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"{c099}（但如果这份证词成立，{n}几乎就{s 5 5}等于认定{n}绍平就是凶手了！）"
+"{c099}（如果我现在不主动出击，{n}之后再想翻盘可能{n}就来不及了……）"
+"{sfx /Ding.ogg}{f}{c099}（{f}我该怎么办？）"
+
+list conornot
+li 继续
+li 回到证词
+showlist
+label 回到证词
+mus
+defense
+char apollo
+"{enormal-nobrac}{sfx /Ding.ogg}{f}我想……{p40} {sfx /Key.ogg}{f}{s 5 5}我可能发现{n}{s 5 5}证词里有些问题。"
+helper
+char Rhea e=aideserious
+"{sfx /Smack.ogg}{s}那就赶紧指出来啊！"
+judge
+char G.Strings
+"{enormal}很好。{n}{eserious}回到询问！"
+script scene84jaketestimony2
+
+label 继续
+script scene86

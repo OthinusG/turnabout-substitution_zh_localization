@@ -1,0 +1,131 @@
+#-version-1
+mus
+bg black
+nt
+"{c090}{center}{type}12月28日{n}成步堂万能事务所{n}法介的卧室"
+char apollo hide
+"……"
+"……好吧，*呼噜* 算你这词{n}“合乎规范”……但别指望{n}拿三倍积分！*呼噜*"
+"……"
+bg apolloroomday fade
+char Rhea
+"{sfx/Ding.ogg}{f}嘿，小王。醒醒。"
+char apollo hide
+"呃……啊？哦、哦……早啊，安挞番。"
+char Rhea
+"睡得好吗？"
+char apollo hide
+"嗯……沙发其实也没那么糟……"
+char Rhea e=smiling1
+"谢谢你让我借宿，{n}还让我睡你的床……"
+"罪幸还在逃，{n}让你一个人回家，我实在不放心。"
+char apollo hide
+"他都在跑路了……{n}肯定早逃到十万八千里外了。{n}不过没关系。"
+char Rhea
+"那，你要不要——{next}"
+char Phone hide
+"{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+ev apollophone name=billy x=185
+char apollo hide
+"{sfx\Phone.wav}喂……？"
+char Phoenix hide
+"醒了吗，小王？我知道{n}这对你来说有点早。"
+char apollo hide
+"没醒，我还在梦游呢。"
+char Phoenix hide
+"现在不是开玩笑的时候，法介。{n}你得把去波鲁吉尼亚的航班取消掉。"
+char apollo hide
+"什么……？"
+char Phoenix hide
+"出{f}{c900}大事了{c999}。"
+char Rhea e=surprised
+char apollo hide
+"{sfx\Shock.ogg}{s}什么？！是美贯？还是优海？{n}为什么我不能去！？"
+char Phoenix hide
+"……事情出在你那边，不在我这里。{n}是……{c900}{f}审判长{c}。"
+mus 10 - Suspense.ogg
+set _music_loop 10 - Suspenseloop.ogg
+char apollo hide
+"{c900}{sfx\Whaaa.ogg}{s}述之审判长{c}？"
+char Rhea e=sad
+"{f}！"
+char Phoenix hide
+"是的……我就直说了：{n}他{f}死了。{n}{sfx\Dunnn.ogg}是{c900}被谋杀{c}的。"
+char apollo hide
+"{s}{sfx/Bwaaah.ogg}什什什什么？！死了？！"
+char Rhea e=sad
+"{sfx\Slash.ogg}{f}什么！？！小王，出什么事了？！"
+char apollo hide
+"对、对啊！成步堂先生，{n}到底出什么事了？"
+char Phoenix hide
+"据警方说，{n}他在公墓里被自己的车碾死了。"
+char apollo hide
+"什么……？"
+"{c099}（审判长竟然死了……竟然就这么{s 5 5}{f}死了{n}……这、{s 5 5}{f}这也……呃！未免{n}太突然了……）"
+"葬礼什么时候举行？"
+char Phoenix hide
+"等案子结了以后。不过你现在有{n}更重要的事要处理。"
+char apollo hide
+"还有什么事比这更重要！？"
+char Phoenix hide
+
+"他们抓到的嫌疑人。{n}是个叫{f}{c900}罪幸 绍平{c}的人。"
+char apollo hide
+"{sfx\Slash.ogg}{s 20 20}罪幸？！"
+char Rhea e=sweating
+"什、什么？！{n}他跟这事有什么关系？"
+char apollo hide
+"他作为杀害审判长的凶手{n}被捕了。"
+char Rhea e=mad
+"什么……？不、不是吧……这也{n}太离谱了，小王！"
+char apollo hide
+"……等等。成步堂先生，这事会找上我，{n}只有一种可能……"
+char Phoenix hide
+"看来你终于明白了。"
+char apollo hide
+"很抱歉，成步堂先生，但这{n}{sfx\Smack.ogg}绝对不可能——{next}"
+char Phoenix hide
+"你会为他辩护吗？他最初{n}是想让我为他辩护的。"
+"但你也知道，我已经退役了，而且{n}还在大西洋彼岸，所以{n}我把他推荐给了你。"
+delev judge$
+addev judgeupdated$
+delev erlenmeyer$
+addev erlenmeyerupdated$
+"他是我高中的生物老师……{n}虽然有点无聊，但人看起来{n}还挺不错的。"
+char apollo hide
+"可、可是为什么是我？！我没法{n}给一个连环杀手辩护啊……"
+"我是说，当年你发现王都楼{n}确实有罪时，不是也选择{n}让他被定罪了吗？"
+char Phoenix hide
+"我不是要求你为有罪的人辩护。{n}{sfx\Ding.ogg}但你真的确定{n}罪幸是有罪的吗？"
+"我们的工作，就是确保每一个无辜的人{n}都不会被判有罪……"
+"你真的想连他的话都不听完，{n}就直接拒绝他吗？"
+char apollo hide
+"呃……"
+char Phoenix hide
+"很好，我就知道能指望你。{n}别担心，事情结束后{n}你可以来波鲁吉尼亚！"
+"我们绝对不会让你错过{n}世界上最大规模的{n}律师主题电玩收藏的。{sfx\Phone.wav}"
+delete name=billy
+#MC: ...
+mus
+char Rhea e=mad
+"小王，你根本不该考虑{n}为罪幸辩护。"
+"你真的要为那个{n}杀了我哥哥的男人辩护吗？！"
+char apollo hide
+"{sfx\Key.ogg}你确定是他干的吗？"
+char rhea e=mad
+"……他被判有罪又不是没理由的。{n}{enormal}而且他自己也认罪了。"
+char apollo hide
+"……要拒绝他的委托，{n}我至少得当面跟他说清楚。"
+char Rhea
+"……好吧。"
+"我只希望你在那儿做一件事：{n}看着罪幸的眼睛，{n}亲口告诉他你没法为他辩护。"
+char apollo hide
+"好，走吧！"
+"{c099}（裁判长……昨天他说一早{n}有事要办，现在{n}人却不在了……）"
+"{c099}（他有时候是有点心不在焉，{n}但在我认识的人里，{n}他算最和蔼的了。）"
+"{c099}（不管是谁杀了他……{n}都得付出代价。）"
+"{c099}（……）"
+"{c099}（……等、{f}等等！！我的……{c900}手镯{n}不见了{c099}！难道是我弄掉了？不，{n}那手镯很紧的……）"
+"{c099}（是被{c900}偷了{c}吗？噢，现在{n}没空管这个……！找个机会{n}再去报警吧……）"
+setflag phone3
+script scene65erlenmeyer

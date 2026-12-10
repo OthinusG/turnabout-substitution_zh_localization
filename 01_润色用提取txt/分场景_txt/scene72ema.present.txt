@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene72ema.present.txt（中英对照，共 10 条）
+================================================================================
+
+[scene72ema.present.txt:9] <对话>
+[原文] "The music sheet is signed{n}'Charles Darwin'... he must think{n}he's helping natural selection by"
+[译文] "这份乐谱签的是{n}「查尔斯·达尔文」……他一定觉得自己{n}是在帮助自然选择"
+
+[scene72ema.present.txt:10] <对话>
+[原文] "killing his victims... {emu}but that's{n}scientifically absurd! Not only{n}is he a reprehensible human being,"
+[译文] "……杀掉受害者……{emu}但这在科学上{n}简直荒谬！他不仅是个{n}该受谴责的人，"
+
+[scene72ema.present.txt:11] <对话>
+[原文] "but also a {emu}{s}{c900}poor biologist!{c}"
+[译文] "还是个{emu}{s}{c900}糟糕透顶的生物学家！{c}"
+
+[scene72ema.present.txt:14] <对话>
+[原文] "{c099}(It sounds like she's angrier{n}about that second half...)"
+[译文] "{c099}（听起来她对后半句更来气……）"
+
+[scene72ema.present.txt:17] <对话>
+[原文] "...I guess that's one argument{n}you can use in your defense,{n}since Erlenmeyer knew biology."
+[译文] "……我想这可以成为你{n}辩护的一个论点，{n}毕竟罪幸懂生物学。"
+
+[scene72ema.present.txt:22] <对话>
+[原文] "I wanted to be a scientific{n}investigator when I was younger,{n}but I was afraid of mice."
+[译文] "我年轻的时候想当一名{n}科学调查员，可那时候我{n}特别怕小白鼠。"
+
+[scene72ema.present.txt:23] <对话>
+[原文] "{euninterested}But now I've overcome my fear,{n}and I'm wondering if I should{n}give up my job as a detective..."
+[译文] "{euninterested}不过现在我已经克服恐惧了，{n}正在考虑要不要辞掉{n}侦探的工作……"
+
+[scene72ema.present.txt:26] <对话>
+[原文] "{c099}(In terms of your salary,{n}I don't think it'll make{n}much difference...)"
+[译文] "{c099}（说到工资，{n}我觉得辞不辞都没什么区别……）"
+
+[scene72ema.present.txt:31] <对话>
+[原文] "Please, Apollo! I'm trying to{n}concentrate on investigating{n}this scene,"
+[译文] "拜托，法介！我正努力{n}集中精力调查这个现场，"
+
+[scene72ema.present.txt:32] <对话>
+[原文] "so don't pester me with{n}something unless it's{n}relevant... {s}{emu}{sfx/Smack.ogg}scientifically!"
+[译文] "所以别拿无关的事情来烦我……{s}{emu}{sfx/Smack.ogg}要用科学的方式！"

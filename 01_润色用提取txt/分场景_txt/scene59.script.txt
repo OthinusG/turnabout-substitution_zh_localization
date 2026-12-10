@@ -1,0 +1,99 @@
+================================================================================
+# 文件：scene59.script.txt（中英对照，共 24 条）
+================================================================================
+
+[scene59.script.txt:6] <对话>
+[原文] "{c090}{center}{type}December 27{n}Police Headquarters{n}Records Room"
+[译文] "{c090}{center}{type}12月27日{n}警察署{n}档案室"
+
+[scene59.script.txt:9] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene59.script.txt:11] <对话>
+[原文] "{sfx/sfx general/sfx-realization.wav}{f}Judge Strings? What are you doing{n}here?"
+[译文] "{sfx/sfx general/sfx-realization.wav}{f}高旋草法官？您在这儿{n}做什么？"
+
+[scene59.script.txt:13] <对话>
+[原文] "{sfx/sfx general/sfx-stab2.wav}{s}Aaaaaaaaaaaaaaaaaaaaaaaaaaa{n}aaaah!"
+[译文] "{sfx/sfx general/sfx-stab2.wav}{s}哇啊啊啊啊啊啊啊啊啊啊啊啊{n}啊啊啊！"
+
+[scene59.script.txt:15] <对话>
+[原文] "{c099}(What the heck?)"
+[译文] "{c099}（搞什么鬼？）"
+
+[scene59.script.txt:17] <对话>
+[原文] "Oh...{p40} it's you, Mr. Justice. I'm very{n}sorry- I was just looking for some{n}copies of the HT5 case files"
+[译文] "哦……{p40}是您啊，王泥喜律师。非常{n}抱歉——我刚才正想找几份{n}HT5案件的复印档案，"
+
+[scene59.script.txt:18] <对话>
+[原文] "when you ambushed me like that."
+[译文] "结果就被您这么偷袭了。"
+
+[scene59.script.txt:20] <对话>
+[原文] "{c099}(Ambushed?)"
+[译文] "{c099}（偷袭？）"
+
+[scene59.script.txt:22] <对话>
+[原文] "Strange. Isn't that Chambers's{n}case, not yours?"
+[译文] "奇怪。那案子不是述之{n}负责的吗？"
+
+[scene59.script.txt:24] <对话>
+[原文] "Hm?{p30} {enormal-outofcourt}Well nonetheless, I have{n}been following it quite closely."
+[译文] "嗯？{p30}{enormal-outofcourt}话虽如此，我一直{n}都在密切关注着它。"
+
+[scene59.script.txt:25] <对话>
+[原文] "After all, these cases are{n}quite related, are they not?"
+[译文] "毕竟，这些案子之间{n}可是有着不小的关联，不是吗？"
+
+[scene59.script.txt:27] <对话>
+[原文] "I suppose."
+[译文] "说得也是。"
+
+[scene59.script.txt:29] <对话>
+[原文] "At any rate, I know my father would{n}never do something that{n}wasn't right."
+[译文] "不管怎么说，我知道我父亲绝对{n}不会做任何不正当的事。"
+
+[scene59.script.txt:30] <对话>
+[原文] "Therefore, Erlenmeyer must{n}surely be innocent."
+[译文] "所以，罪幸一定是{n}无辜的。"
+
+[scene59.script.txt:31] <对话>
+[原文] "Naturally, I figured that I{n}might find some sort of{n}clue in the old case files..."
+[译文] "当然，我想我也许能{n}在旧案卷宗里找到些线索……"
+
+[scene59.script.txt:32] <对话>
+[原文] "Maybe find a new piece of the{n}puzzle that will completely{n}change how we look at it."
+[译文] "说不定能找到一块新的拼图，{n}彻底扭转我们看待此案的角度。"
+
+[scene59.script.txt:34] <对话>
+[原文] "Well, it just happens that{n}we're looking for that same file."
+[译文] "巧了，我们刚好{n}也在找同一份卷宗。"
+
+[scene59.script.txt:35] <对话>
+[原文] "Do you think it would be{n}alright if we took a copy?"
+[译文] "您看能不能让我们复印一份{n}？"
+
+[scene59.script.txt:37] <对话>
+[原文] "Well, of course. Most parts of{n}this file are now open to the{n}public anyway."
+[译文] "当然可以。反正这份卷宗{n}大部分内容现在都已经公开了。"
+
+[scene59.script.txt:38] <对话>
+[原文] "Here, Mr. Justice, you may take{n}my copy. I can easily make another{n}for myself."
+[译文] "来，王泥喜律师，您拿我这份吧。{n}我自己再去复印一份就行。"
+
+[scene59.script.txt:41] <对话>
+[原文] "{sfx/evidence.wav}{c099}HT5 Files added to the Court Record."
+[译文] "{sfx/evidence.wav}{c099}HT5卷宗已收入法庭档案。"
+
+[scene59.script.txt:43] <对话>
+[原文] "Say, you wouldn't happen to know{n}anything about where Erlenmeyer{n}is hiding, would you?"
+[译文] "话说，您该不会刚好知道{n}罪幸藏在哪儿吧？"
+
+[scene59.script.txt:45] <对话>
+[原文] "I apologize, but I really,{n}uh...{p30} don't have a clue.{p20} {enormal-outofcourt}I'll try{n}my best to help you out, though."
+[译文] "很抱歉，我真的，{n}呃……{p30}毫无头绪。{p20} {enormal-outofcourt}不过我会{n}尽力帮你们的。"
+
+[scene59.script.txt:47] <对话>
+[原文] "{c099}{sfx/sfx general/sfx-whoops.wav}(Looks like this guy is even more{n}of a pushover when he isn't acting{n}as a judge.)"
+[译文] "{c099}{sfx/sfx general/sfx-whoops.wav}（看来这家伙不当法官的时候，{n}反倒更软弱啊。）"

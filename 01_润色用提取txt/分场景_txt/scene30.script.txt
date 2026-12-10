@@ -1,0 +1,75 @@
+================================================================================
+# 文件：scene30.script.txt（中英对照，共 18 条）
+================================================================================
+
+[scene30.script.txt:14] <对话>
+[原文] "Now then, witness,{n}please state your{n}name and occupation."
+[译文] "那么，证人，{n}请陈述你的{n}姓名和职业。"
+
+[scene30.script.txt:21] <对话>
+[原文] "My name is {sfx/Smack.ogg}{s 10 10}Meekins Prison!{n}I'm a {sfx/Smack.ogg}{s 10 10}guard mike, sir...!"
+[译文] "本官的名字是{sfx/Smack.ogg}{s 10 10}原灰监狱！{n}本官是一名{sfx/Smack.ogg}{s 10 10}看守进，长官……！"
+
+[scene30.script.txt:23] <对话>
+[原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, sir!"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，长官！"
+
+[scene30.script.txt:25] <对话>
+[原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, sir!"
+[译文] "本、本官是说{sfx/Ding.ogg}{f}反了才对，{n}本官是一名监狱看守，{n}本官是原灰 进，长官！"
+
+[scene30.script.txt:27] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene30.script.txt:30] <对话>
+[原文] "{sfx/Key.ogg}{f}Er...{p30} Can I do that over?"
+[译文] "{sfx/Key.ogg}{f}呃……{p30}我能重来一次吗？"
+
+[scene30.script.txt:33] <对话>
+[原文] "Yes. I think it would{n}be better if you do."
+[译文] "可以。我看你还是{n}重来一次比较好。"
+
+[scene30.script.txt:34] <对话>
+[原文] "Please strike the witness' last{n}statements from the record."
+[译文] "请将证人刚才的{n}发言从记录中删除。"
+
+[scene30.script.txt:36] <对话>
+[原文] "Thank you! ...Ahem..."
+[译文] "谢谢！……咳咳……"
+
+[scene30.script.txt:37] <对话>
+[原文] "My name is {sfx/Smack.ogg}{s 10 10}Meekins Prison!{n}I'm a {sfx/Smack.ogg}{s 10 10}guard mike, ma'am...!"
+[译文] "本官的名字是{sfx/Smack.ogg}{s 10 10}原灰监狱！{n}本官我是一名{sfx/Smack.ogg}{s 10 10}看守进，女士……！"
+
+[scene30.script.txt:39] <对话>
+[原文] "...I mean I'm {sfx/Smack.ogg}{s 10 10}prison guard!{n}I'm a Meekins Mike, ma'am!"
+[译文] "……本官是说，本官是{sfx/Smack.ogg}{s 10 10}监狱看守！{n}本官是进 原灰，女士！"
+
+[scene30.script.txt:41] <对话>
+[原文] "I-I mean the {sfx/Ding.ogg}{f}opposite,{n}that I'm a prison guard,{n}and I'm Mike Meekins, ma'am!"
+[译文] "本、本官是说{sfx/Ding.ogg}{f}说反了，{n}本官是监狱看守，{n}本官叫原灰进，女士！"
+
+[scene30.script.txt:45] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene30.script.txt:48] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene30.script.txt:51] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene30.script.txt:54] <对话>
+[原文] "{c099}(I honestly didn't see that coming...{n}I didn't think he was that stupid.)"
+[译文] "{c099}（老实说，我真没想到会这样……{n}没想到他能笨到这个地步。）"
+
+[scene30.script.txt:57] <对话>
+[原文] "Just give your testimony.{n}The sooner it starts,{n}the sooner it ends..."
+[译文] "那就赶紧作证吧。{n}早点开始，{n}早点收场……"
+
+[scene30.script.txt:63] <对话>
+[原文] "{n}{c900}{center}-- It Was Premeditated, Ma'am! --"
+[译文] "{n}{c900}{center}——这是有预谋的，女士！——"

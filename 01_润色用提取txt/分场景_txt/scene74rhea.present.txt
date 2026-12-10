@@ -1,0 +1,107 @@
+================================================================================
+# 文件：scene74rhea.present.txt（中英对照，共 26 条）
+================================================================================
+
+[scene74rhea.present.txt:9] <对话>
+[原文] "...I can't believe all this time{n}I might have been angry at the{n}wrong person."
+[译文] "……我真不敢相信，这么久以来我可能一直恨错了人。"
+
+[scene74rhea.present.txt:10] <对话>
+[原文] "Nathan would be furious at me{n}if I was..."
+[译文] "如果我……的话，宾飞会对我很生气的……"
+
+[scene74rhea.present.txt:12] <对话>
+[原文] "No, that's not true!"
+[译文] "不，不是那样的！"
+
+[scene74rhea.present.txt:13] <对话>
+[原文] "I hate to admit it, but the{n}case against Erlenmeyer{n}was pretty compelling..."
+[译文] "我很不想承认，但针对罪幸的案件确实很有说服力……"
+
+[scene74rhea.present.txt:14] <对话>
+[原文] "And you had just lost your{n}brother. It was natural to{n}want to blame someone."
+[译文] "我也不想承认，但针对罪幸的案子确实很有说服力……而且你刚失去弟弟，想找个人怪罪，这很正常。"
+
+[scene74rhea.present.txt:16] <对话>
+[原文] "R-Really?{n}{enormal}Thanks..."
+[译文] "真……真的吗？{enormal}谢谢……"
+
+[scene74rhea.present.txt:21] <对话>
+[原文] "I always thought he was the only{n}one who could have done it.{n}He confessed, and knew about"
+[译文] "我始终认为，只有他可能干出这种事。他认了罪，而且知道"
+
+[scene74rhea.present.txt:22] <对话>
+[原文] "Nathan's tattoo..."
+[译文] "宾飞的纹身……"
+
+[scene74rhea.present.txt:24] <对话>
+[原文] "Well, those photographs of him{n}pretty much confirm he's innocent."
+[译文] "好吧，那些照片基本上已经证明他是清白的了。"
+
+[scene74rhea.present.txt:25] <对话>
+[原文] "He just had to have found out{n}that stuff some other way..."
+[译文] "他一定是通过其他途径知道那些事的……"
+
+[scene74rhea.present.txt:32] <对话>
+[原文] "Rhea, was the fact that all of{n}the victims were unmarried{n}brought up in the trial?"
+[译文] "安挞番，受害者都是未婚的这个事实，在审判中提到过吗？"
+
+[scene74rhea.present.txt:34] <对话>
+[原文] "Yeah, but the police couldn't{n}figure out what it meant."
+[译文] "是的，但警方想不通这意味着什么。"
+
+[scene74rhea.present.txt:35] <对话>
+[原文] "Erlenmeyer wasn't married, but{n}that's all they could come up{n}with..."
+[译文] "罪幸是未婚的，但他们只能得出这个结论……"
+
+[scene74rhea.present.txt:36] <对话>
+[原文] "But considering how many victims{n}he had, it's definitely{n}not a coincidence."
+[译文] "但考虑到他受害者的数量，这绝非巧合。"
+
+[scene74rhea.present.txt:38] <对话>
+[原文] "Of course, Judge was married.{n}Well, he was a widower,{n}but still..."
+[译文] "当然，法官是已婚的。嗯，他是鳏夫，但……总之。"
+
+[scene74rhea.present.txt:40] <对话>
+[原文] "Then there has to be some{n}{sfx/Key.ogg}{c900}other reason{c} the real serial{n}killer murdered him."
+[译文] "那么，真正的连环杀手杀他，一定另有{c900}理由{c}。"
+
+[scene74rhea.present.txt:41] <对话>
+[原文] "Especially if it was Erlenmeyer{n}in those photos."
+[译文] "尤其是如果照片里的人确实是罪幸的话。"
+
+[scene74rhea.present.txt:76] <对话>
+[原文] "...Sorry, I wasn't there when you{n}found this.{enormal}It's my first time{n}seeing this piece of evidence, so"
+[译文] "……抱歉，你发现这个的时候我不在。{n}{enormal}这是我第一次看到这份证据，所以"
+
+[scene74rhea.present.txt:77] <对话>
+[原文] "I'm sure you know a lot more{n}about it than I do!"
+[译文] "这方面你肯定比我懂得多！"
+
+[scene74rhea.present.txt:83] <对话>
+[原文] "Rhea... What do you think{n}of this evidence?"
+[译文] "安挞番……你对{n}这件证据怎么看？"
+
+[scene74rhea.present.txt:85] <对话>
+[原文] "If you want some juicy details{n}about my personal life,{n}ask for it plainly."
+[译文] "你要是想打听我私生活里{n}什么劲爆的细节，{n}就直截了当地问嘛。"
+
+[scene74rhea.present.txt:87] <对话>
+[原文] "{enormal}...Just in case you were wondering,{n}I hate Canadian accents,"
+[译文] "{enormal}……顺便说一下，我讨厌加拿大口音，"
+
+[scene74rhea.present.txt:88] <对话>
+[原文] "and my chewing habits{n}are downright fascinating."
+[译文] "还有我咀嚼的习惯{n}绝对非常迷人。"
+
+[scene74rhea.present.txt:90] <对话>
+[原文] "{c099}(Somebody please stop her.)"
+[译文] "{c099}（谁来管管她啊。）"
+
+[scene74rhea.present.txt:92] <对话>
+[原文] "I'm also really into astrology.{n}{esmiling1}So, are you a Leo, Polly?{n}Or maybe... a Virgo?"
+[译文] "我还很迷占星术。{esmiling1}小王，你是狮子座吗？{n}还是……处女座？"
+
+[scene74rhea.present.txt:94] <对话>
+[原文] "Shhh!{n}...Just let them keep guessing."
+[译文] "嘘！{n}……让他们继续猜吧。"

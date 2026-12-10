@@ -1,0 +1,221 @@
+#-version-1
+set _list_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+set _allow_saveload true
+set _allow_click_load true
+mus
+defense
+sfx /evidenceshoop.wav
+ev wig name=wigupdated x=185
+"……这顶假发是在{n}凤芝监狱里发现的。"
+delete name=wigupdated
+prosecutor
+"这我们知道。"
+defense
+"审判长，请您闭上眼睛——{p5}{next}"
+fg ObjectionAnimPoole
+pause 5 script
+prosecutor
+"您该证明的是，{n}{sfx/Dunnn.ogg}{s 10 10}另一个茗柏寺究竟是谁！"
+defense
+emo handsondesk name=dc
+"{sfx/Ding.ogg}{f}{s 5 5}只要您配合一下，马上就会{n}一清二楚！"
+judge
+"反对无效。就让我们看看{n}王泥喜律师葫芦里卖的什么药……"
+prosecutor
+emo sarcastic name=pc
+"我打十块钱赌，这又是想趁机逃跑的把戏。"
+defense
+emo thinking name=dc
+"……总之，请您闭上眼睛，{n}想象一下茗柏寺先生的样子。"
+pause 120 script
+sfx /evidenceshoop.wav
+ev wig name=wigupdated x=185
+"现在，想象他戴着那顶假发，{n}还留着灰白色的胡子。"
+delete name=wigupdated
+judge
+emo thinking name=jc
+"好、好的……"
+defense
+"脑海里有画面了吗？"
+judge
+"有了。"
+defense
+emo normal name=dc
+"请睁开眼睛。您想象出的画面{n}是不是很像……"
+sfx /evidenceshoop.wav
+ev erlenmeyer name=erlenmeyer$ x=185
+"……{sfx/Key.ogg}{f}这个？"
+judge
+emo shocked name=jc
+"{sfx/Ding.ogg}{f}{s 10 10}！没错！"
+delete name=erlenmeyer$
+"可是……{sfx/Key.ogg}{f}{s 5 5}你为什么要准备一张{n}这样处理过的茗柏寺先生照片？"
+defense
+emo headshakes name=dc
+pause 120 script
+emo normal name=dc
+"这可不是什么处理过的照片。"
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+mus 118 - Apollo Justice - Pursuit Overtaken.ogg
+set _music_loop 118 - Apollo Justice - Pursuit Overtakenloop.ogg
+"这就是{sfx/Dunnn.ogg}{f}{s 20 20}{sfx/Shing.ogg}{f}{s 20 20}{c900}被害人{n}{s 10 10}罪幸绍平{c}的照片！"
+sfx /Jury.ogg
+pause 30 script
+judge
+emo shocked name=jc
+"{sfx/Slash.ogg}{s 20 20}！！！"
+defense
+"罪幸的假发和胡子{n}{s 10 10}全是假的，他{s 10 10}摘下{n}它们来{f}欺骗原灰！"
+fg ObjectionAnimPoole
+pause 5 script
+scrollprosecutor
+"绝不{n}{sfx/Bwaaah.ogg}{s 15 15}可能是罪幸！"
+"难道还要我提醒你，他当时{n}{sfx/Shock.ogg}{s 15 15}{f}{c900}已经死了{c}吗？"
+defense
+emo confident name=dc
+"{sfx/Ding.ogg}{f}真的假的？"
+prosecutor
+emo serious name=pc
+"{sfx/Smack.ogg}{s 15 15}当然！"
+defense
+emo objects name=dc
+"既然你这么{epointing}确定{n}他死了，那为什么不{n}拿出点证据给我看看？"
+"比如说，{sfx/Shing.ogg}{f}{s 20 20}尸体！"
+judge
+emo thinking name=jc
+"王泥喜律师，你到底在说什么？"
+defense
+emo normal name=dc
+"这整件事根本{n}就不是什么谋杀……"
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"这是茗柏寺为了把他的{n}{f}{c900}双胞胎哥哥{c}弄出监狱{n}而策划的{sfx/Dunnn.ogg}{f}{s 20 20}{c900}越狱{c}！"
+sfx /Jury.ogg
+pause 60 script
+sfx /Gavel.ogg
+pause 30 script
+judge
+emo serious name=jc
+"{sfx/Bwaaah.ogg}{s 15 15}肃静！保持肃静！"
+"唔……王泥喜律师，请解释一下{n}在你看来，这种情况下{n}到底发生了什么。"
+defense
+emo normal name=dc
+"那个，我已经解释过{n}他们是怎么把罪幸{n}弄出监狱的了。"
+"茗柏寺假扮成罪幸，给述之寄了一封{n}附有越狱计划、手枪和制服的信。"
+emo thinking name=dc
+"他承诺会告诉述之关于{n}神秘半身像案件的内情，{n}他算准了述之一定会来。"
+emo objects name=dc
+"这只是一个{epointing}{sfx/Shing.ogg}{f}{s 15 15}为了让罪幸越狱的{n}骗局！"
+scrollprosecutor
+"可你的说法里{n}有个天大的漏洞……"
+"你解释了述之是怎么被引诱到{n}剑域凤芝监狱疯人院的，{n}也解释了罪幸是怎么大摇大摆走出来的，"
+"可罪幸牢房里发生的事，你{n}{sfx/Dunnn.ogg}{s 20 20}{f}只字未提{n}！"
+"茗柏寺和罪幸要办成这事，{n}述之就必须处于{n}失去意识的状态，对吧？"
+judge
+"是的……"
+prosecutor
+"可我们在被告体内{n}{sfx/Smack.ogg}{s 15 15}没发现任何药物！"
+helper
+emo aideserious name=hc
+"{sfx/Ding.ogg}{f}{s 5 5}振作点，法介！这可是整个审判中{n}咱们案子里最大的漏洞了……"
+"只要你能解决它，接下来{n}就易如反掌了！"
+prosecutor
+emo serious name=pc
+"所以，你能行吗？"
+"因为{s 5 5}你解释不了的那{f}一刻，{n}就是你{s 10 10}输掉官司的{f}一刻！"
+scrolldefense
+emo normal name=dc
+"……{sfx/Key.ogg}{f}我会证明给你看的。"
+label howunconscious
+judge
+"那好。被告是{n}怎么失去意识的？"
+set _cr_back_button false
+present
+
+label erlenmeyer$
+set _cr_back_button true
+mus
+fg TakeThatAnimApollo
+pause 5 script
+defense
+emo normal name=dc
+"回想一下茗柏寺先生{n}关于罪幸的证言……"
+delete
+script scene45
+
+label none
+set _cr_back_button true
+prosecutor
+emo sarcastic name=pc
+"王泥喜律师，你费劲解释那是怎么{n}让述之先生睡着的，反倒快把{n}我给说睡着了。"
+defense
+emo sheepish name=dc
+"呃……"
+prosecutor
+"然后你就趁那段时间{n}琢磨怎么补上你{n}理论里的漏洞，对吧？"
+defense
+emo handsondesk name=dc
+"不、{sfx/Ding.ogg}{f}{s 5 5}不是的！我只是……{esheepish}想{n}给你个{sfx/Ding.ogg}{f}{s 5 5}惊喜！"
+"你知道的，让你保持警惕，{n}免得你睡着了……呵……"
+judge
+emo sarcastic name=jc
+"别担心……我相信这个{n}惩罚会让大家{n}清醒好一阵子！"
+sfx /Bwaaah.ogg
+penalty -25
+defense
+emo ohshit name=dc
+"{sfx/Slash.ogg}{s 15 15}嘎啊！"
+is penalty 0 gameover
+prosecutor
+"那么现在，你为什么不{n}老老实实回答问题呢！"
+helper
+emo aideserious name=hc
+"{sfx/Ding.ogg}{f}{s 5 5}就是现在，法介！你得回想{n}今天听到的一切，{n}一举证明你的案子！"
+goto howunconscious
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit

@@ -1,0 +1,251 @@
+================================================================================
+# 文件：scene54Ema.examine.txt（中英对照，共 62 条）
+================================================================================
+
+[scene54Ema.examine.txt:15] <对话>
+[原文] "When you look at this bust...{n}phone... thing, it really does{n}look just like Strings."
+[译文] "看看这半身像……{n}电话……什么的，{n}还真跟高旋草长得一模一样。"
+
+[scene54Ema.examine.txt:17] <对话>
+[原文] "You're so right - except you're{n}wrong. This has nothing to do{n}with Strings whatsoever."
+[译文] "你说得很对——才怪。{n}这跟高旋草一点关系{n}都没有。"
+
+[scene54Ema.examine.txt:18] <对话>
+[原文] "I can't believe you thought it looked{n}like King Leonidas."
+[译文] "真不敢相信你居然觉得{n}这玩意儿像列奥尼达。"
+
+[scene54Ema.examine.txt:20] <对话>
+[原文] "It's supposed to be Leonidas too.{n}And you're the one who said that!"
+[译文] "本来就是列奥尼达啊。{n}而且这话还是你自己说的！"
+
+[scene54Ema.examine.txt:22] <对话>
+[原文] "Oh yeah..."
+[译文] "噢，也对哦……"
+
+[scene54Ema.examine.txt:24] <对话>
+[原文] "Although, it is kind of weird to{n}imagine Chief Justice Strings leading{n}300 Spartans into battle against the"
+[译文] "不过，想象一下高旋草首席法官{n}率领300名斯巴达勇士{n}对抗邪恶的薛西斯王庞大的波斯军队"
+
+[scene54Ema.examine.txt:25] <对话>
+[原文] "huge Persian army of{n}the evil King Xerxes."
+[译文] "确实有点奇怪。"
+
+[scene54Ema.examine.txt:27] <对话>
+[原文] "Apollo, if you make one more{n}reference to the movie 300, I'll{n}cancel our date."
+[译文] "王泥喜，{n}你要是再提一次那部斯巴达电影，{n}我就取消约会。"
+
+[scene54Ema.examine.txt:30] <对话>
+[原文] "What!? THIS IS MAD...{p50}{c099}(Whoa,{n}caught myself.){n}{c}Uh, never mind."
+[译文] "什么！？这太疯……{p50}{c099}（哇，{n}差点脱口而出。）{n}{c}呃，没什么。"
+
+[scene54Ema.examine.txt:32] <对话>
+[原文] "Good boy, Apollo."
+[译文] "乖孩子，法介。"
+
+[scene54Ema.examine.txt:34] <对话>
+[原文] "{c099}{s}(Wait, when did I ever agree to go on{n}that{sfx/shock.ogg} date in the first place!?)"
+[译文] "{c099}{s}（等等，我一开始什么时候{n}答应要去约会了！？{sfx/shock.ogg}）"
+
+[scene54Ema.examine.txt:40] <对话>
+[原文] ""480 is real putsch! Hes a culprits!""
+[译文] "“480才是真正的政变！他是个罪犯！”"
+
+[scene54Ema.examine.txt:42] <对话>
+[原文] "We already know what it says,{n}Apollo."
+[译文] "上面写了什么，我们早就知道了，{n}法介。"
+
+[scene54Ema.examine.txt:44] <对话>
+[原文] "Yes but I...{p25} thought you might{n}want a refresher."
+[译文] "是啊，不过我……{p25}觉得你可能{n}想复习一下。"
+
+[scene54Ema.examine.txt:46] <对话>
+[原文] "But I was the one who figured out{n}what it meant in the first place."
+[译文] "可最开始是我弄明白{n}那是什么意思的。"
+
+[scene54Ema.examine.txt:48] <对话>
+[原文] "Oh, yeah.{c099}{n}(Better change the subject.)"
+[译文] "噢，也对。{c099}{n}（还是换个话题吧。）"
+
+[scene54Ema.examine.txt:49] <对话>
+[原文] "So, who would have guessed that{n}this code is a reference{n}to Strings's son?"
+[译文] "话说回来，谁能想到{n}这密码指的是{n}高旋草的儿子呢？"
+
+[scene54Ema.examine.txt:51] <对话>
+[原文] "I did."
+[译文] "是我想到的。"
+
+[scene54Ema.examine.txt:53] <对话>
+[原文] "What? No, I was definitely the one to{n}figure it out."
+[译文] "什么？不对，明明是我{n}弄清楚的。"
+
+[scene54Ema.examine.txt:55] <对话>
+[原文] "Well, I had already figured it out,{n}and I just let you be the one to{n}say it."
+[译文] "哎呀，我早就解出来了，{n}只是把说出来的机会{n}让给你而已。"
+
+[scene54Ema.examine.txt:57] <对话>
+[原文] "No, I don't think you had. You just{n}don't want to admit I figured{n}something out on my own."
+[译文] "不对，我觉得你根本没解出来。你就是{n}不想承认我自己{n}弄明白了一些事情。"
+
+[scene54Ema.examine.txt:59] <对话>
+[原文] "You're mistaken."
+[译文] "你搞错了。"
+
+[scene54Ema.examine.txt:61] <对话>
+[原文] "No, I'm not."
+[译文] "不，我没搞错。"
+
+[scene54Ema.examine.txt:63] <对话>
+[原文] "...{p70} Fine, you win. You're the one who{n}figured it out."
+[译文] "……{p70}好吧，你赢了。是你{n}弄明白的。"
+
+[scene54Ema.examine.txt:64] <对话>
+[原文] "Now, was it really worth{n}getting into an argument{n}over something so silly?"
+[译文] "那么，为这么蠢的事情{n}吵一架，{n}真的值得吗？"
+
+[scene54Ema.examine.txt:66] <对话>
+[原文] "...{p70}No, it wasn't."
+[译文] "……{p70}算了，不值得。"
+
+[scene54Ema.examine.txt:68] <对话>
+[原文] "There you go."
+[译文] "这就对了。"
+
+[scene54Ema.examine.txt:70] <对话>
+[原文] "{c099}(Why do I end up feeling like she won{n}that argument?)"
+[译文] "{c099}（怎么感觉刚才那场争论{n}反倒是我输了？）"
+
+[scene54Ema.examine.txt:78] <对话>
+[原文] "Ugh. Law books.{n}Now that's a horrid sight."
+[译文] "呃。法律书。{n}看着就让人头皮发麻。"
+
+[scene54Ema.examine.txt:79] <对话>
+[原文] "They remind me of ex-boyfriends:{n}you erase them from your memory{n}because you're scared it might"
+[译文] "它们让我想起了前男友：{n}你把他们从记忆里抹掉，{n}因为你怕他们哪天又"
+
+[scene54Ema.examine.txt:80] <对话>
+[原文] "come back to haunt you. I myself{n}bury everything that makes me{n}think of my ex-boyfriends."
+[译文] "回来缠着你。我自己{n}把所有让我想起{n}前男友的东西都埋了。"
+
+[scene54Ema.examine.txt:83] <对话>
+[原文] "...{sfx/Key.ogg}Except the aforementioned{n}boyfriends, of course."
+[译文] "……{sfx/Key.ogg}当然，{n}不包括前面提到的男友本人。"
+
+[scene54Ema.examine.txt:84] <对话>
+[原文] "The Chief Justice should{n}do the same, really."
+[译文] "说真的，王泥喜律师也{n}该这么干。"
+
+[scene54Ema.examine.txt:85] <对话>
+[原文] "After reading so many law books{n}at school, you'd figure he'd want{n}to throw a little book-burning party."
+[译文] "在学校读了那么多法律书，{n}你可能会觉得会想{n}办个小小的焚书派对吧。"
+
+[scene54Ema.examine.txt:87] <对话>
+[原文] "Sorry to ruin your metaphor{p10}{next}"
+[译文] "抱歉，我得打断一下你的比喻{p10}{next}"
+
+[scene54Ema.examine.txt:89] <对话>
+[原文] "{sfx/Smack.ogg}Simile!"
+[译文] "{sfx/Smack.ogg}这是明喻！"
+
+[scene54Ema.examine.txt:91] <对话>
+[原文] "Simile, but these are most{n}definitely not law books."
+[译文] "是明喻没错，可这些书{n}绝对不是什么法律书。"
+
+[scene54Ema.examine.txt:92] <对话>
+[原文] "Homer's Iliad... Aesop's Fables...{n}Plato's Republic...{n}Sophocles's Oedipus Rex..."
+[译文] "荷马的《伊利亚特》……《伊索寓言》……{n}柏拉图的《理想国》……{n}索福克勒斯的《俄狄浦斯王》……"
+
+[scene54Ema.examine.txt:93] <对话>
+[原文] "I guess we could say{n}he's a Greek geek."
+[译文] "我看他简直就是个{n}希腊神话宅。"
+
+[scene54Ema.examine.txt:95] <对话>
+[原文] "I guess we could say you're {sfx/Ding.ogg}stupid."
+[译文] "我看你简直就是个{sfx/Ding.ogg}蠢货。"
+
+[scene54Ema.examine.txt:97] <对话>
+[原文] "I guess..."
+[译文] "说得也是……"
+
+[scene54Ema.examine.txt:103] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene54Ema.examine.txt:105] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene54Ema.examine.txt:107] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene54Ema.examine.txt:108] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene54Ema.examine.txt:110] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene54Ema.examine.txt:112] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene54Ema.examine.txt:114] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene54Ema.examine.txt:116] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene54Ema.examine.txt:118] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene54Ema.examine.txt:120] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene54Ema.examine.txt:126] <对话>
+[原文] "Such a sad,{n}melancholic window."
+[译文] "多可怜啊，{n}这扇忧郁的窗户。"
+
+[scene54Ema.examine.txt:128] <对话>
+[原文] "{sfx/Ding.ogg}What exactly about this{n}window is melancholic?"
+[译文] "{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+
+[scene54Ema.examine.txt:130] <对话>
+[原文] "Think about it.{n}It's Christmas.{n}It's snowing - it's snowing!"
+[译文] "你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+
+[scene54Ema.examine.txt:131] <对话>
+[原文] "You could be snowmanning, or{n}snowthrowing, but here you are,{n}legalling, and lawing... and stuff!"
+[译文] "你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+
+[scene54Ema.examine.txt:133] <对话>
+[原文] "That's... quite an impressive number{n}of verbs you just invented."
+[译文] "你这……现编动词的本事{n}还真是惊人。"
+
+[scene54Ema.examine.txt:135] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene54Ema.examine.txt:137] <对话>
+[原文] "I wonder... who needs snow{n}when you're already snowed{n}under with work?"
+[译文] "我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+
+[scene54Ema.examine.txt:139] <对话>
+[原文] "{sfx/Key.ogg}..."
+[译文] "{sfx/Key.ogg}……"
+
+[scene54Ema.examine.txt:141] <对话>
+[原文] "That's... not a very good pun."
+[译文] "这个……双关语不太好笑。"
+
+[scene54Ema.examine.txt:143] <对话>
+[原文] "I know."
+[译文] "我知道。"
+
+[scene54Ema.examine.txt:149] <对话>
+[原文] "No clues here."
+[译文] "这里没有线索。"

@@ -1,0 +1,51 @@
+================================================================================
+# 文件：scene75poole.script.txt（中英对照，共 12 条）
+================================================================================
+
+[scene75poole.script.txt:10] <对话>
+[原文] "{c090}{center}{type}December 28{n}Forest Bones Cemetery"
+[译文] "{c090}{center}{type}12月28日{n}森骨墓园"
+
+[scene75poole.script.txt:13] <对话>
+[原文] "Hey, Judge's car is{n}no longer here..."
+[译文] "嘿，法官的车{n}不在这里了……"
+
+[scene75poole.script.txt:14] <对话>
+[原文] "{c099}(I guess the police took it away.)"
+[译文] "{c099}（我猜警方把它拖走了。）"
+
+[scene75poole.script.txt:19] <对话>
+[原文] "Oh! Jessica!"
+[译文] "哦！直秤秀女士！"
+
+[scene75poole.script.txt:22] <对话>
+[原文] "{sfx/Smack.ogg}{s}Who told you you could call me{n}by my first name?"
+[译文] "{sfx/Smack.ogg}{s}谁准你{n}直呼我名字的？"
+
+[scene75poole.script.txt:25] <对话>
+[原文] "S-Sorry, Mrs. Poole!{n}{c099}(...You did. Yesterday.{n}In the courthouse.)"
+[译文] "抱歉，直秤女士！{n}{c099}（……是你允许的。昨天。在法院里。）"
+
+[scene75poole.script.txt:26] <对话>
+[原文] "So, uh, what are you doing here?"
+[译文] "所以……呃，你在这儿干什么？"
+
+[scene75poole.script.txt:29] <对话>
+[原文] "Isn't it obvious? Building{n}my case against Erlenmeyer."
+[译文] "这还不明显吗？{n}我在收集指控罪幸绍平的证据。"
+
+[scene75poole.script.txt:32] <对话>
+[原文] "...Huh? Didn't you say{n}you were going to retire?"
+[译文] "……嗯？你不是说{n}要辞职退休了吗？"
+
+[scene75poole.script.txt:35] <对话>
+[原文] "You must be imagining things,{n}Lady Justice."
+[译文] "你肯定记错了，{n}小弟。"
+
+[scene75poole.script.txt:38] <对话>
+[原文] "It looks like she's{n}in denial mode, Polly."
+[译文] "她这分明是{n}在刻意回避现实啊，法介。"
+
+[scene75poole.script.txt:41] <对话>
+[原文] "If you have something to say,{n}say it quick. Unlike some people,{n}I don't have much time."
+[译文] "有话就快说。{n}我可不像某些人，{n}没那么多闲工夫。"

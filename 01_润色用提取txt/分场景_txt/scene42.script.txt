@@ -1,0 +1,99 @@
+================================================================================
+# 文件：scene42.script.txt（中英对照，共 24 条）
+================================================================================
+
+[scene42.script.txt:19] <对话>
+[原文] "How exactly is he / she{n}supposed to use that{n}to pretend to be Fisher?"
+[译文] "他到底要怎么用那东西{n}来伪装成茗柏寺？"
+
+[scene42.script.txt:22] <对话>
+[原文] "Uh... isn't it obvious?"
+[译文] "呃……这不是明摆着吗？"
+
+[scene42.script.txt:25] <对话>
+[原文] "The only thing obvious... is that{n}you're {sfx/Slash.ogg}{f}{s 15 15}completely wrong!"
+[译文] "明摆着的只有一件事……{n}你{sfx/Slash.ogg}{f}{s 15 15}完全搞错了！"
+
+[scene42.script.txt:27] <对话>
+[原文] "{sfx/oops.wav}{s 5 5}Oops."
+[译文] "{sfx/oops.wav}{s 5 5}哎呀。"
+
+[scene42.script.txt:30] <对话>
+[原文] "That's more than just{n}an "oops", Mr. Justice!"
+[译文] "光说一句“哎呀”{n}可糊弄不过去，王泥喜律师！"
+
+[scene42.script.txt:34] <对话>
+[原文] "Now, how about another go?"
+[译文] "那么，要不要再试一次？"
+
+[scene42.script.txt:37] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Come on! You can do{n}better than that!"
+[译文] "{sfx/Smack.ogg}{s 10 10}振作点！你明明能做得{n}更好！"
+
+[scene42.script.txt:39] <对话>
+[原文] "Proving that there were two{n}of someone is pretty difficult!"
+[译文] "要证明有两个人长得一模一样{n}可没那么容易！"
+
+[scene42.script.txt:42] <对话>
+[原文] "Well, you need to figure out who it{n}was first! There was barely anything{n}available at the crime scene, so you"
+[译文] "嗯，你得先弄清楚那个人{n}到底是谁！犯罪现场几乎{n}找不到任何线索，所以你"
+
+[scene42.script.txt:43] <对话>
+[原文] "need to figure out how any of{n}the possible suspects could have{n}disguised himself as Fisher."
+[译文] "得从这些嫌疑人里找出{n}谁有可能伪装成茗柏寺。"
+
+[scene42.script.txt:45] <对话>
+[原文] "Okay..."
+[译文] "好的……"
+
+[scene42.script.txt:48] <对话>
+[原文] "And once you know who it was, the{n}evidence proving it should{n}be {sfx/Ding.ogg}{f}obvious!"
+[译文] "一旦知道是谁，证明这点的{n}证据应该就{sfx/Ding.ogg}{f}一目了然了！"
+
+[scene42.script.txt:50] <对话>
+[原文] "I suppose so. Alright,{n}let's give it another shot..."
+[译文] "看来是这样。好吧，{n}我们再试一次……"
+
+[scene42.script.txt:61] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene42.script.txt:62] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene42.script.txt:63] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene42.script.txt:67] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene42.script.txt:70] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene42.script.txt:74] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene42.script.txt:77] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene42.script.txt:78] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene42.script.txt:80] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene42.script.txt:81] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene42.script.txt:82] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

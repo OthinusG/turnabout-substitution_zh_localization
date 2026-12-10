@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/1clooneyprisonasylumcell
+
+list scene7emamove
+li 剑域凤芝监狱 精神病区
+showlist
+menu scene7ema
+
+label 剑域凤芝监狱 精神病区
+script scene8menu

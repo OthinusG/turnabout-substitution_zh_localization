@@ -1,0 +1,25 @@
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Meekins
+set _judge G.Strings
+set _helper Rhea
+startcourt
+defense
+emo pointing name=dc
+"{sfx/Shing.ogg}{f}{s 15 15}是罪幸把茗柏寺{n}打晕的！"
+emo normal name=dc
+"他戴着手套，把子弹{n}射进了墙里。"
+"他始终戴着手套，用枪把{n}茗柏寺打晕，这一切{n}都在他们的计划之中。"
+"最后他把枪还给了{n}述之，然后离开了。"
+mus
+emo objects name=dc
+"{f}那么，我{epointing}相信这就解释了{n}{f}一切。两兄弟{s 10 10}{n}是如何策划越狱，并试图"
+"将其伪装成谋杀案，嫁祸给我们{n}无辜的被告的。{econfident}我还有漏掉什么吗，{n}直秤女士？"
+scrollprosecutor
+"{sfx/Slash.ogg}{f}{s 30 30}呃啊啊啊啊啊{sfx/Owned.ogg}{s 30 30}啊啊啊啊啊！"
+judge
+emo serious name=jc
+"……我想我们现在{n}得听听茗柏寺先生本人{n}怎么说。"
+script scene48

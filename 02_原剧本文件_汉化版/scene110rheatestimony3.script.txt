@@ -1,0 +1,296 @@
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+# RHEA'S FINAL TESTIMONY
+emo normal name=wc
+witness
+fg TestimonyAnim fade name=thatstupidanim
+delete name=thatstupidanim
+nt
+"{n}{c900}{center}——致命一击！——"
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+witness
+"{tbon}如果我才是真凶，{n}那罪幸为什么要承认自己是{n}神秘半身像杀手？"
+
+mus
+emo thinking-nobrac name=dc
+defense
+"……{p30} {sfx/Key.ogg}{f}就这些？"
+
+emo smiling2 name=wc
+scrollwitness
+"{sfx/Ding.ogg}{f}贵精不贵多，法介。"
+
+emo handsondesk-nobrac name=dc
+scrolldefense
+"可这个我们{f}{s 10 10}早就讨论过了！"
+
+emo normal name=wc
+witness
+"是，提过。{p20}可你{n}每次都{sfx/Smack.ogg}{s 10 10}绕开{n}这个问题！"
+"罪幸是主动{n}认罪的…… {p30} 没人{f}逼他，也{n}{f}没人折磨他。"
+"他既然没有理由撒谎，{n}那按逻辑讲，{f}{s 8 8}他{n}就没撒谎！"
+"你{f}{s 8 8}根本反驳不了！"
+
+emo handsondesk-nobrac name=dc
+defense
+"那可不一定。{p20}让我们{n}{f}开始询问吧！"
+
+emo serious name=jc
+judge
+"这话该我来说才对。"
+
+emo serious name=pc
+prosecutor
+"{sfx/Bwaaah.ogg}{s 10 10}那就快说啊！"
+
+emo embarrassed name=jc
+judge
+"哦——{p15}{sfx/Ding.ogg}{f}{s 5 5}哦，是的……{p5} 王泥喜律师，{n}你可以开始询问了。"
+
+# SETTING VARIABLES FOR CROSS EXAMINATION
+set wrongevidence 1
+
+# BEGIN CROSS EXAMINATION
+witness
+fg Cross-ExaminationAnim fade
+nt
+"{n}{c900}{center}——致命一击！——"
+mus 114 - Apollo Justice - Examination allegro.ogg
+set _music_loop 114 - Apollo Justice - Examination allegroloop.ogg
+label start
+witness
+cross rheatestimony3
+
+statement rhea3A
+emo normal name=wc
+witness
+"如果我才是真凶，{n}那罪幸为什么要承认自己是{n}神秘半身像杀手呢？"
+endcross
+goto comments
+
+label comments
+emo handsondesk-nobrac name=dc
+defense
+"{c099}（这绝对会是{n}致命一击……{p20}{n}但{f}是对谁而言呢？）"
+"{c099}（安挞番说得对：我过去{n}一直在回避这个问题。）"
+"{c099}（但现在我必须{s 5 5}全力以赴，{n}找出绍平{s 5 5}认罪的原因！）"
+"{c099}（因为一旦我不再回避……{p30}{n}就轮到安挞番{s 8 8}彻底完蛋了！）"
+"{c099}(我得想办法{n}翻出那份关于绍平的档案{n}{f}把真相查清楚！)"
+goto start
+
+# RHEA'S CROSS-EXAMINATION NO.3 PRESS
+
+label press rhea3A
+
+fg HoldItAnimApollo
+pause 5 script
+
+emo thinking-nobrac name=dc
+scrolldefense
+"具体是哪一条——{p20}{next}"
+
+emo mad name=wc
+scrollwitness
+"我要说的都说完了。{p15}现在，{n}{sfx/Smack.ogg}{s 10 10}要么拿出证据，要么就{s 10 10}为你那些{n}荒唐行径好好忏悔吧！"
+resume
+
+# RHEA'S CROSS-EXAMINATION NO.3 OBJECTION/PRESENT PSYCHOLOGICAL REPORT
+
+label psychprofile rhea3A
+set _allow_saveload false
+set _allow_click_load false
+scrolldefense
+emo objects-nobrac name=dc
+pause 7 script
+mus
+fg ObjectionAnimApollo
+pause 10 script
+clearcross
+"就在这份心理档——{p20}{next}"
+
+emo mad name=wc
+scrollwitness
+"{sfx/Ding.ogg}{f}哪一页？{p10} {f}哪一句？{p15} 在那{s 10 10}长篇大论里，{n}到底哪一处"
+"写明了罪幸{n}为什么要承认自己是{n}连环杀手？"
+
+emo handsondesk-nobrac name=dc
+defense
+"{c099}(我必须指出{f}那句话，{n}那句能解释罪幸为什么会{n}认罪的话……！)"
+goto pointoutinreport
+
+label pointoutinreport
+emo handsondesk-nobrac name=dc
+defense
+"{c099}(该看哪一页呢……？)"
+timer 9000 outoftime
+set _list_back_button false
+show_timer
+list pagesinthereport
+li 第一页
+li 第二页
+li 第三页
+li 第四页
+li 第四页+ result=page4extended
+showlist
+
+label 第一页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport1
+examine hide
+region 0 0 256 192 failforpage1
+
+label failforpage1
+clear
+
+label court
+clearcourt
+set _defense Apollo
+set _witness Rhea
+set _judge G.Strings
+set _prosecutor Poole
+set _helper nothing
+startcourt
+
+emo mad name=wc
+witness
+"这跟罪幸{n}认罪的原因{n}根本毫无关系！"
+
+emo sweats-nobrac name=dc
+defense
+"{sfx/sfx general/sfx-stab2.wav}{s 10 10}呃！"
+
+emo serious name=jc
+judge
+"既然你说原因就在{n}这里面，我还以为你{n}至少知道在哪儿呢。"
+sfx /Bwaaah.ogg
+penalty -20
+is penalty 0 gameover
+
+emo handsondesk-nobrac name=dc
+defense
+"{c099}{s 10 10}(振作点，法介……{p20} 罪幸{n}认罪的原因一定{n}就藏在这里面的某个地方！)"
+goto pointoutinreport
+
+label 第二页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport2
+examine hide
+region 0 0 256 192 failforpage2
+
+label failforpage2
+goto failforpage1
+
+label 第三页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport3
+examine hide
+region 0 0 256 192 failforpage3
+
+label failforpage3
+goto failforpage1
+
+label 第四页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport4
+examine hide
+region 0 0 256 192 failforpage4
+
+label failforpage4
+goto failforpage1
+
+label page4extended
+goto page4isextended
+
+label page4isextended
+list pagesinthereportpt3
+li 返回
+li 第四页附页
+li 第四页第二附页
+li 第四页第三附页
+li 第四页第四附页
+showlist
+
+label 返回
+goto pointoutinreport
+
+label 第四页附页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport5
+examine hide
+region 0 0 256 192 failforpage4B
+
+label failforpage4B
+goto failforpage1
+
+label 第四页第二附页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport6
+examine hide
+region 0 0 256 192 failforpage1
+
+label failforpage4C
+goto failforpage1
+
+label 第四页第三附页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport7
+examine hide fail
+region 0 0 256 192 failforpage4D
+
+label failforpageD
+goto failforpage1
+
+label 第四页第四附页
+set _list_back_button true
+
+set _examine_showbars   
+bg preport8
+examine hide fail=failforpage1
+region 2 70 247 81 consistencydiscovered
+
+label consistencydiscovered
+script scene111
+
+label gameover
+script gameover
+
+macro show_timer
+print $_timer_value_outoftime
+#Delete old text
+delete name=timer_text
+#Create new text with the value of the timer variable
+textblock 0 0 200 10 name=timer_text $_timer_value_outoftime
+
+#Stop running this code when timer runs out
+is _timer_value_outoftime <= 0 stop_showing
+
+#If the timer is still running, schedule update
+timer 60 show_timer
+
+#The secondary script will end here
+label stop_showing
+endmacro

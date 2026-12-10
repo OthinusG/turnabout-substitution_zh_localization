@@ -1,0 +1,215 @@
+================================================================================
+# 文件：scene76end.script.txt（中英对照，共 53 条）
+================================================================================
+
+[scene76end.script.txt:6] <对话>
+[原文] "Poole said that what we found here{n}would change the meaning of what{n}happened, but I don't see anything..."
+[译文] "直秤说，我们在这里找到的东西{n}会改变整件事的意义，{n}可我什么都没看出来……"
+
+[scene76end.script.txt:9] <对话>
+[原文] "Well, the strangest piece of{n}evidence is that post-it,"
+[译文] "嗯，最奇怪的证物{n}就是那张便利贴了，"
+
+[scene76end.script.txt:10] <对话>
+[原文] "with the date and location{n}of the murder."
+[译文] "上面写着案发的日期{n}和地点。"
+
+[scene76end.script.txt:13] <对话>
+[原文] "Hm... Do we have anything that{n}could shed some light on why he{n}wrote that post-it?"
+[译文] "嗯……有什么证据{n}能说明他为什么写{n}那张便利贴吗？"
+
+[scene76end.script.txt:26] <对话>
+[原文] "{c099}(No, that's not it... It must be{n}something different!)"
+[译文] "{c099}（不对，不是这个……{n}一定是别的什么！）"
+
+[scene76end.script.txt:38] <对话>
+[原文] "Yeah, this file. Check out the{n}victims' page... Arthur was{n}killed on {sfx/Key.ogg}{c900}December 27{c} last year!"
+[译文] "对，就是这份档案。翻到{n}被害人那一页……{n}卓佳是在{sfx/Key.ogg}{c900}去年12月27日{c}遇害的！"
+
+[scene76end.script.txt:41] <对话>
+[原文] "And he was buried in {sfx/Key.ogg}{c900}Forest Bones{n}Cemetery{c}!"
+[译文] "他被葬在{sfx/Key.ogg}{c900}{n}森骨墓园{c}！"
+
+[scene76end.script.txt:42] <对话>
+[原文] "He was visiting his brother's{n}grave on the anniversary of{n}his death!"
+[译文] "他是趁弟弟忌日那天{n}去扫墓的！"
+
+[scene76end.script.txt:45] <对话>
+[原文] "Two other facts show this: his car{n}was close to Arthur's grave, and{n}flowers were in his trunk."
+[译文] "还有两点也能佐证：他的车{n}就停在卓佳的坟附近，{n}后备箱里还放着花。"
+
+[scene76end.script.txt:46] <对话>
+[原文] "I already suspected why he went,{n}but this confirms it. This must be{n}that 'important matter' he"
+[译文] "我本来就猜到他为什么去，{n}这下证实了。这肯定就是{n}他审判后"
+
+[scene76end.script.txt:47] <对话>
+[原文] "mentioned after his trial."
+[译文] "提到的那件“要事”。"
+
+[scene76end.script.txt:50] <对话>
+[原文] "But... something {c900}doesn't make{n}sense{c}. The trial finished in{n}the afternoon, so why did he"
+[译文] "可是……有一点{c900}说不通{c}。{n}审判下午就结束了，{n}他干嘛非要等到半夜"
+
+[scene76end.script.txt:51] <对话>
+[原文] "wait until the middle of the{n}night to go to the graveyard?"
+[译文] "才去墓地呢？"
+
+[scene76end.script.txt:52] <对话>
+[原文] "I doubt he spent 8 hours{n}in the cemetery."
+[译文] "总不至于在墓地{n}待了8个小时吧。"
+
+[scene76end.script.txt:55] <对话>
+[原文] "...Of course! Rhea, I have a{n}theory about this..."
+[译文] "总不至于在墓地{n}待了8个小时吧。"
+
+[scene76end.script.txt:58] <对话>
+[原文] "Sock it to me, Polly."
+[译文] "说来听听，法介。"
+
+[scene76end.script.txt:61] <对话>
+[原文] "The reason Judge went to the{n}graveyard in the middle of{n}the night is...!"
+[译文] "审判长半夜去墓地的{n}原因就是……！"
+
+[scene76end.script.txt:74] <对话>
+[原文] "...I don't see what you're saying,{n}Polly. Sorry..."
+[译文] "审判长半夜去墓地的{n}原因就是……！"
+
+[scene76end.script.txt:77] <对话>
+[原文] "...That's because I picked up{n}the wrong evidence. The actual{n}reason he went in the middle of"
+[译文] "……我没听懂，{n}法介。抱歉……"
+
+[scene76end.script.txt:78] <对话>
+[原文] "the night is...!"
+[译文] "真正的原因是……！"
+
+[scene76end.script.txt:90] <对话>
+[原文] "He must have fallen asleep from{n}these sleeping pills! Suppose{n}the pills work for 9 hours, a full"
+[译文] "他肯定是吃了这些安眠药睡过去了！{n}假设药效能撑9个小时，{n}正好够睡一整晚。"
+
+[scene76end.script.txt:91] <对话>
+[原文] "night's sleep. The trial ended{n}around half-past three... if he{n}took these pills, and we account"
+[译文] "他一定是吃了这些安眠药睡着了！{n}假设药效能持续9个小时，{n}正好够睡一整晚。"
+
+[scene76end.script.txt:92] <对话>
+[原文] "for the time it took for him to{n}drive home and to the graveyard,{n}then he would arrive at {sfx/Key.ogg}{c900}1AM{c}, the"
+[译文] "那么他到达墓地的时间{sfx/Key.ogg}{c900}{n}就是凌晨1点{c}，
+
+[scene76end.script.txt:93] <对话>
+[原文] "time of the murder!"
+[译文] "也就是案发时间！"
+
+[scene76end.script.txt:96] <对话>
+[原文] "Ah...!{p30}{n}...But wait."
+[译文] "啊……！{p30}{n}……等等。"
+
+[scene76end.script.txt:97] <对话>
+[原文] "Even if the times work out...{n}{c900}why would he take sleeping pills{c}{n}at all?"
+[译文] "就算时间对得上……{n}{c900}他到底为什么要吃安眠药{c}{n}呢？"
+
+[scene76end.script.txt:100] <对话>
+[原文] "It's simple. He took the sleeping{n}pills because of this...!"
+[译文] "很简单。他吃安眠药{n}就是因为这个……！"
+
+[scene76end.script.txt:113] <对话>
+[原文] "...Y'know, it's okay to just say{n}that you don't know."
+[译文] "……我说，你要是不知道，{n}直说也没关系的。"
+
+[scene76end.script.txt:116] <对话>
+[原文] "B-But I do know! He took the{n}sleeping pills because of{n}this...!"
+[译文] "可、可我就是知道！他吃{n}安眠药，是因为这个……！"
+
+[scene76end.script.txt:126] <对话>
+[原文] "He never {c900}meant{c} to take sleeping{n}pills at all!"
+[译文] "他{c900}压根儿就没打算{c}吃安眠药！"
+
+[scene76end.script.txt:127] <对话>
+[原文] "He wanted to take the{n}tranquilizers, but {c900}accidentally{n}{s}{sfx/Bwaaah.ogg}took sleeping pills instead{c}!"
+[译文] "他本来要吃的是{n}镇静剂，只是{c900}一时手滑{c}{s}{sfx/Bwaaah.ogg}拿成了{c}安眠药！"
+
+[scene76end.script.txt:130] <对话>
+[原文] "I see! His trial must have put him{n}under a lot of stress, and he{n}would be much more likely to make"
+[译文] "我明白了！一定是审判的压力让他{n}撑不住了，人在那种状态下{n}犯这种错太正常了，"
+
+[scene76end.script.txt:131] <对话>
+[原文] "a mistake like confusing the{n}medicines when under stress.{n}When he woke up he rushed to the"
+[译文] "把药搞混。{n}等他醒来后匆匆赶到墓地
+
+[scene76end.script.txt:132] <对话>
+[原文] "cemetery, only to meet his death..."
+[译文] "结果却把命丢在了那儿……"
+
+[scene76end.script.txt:136] <对话>
+[原文] "...Rhea, do you get what{n}this means?"
+[译文] "……政实，你明白{n}这意味着什么吗？"
+
+[scene76end.script.txt:139] <对话>
+[原文] "Yeah... Judge's presence in the{n}cemetery was an {sfx/Key.ogg}{c900}accident{c}."
+[译文] "嗯……审判长出现在墓地{n}确实是个{sfx/Key.ogg}{c900}意外{c}。"
+
+[scene76end.script.txt:142] <对话>
+[原文] "So how could the killer know{n}Judge would be there?"
+[译文] "可凶手怎么会知道{n}审判长会去那儿？"
+
+[scene76end.script.txt:145] <对话>
+[原文] "Well, maybe he assumed Judge{n}would go on that day to visit{n}Arthur, and waited for hours?"
+[译文] "这个嘛……也许凶手以为审判长{n}那天会去给卓佳扫墓，{n}就在那儿蹲了好几个小时？"
+
+[scene76end.script.txt:146] <对话>
+[原文] "After all, the accident wasn't{n}visiting the cemetery, but{n}visiting the cemetery at night."
+[译文] "毕竟，真正让人意外的不是他去墓地，{n}而是他半夜去墓地这件事本身。"
+
+[scene76end.script.txt:149] <对话>
+[原文] "Maybe... but whatever the reason,{n}we need to find it out if we want{n}to win the case."
+[译文] "也许吧……但不管原因是什么，{n}想打赢这场官司，{n}咱们都得查个水落石出。"
+
+[scene76end.script.txt:152] <对话>
+[原文] "I guess Poole was right about--"
+[译文] "我觉得直秤说得没错——"
+
+[scene76end.script.txt:155] <对话>
+[原文] "{sfx/ring.wav}{c090}RRRIIINNNGGG!!!{p30}{next}"
+[译文] "{sfx/ring.wav}{c090}叮铃铃铃铃！！！{p30}{next}"
+
+[scene76end.script.txt:159] <对话>
+[原文] "{c090}beep{p30}"
+[译文] "{c090}*哔*{p30}"
+
+[scene76end.script.txt:162] <对话>
+[原文] "Hello?"
+[译文] "喂？"
+
+[scene76end.script.txt:165] <对话>
+[原文] "Apollo! The lab results for the{n}mice came back."
+[译文] "王泥喜！小白鼠的{n}化验结果出来了。"
+
+[scene76end.script.txt:168] <对话>
+[原文] "And?"
+[译文] "怎么样？"
+
+[scene76end.script.txt:171] <对话>
+[原文] "They're... {sfx/Key.ogg}{c900}interesting{c}, to say the{n}least. I'll tell you in person..."
+[译文] "结果嘛……{sfx/Key.ogg}{c900}挺有意思的{c}，{n}怎么说呢。还是当面告诉你吧……"
+
+[scene76end.script.txt:172] <对话>
+[原文] "I'll be waiting at the{n}police station."
+[译文] "我在警察局等你。"
+
+[scene76end.script.txt:175] <对话>
+[原文] "Thanks, Ema. I'll be right over!"
+[译文] "谢了，茜小姐。我马上过去！"
+
+[scene76end.script.txt:179] <对话>
+[原文] "{c090}beep{p30}"
+[译文] "{c090}*哔*{p30}"
+
+[scene76end.script.txt:182] <对话>
+[原文] "And who was that?"
+[译文] "谁打来的？"
+
+[scene76end.script.txt:185] <对话>
+[原文] "Ema. She found something out{n}about those mice in the{n}biology classroom."
+[译文] "茜小姐。她说生物教室那些{n}小白鼠有点问题。"
+
+[scene76end.script.txt:188] <对话>
+[原文] "Really? Then what are we standing{n}around here for? Let's go!"
+[译文] "真的？那还杵在这儿{n}干嘛？快走！"

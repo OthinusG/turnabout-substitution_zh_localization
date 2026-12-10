@@ -1,0 +1,19 @@
+================================================================================
+# 文件：scene19.script.txt（中英对照，共 4 条）
+================================================================================
+
+[scene19.script.txt:4] <对话>
+[原文] "{c090}{center}{type}December 27, 10:09 AM{n}District Court{n}Courtroom No. 4"
+[译文] "{c090}{center}{type}12月27日，上午10:09{n}地方法院{n}第4法庭"
+
+[scene19.script.txt:18] <对话>
+[原文] "{c099}(He could've at least warned{n}us he'd be late...)"
+[译文] "{c099}(他至少也该提前说一声{n}自己要迟到啊……)"
+
+[scene19.script.txt:20] <对话>
+[原文] "{c099}(Maybe the judge realized that Judge{n}is obviously guilty, and decided{n}to just not show up.)"
+[译文] "{c099}(也许是审判长意识到自己{n}明显有罪，所以干脆决定{n}不来了吧。)"
+
+[scene19.script.txt:28] <对话>
+[原文] "H-Hello, everybody! Sorry{n}I'm late... I-I initially walked{n}into the wrong room..."
+[译文] "大、大家好！对不起，{n}我迟到了……我、我一开始走错{n}房间了……"

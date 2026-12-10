@@ -1,0 +1,59 @@
+#-version-1
+mus
+bg nothing
+nt
+"{c090}{center}{type}12月26日{n}迪凯丧葬服务公司{n}安挞番 政实的办公室"
+bg ts/1deekayandcooffice fade
+char rhea e=smiling1
+"{sfx/Ding.ogg}当当当！请看——我的办公室！"
+char apollo hide
+"我觉得你的意思是{n}“客厅”吧。"
+char Rhea e=sad
+"是啊，那个，我算是住在这儿，所以……"
+char Rhea
+"……{sfx/Ding.ogg}总之。{n}我们不是为这事来的。"
+"……你{sfx/Key.ogg}稍等一下，好吗？"
+char nothing fade
+pause 120 script
+char Rhea
+"{sfx/Ding.ogg}好了。你来仔仔细细{n}看看这张剪报。"
+"有没有发现什么眼熟的东西？"
+mus 142 - Turnabout Substitution - Recollection - Charles Darwin and Music.ogg
+set _music_loop 142 - Turnabout Substitution - Recollection - Charles Darwin and Musicloop.ogg
+sfx /evidenceshoop.wav
+ev erlenmeyer name=erlenmeyer x=185
+char apollo hide
+"这是……罪幸 绍平的照片，对吧？"
+"真不愧是长了一张{n}反社会人格的脸，看着就毛骨悚然。"
+addev erlenmeyer$
+"……"
+"{sfx/Shing.ogg}{f}啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！！"
+"{sfx/Dunnn.ogg}{s}头发！{n}{sfx/Dunnn.ogg}{s}额头！"
+sfx /evidenceshoop.wav
+delete name=erlenmeyer
+char Rhea
+"啊哈，看来你终于想明白了。"
+"没错——是{sfx/Key.ogg}罪幸{n}把他的假发掉在了案发现场附近的。"
+"那么问题来了：{n}这到底意味着什么？{n}说实话，我也没头绪。"
+char apollo hide
+"我也没头绪。"
+nt 
+delev wig
+addev wigupdated
+"{sfx/evidence.wav}{c099}法庭档案中的“假发”已更新。"
+pause 60 script
+char Rhea e=sad
+"……每次我心情{n}低落的时候，都会读这篇文章。"
+char apollo hide
+"{c099}（为了让自己更低落吗？）"
+char Rhea e=sad
+"它让我想起，人生中还有{n}比厌倦工作更糟糕的{n}事。"
+"我们这个世界已经够{n}让人沮丧的了，法介。"
+char Rhea
+"该由我来{n}给这些黑暗的灵魂{n}注入光明才对，你不觉得吗？"
+mus
+"……{sfx/Ding.ogg}总之，既然你都来了，{n}我就顺便带你四处看看吧。"
+char apollo hide
+"好啊。我们也确实该{n}稍微歇口气了。"
+setflag deekayandcooffice
+script scene15menu

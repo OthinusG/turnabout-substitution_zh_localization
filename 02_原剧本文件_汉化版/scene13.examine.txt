@@ -1,0 +1,232 @@
+#-version-1
+label top
+bg ts/1stringsoffice
+
+examine
+region 75 50 22 35 bust
+region 485 75 15 20 goldenplate
+region 0 10 70 75 books
+region 100 10 75 85 windowA
+region 185 10 83 85 windowB
+menu scene13
+
+label bust
+char apollo hide
+"首席法官确实给我一种{n}自命不凡的感觉，{n}但这也太……"
+"什么样的自恋狂{n}才会在自己办公室里{n}摆自己的半身像啊？"
+char rhea
+"你说得很对——才怪。{n}这跟高旋草一点关系{n}都没有。"
+char rhea e=smiling2
+"……这其实是{n}没戴头盔的{sfx/Key.ogg}{c900}列奥尼达半身像{c}。"
+char apollo hide
+"{sfx/Smack.ogg}列、列奥尼达？你是说，{n}像巧克力那样？"
+char Rhea e=mad
+"……{sfx/oops.wav}你还好意思顶着个{n}希腊神的名字？"
+setflag bust
+char nothing
+goto top
+
+label goldenplate
+noflag threateningmessage goldenplatebefore
+flag threateningmessage goldenplateafter
+label goldenplatebefore
+char apollo hide
+"一块看起来很古老的{n}金盘子。"
+char rhea
+"……也许首席法官{n}是{sfx/Key.ogg}摩门教徒？"
+char apollo hide
+"或者在下结论之前，{n}我们该先读读上面写了什么。"
+"……"
+clear
+nt
+"{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+char apollo hide
+"{sfx/Ding.ogg}！"
+"{c099}(这到底是什么意思？)
+bg ts/1stringsoffice
+flag bust goldenplatesolved
+goto top
+label goldenplateafter
+char apollo hide
+"就是这块金盘子。"
+"……480才是真叛徒！{n}他是个罪人！……"
+char rhea e=smiling1
+"写这个的人一定{n}很有幽默感。"
+char apollo hide
+"……"
+"写这个的人{n}一定曾经{n}很有幽默感……"
+"但后来他妻子在一场{n}悲惨的事故中去世了，于是他决定{n}给首席法官写字谜。"
+goto top
+
+label books
+char apollo hide
+char rhea e=sad
+"呃。法律书。{n}看着就让人头皮发麻。"
+"它们让我想起了前男友：{n}你把他们从记忆中抹去，{n}因为你怕他们哪天又回来缠着你。"
+"我自己把所有让我想起前男友的东西{n}都埋了。"
+pause 60 script
+"……{sfx/Key.ogg}当然，{n}不包括前面提到的男友本人。"
+"说真的，王泥喜律师也{n}该这么干。"
+"你在学校读了那么多法律书，{n}说不定还真想办个小小的{n}焚书派对呢。"
+char apollo hide
+"抱歉，我得打断一下你的比喻{p10}{next}"
+char Rhea e=mad
+"{sfx/Smack.ogg}这是明喻！"
+char apollo hide
+"是明喻没错，可这些书{n}绝对不是什么法律书。"
+"荷马的《伊利亚特》……《伊索寓言》……{n}柏拉图的《理想国》……{n}索福克勒斯的《俄狄浦斯王》……"
+"我看他简直就是个{n}希腊神话宅。"
+char rhea
+"我看你简直就是个{sfx/Ding.ogg}蠢货。"
+char apollo hide
+"说得也是……"
+char nothing
+goto top
+
+label windowA
+char rhea e=sad
+"多可怜啊，{n}这扇忧郁的窗户。"
+char apollo hide
+"{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+char Rhea e=mad
+"你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+"你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+char apollo hide
+"你这……现编动词的本事{n}还真是惊人。"
+char Rhea
+"我知道。"
+char apollo hide
+"我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+char Rhea
+"{sfx/Key.ogg}……"
+char apollo hide
+"这个……双关语不太好笑。"
+char Rhea
+"我知道。"
+char nothing
+goto top
+
+label windowB
+char rhea e=sad
+"多可怜啊，{n}这扇忧郁的窗户。"
+char apollo hide
+"{sfx/Ding.ogg}这窗户到底{n}哪儿忧郁了？"
+char Rhea e=mad
+"你想想。{n}今天是圣诞节。{n}外面在下雪——下雪啊！"
+"你本可以去“堆雪人儿”，或者{n}“打雪仗儿”，结果却在这儿{n}“搞法律”、“弄律条”……之类的！"
+char apollo hide
+"你这……现编动词的本事{n}还真是惊人。"
+char Rhea
+"我知道。"
+char apollo hide
+"我在想啊……工作都堆成雪了，{n}谁还稀罕老天爷再下点儿真雪？"
+char Rhea
+"{sfx/Key.ogg}……"
+char apollo hide
+"这个……双关语不太好笑。"
+char Rhea
+"我知道。"
+char nothing
+goto top
+
+label goldenplatesolved
+char rhea
+"{sfx/Key.ogg}等等！{n}你刚才是不是说了{c900}480{c}？"
+char apollo hide
+"是啊，怎么了？"
+char Rhea
+"{sfx/Ding.ogg}等等. 列奥尼达... 480...{n}480... 列奥尼达... {sfx/Dunnn.ogg}{c900}温泉关战役{c}! 
+char apollo hide
+"嗯……裸子植物纲……{n}阿维斯陀语……我明白了！{n}{sfx/Dunnn.ogg}{c900}是有色体{c}！"
+char Rhea e=mad
+"{sfx/Shock.ogg}法介！{n}你比那聪明多了！"
+"{c900}温泉关战役{c}，{n}是{c900}列奥尼达{c}率领军队，"
+"与波斯人的那场仗。{n}而这场战役，就发生在{sfx/Awe.ogg}公元前{c900}480{c}年！"
+"这绝不可能是巧合。{n}金盘子……半身像……{n}它们之间肯定有什么关联。"
+"……"
+"{sfx/Ding.ogg}让我再看看那段铭文。"
+clear
+nt
+"{sfx/Dunnn.ogg}{c090}{center}480是真叛徒！他是个罪人！"
+bg ts/1stringsoffice
+char rhea
+"我明白了……"
+"这条信息不是{n}威胁——首先，{n}里面的拼写错误就太多了。"
+"……这是一个{sfx/Key.ogg}{c900}字母换位谜题{c}。"
+char apollo hide
+"字母换位谜题？"
+char Rhea
+"……神明还真是爱开玩笑，{n}你不觉得吗？"
+"有时候，最重大的谜团{n}靠一个小小的文字游戏就能解开。"
+"……{sfx/Key.ogg}{c900}普雷斯塔库斯{c}。{n}这才是我们{n}应该读出的内容。"
+"顺便一提，普雷斯塔库斯是{n}列奥尼达的儿子。"
+char apollo hide
+"……"
+"……所以{sfx/Shock.ogg}就这？{n}这就是你的大发现？"
+"我们现在知道了生命、{n}宇宙以及一切的答案，{n}那就是……{sfx/oops.wav}480。"
+"我相信述之审判长在{n}死囚牢里听到这个消息，{n}一定会{sfx/Bwaaah.ogg}很欣慰的！"
+char Rhea
+"嗯，如果有人费了那么大劲{n}来隐藏它的真实含义……"
+"……那我猜这块金盘子背后{n}一定藏着什么秘密。"
+"而有秘密的地方，{n}就一定有线索。"
+nt
+addev goldenplate
+"{sfx/evidence.wav}{c099}金盘子已添加到{n}法庭档案。"
+pause 30 script
+mus 140 - Turnabout Substitution - Paul Strings - Ex officio.ogg
+set _music_loop 140 - Turnabout Substitution - Paul Strings - Ex officioloop.ogg
+pause 300 script
+char apollo hide
+"那音乐是哪儿来的？"
+char Rhea
+"也许是手机铃声？"
+char nothing fade
+pause 60 script
+char apollo hide
+set _shake_sound true
+"{s}安挞番？{sfx/Smack.ogg}你搞什么鬼？！"
+"{sfx/Bwaaah.ogg}安挞番！"
+"{sfx/Dunnn.ogg}我要告你！"
+pause 30 script
+"{sfx/Smack.ogg}安挞番！{sfx/Bwaaah.ogg}你背后！{sfx/Dunnn.ogg}那个半身像！"
+"{s 60 30}啊啊啊啊啊啊啊啊啊啊！！！{p10}{next}"
+set _shake_sound false
+mus
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+char ??? hide
+"喂？有人吗？"
+pause 60 script
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+"{sfx/Dunnn.ogg}喂！想装不在家，{n}就别接这破电话，{n}不就完了！"
+char apollo hide
+"{c099}（所以那个半身像其实是……{n}电话？）"
+char ??? hide
+"听好了，{n}我只说一遍。"
+"我要我的钱，{n}现在就要。"
+"别跟我扯什么明天、什么狗屁明天——{n}{sfx/Owned.ogg}{s}就现在！"
+"交易里我那份已经办完了。{n}现在轮到你了。"
+"不然的话……"
+sfx /bip.wav
+char Phone hide
+"{c090}*哔*{p30}{next}"
+mus
+pause 120 script
+char apollo hide
+"{sfx/Bwaaah.ogg}那到底是什么？"
+"首席法官……{sfx/Key.ogg}{c900}被人勒索了？{c}"
+nt
+addev bust
+"{sfx/evidence.wav}{c099}半身像已添加到法庭档案。"
+char rhea e=sad
+"这气氛我不太喜欢。{n}回事务所吧。"
+setflag threateningmessage
+char nothing
+script scene11menu
+
+label none
+char apollo hide
+"这里没有线索。"
+goto top

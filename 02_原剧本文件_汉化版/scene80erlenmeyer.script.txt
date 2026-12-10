@@ -1,0 +1,23 @@
+#-version-1
+label top
+mus
+bg aj/detentioncenter fade
+
+flag scene80repeat skipApollo
+
+char apollo hide
+nt
+"{c090}{center}{type}12月28日{n}看守所"
+fg detentionfg loops=0 nowait
+char erlenmeyer
+char apollo hide
+"{c099}（就是现在……该揭开{n}这个谜一样的男人的真面目了！）"
+setflag scene80repeat
+mus 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain So.ogg
+set _music_loop 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain Soloop.ogg
+menu scene80erlenmeyer
+
+label skipApollo
+mus 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain So.ogg
+set _music_loop 144 - Turnabout Substitution - Robert Erlenmeyer - Some Remain Soloop.ogg
+menu scene80erlenmeyer

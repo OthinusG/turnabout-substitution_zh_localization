@@ -1,0 +1,11 @@
+#-version-1
+label top
+bg ts/biologyclassroom
+
+list scene73move
+li 矢张政志 高校
+showlist
+menu scene73rhea
+
+label 矢张政志 高校
+script scene71

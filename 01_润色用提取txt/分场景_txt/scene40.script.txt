@@ -1,0 +1,307 @@
+================================================================================
+# 文件：scene40.script.txt（中英对照，共 76 条）
+================================================================================
+
+[scene40.script.txt:18] <对话>
+[原文] "{sfx/Key.ogg}{f}You claim to have seen Fisher{n}half an hour later..."
+[译文] "{sfx/Key.ogg}{f}你声称在半小时后{n}看到了茗柏寺……"
+
+[scene40.script.txt:23] <对话>
+[原文] "But that is {epointing}{sfx/Dunnn.ogg}{s 20 20}{f}{c900}impossible{c}!"
+[译文] "但那是{epointing}{sfx/Dunnn.ogg}{s 20 20}{f}{c900}不可能的{c}！"
+
+[scene40.script.txt:26] <对话>
+[原文] "{sfx/Slash.ogg}{s 20 20}Aaaaaarghhhhh!!!!{p20}{next}"
+[译文] "{sfx/Slash.ogg}{s 20 20}啊啊啊啊啊！！！！{p20}{next}"
+
+[scene40.script.txt:29] <对话>
+[原文] "You see, Mr. Fisher gave us{n}a testimony saying that{econfident} he{n}was knocked unconscious!"
+[译文] "你看，茗柏寺先生向我们{n}作证说，{econfident}他{n}被击昏了！"
+
+[scene40.script.txt:34] <对话>
+[原文] "At the time you claim to{n}have met Mr. Fisher,{n}he was {sfx/Shing.ogg}{f}{s 10 10}asleep!"
+[译文] "在你声称遇见{n}茗柏寺先生的时候，{n}他正{sfx/Shing.ogg}{f}{s 10 10}昏睡着！"
+
+[scene40.script.txt:37] <对话>
+[原文] "You're right! What is{n}the meaning of this?"
+[译文] "您说得对！这{n}到底意味着什么？"
+
+[scene40.script.txt:41] <对话>
+[原文] "You're overlooking an important{n}fact. Fisher's testimony contradicts{n}Meekins's {sfx/Key.ogg}{f}{c900}testimony{c}."
+[译文] "您忽略了一个重要的{n}事实。茗柏寺的证词与{n}原灰的{sfx/Key.ogg}{f}{c900}证词{c}相互矛盾。"
+
+[scene40.script.txt:42] <对话>
+[原文] "It's one man's word against another,{n}{sfx/Dunnn.ogg}{s 10 10}not testimony against evidence!"
+[译文] "这只是两人各执一词，{n}{sfx/Dunnn.ogg}{s 10 10}并非证词与证据之间的矛盾！"
+
+[scene40.script.txt:45] <对话>
+[原文] "In that case... which one{n}is telling the truth?"
+[译文] "既然如此……那{n}究竟谁说的是实话？"
+
+[scene40.script.txt:48] <选项·无result同步原标签>
+[原文] li Fisher
+[译文] li 茗柏寺
+
+[scene40.script.txt:49] <选项·无result同步原标签>
+[原文] li Meekins
+[译文] li 原灰进
+
+[scene40.script.txt:50] <选项·无result同步原标签>
+[原文] li Both
+[译文] li 两者都是
+
+[scene40.script.txt:55] <对话>
+[原文] "It must be Fisher! He was found{n}unconscious, after all."
+[译文] "肯定是茗柏寺！毕竟他被发现时{n}正昏迷不醒。"
+
+[scene40.script.txt:58] <对话>
+[原文] "N-{sfx/Smack.ogg}{s 10 10}No! I'm telling{n}the {f}truth, I swear!"
+[译文] "不——{sfx/Smack.ogg}{s 10 10}不！我说的{n}{f}全是实话，我发誓！"
+
+[scene40.script.txt:60] <对话>
+[原文] "There is really no evidence one way{n}or another, but this brings up{n}an important question..."
+[译文] "其实双方都没有确凿的证据，{n}但这引出了一个{n}关键问题……"
+
+[scene40.script.txt:61] <对话>
+[原文] "{sfx/Ding.ogg}{f}{c900}Why{c} would Meekins have lied?"
+[译文] "{sfx/Ding.ogg}{f}{c900}那{c}原灰为什么要撒谎？"
+
+[scene40.script.txt:64] <对话>
+[原文] "I-I {sfx/Smack.ogg}{s 15 15}don't have a reason!"
+[译文] "我——我{sfx/Smack.ogg}{s 15 15}根本没有理由啊！"
+
+[scene40.script.txt:67] <对话>
+[原文] "The only reason would be{n}to cover for Fisher."
+[译文] "唯一的理由就是{n}为了包庇茗柏寺。"
+
+[scene40.script.txt:68] <对话>
+[原文] "However, they aren't friends, so{n}Meekins wouldn't say something{n}like that for no reason."
+[译文] "可他们又不是朋友，{n}原灰没道理无缘无故{n}说那种话。"
+
+[scene40.script.txt:70] <对话>
+[原文] "In other words... Mr. Justice{n}is wrong?"
+[译文] "换言之……王泥喜律师{n}说错了？"
+
+[scene40.script.txt:72] <对话>
+[原文] "Right."
+[译文] "没错。"
+
+[scene40.script.txt:75] <对话>
+[原文] "Please think your answers{n}through, Mr. Justice."
+[译文] "请您三思后再作答，{n}王泥喜律师。"
+
+[scene40.script.txt:79] <对话>
+[原文] "Anyway, back to the{n}question at hand..."
+[译文] "总之，回到{n}眼前的问题上……"
+
+[scene40.script.txt:80] <对话>
+[原文] "Which one is telling the truth?"
+[译文] "他们俩究竟谁说的是实话？"
+
+[scene40.script.txt:85] <对话>
+[原文] "It must be Meekins!{n}He has no reason to lie."
+[译文] "肯定是原灰！{n}他没有撒谎的理由。"
+
+[scene40.script.txt:87] <对话>
+[原文] "But he was found unconscious, so he{n}had to be telling the truth."
+[译文] "可他被发现时昏迷不醒，所以他{n}说的肯定也是实话。"
+
+[scene40.script.txt:90] <对话>
+[原文] "{sfx/Ding.ogg}{f}Not necessarily. We don't know{n}when it happened..."
+[译文] "{sfx/Ding.ogg}{f}那可不一定。我们根本不知道{n}那是什么时候发生的……"
+
+[scene40.script.txt:92] <对话>
+[原文] "He could've committed the murder,{n}then returned to the cell{n}and just fallen asleep."
+[译文] "他可能杀了人，{n}然后回到牢房里{n}倒头就睡。"
+
+[scene40.script.txt:94] <对话>
+[原文] "If he had just fallen asleep,{n}what about that {sfx/Key.ogg}{f}{c900}bruise{c} he has?"
+[译文] "如果他只是睡着了，{n}那身上的{sfx/Key.ogg}{f}{c900}瘀伤{c}又怎么解释？"
+
+[scene40.script.txt:97] <对话>
+[原文] "{sfx/oops.wav}{f}Uh..."
+[译文] "{sfx/oops.wav}{f}呃……"
+
+[scene40.script.txt:100] <对话>
+[原文] "It looks like Mr. Fisher won't{n}be the only one with a{n}bruise around here."
+[译文] "看来在这儿带着瘀伤的，{n}可不止茗柏寺先生一个人啊。{n}"
+
+[scene40.script.txt:104] <对话>
+[原文] "Now then, please give us{n}a real answer."
+[译文] "那么，请给我们{n}一个真正的答案。"
+
+[scene40.script.txt:110] <对话>
+[原文] "{sfx/Shing.ogg}{s 20 20}{c900}Both of them{c} are telling the truth!"
+[译文] "{sfx/Shing.ogg}{s 20 20}{c900}他们两个人{c}说的都是实话！"
+
+[scene40.script.txt:113] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene40.script.txt:115] <对话>
+[原文] "...I'll just give you the penalty{n}now and get over with it."
+[译文] "……干脆我现在就给你惩罚，{n}把这事了结了吧。"
+
+[scene40.script.txt:123] <对话>
+[原文] "No, it's {s 5 5}true! Meekins has no reason{n}to lie, and Fisher was found{n}unconscious with that bruise!"
+[译文] "不，这是{s 5 5}真的！原灰没有理由{n}撒谎，而茗柏寺被发现时{n}确实带着瘀伤、处于昏迷状态！"
+
+[scene40.script.txt:127] <对话>
+[原文] "But they can't both be{n}right! Their testimonies{n}{sfx/Dunnn.ogg}{f}{s 15 15}{c900}contradict{c} each other!"
+[译文] "可他们不可能同时{n}都是对的！他们的证词{n}{sfx/Dunnn.ogg}{f}{s 15 15}{c900}相互矛盾{c}！"
+
+[scene40.script.txt:132] <对话>
+[原文] "...{sfx/Key.ogg}{f}Actually, there is a way{n}that they don't."
+[译文] "……{sfx/Key.ogg}{f}其实，有一种情况{n}能让它们并不矛盾。"
+
+[scene40.script.txt:134] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Explain yourself, Mr. Justice!"
+[译文] "{sfx/Smack.ogg}{s 10 10}解释一下，王泥喜律师！"
+
+[scene40.script.txt:137] <选项·无result同步原标签>
+[原文] li There were two Fishers
+[译文] li 茗柏寺有两个人
+
+[scene40.script.txt:138] <选项·无result同步原标签>
+[原文] li Meekins hallucinated
+[译文] li 原灰进产生了幻觉
+
+[scene40.script.txt:139] <选项·无result同步原标签>
+[原文] li Meekins saw someone else
+[译文] li 原灰进看到的是另一个人
+
+[scene40.script.txt:146] <对话>
+[原文] "Meekins was {sfx/Shing.ogg}{f}{s 5 5}hallucinating!{n}He only {sfx/Key.ogg}{f}{c900}thought{c} he saw Fisher!"
+[译文] "原灰是{sfx/Shing.ogg}{f}{s 5 5}产生了幻觉！{n}他只是{sfx/Key.ogg}{f}{c900}以为{c}自己看到了茗柏寺！"
+
+[scene40.script.txt:148] <对话>
+[原文] "...And {sfx/Ding.ogg}{f}what makes you think that?"
+[译文] "……那{sfx/Ding.ogg}{f}你为什么会这么想？"
+
+[scene40.script.txt:151] <对话>
+[原文] "Well... It makes {sfx/Key.ogg}{s 5 5}sense, doesn't it?"
+[译文] "呃……这很{sfx/Key.ogg}{s 5 5}说得通，不是吗？"
+
+[scene40.script.txt:153] <对话>
+[原文] "I suppose... except there's no{n}reason to believe that{n}Meekins hallucinated."
+[译文] "我想是吧……{n}只不过没有理由相信原灰{n}产生了幻觉。"
+
+[scene40.script.txt:154] <对话>
+[原文] "He didn't have any drugs, he has{n}no history of hallucination. Plus{n}there's no evidence otherwise."
+[译文] "他没服用过任何药物，{n}也没有产生幻觉的病史。{n}此外也没有其他证据。"
+
+[scene40.script.txt:156] <对话>
+[原文] "It sounds like the witness{n}probably didn't hallucinate."
+[译文] "听起来证人{n}可能并没有产生幻觉。"
+
+[scene40.script.txt:159] <对话>
+[原文] "It's because he probably didn't..."
+[译文] "那是因为他可能真的没有……"
+
+[scene40.script.txt:162] <对话>
+[原文] "{sfx/oops.wav}{s 5 5}Uh..."
+[译文] "{sfx/oops.wav}{s 5 5}呃……"
+
+[scene40.script.txt:165] <对话>
+[原文] "Don't worry, Mr. Justice.{n}This one won't be a hallucination."
+[译文] "别担心，王泥喜律师。{n}这次可不是幻觉。"
+
+[scene40.script.txt:169] <对话>
+[原文] "And the contradiction still{n}isn't resolved..."
+[译文] "矛盾还是{n}没解决……"
+
+[scene40.script.txt:172] <对话>
+[原文] "{sfx/Ding.ogg}{f}{s 5 5}Let me try again!"
+[译文] "{sfx/Ding.ogg}{f}{s 5 5}让我再试一次！"
+
+[scene40.script.txt:177] <对话>
+[原文] "Meekins {f}must have {f}seen{n}{sfx/Shing.ogg}{f}{s 10 10}someone else!"
+[译文] "原灰{f}一定是{f}看到了{n}{sfx/Shing.ogg}{f}{s 10 10}别人！"
+
+[scene40.script.txt:179] <对话>
+[原文] "Hmm... that would clear up{n}the contradiction nicely."
+[译文] "嗯……这样的话，矛盾就{n}迎刃而解了。"
+
+[scene40.script.txt:182] <对话>
+[原文] "But I {sfx/Key.ogg}{f}didn't see someone else, sir!"
+[译文] "可我{sfx/Key.ogg}{f}真没看到别人啊，长官！"
+
+[scene40.script.txt:185] <对话>
+[原文] "How can you be so sure?"
+[译文] "你凭什么这么肯定？"
+
+[scene40.script.txt:187] <对话>
+[原文] "Well I saw him up close,{n}not at a distance."
+[译文] "呃，我是近距离看到他的，{n}不是远远地看。"
+
+[scene40.script.txt:188] <对话>
+[原文] "Plus I know what Fisher looks{n}like, since I see him everyday."
+[译文] "再说，茗柏寺长什么样我清楚得很，{n}天天都能见着。"
+
+[scene40.script.txt:190] <对话>
+[原文] "In other words, there is no chance{n}that you mistook the person{n}you saw for Fisher."
+[译文] "也就是说，你不可能{n}把看到的人{n}错认成茗柏寺。"
+
+[scene40.script.txt:193] <对话>
+[原文] "{sfx/Smack.ogg}{s 10 10}Yes, ma'am!"
+[译文] "{sfx/Smack.ogg}{s 10 10}没错，女士！"
+
+[scene40.script.txt:195] <对话>
+[原文] "I guess that means there's no{n}chance your theory is right,{n}Lady Justice."
+[译文] "看来你的理论{n}站不住脚了，{n}王泥喜律师。"
+
+[scene40.script.txt:198] <对话>
+[原文] "And there's no chance you're{n}escaping this penalty!"
+[译文] "而且这次惩罚你也{n}逃不掉！"
+
+[scene40.script.txt:204] <对话>
+[原文] "At least give me another chance{n}to explain the contradiction..."
+[译文] "至少再给我一次机会{n}解释这个矛盾……"
+
+[scene40.script.txt:206] <对话>
+[原文] "Fine."
+[译文] "好吧。"
+
+[scene40.script.txt:216] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene40.script.txt:217] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene40.script.txt:218] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene40.script.txt:222] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene40.script.txt:225] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene40.script.txt:229] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene40.script.txt:232] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene40.script.txt:233] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene40.script.txt:235] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene40.script.txt:236] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene40.script.txt:237] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

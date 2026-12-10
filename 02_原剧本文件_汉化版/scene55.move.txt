@@ -1,0 +1,57 @@
+#-version-1
+label top
+
+list scene55move
+li 迪凯丧葬服务公司
+li 最高法院大楼
+li 看守所
+
+flag erlenmeyer,innocent policestation
+label scene55move2
+
+flag G.Stringsinrecord courtroom
+label scene55move3
+
+showlist
+menu scene55
+
+label policestation
+li 警察局
+goto scene55move2
+
+label courtroom
+li 法庭
+goto scene55move3
+#end menu
+
+label 迪凯丧葬服务公司
+script scene57menu
+
+label 最高法院大楼
+noflag whathappened AND whatnow emahere
+flag whathappened AND whatnow emanothere
+label emahere
+script scene54menu
+label emanothere
+script scene54amenu
+
+label 看守所
+noflag whathappened AND whatnow stringsnothere
+flag whathappened AND whatnow stringshere
+label stringsnothere
+mus
+bg aj/detentioncenter fade
+char apollo hide
+"{c099}（他们还在审问{n}首席法官……我{n}晚点再来吧。）"
+char nothing
+bg aj/wrightanything fade
+script scene55menu
+label stringshere
+script scene56
+
+label 警察局
+script scene58menu
+
+label 法庭
+script scene60
+

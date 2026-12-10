@@ -1,0 +1,123 @@
+================================================================================
+# 文件：scene82.script.txt（中英对照，共 30 条）
+================================================================================
+
+[scene82.script.txt:3] <对话>
+[原文] "{c090}{center}{type}December 29, 10:00 AM{n}District Court{n}Courtroom No. 4"
+[译文] "{c090}{center}{type}12月29日 上午10:00{n}地方法院{n}第四法庭"
+
+[scene82.script.txt:17] <对话>
+[原文] "Court is in session for the trial of{n}Robert Erlenmeyer!"
+[译文] "现在开庭审理{n}罪幸绍平一案！"
+
+[scene82.script.txt:18] <对话>
+[原文] "Are the defense and{n}prosecution ready?"
+[译文] "辩方与检方都准备好了吗？"
+
+[scene82.script.txt:20] <对话>
+[原文] "{enormal-nobrac}The defense is ready, Your Honor."
+[译文] "{enormal-nobrac}辩方准备就绪，法官大人。"
+
+[scene82.script.txt:22] <对话>
+[原文] "If by ready, you mean to{n}{sfx/Key.ogg}{f}lose, I'd have to agree."
+[译文] "如果您说的“准备好”是指{n}{sfx/Key.ogg}{f}输掉，{n}那我同意。"
+
+[scene82.script.txt:24] <对话>
+[原文] "Mrs. Poole, you can insult the{n}defense once we have finished our{n}opening proceedings."
+[译文] "直秤女士，{n}开场程序走完再侮辱辩方也不迟。"
+
+[scene82.script.txt:26] <对话>
+[原文] "{p30}...This is the {s 5 5}moment I've been{n}waiting for ever since Arthur{n}was murdered..."
+[译文] "{p30}……自从卓佳被谋杀以来，{n}我等的{n}就是这一刻……"
+
+[scene82.script.txt:27] <对话>
+[原文] "This is the reason I returned to{n}this country and restarted my{n}career."
+[译文] "这就是我回到这个国家、{n}重启职业生涯的原因。"
+
+[scene82.script.txt:28] <对话>
+[原文] "The opportunity to put that monster{n}Erlenmeyer behind bars was taken{n}from me before...{p40}"
+[译文] "之前，把那个怪物{n}罪幸绍平关进监狱的机会{n}曾从我手中溜走过……{p40}"
+
+[scene82.script.txt:29] <对话>
+[原文] "This is the {sfx/Dunnn.ogg}{f}{s 10 10}Final Judgment,{n}and you insult me by asking{n}{sfx /Smack.ogg}{f}if I'm prepared?!"
+[译文] "这可是{sfx/Dunnn.ogg}{f}{s 10 10}最后的审判，{n}你居然问我有没有准备好？{n}{sfx /Smack.ogg}{f}这简直是在侮辱我！"
+
+[scene82.script.txt:31] <对话>
+[原文] "I-I'll take that as a yes.{p30}"
+[译文] "我、我就当你已经准备好了。{p30}"
+
+[scene82.script.txt:32] <对话>
+[原文] "Now if you'd like to gi-{p20}{next}"
+[译文] "那么，如果你愿意进行开——{p20}{next}"
+
+[scene82.script.txt:35] <对话>
+[原文] "{sfx /Smack.ogg}{f}{s 8 8}Members of the jury!{n}A madman murders a dozen{n}innocent victims, maybe more,"
+[译文] "{sfx /Smack.ogg}{f}{s 8 8}各位陪审员！{n}一个疯子谋杀了十多名{n}无辜的受害者，甚至更多，"
+
+[scene82.script.txt:36] <对话>
+[原文] "and gets treated like a priority{n}patient in a cozy mental hospital."
+[译文] "却在一间舒适的精神病院里{n}享受着重点病人的待遇。"
+
+[scene82.script.txt:38] <对话>
+[原文] "{esweats-nobrac}{c099}(That's not exactly how I would{n}describe Clooney Prison, but...)"
+[译文] "{esweats-nobrac}{c099}（我可不会这么形容{n}剑域凤芝监狱，不过……）"
+
+[scene82.script.txt:40] <对话>
+[原文] "However, he escapes from prison,{n}makes a fool of the police, and, on{n}just the following day,"
+[译文] "然而，他越狱了，{n}把警方耍得团团转，{n}而且就在第二天，"
+
+[scene82.script.txt:41] <对话>
+[原文] "murders another man."
+[译文] "又谋杀了另一个人。"
+
+[scene82.script.txt:42] <对话>
+[原文] "A caring {f}grandfather, a dear personal{n}{f}friend, and the {sfx/Shing.ogg}{f}{s 10 10}judge that{n}sentenced the defendant to prison!"
+[译文] "一位慈爱的老头，{n}一位亲爱的挚友，{n}还是将被告送入监狱的{sfx/Shing.ogg}{f}{s 10 10}审判长！"
+
+[scene82.script.txt:43] <对话>
+[原文] "As he just showed us, people like{n}this man, Robert Erlenmeyer,{n}cannot repent."
+[译文] "正如他向我们展示的那样，{n}罪幸绍平这种人，{n}是不会悔改的。"
+
+[scene82.script.txt:44] <对话>
+[原文] "Not even a week after being freed,{n}he's committed another crime!"
+[译文] "获释还不到一周，{n}他就又作案了！"
+
+[scene82.script.txt:45] <对话>
+[原文] "He's a {f}killing machine, and he will just{n}{s 8 8}kill again and again until he's{n}put away! {p90}...For good."
+[译文] "他是一台杀人机器，除非把他停下，{n}否则他会{s 8 8}一次又一次地杀人！{n}{p90}……永远地停下。"
+
+[scene82.script.txt:47] <对话>
+[原文] "{epointing-nobrac}{sfx /Shock.ogg}{s 8 8}Hey! You're talking like you're certain{n}my client is guilty, but you{n}don't have any evidence!"
+[译文] "{epointing-nobrac}{sfx /Shock.ogg}{s 8 8}嘿！你这口气，简直像已经认定我的{n}当事人有罪了，{n}可你手上根本没有任何证据！"
+
+[scene82.script.txt:48] <对话>
+[原文] "{esweats-nobrac(blink)}{c099}(She's going not just for a{n}guilty verdict, but for a death{n}sentence!)"
+[译文] "{esweats-nobrac(blink)}{c099}（她想要的哪只是有罪判决，{n}分明是要他的命啊！）"
+
+[scene82.script.txt:51] <对话>
+[原文] "Considering how much this case{n}means to her, I'm sure she has{n}something."
+[译文] "这案子对她这么重要，{n}我相信她肯定早有准备。"
+
+[scene82.script.txt:53] <对话>
+[原文] "I'm sure my first witness will sway{n}even you, Lady Justice."
+[译文] "我相信我的第一位证人{n}能让你改改主意，{n}正义小弟。"
+
+[scene82.script.txt:54] <对话>
+[原文] "The prosecution calls Detective{n}Ema Skye to the stand!"
+[译文] "检方传唤{n}刑警宝月茜出庭作证！"
+
+[scene82.script.txt:67] <对话>
+[原文] "Now then, witness please{delay3}....{p60}{witness} Er..."
+[译文] "那么，请证人{delay3}……{p60}呃……"
+
+[scene82.script.txt:69] <对话>
+[原文] "{sfx /Awe.ogg}{f}Wh-{p15}{s 8 8}What is the{n}meaning of this?!"
+[译文] "{sfx /Awe.ogg}{f}什——{p15}{s 8 8}这{n}是什么意思？！"
+
+[scene82.script.txt:72] <对话>
+[原文] "Hey, Polly, if a late witness is{n}making Poole this annoyed..."
+[译文] "嘿，法介，证人不过迟到一会儿{n}就让直秤气成这样……"
+
+[scene82.script.txt:73] <对话>
+[原文] "Imagine how much she'll {f}lose it if{n}we can poke some holes in her{n}theory."
+[译文] "想想看，要是咱们能在她的{n}理论里找出破绽，{n}她得{f}气成什么样。"

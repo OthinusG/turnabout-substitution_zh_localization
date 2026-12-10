@@ -1,0 +1,114 @@
+#-version-1
+present
+label top
+bg aj/detentioncenter
+menu scene80erlenmeyer
+
+label psychprofile
+fg detentionfg loops=0 nowait
+char erlenmeyer
+char apollo hide
+"那个，罪幸绍平先生，我们{n}拿到了您的心理鉴定报告副本……"
+char erlenmeyer
+"……"
+char Rhea hide
+"那不过是一张纸，法介。{n}你得给他看点{n}真正有意义的东西。"
+goto top
+
+label charles$
+fg detentionfg loops=0 nowait
+char erlenmeyer
+
+char apollo hide
+"罪幸绍平先生……{n}您那只猫{n}查尔斯的事，我听说了……"
+
+mus
+char erlenmeyer
+"{sfx/Key.ogg}!"
+
+char apollo hide
+"它遭遇的事确实很惨，{n}但您别自责！{c900}那不是您的错{c}"
+"是开车那人的错！您是无辜的！{n}从头到尾都是，不管您以为{n}是自己害死了查尔斯，还是"
+"承认了神秘半身像连环杀人案！{n}您倒是说句话啊……{n}告诉我，您明白了！"
+
+char erlenmeyer
+"……{n}……{n}……"
+"……{n}……{n}……"
+"……{n}……{n}……"
+"……当然……我明白……"
+
+char apollo hide
+"……诶？"
+
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+char erlenmeyer e=rage
+"我当然是无辜的！我{s}{sfx/Smack.ogg}一直都想{n}告诉你这一点！"
+
+char apollo hide
+"{s}{sfx/Bwaaah.ogg}啊啊啊！！{n}您完全恢复正常了！"
+
+char erlenmeyer
+"是的，多亏了你。"
+
+char apollo hide
+"现在没时间说这个！{n}您知道凶手是谁吗？"
+
+char erlenmeyer e=sad
+"……知道。我知道是谁{n}杀了审判长。"
+
+char apollo hide
+"真、真的吗？"
+
+char Rhea hide
+"请告诉我们！"
+
+char erlenmeyer
+"！{p30}{n}凶手……{p30}{n}凶、凶手是……{p30}"
+
+mus
+char apollo hide
+"……罪幸绍平先生？"
+
+char erlenmeyer
+"……"
+
+char apollo hide
+"罪、罪幸绍平先生！{n}……怎么了？！{n}……{s}{sfx/Bwaaah.ogg}绍、绍平！！！”
+
+char erlenmeyer
+"……"
+
+char nothing fade
+sfx /deskslam.wav
+
+pause 180
+
+char Rhea hide
+"他……{f}晕过去了。"
+
+mus 116 - Apollo Justice - Suspense.ogg
+set _music_loop 116 - Apollo Justice - Suspenseloop.ogg
+char apollo hide
+"快……{s}{sfx/Smack.ogg}快！{s}叫医生！"
+
+pause 60 script
+bg nothing fade
+
+char apollo hide
+"医生说罪幸绍平{n}没事……但得先让他休息，{n}之后才能和他谈话。"
+"我们想要的答案{n}只能等到……{c900}第二天开庭{c}了……"
+
+clear
+pause 60 script
+fg tobecontinued fade x=60 y=85
+pause 300 script
+script scene81
+
+
+label none
+fg detentionfg loops=0 nowait
+char erlenmeyer
+char apollo hide
+"{c099}（不、不行！探视时间{n}快结束了……我得把在{n}剑域凤芝监狱查到的东西给他看！）"
+goto top

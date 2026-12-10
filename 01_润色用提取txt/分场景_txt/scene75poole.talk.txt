@@ -1,0 +1,207 @@
+================================================================================
+# 文件：scene75poole.talk.txt（中英对照，共 51 条）
+================================================================================
+
+[scene75poole.talk.txt:7] <选项·无result同步原标签>
+[原文] li Erlenmeyer's Trial
+[译文] li 绍平案的庭审
+
+[scene75poole.talk.txt:8] <选项·无result同步原标签>
+[原文] li A Suggestion
+[译文] li 一条建议
+
+[scene75poole.talk.txt:17] <对话>
+[原文] "I don't get it... Yesterday you{n}said that you were going to{n}resign because of your actions"
+[译文] "我不明白……昨天你还说{n}因为自己在绍平庭审中的所作所为要辞职，"
+
+[scene75poole.talk.txt:18] <对话>
+[原文] "during Erlenmeyer's trial, and{n}now you're prosecuting him again?!"
+[译文] "现在又要再次起诉他？！"
+
+[scene75poole.talk.txt:21] <对话>
+[原文] "...Things have changed.{n}Including my mind."
+[译文] "……情况变了。{n}包括我的想法。”
+
+[scene75poole.talk.txt:24] <对话>
+[原文] "You mean Judge's murder?"
+[译文] "您是说审判长被杀那件事？"
+
+[scene75poole.talk.txt:27] <对话>
+[原文] "...This case is personal. First{n}Arthur, and now Judge."
+[译文] "……这案子是我的私事。{n}先是卓佳，这回又是审判长。"
+
+[scene75poole.talk.txt:28] <对话>
+[原文] "I can't just let him get away{n}with it. ...Not again.{n}I wouldn't be able to live with"
+[译文] "我不能就这么放他逍遥法外。{n}……绝不能再这样了。"
+
+[scene75poole.talk.txt:29] <对话>
+[原文] "myself if I let this case go by{n}when I had the opportunity{n}to take it."
+[译文] "明明有机会接手这案子却袖手旁观，{n}我没法原谅自己。"
+
+[scene75poole.talk.txt:30] <对话>
+[原文] "I will be the one to destroy him{n}in court!{n}This will truly be my last case..."
+[译文] "我要在法庭上亲手击败他！{n}这真的会是我的最后一案……"
+
+[scene75poole.talk.txt:31] <对话>
+[原文] "Me and my best friend's killer,{n}face to face. I'll end my career{n}by fixing my own mess."
+[译文] "我和杀害挚友的凶手，面对面。{n}我要亲手收拾自己留下的烂摊子，{n}以此结束我的职业生涯。"
+
+[scene75poole.talk.txt:34] <对话>
+[原文] "Even after what you did to him{n}in his first trial?"
+[译文] "就算考虑到你在他的第一次庭审中{n}对他做的那些事？"
+
+[scene75poole.talk.txt:37] <对话>
+[原文] "...This time it will be a fair{n}trial. No deals. I'll give it my{n}all, with the truth on my side..."
+[译文] "……这次会是一场公正的审判。{n}没有交易。{n}我会全力以赴，让真相站在我这边……"
+
+[scene75poole.talk.txt:38] <对话>
+[原文] "and {eserious-outofcourt}{s}send that monster back to{n}where he came from. Then I'll be{n}willing go to jail for my actions."
+[译文] "{eserious-outofcourt}{s}把那个怪物送回他来的地方。{n}然后我会为自己的行为去坐牢。”
+
+[scene75poole.talk.txt:41] <对话>
+[原文] "...So you're still convinced that{n}Erlenmeyer is the Mysterious Bust{n}killer?"
+[译文] "……所以你还是认定绍平{n}就是那个神秘半身像连环杀手？"
+
+[scene75poole.talk.txt:44] <对话>
+[原文] "You're having doubts, Ms. Wits?{n}I must give you credit, Antennas:{n}I never thought you'd convince"
+[译文] "你有疑虑吗，政实小姐？{n}我得说你还真有两下子，天线头：{n}我没想到你能说服"
+
+[scene75poole.talk.txt:45] <对话>
+[原文] "anyone that Erlenmeyer wasn't{n}guilty, least of all..."
+[译文] "任何人相信绍平是无辜的，{n}更别说是……"
+
+[scene75poole.talk.txt:50] <对话>
+[原文] "{sfx/Ding.ogg}her.{p30}"
+[译文] "{sfx/Ding.ogg}她。{p30}"
+
+[scene75poole.talk.txt:53] <对话>
+[原文] "like Erlenmeyer."
+[译文] "你得像可怜的高旋草 宗先那样疯了才行……{n}你会为一个像绍平那样的{n}精神病患者辩护，我倒不意外。"
+
+[scene75poole.talk.txt:54] <对话>
+[原文] "You like lost causes, even when{n}the truth is right there{n}in front of you!"
+[译文] "你就喜欢那些不可能赢的案子，{n}哪怕真相就摆在你眼前！"
+
+[scene75poole.talk.txt:57] <对话>
+[原文] "...It's not that simple."
+[译文] "……事情没那么简单。"
+
+[scene75poole.talk.txt:60] <对话>
+[原文] "For you, it is. All you need is a{n}vague feeling or a hunch, and you{n}take a case."
+[译文] "对你来说，就是这么简单。{n}你只要有个模糊的感觉或者直觉，{n}就会接下一个案子。"
+
+[scene75poole.talk.txt:61] <对话>
+[原文] "You have no evidence and no plan,{n}just faith. And that's why you{n}will lose tomorrow."
+[译文] "你没有证据，没有计划，{n}只有信念。{n}这就是你明天会输的原因。"
+
+[scene75poole.talk.txt:62] <对话>
+[原文] "It's also why you don't have{n}more clients: you're not worth{n}the gamble."
+[译文] "这也是为什么你没有更多客户：{n}你不值得他们冒险。"
+
+[scene75poole.talk.txt:65] <对话>
+[原文] "H-Hey! Polly's never lost a case!"
+[译文] "喂——喂！法介从来没输过案子！"
+
+[scene75poole.talk.txt:68] <对话>
+[原文] "...Hmph. It's not like he's been{n}in very many. Your mentor was{n}lucky too, and only lost once..."
+[译文] "……哼。他又没接过多少案子。{n}你的导师也是运气好，只输过一次……"
+
+[scene75poole.talk.txt:69] <对话>
+[原文] "but he only practiced for three{n}years. Do you really think he{n}could have kept that streak up"
+[译文] "但他也只执业了三年。{n}你真觉得如果他没有被吊销执照，"
+
+[scene75poole.talk.txt:70] <对话>
+[原文] "until today if he hadn't been{n}disbarred?"
+[译文] "他那个不败纪录能保持到今天？"
+
+[scene75poole.talk.txt:71] <对话>
+[原文] "Plus, even a joke like Winston{n}Payne got a lucky streak at the{n}beginning of his career."
+[译文] "再说了，{n}就连亚内武文那种笑话般的人物，{n}职业生涯初期也走运连胜过一阵子。"
+
+[scene75poole.talk.txt:80] <对话>
+[原文] "I'm a little worried, actually."
+[译文] "说实话，我有点担心。"
+
+[scene75poole.talk.txt:83] <对话>
+[原文] "?"
+[译文] "？"
+
+[scene75poole.talk.txt:86] <对话>
+[原文] "For my last case, I want an actual{n}challenge... I'm just going to{n}crush you too easily."
+[译文] "这案子是我最后一战了，{n}我想来点真正的挑战……{n}不然赢你也赢得太轻松了。"
+
+[scene75poole.talk.txt:89] <对话>
+[原文] "{sfx/Smack.ogg}What?! {s}How dare you!"
+[译文] "{sfx/Smack.ogg}什么？！{s}你竟敢这么说！"
+
+[scene75poole.talk.txt:92] <对话>
+[原文] "I bet you haven't even{n}investigated the right places."
+[译文] "我打赌你连该查的地方都没查对。"
+
+[scene75poole.talk.txt:95] <对话>
+[原文] "{sfx/Smack.ogg}{s}Yes I have!"
+[译文] "{sfx/Smack.ogg}{s}我可是查过的！"
+
+[scene75poole.talk.txt:96] <对话>
+[原文] "This isn't my first visit to the{n}graveyard, and I've checked out{n}that biology classroom."
+[译文] "这又不是我第一次来墓园，{n}生物教室我也查过了。"
+
+[scene75poole.talk.txt:99] <对话>
+[原文] "...Hmph. Just as I thought."
+[译文] "……哼。果然不出我所料。"
+
+[scene75poole.talk.txt:102] <对话>
+[原文] "Where else are we supposed{n}to check?"
+[译文] "那我们还该查哪里？"
+
+[scene75poole.talk.txt:105] <对话>
+[原文] (原版无对应行)
+[译文] "你们两个真是可怜，{n}我都快同情你们了，"
+
+[scene75poole.talk.txt:106] <对话>
+[原文] "You two are actually so pathetic{n}and I feel so sorry for you,{n}I will actually help you out."
+[译文] "所以我就帮你们一把吧。"
+
+[scene75poole.talk.txt:109] <对话>
+[原文] "{eserious-outofcourt}If you want to stand a chance{n}against me...{n}check out {sfx/Key.ogg}{c900}Judge's bedroom{c}."
+[译文] "{eserious-outofcourt}想赢我的话……{n}就去查查{sfx/Key.ogg}{c900}审判长的官邸{c}吧，我准了。"
+
+[scene75poole.talk.txt:112] <对话>
+[原文] "Really?"
+[译文] "真的吗？"
+
+[scene75poole.talk.txt:115] <对话>
+[原文] "Yes. It will change everything{n}you think you know about{n}the case thus far."
+[译文] "真的。那会彻底颠覆你们至今{n}对案子的所有认知。"
+
+[scene75poole.talk.txt:118] <对话>
+[原文] "Wh-What?! How?"
+[译文] "什——什么？！怎么会？"
+
+[scene75poole.talk.txt:121] <对话>
+[原文] "...I've helped you enough.{n}Figure that out on your own."
+[译文] "……我已经帮得够多了。{n}剩下的自己弄明白吧。"
+
+[scene75poole.talk.txt:130] <对话>
+[原文] "...Hmph. I think I've wasted{n}enough time talking with you.{n}Besides, I have a meeting now."
+[译文] "……哼。{n}跟你耗的时间够多了。{n}再说，我还有个会要开。"
+
+[scene75poole.talk.txt:131] <对话>
+[原文] "I will see you in court{n}tomorrow... if you are brave{n}enough to come."
+[译文] "明天法庭上见……{n}前提是你有胆量来。"
+
+[scene75poole.talk.txt:135] <对话>
+[原文] "...Not only will I come,{n}{sfx/Smack.ogg}{s 10 10}I'll also win!"
+[译文] "……我不光会来，{n}{sfx/Smack.ogg}{s 10 10}我还会赢！"
+
+[scene75poole.talk.txt:138] <对话>
+[原文] "...Why did you wait until she was{n}out of earshot to say that?"
+[译文] "……你干嘛非得等她走远了才说这话？"
+
+[scene75poole.talk.txt:141] <对话>
+[原文] "...{p30}{n}Uh..."
+[译文] "……{p30}{n}呃……"
+
+[scene75poole.talk.txt:144] <对话>
+[原文] "Whatever. {enormal}Let's just go check out{n}Judge's bedroom... Maybe she was{n}actually telling the truth."
+[译文] "算了。{enormal}我们去审判长的官邸看看吧……{n}也许她说的倒是实话。"

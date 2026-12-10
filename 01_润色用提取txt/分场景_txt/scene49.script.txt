@@ -1,0 +1,95 @@
+================================================================================
+# 文件：scene49.script.txt（中英对照，共 23 条）
+================================================================================
+
+[scene49.script.txt:14] <对话>
+[原文] "I... {sfx/Ding.ogg}{f}{s 5 5}I have more evidence!"
+[译文] "我……{sfx/Ding.ogg}{f}{s 5 5}我还有别的证据！"
+
+[scene49.script.txt:28] <对话>
+[原文] "This plate is also located{n}in Paul Strings's office."
+[译文] "这块牌子也是在{n}高旋草宗先的办公室里找到的。"
+
+[scene49.script.txt:33] <对话>
+[原文] "And at the beginning of{n}the message it says "480"!"
+[译文] "这块牌子也在{n}高旋草宗先的办公室里。"
+
+[scene49.script.txt:34] <对话>
+[原文] "{sfx/Shing.ogg}{f}{s 20 20}This can't just be a coincidence!"
+[译文] "{sfx/Shing.ogg}{f}{s 20 20}这绝不可能是巧合！"
+
+[scene49.script.txt:38] <对话>
+[原文] "{sfx/Slash.ogg}{f}{s 25 25}AAAAAAAARGH!!"
+[译文] "{sfx/Slash.ogg}{f}{s 25 25}这绝不可能是巧合！"
+
+[scene49.script.txt:45] <对话>
+[原文] "{sfx/Key.ogg}{f}Oh, and by the way..."
+[译文] "{sfx/Key.ogg}{f}噢，对了……"
+
+[scene49.script.txt:46] <对话>
+[原文] "I also have something{n}I'd like to add."
+[译文] "我这边也有些情况{n}想补充。"
+
+[scene49.script.txt:48] <对话>
+[原文] "{c099}(Eh...?)"
+[译文] "我也有一些情况{c099}想补充。"
+
+[scene49.script.txt:51] <对话>
+[原文] "I suggest you momentarily turn{n}off the cameras, Your Honor."
+[译文] "审判长，我建议您暂时{n}把摄像机关掉。"
+
+[scene49.script.txt:54] <对话>
+[原文] "...{p30}Okay."
+[译文] "……{p30}好吧。"
+
+[scene49.script.txt:62] <对话>
+[原文] "You have more evidence...{n}but it isn't relevant."
+[译文] "你还有别的证据……{n}但这跟本案无关。"
+
+[scene49.script.txt:68] <对话>
+[原文] "Please give me one{n}more chance, Your Honor."
+[译文] "审判长，请再给我一次{n}机会！"
+
+[scene49.script.txt:78] <对话>
+[原文] "...I believe we've reached{n}a conclusion."
+[译文] "……看来我们已经{n}得出结论了。"
+
+[scene49.script.txt:79] <对话>
+[原文] "Members of the jury, you have{n}seen and heard all the evidence and{n}the arguments of the attorneys."
+[译文] "陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+
+[scene49.script.txt:80] <对话>
+[原文] "Now I will instruct you on the law."
+[译文] "现在由我向各位说明相关的法律规定。"
+
+[scene49.script.txt:84] <对话>
+[原文] "{c090}{center}Five hours later..."
+[译文] "{c090}{center}五小时后……"
+
+[scene49.script.txt:87] <对话>
+[原文] "You may now retire{n}to deliberate."
+[译文] "现在各位可以退庭{n}进行评议了。"
+
+[scene49.script.txt:91] <对话>
+[原文] "{c090}{center}One minute later..."
+[译文] "{c090}{center}一分钟后……"
+
+[scene49.script.txt:94] <对话>
+[原文] "Members of the jury."
+[译文] "陪审团的各位。"
+
+[scene49.script.txt:95] <对话>
+[原文] "By unanimous verdict, you have{n}found the accused...{next}"
+[译文] "经过一致裁决，你们{n}判定被告……{next}"
+
+[scene49.script.txt:97] <对话>
+[原文] "The defendant will surrender{n}himself to the court's care..."
+[译文] "被告将移交{n}法庭看押……"
+
+[scene49.script.txt:98] <对话>
+[原文] "...to undergo a regular trial{n}at the High Court within a{n}month's time."
+[译文] "……并于一个月内，{n}在高等法院接受正式审判。"
+
+[scene49.script.txt:99] <对话>
+[原文] "Court is adjourned!"
+[译文] "现在，闭庭！"

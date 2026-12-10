@@ -1,0 +1,43 @@
+================================================================================
+# 文件：scene5rhea.talk.txt（中英对照，共 10 条）
+================================================================================
+
+[scene5rhea.talk.txt:6] <选项·无result同步原标签>
+[原文] li What to do
+[译文] li 接下来该做什么
+
+[scene5rhea.talk.txt:7] <选项·无result同步原标签>
+[原文] li Any ideas?
+[译文] li 有什么想法吗？
+
+[scene5rhea.talk.txt:14] <对话>
+[原文] "Well, what should we do?"
+[译文] "那么，接下来怎么办？"
+
+[scene5rhea.talk.txt:16] <对话>
+[原文] "First, we should go look for{n}clues at the crime scene."
+[译文] "首先，我们该去犯罪现场{n}找线索。"
+
+[scene5rhea.talk.txt:18] <对话>
+[原文] "{sfx/Key.ogg}Clooney Prison's Asylum...{n}I wonder what Erlenmeyer's{n}cell looks like."
+[译文] "{sfx/Key.ogg}剑域凤芝监狱精神病区……{n}不知道罪幸的牢房{n}是什么样子。"
+
+[scene5rhea.talk.txt:24] <对话>
+[原文] "If Chambers didn't do it,{n}who did, and why?"
+[译文] "如果不是述之干的，{n}那会是谁干的，又是为了什么？"
+
+[scene5rhea.talk.txt:26] <对话>
+[原文] "The {c900}true killer{c}... Erlenmeyer must{n}have had many enemies."
+[译文] "{c900}真凶{c}……罪幸肯定{n}有不少仇家。"
+
+[scene5rhea.talk.txt:28] <对话>
+[原文] "And what about Chambers?{n}Maybe someone wanted to{n}get rid of him as well."
+[译文] "那述之呢？{n}也许有人也想把他一并除掉。"
+
+[scene5rhea.talk.txt:29] <对话>
+[原文] "If we look at motives,{n}there are hundreds of{n}potential suspects."
+[译文] "单从动机来看，{n}嫌疑人有成百上千个。"
+
+[scene5rhea.talk.txt:30] <对话>
+[原文] "But what we need now is{n}evidence, not theories."
+[译文] "可我们现在要的是证据，{n}不是推论。"

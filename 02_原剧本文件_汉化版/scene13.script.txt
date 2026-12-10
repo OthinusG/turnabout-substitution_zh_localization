@@ -1,0 +1,40 @@
+#-version-1
+mus
+noflag firststringsoffice introductionscene13
+flag firststringsoffice scene13
+label introductionscene13
+bg nothing
+nt
+"{c090}{center}{type}12月26日{n}最高法院{n}高旋草首席法官办公室"
+bg ts/1stringsoffice fade
+pause 60
+char apollo hide
+"哇哦。真不敢相信，我居然{n}站在首席法官的办公室里。"
+char rhea e=smiling2
+"谁知道呢？说不定哪天{n}这儿就是你的办公室了。"
+char apollo hide
+"……得了吧。不可能的。{n}{c099}（说真的，我现在可没工夫{n}考虑我的职业生涯。）"
+"……得了吧，怎么可能。{n}{p10}（说真的，眼下我可没心思{next}操心什么职业前途。）"
+char Rhea
+"{sfx/Ding.ogg}这正好是四处看看的{n}好时机！"
+char apollo hide
+"{sfx/oops.wav}是啊，当然了，去搜这个国家最高级别法官的办公室，{n}"
+"还一张{n}搜查令都没有。反正这又不算{n}违法。"
+"……还有，别用那种眼神看我。{n}你要是被抓了，{n}我{sfx/Smack.ogg}绝对不给你辩护！"
+char Rhea e=smiling2
+"嘿，你生气的样子{n}还挺可爱的嘛……{sfx/Key.ogg}法介。"
+"拜托啦，只是看看又不会怎么样。{n}再说了，你不可能不给我辩护的。"
+char apollo hide
+"……好吧，算你说得对。"
+char Rhea e=smiling1
+"那就是说可以调查了？{n}我{sfx/Ding.ogg}就知道你不会拒绝我的，法介！"
+char apollo hide
+"我是说辩护的事。"
+char Rhea e=smiling1
+"{sfx/Smack.ogg}晚啦，伙计！"
+char apollo hide
+"{c099}（政实，拜托你快点长大吧。）"
+"{c099}(...好吧，我想稍微四处看看也没什么坏处...)
+setflag firststringsoffice
+label scene13
+script scene13menu

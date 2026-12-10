@@ -1,0 +1,207 @@
+================================================================================
+# 文件：scene57.present.txt（中英对照，共 51 条）
+================================================================================
+
+[scene57.present.txt:9] <对话>
+[原文] "It's kind of sad, really."
+[译文] "说真的，这也太可悲了。"
+
+[scene57.present.txt:11] <对话>
+[原文] "{sfx/sfx general/sfx-realization.wav}Huh? What is?"
+[译文] "{sfx/sfx general/sfx-realization.wav}啊？什么？"
+
+[scene57.present.txt:13] <对话>
+[原文] "Chambers and I helped each{n}other to cope with the losses of{n}those dear to us."
+[译文] "述之和我互相扶持，{n}一起熬过失去{n}至亲的痛苦。"
+
+[scene57.present.txt:14] <对话>
+[原文] "I knew all along that he was{n}a good person- he could never kill{n}another human being."
+[译文] "我一直都知道他是{n}个好人——他绝不会去杀害{n}另一个人。"
+
+[scene57.present.txt:16] <对话>
+[原文] "I see."
+[译文] "这有什么可悲的？"
+
+[scene57.present.txt:18] <对话>
+[原文] "What?"
+[译文] "嗯？高旋草居然毫无缘由地{n}想把杀人的罪名{n}栽到那个可怜的老人头上。"
+
+[scene57.present.txt:19] <对话>
+[原文] (原版无对应行)
+[译文] "什么样的人才会{n}干出这种事啊？"
+
+[scene57.present.txt:21] <对话>
+[原文] (原版无对应行)
+[译文] "我明白了。"
+
+[scene57.present.txt:23] <对话>
+[原文] (原版无对应行)
+[译文] "啥？"
+
+[scene57.present.txt:25] <对话>
+[原文] "Oh, it just seemed like you{n}were going to say something{n}different...{p40} {s}{f}{sfx/sfx general/sfx-lightbulb.wav}Wait!"
+[译文] "噢，我还以为你{n}要说点别的……{p40} {s}{f}{sfx/sfx general/sfx-lightbulb.wav}等等！"
+
+[scene57.present.txt:26] <对话>
+[原文] "Didn't I ask about {c900}you{c}? And{n}you're going on about Chambers!"
+[译文] "我问的{c900}不是你{c}吗？{n}怎么又扯到述之身上去了！"
+
+[scene57.present.txt:28] <对话>
+[原文] "Well, I've pretty much covered{n}that ground already. Hmm...{p60} there's{n}my chewing habits, of course!"
+[译文] "哎呀，关于我的事基本都说过了。{n}嗯……{p60}当然，{n}还有我嚼东西的习惯！"
+
+[scene57.present.txt:30] <对话>
+[原文] "Yes, I know, they're downright{n}fascinating. Never mind."
+[译文] "是是，我知道，简直{n}令人着迷。算了。"
+
+[scene57.present.txt:36] <对话>
+[原文] "Apollo, why are you showing{n}me a picture of...{p40}{c900} yourself?"
+[译文] "法介，你为什么给我看……{p40}{c900}你自己的照片？"
+
+[scene57.present.txt:38] <对话>
+[原文] "What? Oh, well, I thought{n}you might want one, or something..."
+[译文] "什么？噢，呃，我以为{n}你可能会想要一张，什么的……"
+
+[scene57.present.txt:40] <对话>
+[原文] "You're trying to figure out what I{n}think of you, aren't you? If you're{n}going to say something, just say it."
+[译文] "你想知道我{n}是怎么看你的，对吧？如果你{n}想说什么，直说就好了。"
+
+[scene57.present.txt:42] <对话>
+[原文] "{c099}(How did she see through my{n}ingenious ruse!?){p20}{c} Yes, ma'am..."
+[译文] "{c099}（她怎么看穿了我{n}巧妙的诡计！？）{p20}{c}是，女士……"
+
+[scene57.present.txt:44] <对话>
+[原文] "What do I think of you? Well,{n}your chewing habits aren't really{n}very special..."
+[译文] "我是怎么看你的？嗯，{n}你嚼东西的习惯其实{n}没什么特别的……"
+
+[scene57.present.txt:45] <对话>
+[原文] "and I hate to tell you this,{n}but you've got a bit of a...{n}{p40} {c900}Canadian accent."
+[译文] "我实在不想告诉你，{n}但你带了一点……{n}{p40} {c900}加拿大口音。"
+
+[scene57.present.txt:47] <对话>
+[原文] "{sfx/sfx general/sfx-objection.wav}{s}OBJECTION! I most certainly do not{n}have even the slightest trace of{n}an accent!"
+[译文] "{sfx/sfx general/sfx-objection.wav}{s}反对！我绝对没有{n}哪怕一丁点的口音！"
+
+[scene57.present.txt:48] <对话>
+[原文] "I have no idea what you are{n}talking {c900}aboot!{c099} {sfx/sfx general/sfx-whoops.wav}(Whoops.)"
+[译文] "我完全不知道你在{n}说什么{c900}靴子！{c099} {sfx/sfx general/sfx-whoops.wav}（哎呀。）"
+
+[scene57.present.txt:50] <对话>
+[原文] "{c900}A boot?{c} What do you call that?{n}It's like you're describing appropriate{n}footwear for a rainy day."
+[译文] "{c900}靴子？{c}这叫什么话？{n}说得好像你在描述{n}雨天该穿什么鞋似的。"
+
+[scene57.present.txt:52] <对话>
+[原文] "No, no, I merely misspoke!{n}It was a one-time thing, {c900}yoo knoo!"
+[译文] "不，不，我只是口误！{n}就这一次，{c900}你懂的靴！"
+
+[scene57.present.txt:54] <对话>
+[原文] "I rest my case, Your Honor."
+[译文] "我的陈述完毕，审判长。"
+
+[scene57.present.txt:56] <对话>
+[原文] "{c099}(What's going on!? I never talk like{n}this! Does Rhea have some kind of{n}power over people's accents?)"
+[译文] "{c099}（怎么回事！？我说话从来不{n}带这种腔调的！难道是安挞番有什么{n}控制别人口音的超能力？）"
+
+[scene57.present.txt:58] <对话>
+[原文] "A word of caution. If you watch{n}me chew for long enough, you'll{n}go insane."
+[译文] "先警告你一句。你要是盯着{n}我嚼东西看太久，会{n}看疯的。"
+
+[scene57.present.txt:59] <对话>
+[原文] "Of course, once you start{n}talking funny, it's really too{n}late."
+[译文] "当然，等你说话开始{n}变奇怪的时候，就已经{n}来不及了。"
+
+[scene57.present.txt:61] <对话>
+[原文] "{c099}(She must be joking. She{n}can't possibly be serious. Right?)"
+[译文] "{c099}（她肯定是在开玩笑吧。她{n}不可能当真的。对吧？）"
+
+[scene57.present.txt:67] <对话>
+[原文] "This photograph isn't real, but...{p40}{n}I can still see him, almost as{n}if he were right here in front of me."
+[译文] "这张照片不是真的，可是……{p40}{n}我还是能看见他，就好像{n}他就在我眼前一样。"
+
+[scene57.present.txt:68] <对话>
+[原文] "I suppose it's a pretty convincing{n}image."
+[译文] "不过话说回来，这图像确实挺逼真的。"
+
+[scene57.present.txt:70] <对话>
+[原文] "{c099}(I don't know why, but I almost{n}feel bad for thinking it was a real{n}photograph in the first place.)"
+[译文] "{c099}（不知怎么的，我一开始{n}居然以为这是张真照片，现在想想{n}还真有点过意不去。）"
+
+[scene57.present.txt:77] <对话>
+[原文] "It never really made sense to{n}me, why Erlenmeyer chose the{n}symbols that he did."
+[译文] "我一直没想明白，{n}罪幸为什么偏偏选了{n}那些符号。"
+
+[scene57.present.txt:78] <对话>
+[原文] "The part about Charles Darwin makes{n}some sense, considering that he's{n}a biology teacher."
+[译文] "达尔文那部分还算{n}有点道理，毕竟他本来就是{n}生物老师嘛。"
+
+[scene57.present.txt:79] <对话>
+[原文] "He was probably inspired by{n}natural selection or something. But...{p40}{n}what was with the music sheet,"
+[译文] "他可能是受了自然选择{n}之类的启发吧。可是……{p40}{n}那份乐谱又是怎么回事？"
+
+[scene57.present.txt:80] <对话>
+[原文] "and the issue of the bust. Whether{n}or not he really was mad, surely{n}he had a reason for"
+[译文] "还有半身像的问题。不管{n}他是不是真疯了，他那么做肯定{n}有他的理由——"
+
+[scene57.present.txt:81] <对话>
+[原文] "arranging the scene of every killing{n}in such a precise manner. At least,{n}I hope there was some reason to it."
+[译文] "每次都把杀人现场{n}布置得那么精确。至少，{n}我希望这是有原因的。"
+
+[scene57.present.txt:82] <对话>
+[原文] "Not that it would change{n}things either way..."
+[译文] "虽然这怎么着也改变不了{n}什么……"
+
+[scene57.present.txt:84] <对话>
+[原文] "Hmm...{p40} This music sheet. Is it{n}a well-known piece?"
+[译文] "嗯……{p40}这份乐谱。它是{n}名曲吗？"
+
+[scene57.present.txt:86] <对话>
+[原文] "I don't think so. That's the{n}problem, really- if there was a certain{n}recognizable tune, it could be a clue."
+[译文] "我不这么觉得。问题就出在{n}这儿——要是有一段{n}耳熟的旋律，说不定能当线索。"
+
+[scene57.present.txt:87] <对话>
+[原文] "Maybe it would have something to do{n}with the name of the composer, or{n}something else along those lines."
+[译文] "也许跟作曲家的名字{n}有关，或者别的什么{n}类似的东西。"
+
+[scene57.present.txt:88] <对话>
+[原文] "But there's really nothing of{n}the sort."
+[译文] "可这类线索压根儿{n}没有。"
+
+[scene57.present.txt:90] <对话>
+[原文] "Well, if the music isn't really a{n}recognizable tune, and it doesn't{n}have a name...{p40} maybe it's"
+[译文] "嗯，如果这段音乐不是什么{n}为人熟知的旋律，也没有{n}名字……{p40}也许它是"
+
+[scene57.present.txt:91] <对话>
+[原文] "really a secret code! The notes could{n}be the letters of a message,{n}or something!"
+[译文] "那说不定真是某种暗号！这些音符可能{n}对应着一条信息的字母，{n}或者别的什么！"
+
+[scene57.present.txt:93] <对话>
+[原文] "Yes, but the police had already{n}thought of that. There was no such{n}code."
+[译文] "是啊，可警方早就{n}想到这点了。压根儿没发现{n}那种暗号。"
+
+[scene57.present.txt:95] <对话>
+[原文] "Oh, well, that's too bad.{c099} (I was{n}sure I had figured out something...)"
+[译文] "噢，好吧，那太可惜了。{c099}（我还以为{n}自己发现什么线索了呢……）"
+
+[scene57.present.txt:103] <对话>
+[原文] "Rhea...{p40} What do you think{n}of this evidence?"
+[译文] "安挞番……{p40}这个证物，你{n}怎么看？"
+
+[scene57.present.txt:105] <对话>
+[原文] "Apollo. You don't really want to{n}know what I think of it. What you're{n}really interested in is my reaction."
+[译文] "法介。你其实并不真的想{n}听我怎么看它吧。你真正感兴趣的，{n}是我的反应，对不对。"
+
+[scene57.present.txt:107] <对话>
+[原文] "{sfx/shock.ogg}{c099}{s}(Who the hell does she think{n}she is?)"
+[译文] "{sfx/shock.ogg}{c099}{s}（她到底以为{n}自己是谁啊？）"
+
+[scene57.present.txt:109] <对话>
+[原文] "If you wanted some juicy details{n}about my personal life, well...{p40}you{n}should've asked earlier!"
+[译文] "你要是想打听{n}我私生活里的劲爆八卦，嗯……{p40}那{n}你该早点问啊！"
+
+[scene57.present.txt:110] <对话>
+[原文] "I don't feel like sharing at{n}the moment."
+[译文] "不过我现在可没心情{n}跟你分享。"
+
+[scene57.present.txt:112] <对话>
+[原文] "{s}What!? {c099}({sfx/sfx general/sfx-whoops.wav}I think I just got burned,{n}but I'm not really sure...)"
+[译文] "{s}什么！？{c099}（{sfx/sfx general/sfx-whoops.wav}我觉得刚才被怼了，{n}但又不太确定……）"

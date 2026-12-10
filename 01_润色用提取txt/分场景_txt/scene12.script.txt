@@ -1,0 +1,95 @@
+================================================================================
+# 文件：scene12.script.txt（中英对照，共 23 条）
+================================================================================
+
+[scene12.script.txt:8] <对话>
+[原文] "{sfx/Ding.ogg}Rhea! What a lovely surprise!"
+[译文] "{sfx/Ding.ogg}安挞番！真是稀客！"
+
+[scene12.script.txt:11] <对话>
+[原文] "{sfx/Smack.ogg}Udgey-bear!"
+[译文] "{sfx/Smack.ogg}审判长！"
+
+[scene12.script.txt:13] <对话>
+[原文] "How nice of you to come visit me!{n}How are you doing?"
+[译文] "你们能来看我，真是太好了！{n}都还好吧？"
+
+[scene12.script.txt:17] <对话>
+[原文] "This is no holiday weekend,{n}Udgey-o. We're not{n}here to play bridge."
+[译文] "这可不是周末度假，{n}审判长~哟。我们可不是{n}来打桥牌的。"
+
+[scene12.script.txt:18] <对话>
+[原文] "...Look at you. You're behind{n}bars - behind a glass wall, at least."
+[译文] "……瞧瞧你。现在身陷囹圄——{n}至少是隔着一面玻璃墙。"
+
+[scene12.script.txt:19] <对话>
+[原文] "I couldn't care less about myself."
+[译文] "我自己怎么样都无所谓。"
+
+[scene12.script.txt:22] <对话>
+[原文] "...We'll get you out of there, Judge.{n}I {sfx/Dunnn.ogg}promise."
+[译文] "……我们一定会把你救出来的，审判长。{n}我{sfx/Dunnn.ogg}保证。"
+
+[scene12.script.txt:24] <对话>
+[原文] "Oh, that's so sweet of you. But..."
+[译文] "哦，你真是太好了。可是……"
+
+[scene12.script.txt:25] <对话>
+[原文] "{sfx/Key.ogg}D-don't worry about me,{n}I-I'll be fine."
+[译文] "{sfx/Key.ogg}别、别担心我，{n}我、我没事的。"
+
+[scene12.script.txt:28] <对话>
+[原文] "{c099}(If that's true, then why does{n}he look as though he's{n}about to burst into tears?)"
+[译文] "{c099}（如果真是这样，那他为什么{n}看起来一副快要哭出来的样子？）"
+
+[scene12.script.txt:29] <对话>
+[原文] "...Judge?"
+[译文] "……审判长？"
+
+[scene12.script.txt:31] <对话>
+[原文] "{sfx/Ding.ogg}Ah, Mr.Justice."
+[译文] "{sfx/Ding.ogg}啊，王泥喜律师。"
+
+[scene12.script.txt:32] <对话>
+[原文] "You're probably wondering{n}what all this meant."
+[译文] "你大概在想{n}这到底是怎么回事吧。"
+
+[scene12.script.txt:33] <对话>
+[原文] "Rhea... is a friend of mine.{n}We met at the trial."
+[译文] "安挞番……是我的一个朋友。{n}我们是在法庭上认识的。"
+
+[scene12.script.txt:34] <对话>
+[原文] "I had severe back pains at the time,{n}and she was kind enough to"
+[译文] "当时我背痛得很厉害，{n}她人很好，"
+
+[scene12.script.txt:35] <对话>
+[原文] "give me a ride home{n}every evening."
+[译文] "每天晚上{n}都开车送我回家。"
+
+[scene12.script.txt:36] <对话>
+[原文] "{sfx/Ding.ogg}I am so glad you two have met!{p30}{n}...Ah, this reminds me of my youth..."
+[译文] "{sfx/Ding.ogg}你们俩能相识，我真是太高兴了！{p30}{n}……啊，这让我想起了我年轻的时候……"
+
+[scene12.script.txt:38] <对话>
+[原文] "{sfx/Smack.ogg}Sadly, we don't have the time{n}to talk about the good old days."
+[译文] "{sfx/Smack.ogg}可惜，现在可不是{n}叙旧的时候。"
+
+[scene12.script.txt:40] <对话>
+[原文] "Hmmm..."
+[译文] "嗯……"
+
+[scene12.script.txt:42] <对话>
+[原文] "Yes, you're probably right."
+[译文] "是啊，你说得或许没错。"
+
+[scene12.script.txt:44] <对话>
+[原文] "However, we do have some{n}questions regarding the incident."
+[译文] "不过，关于这次的事件，{n}我们确实有些问题想问。"
+
+[scene12.script.txt:46] <对话>
+[原文] "..."
+[译文] "……"
+
+[scene12.script.txt:48] <对话>
+[原文] "Go ahead. Ask me anything."
+[译文] "问吧。什么都可以问我。"

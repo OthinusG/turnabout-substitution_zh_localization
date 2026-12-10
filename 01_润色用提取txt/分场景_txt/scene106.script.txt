@@ -1,0 +1,111 @@
+================================================================================
+# 文件：scene106.script.txt（中英对照，共 27 条）
+================================================================================
+
+[scene106.script.txt:20] <对话>
+[原文] "{ehandsondesk-nobrac}I brought up these mice{n}earlier in the trial."
+[译文] "{ehandsondesk-nobrac}之前的庭审上，{n}我就提过这些小白鼠了。"
+
+[scene106.script.txt:21] <对话>
+[原文] "I believe I already mentioned{n}that they were infected{n}with a {f}rare virus..."
+[译文] "我记得我说过，{n}它们感染了一种{f}罕见的病毒……"
+
+[scene106.script.txt:24] <对话>
+[原文] "{sfx /Key.ogg}{f}Specifically, the {f}{c900}MLJ5 virus{c}."
+[译文] "{sfx /Key.ogg}{f}具体来说，就是{f}{c900}五号病毒{c}。"
+
+[scene106.script.txt:25] <对话>
+[原文] "I learned this when Detective{n}Skye and I investigated{n}the classroom,"
+[译文] "我和宝月刑警调查教室的时候{n}发现了这一点，"
+
+[scene106.script.txt:26] <对话>
+[原文] "and found these{n}{sfx/Ding.ogg}{f}strangely-colored mice."
+[译文] "我们发现了这些{n}{sfx/Ding.ogg}{f}颜色古怪的小白鼠。"
+
+[scene106.script.txt:36] <对话>
+[原文] "{ehandsondesk-nobrac}Detective Skye and I found{n}{sfx/Ding.ogg}{f}strangely colored mice in{n}the biology classroom."
+[译文] "{ehandsondesk-nobrac}我和宝月刑警在生物教室里{n}发现了{sfx/Ding.ogg}{f}颜色古怪的小白鼠。"
+
+[scene106.script.txt:39] <对话>
+[原文] "{sfx /Shing.ogg}{f}We soon discovered they{n}were infected with{n}the {c900}MLJ5 virus{c}!"
+[译文] "{sfx /Shing.ogg}{f}我们很快就查明，它们{n}感染了{c900}五号病毒{c}！"
+
+[scene106.script.txt:44] <对话>
+[原文] "{enormal-nobrac}Obviously, the mice {f}couldn't have{n}been infected long before{n}the night of the murder,"
+[译文] "{enormal-nobrac}很明显，这些小白鼠{f}不可能{n}早在案发当晚之前很久{n}就被感染了，"
+
+[scene106.script.txt:45] <对话>
+[原文] "or a {f}teacher would{n}have noticed."
+[译文] "不然{f}老师肯定会{n}察觉。"
+
+[scene106.script.txt:46] <对话>
+[原文] "Erlenmeyer must have{n}{f}{s 10 10}injected the mice with{n}the virus himself,"
+[译文] "肯定是罪幸自己{n}{f}{s 10 10}给小白鼠注射了{n}病毒，"
+
+[scene106.script.txt:47] <对话>
+[原文] "then {sfx/Shing.ogg}{f}{s 10 10}played with them{n}so that he would be{n}infected!"
+[译文] "然后{sfx/Shing.ogg}{f}{s 10 10}又跟它们玩耍，{n}好让自己也{n}染上！"
+
+[scene106.script.txt:48] <对话>
+[原文] "After all, the MLJ5 virus is{n}able to be {sfx/Key.ogg}{f}transferred{n}to human beings."
+[译文] "毕竟，五号病毒{n}是能{sfx/Key.ogg}{f}传染{n}给人类的。"
+
+[scene106.script.txt:49] <对话>
+[原文] "Obviously if I could{n}figure this out,{n}{sfx/Dunnn.ogg}{f}{s 10 10}you could too, Rhea!"
+[译文] "很明显，连我都能{n}想明白这一点，{n}{sfx/Dunnn.ogg}{f}{s 10 10}你也肯定能，安挞番！"
+
+[scene106.script.txt:51] <对话>
+[原文] "{p50}...{sfx/Ding.ogg}{f}Hmph."
+[译文] "{p50}……{sfx/Ding.ogg}{f}哼。"
+
+[scene106.script.txt:53] <对话>
+[原文] "{ehandsondesk-nobrac}Wearing gloves, you {f}drove{n}to Larry Butz High{n}School."
+[译文] "{ehandsondesk-nobrac}你戴着手套，然后{n}{f}开车去了矢张育才高中。"
+
+[scene106.script.txt:54] <对话>
+[原文] "You went to the classroom,{n}{sfx/sfx-thud4.wav}{s 8 8}knocked Erlenmeyer"
+[译文] "你进了教室，{n}{sfx/sfx-thud4.wav}{s 8 8}把罪幸打晕了，"
+
+[scene106.script.txt:55] <对话>
+[原文] "out, and then set up{n}the Mysterious Bust{n}crime scene."
+[译文] "然后布置成{n}半身像连环杀人案{n}的犯罪现场。"
+
+[scene106.script.txt:56] <对话>
+[原文] "You then put {f}{s 8 8}Erlenmeyer in the{n}trunk of your car and drove{n}to Forest Bones Cemetery!"
+[译文] "接着你把{f}{s 8 8}罪幸塞进{n}车后备箱，开车{n}直奔森骨墓园！"
+
+[scene106.script.txt:58] <对话>
+[原文] "{emad}And just {f}why{n}would I go there?"
+[译文] "{emad}我{f}又为{n}什么要去那种地方？"
+
+[scene106.script.txt:60] <对话>
+[原文] "{c900}To {sfx/Key.ogg}{f}dispose of the{n}body{c}, of course!"
+[译文] "{c900}当然是去{sfx/Key.ogg}{f}处理{n}尸体{c}！"
+
+[scene106.script.txt:62] <对话>
+[原文] "{sfx /Ding.ogg}{f}How exactly would going to{n}Forest Bones Cemetery help{n}me get rid of the body?"
+[译文] "{sfx /Ding.ogg}{f}去森骨墓园{n}到底能怎么帮我处理尸体？"
+
+[scene106.script.txt:63] <对话>
+[原文] "If I really wanted to get rid{n}of it, I would have dumped{n}it in a river or something."
+[译文] "真想处理掉尸体，{n}我扔河里不就完了。"
+
+[scene106.script.txt:65] <对话>
+[原文] "There was {f}{s 5 5}something at{n}the cemetery that let{n}you get rid of the body."
+[译文] "墓园里{f}{s 5 5}有样东西{n}能让你把尸体处理干净。"
+
+[scene106.script.txt:66] <对话>
+[原文] "{f}{s 8 8}Something like {f}this...!"
+[译文] "{f}{s 8 8}比如说{f}这个……！"
+
+[scene106.script.txt:67] <对话>
+[原文] "{ehandsondesk-nobrac(blink)}{c099}(I need to pick out the {f}spot at{n}the scene of the crime that{n}shows them what I mean!)"
+[译文] "{ehandsondesk-nobrac(blink)}{c099}（我得在犯罪现场照片上{n}指出那个{f}地方，{n}让他们明白我的意思！）"
+
+[scene106.script.txt:116] <对话>
+[原文] "The only thing that destroys....{p40}{n}is your {f}credibility."
+[译文] "唯一被毁掉的……{p40}{n}是你的{f}信誉。"
+
+[scene106.script.txt:120] <对话>
+[原文] "{sfx /Smack.ogg}{s}Now get serious and{n}point out the spot!"
+[译文] "{sfx /Smack.ogg}{s}现在给我认真点，{n}指出那个地方！"

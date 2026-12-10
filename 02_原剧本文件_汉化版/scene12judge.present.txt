@@ -1,0 +1,21 @@
+#-version-1
+present
+label top
+menu scene12judge
+bg aj/detentioncenter
+
+label none
+char Udgey y=22 nametag=Judge
+char apollo hide
+"审判长！您觉得{n}这个证物怎么样？"
+char Udgey e=surprised y=22 nametag=Judge
+"呃……我不太明白{n}你的意思。"
+char apollo hide
+"它很明显，呃，和那个……{n}嗯……我是想说……"
+char Udgey e=warning y=22 nametag=Judge
+"你听起来不太确定啊，{n}王泥喜律师。"
+sfx /Bwaaah.ogg
+"异议驳回。"
+char apollo hide
+"{c099}（这一套永远都听不腻呢。）"
+goto top

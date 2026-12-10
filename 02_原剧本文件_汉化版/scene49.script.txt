@@ -1,0 +1,103 @@
+#-version-1
+set _list_back_button false
+
+label court
+clearcourt
+set _defense Apollo
+set _prosecutor Poole
+set _witness Fisher
+set _judge G.Strings
+set _helper Rhea
+startcourt
+defense
+emo handsondesk name=dc
+"我……{sfx/Ding.ogg}{f}{s 5 5}我还有别的证据！"
+label moreevidence
+set _cr_back_button false
+present
+
+label goldenplate
+set _cr_back_button true
+mus
+fg TakeThatAnimApollo
+pause 5 script
+defense
+emo normal name=dc
+sfx /evidenceshoop.wav
+ev goldenplate name=goldenplate x=185
+"这块牌子也是在{n}高旋草宗先的办公室里找到的。"
+emo deskslam name=dc
+sfx /deskslam.wav
+pause 30 script
+emo handsondesk name=dc
+"这块牌子也在{n}高旋草宗先的办公室里。"
+"{sfx/Shing.ogg}{f}{s 20 20}这绝不可能是巧合！"
+delete name=goldenplate
+judge
+emo embarrassed name=jc
+"{sfx/Slash.ogg}{f}{s 25 25}这绝不可能是巧合！"
+delev bust
+addev bustupdated
+delev letter
+addev letterupdated
+helper
+emo aide name=hc
+"{sfx/Key.ogg}{f}噢，对了……"
+"我这边也有些情况{n}想补充。"
+set _speaking dc
+"我也有一些情况{c099}想补充。"
+helper
+emo aide name=hc
+"审判长，我建议您暂时{n}把摄像机关掉。"
+judge
+emo embarrassed name=jc
+"……{p30}好吧。"
+delete
+script scene50
+
+label none
+set _cr_back_button true
+judge
+emo serious name=jc
+"你还有别的证据……{n}但这跟本案无关。"
+sfx /Bwaaah.ogg
+penalty -50
+is penalty 0 gameover
+defense
+emo sweats name=dc
+"审判长，请再给我一次{n}机会！"
+goto moreevidence
+
+label gameover
+mus
+fg ani-judge-gavel
+pause 30 script
+clear
+bg aj/judgeseat
+char G.Strings
+"……看来我们已经{n}得出结论了。"
+"陪审团的各位，你们已经{n}了解了所有的证据，也听取了{n}控辩双方的陈述。"
+"现在由我向各位说明相关的法律规定。"
+clear
+pause 60
+nt
+"{c090}{center}五小时后……"
+bg aj/judgeseat
+char G.Strings
+"现在各位可以退庭{n}进行评议了。"
+clear
+pause 60
+nt
+"{c090}{center}一分钟后……"
+bg aj/judgeseat
+char G.Strings
+"陪审团的各位。"
+"经过一致裁决，你们{n}判定被告……{next}"
+guilty
+"被告将移交{n}法庭看押……"
+"……并于一个月内，{n}在高等法院接受正式审判。"
+"现在，闭庭！"
+fg ani-judge-gavel
+pause 30 script
+exit
+

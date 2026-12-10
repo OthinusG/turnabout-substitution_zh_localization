@@ -1,0 +1,219 @@
+================================================================================
+# 文件：scene60.present.txt（中英对照，共 54 条）
+================================================================================
+
+[scene60.present.txt:9] <对话>
+[原文] "I honestly didn't realize{n}that they were brothers. It{n}was so obvious, too..."
+[译文] "说实话，我之前都没意识到{n}他们是亲兄弟。{n}明明那么明显……"
+
+[scene60.present.txt:10] <对话>
+[原文] "Sometimes in my position, you view{n}things in such detail that you can't{n}see the clear truth"
+[译文] "坐在我这个位置上，有时候你会{n}盯细节盯得太紧，反倒{n}漏掉了摆在眼前的"
+
+[scene60.present.txt:11] <对话>
+[原文] "right in front of you."
+[译文] "真相。"
+
+[scene60.present.txt:13] <对话>
+[原文] "But as a prosecutor, it wasn't{n}your job to doubt the incriminating{n}evidence against the judge."
+[译文] "可身为检察官，去质疑对法官{n}不利的罪证，{n}本来也不归你管。"
+
+[scene60.present.txt:15] <对话>
+[原文] "And yet it was. After all, I should have{n}been ready to confront just such an{n}argument from you in court."
+[译文] "话虽如此。可面对你提出的{n}这种辩驳，我毕竟该在法庭上{n}提前做好准备的。"
+
+[scene60.present.txt:16] <对话>
+[原文] "But I wasn't."
+[译文] "但我没有。"
+
+[scene60.present.txt:18] <对话>
+[原文] "If you had known, would you{n}have dropped the case?"
+[译文] "要是你早知道，{n}会放弃这件案子吗？"
+
+[scene60.present.txt:20] <对话>
+[原文] "...{p35} I suppose I wouldn't have. I{n}would have come up with another{n}explanation, one that didn't"
+[译文] "……{p35}我想不会。我{n}会另找一种解释，一种不会"
+
+[scene60.present.txt:21] <对话>
+[原文] "threaten my case. That's the{n}role of a prosecuting attorney."
+[译文] "动摇我案子的解释。那才是{n}检察官该做的事。"
+
+[scene60.present.txt:23] <对话>
+[原文] "{c099}(Strings must have had a lot of{n}influence to hide Fisher's identity."
+[译文] "{c099}（高旋草一定势力极大，{n}才能把茗柏寺的身份藏得这么深。"
+
+[scene60.present.txt:24] <对话>
+[原文] "{c099}Obviously, there would have to{n}at least a basic background check{n}on the guards responsible"
+[译文] "{c099}看守罪幸绍平这种危险的{n}连环杀手，警卫{n}至少得经过最基本的背景调查。"
+
+[scene60.present.txt:25] <对话>
+[原文] "{c099}for keeping an eye on the dangerous{n}serial killer, Robert Erlenmeyer."
+[译文] "{c099}可就算这样，他的亲兄弟{n}还是拿到了这份工作。）"
+
+[scene60.present.txt:26] <对话>
+[原文] "{c099}And yet his own brother was{n}still able to get the job.)"
+[译文] "{c099}可就算这样，他的亲兄弟{n}还是拿到了这份工作。）"
+
+[scene60.present.txt:33] <对话>
+[原文] "Judge told me your story. His{n}description was full of admiration."
+[译文] "裁判长跟我讲过你的故事。他{n}说起你时，满是钦佩。"
+
+[scene60.present.txt:34] <对话>
+[原文] "It's clear that he still loves{n}you, almost...{p30} worships you."
+[译文] "看得出来，他依然爱着{n}你，几乎到了……{p30}崇拜的地步。"
+
+[scene60.present.txt:36] <对话>
+[原文] "...{p30} Chambers doesn't always{n}quite have his head on properly,{n}especially with me."
+[译文] "……{p30}述之的脑子不总是{n}那么清醒，{n}尤其是面对我的时候。"
+
+[scene60.present.txt:37] <对话>
+[原文] "That side of him always annoyed{n}me: he would always think of{n}others before himself."
+[译文] "他这一点总让{n}我恼火：凡事总先想着{n}别人，最后才想到自己。"
+
+[scene60.present.txt:38] <对话>
+[原文] "He doesn't want to let people{n}down, so he'll generally do whatever{n}is asked of him."
+[译文] "他不想让任何人{n}失望，所以别人求他什么，他{n}一般都会答应。"
+
+[scene60.present.txt:39] <对话>
+[原文] "He's so altruistic that he{n}forgets the notions of self-respect{n}and dignity."
+[译文] "他无私到了极点，以至于{n}连自尊{n}和颜面都顾不上了。"
+
+[scene60.present.txt:40] <对话>
+[原文] "But somehow, it was also the{n}reason I loved him, and the{n}reason I still do."
+[译文] "但不知怎的，这也正是{n}我爱他的原因，而且{n}我现在依然爱他。"
+
+[scene60.present.txt:41] <对话>
+[原文] "Always caring, even submissive...{p20}{n}with him, I could feel safe."
+[译文] "他总是那么体贴，甚至百依百顺……{p20}{n}和他在一起，我能感到安全。"
+
+[scene60.present.txt:42] <对话>
+[原文] "I knew that nothing in the world{n}could make him betray me, and all{n}of my worries could be forgotten:"
+[译文] "我知道这世上没有什么能{n}让他背叛我，我所有{n}的烦恼也都能抛到脑后："
+
+[scene60.present.txt:43] <对话>
+[原文] "the prosecuting, the criminals,{n}the mob."
+[译文] "检控、罪犯、{n}黑帮。"
+
+[scene60.present.txt:44] <对话>
+[原文] "For once, I could stop being a{n}fearless heroine, stop being a{n}symbol, and just be a person."
+[译文] "就这一次，我可以不当{n}无畏的女英雄，不当{n}什么象征，只做一个普通人。"
+
+[scene60.present.txt:45] <对话>
+[原文] "Sometimes, I wish that I would{n}have quit my job and stayed together{n}with him for the rest of my life."
+[译文] "有时候，我真想{n}辞掉工作，和他一起{n}度过余生。"
+
+[scene60.present.txt:46] <对话>
+[原文] "But once you've become involved{n}with the scum of the earth,{n}there's no turning back."
+[译文] "可一旦跟{n}这世上的败类扯上关系，{n}就再没有回头路了。"
+
+[scene60.present.txt:53] <对话>
+[原文] "Judge told me that when you were{n}young, you put many corrupt leaders{n}and businessmen behind bars,"
+[译文] "裁判长告诉我，你{n}年轻时把不少腐败的官员{n}和商人送进了监狱，"
+
+[scene60.present.txt:54] <对话>
+[原文] "despite received numerous threats."
+[译文] "尽管收到了无数威胁。"
+
+[scene60.present.txt:55] <对话>
+[原文] "At first, I misunderstood him, and{n}thought you were power dating them,{n}but that didn't make much sense."
+[译文] "一开始我误会他了，还{n}以为你在跟那些权贵约会呢，{n}可这根本说不通啊。"
+
+[scene60.present.txt:56] <对话>
+[原文] "Anyway, I just wanted to tell{n}you that your determination inspires{n}me."
+[译文] "总之，我就是想告诉{n}你，你的决心激励了{n}我。"
+
+[scene60.present.txt:57] <对话>
+[原文] "Putting your life on the line{n}for the sake of justice is what a{n}lawyer ought to do."
+[译文] "为了正义不惜{n}拿命去拼，这才是一个{n}律师该做的。"
+
+[scene60.present.txt:58] <对话>
+[原文] "I've always felt that we stood for{n}more than just ourselves, but I{n}don't know if I can do it."
+[译文] "我一直觉得我们代表的{n}不只是自己，可我{n}不知道自己能不能做到。"
+
+[scene60.present.txt:59] <对话>
+[原文] "So I wanted to ask you, if I ever get{n}into danger because of my pursuit...{p20}{n}what should I do?"
+[译文] "所以我想问你，如果有一天我因为{n}自己的追求而身陷险境……{p20}{n}我该怎么办？"
+
+[scene60.present.txt:60] <对话>
+[原文] "How do I keep focused on that{n}goal, when my own safety is at{n}risk?"
+[译文] "当自己的安全受到{n}威胁时，我该怎么坚持那个{n}目标？"
+
+[scene60.present.txt:62] <对话>
+[原文] "It's not so simple, not at all.{n}I'm not the hero you think I am."
+[译文] "事情没那么简单，根本不是那样。{n}我可不是你想象中的那种英雄。"
+
+[scene60.present.txt:63] <对话>
+[原文] "As usual, the judge must have been{n}exaggerating the facts. You can{n}never completely"
+[译文] "跟往常一样，裁判长肯定是{n}夸大其词了。你永远不能{n}完全"
+
+[scene60.present.txt:64] <对话>
+[原文] "disregard your safety, and you{n}really shouldn't. It doesn't make you{n}brave, only stupid."
+[译文] "不顾自己的安危，而且你也{n}真的不该那么做。那不会让你显得{n}勇敢，只会显得愚蠢。"
+
+[scene60.present.txt:65] <对话>
+[原文] "When you're dead, there's{n}nothing left to fight for."
+[译文] "人一死，就{n}什么都没得争了。"
+
+[scene60.present.txt:66] <对话>
+[原文] "To get those convictions, I{n}had to work behind the scenes, stab{n}innocent people in the back,"
+[译文] "为了拿下那些定罪，我{n}不得不在幕后操纵，在无辜的人背后{n}捅刀子，"
+
+[scene60.present.txt:67] <对话>
+[原文] "all so I could go on prosecuting."
+[译文] "这一切都是为了保住我的检察官饭碗。"
+
+[scene60.present.txt:68] <对话>
+[原文] "I rarely confronted my enemies{n}directly- it would have been{n}far too dangerous."
+[译文] "我很少正面跟敌人交锋{n}——那样实在太{n}危险了。"
+
+[scene60.present.txt:69] <对话>
+[原文] "Above all, you need to remember{n}that you can't fight all of the evil in{n}the world at once."
+[译文] "最重要的是，你得记住{n}你不可能一下子跟世上{n}所有的邪恶作斗争。"
+
+[scene60.present.txt:70] <对话>
+[原文] "I had to let some of those bastards{n}go, dropping charges against known{n}criminals more than"
+[译文] "我不得不放过那些混蛋里的{n}一部分人，不止一次对明知有罪的{n}人撤销指控，"
+
+[scene60.present.txt:71] <对话>
+[原文] "once so that I could come back{n}and hit hundreds of others in the{n}long run."
+[译文] "这样我才能卷土重来，{n}从长远看，打击成百上千个{n}其他罪犯。"
+
+[scene60.present.txt:72] <对话>
+[原文] "So my advice is: if you find{n}yourself in a situation like that, you{n}should opt for a way"
+[译文] "所以我的建议是：如果你发现{n}自己落到那种境地，你{n}该选一条"
+
+[scene60.present.txt:73] <对话>
+[原文] "to stay alive without giving up.{n}And if the only alternative to death is{n}to give up the fight...{p35}"
+[译文] "既能活下来又不放弃的路。{n}如果除了死之外唯一的选择就是{n}放弃战斗……{p35}"
+
+[scene60.present.txt:74] <对话>
+[原文] "then you should give up. Trust{n}me. You're still young, and you don't{n}want to die or"
+[译文] "那你就该放弃。相信{n}我。你还年轻，你不想死，也不想"
+
+[scene60.present.txt:75] <对话>
+[原文] "seriously mess up your life for{n}something you don't even really{n}understand yet."
+[译文] "为了些你甚至还没{n}真正搞明白的东西，就{n}把自己的生活毁得一塌糊涂。"
+
+[scene60.present.txt:83] <对话>
+[原文] "This is about the Erlenmeyer trial,{n}isn't it?"
+[译文] "这案子跟罪幸有关，{n}对吧？"
+
+[scene60.present.txt:85] <对话>
+[原文] "I see. You understand what I{n}wanted you to consider."
+[译文] "我明白了。你懂我{n}想要你考虑什么了。"
+
+[scene60.present.txt:86] <对话>
+[原文] "Very well, I will tell you{n}what happened back then..."
+[译文] "很好，那我就告诉你{n}当时发生了什么……"
+
+[scene60.present.txt:92] <对话>
+[原文] "What do you think of this,{n}Miss Poole?"
+[译文] "您觉得怎么样，{n}直秤女士？"
+
+[scene60.present.txt:94] <对话>
+[原文] "I think nothing of it, Apollo. Don't{n}waste time trying to impress people{n}by showing them irrelevant things."
+[译文] "我觉得不怎么样，法介。别{n}浪费时间拿些无关紧要的东西{n}给别人看，想靠这个唬人。"
+
+[scene60.present.txt:96] <对话>
+[原文] "{s}{sfx/sfx general/sfx-shock2.wav}S-sorry! {c099}(For a second there, I{n}thought the old Poole was going{n}to make a return.)"
+[译文] "{s}{sfx/sfx general/sfx-shock2.wav}对、对不起！{c099}（那一瞬间，我{n}还以为以前那个直秤{n}又回来了呢。）"
