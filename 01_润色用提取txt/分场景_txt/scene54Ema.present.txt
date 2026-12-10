@@ -268,7 +268,7 @@
 
 [scene54Ema.present.txt:164] <对话>
 [原文] "What? You mean, you can't figure{n}out how this phone... bust... thing...{n}works? I mean, you're a detective..."
-[译文] "什么？你是说，你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
+[译文] "什么？你是说，{n}你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
 
 [scene54Ema.present.txt:165] <对话>
 [原文] "forensic scientist... person."

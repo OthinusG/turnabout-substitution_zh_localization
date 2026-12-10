@@ -8,4 +8,4 @@
 
 [scene70ema.script.txt:8] <对话>
 [原文] "Hey, Apollo. Found anything{n}interesting to show me?"
-[译文] "嘿，法介。找到什么有意思的东西给我看了吗？"
+[译文] "嘿，法介。{n}找到什么有意思的东西给我看了吗？"

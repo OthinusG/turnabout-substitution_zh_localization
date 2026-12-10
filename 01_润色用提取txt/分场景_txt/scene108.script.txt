@@ -36,7 +36,7 @@
 
 [scene108.script.txt:18] <对话>
 [原文] "Testifying against Erlenmeyer,{n}befriending Judge...{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12} you did it for{n}your own benefit!"
-[译文] "指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，全都是为了{n}你自己！"
+[译文] "指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，{n}全都是为了{n}你自己！"
 
 [scene108.script.txt:19] <对话>
 [原文] "{enormal-nobrac}Of course, this is also{n}the reason you became{n}{sfx/Key.ogg}{f}my assistant."

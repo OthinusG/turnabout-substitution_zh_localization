@@ -208,7 +208,7 @@
 
 [credits.script.txt:106] <对话>
 [原文] "{sound}{enormal-outofcourt}It's fine, really. {p30}...I expect great{n}things from you...{p30} so {eserious-outofcourt}don't{n}{f}{s 5 5}disappoint me, Lady Justice!{p60}{next}"
-[译文] "{sound}{enormal-outofcourt}真的没关系。{p30}……我对你可是寄予厚望的……{p30} {n}所以{eserious-outofcourt}别{f}{s 5 5}让我失望，正义小弟！{p60}{next}"
+[译文] "{sound}{enormal-outofcourt}真的没关系。{n}{p30}……我对你可是寄予厚望的……{p30} {n}所以{eserious-outofcourt}别{f}{s 5 5}让我失望，正义小弟！{p60}{next}"
 
 [credits.script.txt:114] <对话>
 [原文] "{sound}{c099}{center}Arvron aka{n}Technology Sometimes Sucks{p60}{next}"
@@ -820,7 +820,7 @@
 
 [scene2.script.txt:38] <对话>
 [原文] "{c099}(Merry Christmas Apollo! I couldn't{n}buy you a new shirt, but I found you{n}a mother instead!){next}"
-[译文] "{c099}("圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈"){p120}{next}"
+[译文] "{c099}(“圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈”){p120}{next}"
 
 [scene2.script.txt:39] <对话>
 [原文] "{c099}(Oh, and by the way, this is your{n}sister. Happy?,end quote.){p120}{next}"
@@ -1460,7 +1460,7 @@
 
 [scene4.examine.txt:41] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene4.examine.txt:46] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
@@ -1748,7 +1748,7 @@
 
 [scene5rhea.examine.txt:42] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene5rhea.examine.txt:47] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
@@ -2312,7 +2312,7 @@
 
 [scene7ema.present.txt:161] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 ================================================================================
 # 文件：scene8.examine.txt（中英对照，共 9 条）
@@ -2884,7 +2884,7 @@
 
 [scene11rhea.examine.txt:42] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene11rhea.examine.txt:47] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
@@ -3960,7 +3960,7 @@
 
 [scene13.script.txt:17] <对话>
 [原文] "Anyway, he's obviously{n}not here, so{p10}{next}"
-[译文] "……得了吧，怎么可能。{n}{p10}（说真的，眼下我可没心思{next}操心什么职业前途。）"
+[译文] "……得了吧，怎么可能。{n}{p10}（说真的，{n}眼下我可没心思{next}操心什么职业前途。）"
 
 [scene13.script.txt:19] <对话>
 [原文] "{sfx/Ding.ogg}Sounds like a perfect time{n}to take a look around!"
@@ -3968,7 +3968,7 @@
 
 [scene13.script.txt:21] <对话>
 [原文] "{sfx/oops.wav}Yeah, of course no one's going to{n}blame us for searching the office of{n}the highest-ranking judge in the"
-[译文] "{sfx/oops.wav}是啊，当然了，去搜这个国家最高级别法官的办公室，{n}"
+[译文] "{sfx/oops.wav}是啊，当然了，{n}去搜这个国家最高级别法官的办公室，{n}"
 
 [scene13.script.txt:22] <对话>
 [原文] "country without any kind{n}of warrant. It's not like{n}it's illegal or anything."
@@ -4008,7 +4008,7 @@
 
 [scene13.script.txt:37] <对话>
 [原文] "{c099}(...Well, I guess there's no{n}harm in looking around a bit...)
-[译文] "{c099}(...好吧，我想稍微四处看看也没什么坏处...)
+[译文] "{c099}(...好吧，{n}我想稍微四处看看也没什么坏处...)
 
 ================================================================================
 # 文件：scene14.script.txt（中英对照，共 31 条）
@@ -4108,7 +4108,7 @@
 
 [scene14.script.txt:47] <对话>
 [原文] "That's when Ossie "I'm An Ostrich"{n}Rich's going to escape, see."
-[译文] "到那时候珍士 里奇就会说{n}"我是一只鸵鸟"然后要翻窗飞走了，{n}等着吧"
+[译文] "到那时候珍士 里奇就会说{n}“我是一只鸵鸟”然后要翻窗飞走了，{n}等着吧"
 
 [scene14.script.txt:49] <对话>
 [原文] "I keep telling him ostriches{n}can't fly, but he won't {sfx/Smack.ogg}listen!"
@@ -4244,7 +4244,7 @@
 
 [scene14fisher.present.txt:13] <对话>
 [原文] "See, yesterday Kerr "Were-Rabbit"{n}Rabbitt offered me fifty bucks."
-[译文] "你看，昨天同事想溜出去偷懒，塞了我五十块钱封口费。"
+[译文] "你看，昨天同事想溜出去偷懒，{n}塞了我五十块钱封口费。"
 
 [scene14fisher.present.txt:14] <对话>
 [原文] "Well, believe it or{n}not, I {sfx/Smack.ogg}strongly hesitated{n}before I accepted!"
@@ -12008,7 +12008,7 @@
 
 [scene50.script.txt:27] <对话>
 [原文] "It refers to {sfx/Key.ogg}{f}{c900}you{c}, Your Honor."
-[译文] "您还没明白吗？{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
+[译文] "您还没明白吗？{n}{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
 
 [scene50.script.txt:29] <对话>
 [原文] "Yes, I was already aware of that."
@@ -13428,7 +13428,7 @@
 
 [scene54Ema.present.txt:164] <对话>
 [原文] "What? You mean, you can't figure{n}out how this phone... bust... thing...{n}works? I mean, you're a detective..."
-[译文] "什么？你是说，你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
+[译文] "什么？你是说，{n}你连这个电话……半身像……什么的……{n}{n}都不会用？你好歹是刑警……"
 
 [scene54Ema.present.txt:165] <对话>
 [原文] "forensic scientist... person."
@@ -13668,7 +13668,7 @@
 
 [scene55.examine.txt:42] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene55.examine.txt:47] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
@@ -14500,7 +14500,7 @@
 
 [scene56Strings.talk.txt:136] <对话>
 [原文] "No one had an explanation for{n}these Mysterious Bust Killings."
-[译文] "那几起诡异的半身像连环杀人案，谁也说不清是怎么回事。"
+[译文] "那几起诡异的半身像连环杀人案，{n}谁也说不清是怎么回事。"
 
 [scene56Strings.talk.txt:137] <对话>
 [原文] "They were terrifying because{n}they seemed to be completely{n}meaningless, almost random."
@@ -15888,7 +15888,7 @@
 
 [scene59.talk.txt:76] <对话>
 [原文] "{sfx/oops.wav}But that wasn't my first trial..."
-[译文] "说真的，作为第一次，{sfx/oops.wav}我觉得你表现得相当不错了。"
+[译文] "说真的，作为第一次，{n}{sfx/oops.wav}我觉得你表现得相当不错了。"
 
 [scene59.talk.txt:84] <对话>
 [原文] "I don't suppose that you'll be{n}the one to judge the Chief Justice{n}for what he's done?"
@@ -16304,7 +16304,7 @@
 
 [scene60.script.txt:27] <对话>
 [原文] "Er...{p30} no, not at all.{c099} (What's with{n}this weird change in her personality?{n}Suddenly, she's being nice.)"
-[译文] "呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？突然对我这么客气。）"
+[译文] "呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？{n}突然对我这么客气。）"
 
 [scene60.script.txt:29] <对话>
 [原文] "Coffee?"
@@ -17008,7 +17008,7 @@
 
 [scene62.script.txt:26] <对话>
 [原文] "Jake Marshall...{p30} was set up. He wasn't{n}the one behind the forgery. {f}{sfx/Key.ogg}I was."
-[译文] "罪门恭介……{p30}是被陷害的。伪造证据的幕后主使不是{n}他。{f}{sfx/Key.ogg}是我。"
+[译文] "罪门恭介……{p30}是被陷害的。{n}伪造证据的幕后主使不是{n}他。{f}{sfx/Key.ogg}是我。"
 
 [scene62.script.txt:30] <对话>
 [原文] "{sfx/shock.ogg}{s}You've got to be kidding me!"
@@ -17156,7 +17156,7 @@
 
 [scene62.script.txt:79] <对话>
 [原文] "of a certain {c900}legendary defense{n}attorney."
-[译文] "祝你前程似锦。总有一天，{c900}你的名字说不定会比那位{n}传奇辩护律师还响亮。"
+[译文] "祝你前程似锦。总有一天，{n}{c900}你的名字说不定会比那位{n}传奇辩护律师还响亮。"
 
 [scene62.script.txt:81] <对话>
 [原文] "Yeah, won't that be the day.{n}{c099}(Speaking of which, the "legendary{n}defense attorney" is still"
@@ -18284,7 +18284,7 @@
 
 [scene65erlenmeyer.talk.txt:250] <对话>
 [原文] "Then we have very different{n}definitions of 'right.'{n}You're on your own, Apollo!{sfx\Hush.ogg}"
-[译文] "那么我们对"正确"的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
+[译文] "那么我们对“正确”的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
 
 [scene65erlenmeyer.talk.txt:259] <对话>
 [原文] "{sfx/evidence.wav}{c099}Strange Defense Request{n}thrown at head by Rhea."
@@ -18404,7 +18404,7 @@
 
 [scene66.examine.txt:42] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene66.examine.txt:47] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."
@@ -18428,7 +18428,7 @@
 
 [scene67.examine.txt:12] <对话>
 [原文] "When I was here the other day, Rhea{n}bragged about all the stuff she{n}could do on the computer..."
-[译文] "前几天我来这里的时候，安挞番吹嘘她能在电脑上做这做那……"
+[译文] "前几天我来这里的时候，{n}安挞番吹嘘她能在电脑上做这做那……"
 
 [scene67.examine.txt:13] <对话>
 [原文] "But it seemed kinda far-fetched."
@@ -18440,11 +18440,11 @@
 
 [scene67.examine.txt:15] <对话>
 [原文] "...Nah, she'd probably kill me if{n}she found out I looked through{n}her stuff like that."
-[译文] "……算了，她要是发现我翻她东西，可能会杀了我。"
+[译文] "……算了，她要是发现我翻她东西，{n}可能会杀了我。"
 
 [scene67.examine.txt:20] <对话>
 [原文] "Nathan Wits...{n}To me, he's only one victim."
-[译文] "安挞番宾飞……对我来说，他只是一个受害者。"
+[译文] "安挞番宾飞……对我来说，{n}他只是一个受害者。"
 
 [scene67.examine.txt:21] <对话>
 [原文] "To Rhea, he's the only{n}victim that mattered."
@@ -18460,7 +18460,7 @@
 
 [scene67.examine.txt:24] <对话>
 [原文] "That's my job, and I'll be able to{n}smooth things over with her if he{n}actually didn't do it."
-[译文] "这是我的工作。如果他没有犯罪，我就能和她化解矛盾。"
+[译文] "这是我的工作。如果他没有犯罪，{n}我就能和她化解矛盾。"
 
 [scene67.examine.txt:25] <对话>
 [原文] "I hope..."
@@ -18524,11 +18524,11 @@
 
 [scene68ema.examine.txt:14] <对话>
 [原文] "I mean, I know there's a bunch of{n}dead people and it's solemn and all,{n}but still..."
-[译文] "我是说，我知道这里埋着很多死人，很庄严，但……"
+[译文] "我是说，我知道这里埋着很多死人，{n}很庄严，但……"
 
 [scene68ema.examine.txt:15] <对话>
 [原文] "I bet if I take 10 steps back, out{n}of this place, the sky will{n}be blue and sunny."
-[译文] "我敢打赌，只要往回走10步离开这里，外面就是晴空万里。"
+[译文] "我敢打赌，只要往回走10步离开这里，{n}外面就是晴空万里。"
 
 [scene68ema.examine.txt:16] <对话>
 [原文] "...Nope."
@@ -18676,7 +18676,7 @@
 
 [scene68ema.present.txt:65] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 [scene68ema.present.txt:66] <对话>
 [原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.
@@ -18948,7 +18948,7 @@
 
 [scene69.examine.txt:28] <对话>
 [原文] "{c099}{sfx\evidence.wav}Chambers' Car added to Court{n}Record."
-[译文] "{c099}{sfx\evidence.wav}"述之的车"{n}已加入法庭档案。"
+[译文] "{c099}{sfx\evidence.wav}“述之的车”{n}已加入法庭档案。"
 
 [scene69.examine.txt:31] <对话>
 [原文] "I wonder why the car was parked{n}here, between the graves, in{n}the first place."
@@ -19104,7 +19104,7 @@
 
 [scene69.examine.txt:175] <对话>
 [原文] "Oh, this one has a poem..." #SILENT OR BEAUTIFUL MUSIC
-[译文] "哦，这上面有首诗..." #SILENT OR BEAUTIFUL MUSIC
+[译文] "哦，{n}这上面有首诗……" #SILENT OR BEAUTIFUL MUSIC
 
 [scene69.examine.txt:177] <对话>
 [原文] "{c090}Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"
@@ -19188,7 +19188,7 @@
 
 [scene70.examine.txt:14] <对话>
 [原文] "...{sfx/Key.ogg}This one's playing video games.{n}Axel... Through, was it?"
-[译文] "……{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
+[译文] "……{n}{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
 
 [scene70.examine.txt:20] <对话>
 [原文] "So, I wonder if it's a mannequin{n}again today..."
@@ -19232,7 +19232,7 @@
 
 [scene70ema.examine.txt:14] <对话>
 [原文] "...{sfx/Key.ogg}This one's playing video games.{n}Axel... Through, was it?"
-[译文] "……{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
+[译文] "……{n}{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
 
 [scene70ema.examine.txt:20] <对话>
 [原文] "So, I wonder if it's a mannequin{n}again today..."
@@ -19272,7 +19272,7 @@
 
 [scene70ema.present.txt:10] <对话>
 [原文] "You gotta get a lot of calls from{n}alarms... Why was this{n}one so important?"
-[译文] "你一定接到过很多报警电话……为什么这次特别重要？"
+[译文] "你一定接到过很多报警电话…{n}…为什么这次特别重要？"
 
 [scene70ema.present.txt:12] <对话>
 [原文] "Well, not many people have that{n}particular alarm installed,{n}it's pretty expensive..."
@@ -19616,7 +19616,7 @@
 
 [scene70ema.present.txt:211] <对话>
 [原文] "{c099}(...I was about to say 'neither do{n}you,' but then I decided that{n}might not be the best idea.)"
-[译文] "{c099}(...我本来想说"你也不是"，{n}但后来我觉得这可能不是个好主意。)"
+[译文] "{c099}(...我本来想说“你也不是”，{n}但后来我觉得这可能不是个好主意。)"
 
 [scene70ema.present.txt:213] <对话>
 [原文] "...But all right. An extra{n}set of eyes and hands{n}can't hurt. Let's go."
@@ -19644,7 +19644,7 @@
 
 [scene70ema.present.txt:229] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 [scene70ema.present.txt:230] <对话>
 [原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.
@@ -19660,7 +19660,7 @@
 
 [scene70ema.script.txt:8] <对话>
 [原文] "Hey, Apollo. Found anything{n}interesting to show me?"
-[译文] "嘿，法介。找到什么有意思的东西给我看了吗？"
+[译文] "嘿，法介。{n}找到什么有意思的东西给我看了吗？"
 
 ================================================================================
 # 文件：scene70ema.talk.txt（中英对照，共 25 条）
@@ -19788,7 +19788,7 @@
 
 [scene71.examine.txt:25] <对话>
 [原文] "It reads, 'Larry Butz High{n}School.' W-Wait, {s}{c900}Larry Butz{c}?"
-[译文] "上面写着"矢张政志高校"。等等，{s}{c900}{n}矢张政志{c}？"
+[译文] "上面写着“矢张政志高校”。等等，{s}{c900}{n}矢张政志{c}？"
 
 [scene71.examine.txt:26] <对话>
 [原文] "It couldn't be that guy Mr.{n}Wright warned me about, could{n}it? ...On this plaque it says,"
@@ -19796,7 +19796,7 @@
 
 [scene71.examine.txt:27] <对话>
 [原文] "'In Honor of Larry Butz,{n}founder of post-existentialist{n}anti-phenomenology..."
-[译文] ""谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。""
+[译文] "“谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。”"
 
 [scene71.examine.txt:28] <对话>
 [原文] "of {c900}hot chick dating{c}.'{n}Yeah, definitely him."
@@ -19824,7 +19824,7 @@
 
 [scene72.examine.txt:15] <对话>
 [原文] "I wonder what Charles Darwin{n}has to do with music. The police{n}weren't able to figure out"
-[译文] "查尔斯·达尔文跟音乐到底有什么关系？警方没能找到"
+[译文] "查尔斯·达尔文跟音乐到底有什么关系？{n}警方没能找到"
 
 [scene72.examine.txt:16] <对话>
 [原文] "a connection... Could it be{n}an esoteric, elaborate reference?"
@@ -19832,7 +19832,7 @@
 
 [scene72.examine.txt:17] <对话>
 [原文] "{c099}(...This is probably where{n}Rhea would say, 'Or something{n}the killer found cool.'"
-[译文] "{c099}(...这大概就是安挞番会说"或者凶手觉得酷"的地方吧。)"
+[译文] "{c099}(...这大概就是安挞番会说“{n}或者凶手觉得酷”的地方吧。)"
 
 [scene72.examine.txt:18] <对话>
 [原文] "{c099}I miss her...)"
@@ -19840,7 +19840,7 @@
 
 [scene72.examine.txt:23] <对话>
 [原文] "{c099}(With these pictures, the real{n}killer has begun to reveal{n}himself... I feel much better"
-[译文] "{c099}(有了这些照片，真凶已经开始浮出水面……我松了口气"
+[译文] "{c099}(有了这些照片，{n}真凶已经开始浮出水面……我松了口气"
 
 [scene72.examine.txt:24] <对话>
 [原文] "{c099}knowing Erlenmeyer is innocent!{n}I'll do whatever I can to{n}bring the truth to light!)"
@@ -19848,7 +19848,7 @@
 
 [scene72.examine.txt:29] <对话>
 [原文] "{c099}(These mice are really sick...{n}They're lethargic, and all yellow.)"
-[译文] "{c099}(这些小白鼠真的生病了……无精打采的，全身发黄。)"
+[译文] "{c099}(这些小白鼠真的生病了……无精打采的，{n}全身发黄。)"
 
 [scene72.examine.txt:34] <对话>
 [原文] "{c099}(It must have been hard to{n}arrange these pictures into{n}the shape of a bust with all"
@@ -20072,7 +20072,7 @@
 
 [scene72ema.present.txt:32] <对话>
 [原文] "so don't pester me with{n}something unless it's{n}relevant... {s}{emu}{sfx/Smack.ogg}scientifically!"
-[译文] "所以别拿无关的事情来烦我……{s}{emu}{sfx/Smack.ogg}要用科学的方式！"
+[译文] "所以别拿无关的事情来烦我…{n}…{s}{emu}{sfx/Smack.ogg}要用科学的方式！"
 
 ================================================================================
 # 文件：scene72ema.script.txt（中英对照，共 12 条）
@@ -20260,7 +20260,7 @@
 
 [scene73rhea.examine.txt:16] <对话>
 [原文] "I wonder what Charles Darwin{n}has to do with music. The police{n}weren't able to figure out"
-[译文] "查尔斯·达尔文跟音乐到底有什么关系？警方没能找到"
+[译文] "查尔斯·达尔文跟音乐到底有什么关系？{n}警方没能找到"
 
 [scene73rhea.examine.txt:17] <对话>
 [原文] "a connection... Could it be{n}an esoteric, elaborate reference?"
@@ -20276,7 +20276,7 @@
 
 [scene73rhea.examine.txt:29] <对话>
 [原文] "{c099}(With these pictures, the real{n}killer has begun to reveal{n}himself... I feel much better"
-[译文] "{c099}(有了这些照片，真凶已经开始浮出水面……我松了口气"
+[译文] "{c099}(有了这些照片，{n}真凶已经开始浮出水面……我松了口气"
 
 [scene73rhea.examine.txt:30] <对话>
 [原文] "{c099}knowing Erlenmeyer is innocent!{n}I'll do whatever I can to{n}bring the truth to light!)"
@@ -20512,7 +20512,7 @@
 
 [scene74rhea.present.txt:9] <对话>
 [原文] "...I can't believe all this time{n}I might have been angry at the{n}wrong person."
-[译文] "……我真不敢相信，这么久以来我可能一直恨错了人。"
+[译文] "……我真不敢相信，{n}这么久以来我可能一直恨错了人。"
 
 [scene74rhea.present.txt:10] <对话>
 [原文] "Nathan would be furious at me{n}if I was..."
@@ -20524,11 +20524,11 @@
 
 [scene74rhea.present.txt:13] <对话>
 [原文] "I hate to admit it, but the{n}case against Erlenmeyer{n}was pretty compelling..."
-[译文] "我很不想承认，但针对罪幸的案件确实很有说服力……"
+[译文] "我很不想承认，{n}但针对罪幸的案件确实很有说服力……"
 
 [scene74rhea.present.txt:14] <对话>
 [原文] "And you had just lost your{n}brother. It was natural to{n}want to blame someone."
-[译文] "我也不想承认，但针对罪幸的案子确实很有说服力……而且你刚失去弟弟，想找个人怪罪，这很正常。"
+[译文] "我也不想承认，{n}但针对罪幸的案子确实很有说服力……{n}而且你刚失去弟弟，{n}想找个人怪罪，这很正常。"
 
 [scene74rhea.present.txt:16] <对话>
 [原文] "R-Really?{n}{enormal}Thanks..."
@@ -20536,7 +20536,7 @@
 
 [scene74rhea.present.txt:21] <对话>
 [原文] "I always thought he was the only{n}one who could have done it.{n}He confessed, and knew about"
-[译文] "我始终认为，只有他可能干出这种事。他认了罪，而且知道"
+[译文] "我始终认为，只有他可能干出这种事。{n}他认了罪，而且知道"
 
 [scene74rhea.present.txt:22] <对话>
 [原文] "Nathan's tattoo..."
@@ -20544,7 +20544,7 @@
 
 [scene74rhea.present.txt:24] <对话>
 [原文] "Well, those photographs of him{n}pretty much confirm he's innocent."
-[译文] "好吧，那些照片基本上已经证明他是清白的了。"
+[译文] "好吧，{n}那些照片基本上已经证明他是清白的了。"
 
 [scene74rhea.present.txt:25] <对话>
 [原文] "He just had to have found out{n}that stuff some other way..."
@@ -20552,7 +20552,7 @@
 
 [scene74rhea.present.txt:32] <对话>
 [原文] "Rhea, was the fact that all of{n}the victims were unmarried{n}brought up in the trial?"
-[译文] "安挞番，受害者都是未婚的这个事实，在审判中提到过吗？"
+[译文] "安挞番，受害者都是未婚的这个事实，{n}在审判中提到过吗？"
 
 [scene74rhea.present.txt:34] <对话>
 [原文] "Yeah, but the police couldn't{n}figure out what it meant."
@@ -20568,7 +20568,7 @@
 
 [scene74rhea.present.txt:38] <对话>
 [原文] "Of course, Judge was married.{n}Well, he was a widower,{n}but still..."
-[译文] "当然，法官是已婚的。嗯，他是鳏夫，但……总之。"
+[译文] "当然，法官是已婚的。嗯，{n}他是鳏夫，但……总之。"
 
 [scene74rhea.present.txt:40] <对话>
 [原文] "Then there has to be some{n}{sfx/Key.ogg}{c900}other reason{c} the real serial{n}killer murdered him."
@@ -20724,7 +20724,7 @@
 
 [scene74rhea.talk.txt:85] <对话>
 [原文] "opportunity to murder Judge than{n}just for "justice." And he had{n}that large bust in his office..."
-[译文] "更合理来谋杀法官，而不是为了"正义"。{n}而且他办公室里有{n}那个大型半身像..."
+[译文] "更合理来谋杀法官，而不是为了“正义”。{n}而且他办公室里有{n}那个大型半身像..."
 
 [scene74rhea.talk.txt:86] <对话>
 [原文] "Of course, he was under police{n}surveillance the moment of the{n}crime."
@@ -20840,7 +20840,7 @@
 
 [scene75.examine.txt:18] <对话>
 [原文] "{c099}a reasonably skilled driver. He{n}had to turn a bit while reversing,{n}since the body wasn't in line with"
-[译文] "{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+[译文] "{c099}相当熟练的司机。{n}倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
 
 [scene75.examine.txt:19] <对话>
 [原文] "{c099}the car... Why didn't he just move{n}the body? I guess he was in a{n}hurry from the alarm...)"
@@ -20848,7 +20848,7 @@
 
 [scene75.examine.txt:24] <对话>
 [原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
-[译文] ""这里躺着达斯汀·德温，{n}因为没有足够的空间坐着。""
+[译文] "“这里躺着达斯汀·德温，{n}因为没有足够的空间坐着。”"
 
 [scene75.examine.txt:26] <对话>
 [原文] "...Well it's true."
@@ -20860,7 +20860,7 @@
 
 [scene75.examine.txt:32] <对话>
 [原文] "'Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"
-[译文] ""解放你的身体和灵魂，{n}展开你强大的翅膀，{n}爬上最高的山峰，"
+[译文] "“解放你的身体和灵魂，{n}展开你强大的翅膀，{n}爬上最高的山峰，"
 
 [scene75.examine.txt:33] <对话>
 [原文] "Kick your feet up in the air.{n}You may now live forever,{n}Or return to this earth,"
@@ -20868,7 +20868,7 @@
 
 [scene75.examine.txt:34] <对话>
 [原文] "Unless you feel good{n}where you are!'"
-[译文] "除非你觉得{n}现在的地方很舒服！""
+[译文] "除非你觉得{n}现在的地方很舒服！“"
 
 [scene75.examine.txt:35] <对话>
 [原文] "...I was expecting something{n}stupid or funny."
@@ -20880,7 +20880,7 @@
 
 [scene75.examine.txt:42] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] "“苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75.examine.txt:43] <对话>
 [原文] "of a better life.'"
@@ -20896,11 +20896,11 @@
 
 [scene75.examine.txt:51] <对话>
 [原文] "{c099}(Let's see what pun is on this{n}grave... 'Here lies...{n}{sfx/Key.ogg}{c900}Arthur Chambers{c}.'"
-[译文] "{c099}（让我看看这个墓碑的双关语……'此处长眠……{n}{sfx/Key.ogg}{c900}述之卓佳{c}.'"
+[译文] "{c099}（让我看看这个墓碑的双关语…{n}…'此处长眠……{n}{sfx/Key.ogg}{c900}述之卓佳{c}.'"
 
 [scene75.examine.txt:52] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
-[译文] "{c099}{s}啊啊啊！！这一定是法官{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+[译文] "{c099}{s}啊啊啊！！这一定是法官{n}来墓园的原因！...这会是他在{n}审判后提到的“紧急事务”吗"
 
 [scene75.examine.txt:53] <对话>
 [原文] "{c099}mentioned after the trial? And if{n}it was, why did he come in the{n}middle of the night?"
@@ -20940,7 +20940,7 @@
 
 [scene75poole.examine.txt:18] <对话>
 [原文] "{c099}a reasonably skilled driver. He{n}had to turn a bit while reversing,{n}since the body wasn't in line with"
-[译文] "{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+[译文] "{c099}相当熟练的司机。{n}倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
 
 [scene75poole.examine.txt:19] <对话>
 [原文] "{c099}the car... Why didn't he just move{n}the body? I guess he was in a{n}hurry from the alarm...)"
@@ -20980,7 +20980,7 @@
 
 [scene75poole.examine.txt:45] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] "“苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75poole.examine.txt:46] <对话>
 [原文] "of a better life.'"
@@ -21000,7 +21000,7 @@
 
 [scene75poole.examine.txt:55] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
-[译文] "{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+[译文] "{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的“紧急事务”吗"
 
 [scene75poole.examine.txt:56] <对话>
 [原文] "{c099}mentioned after the trial? And if{n}it was, why did he come in the{n}middle of the night?"
@@ -21408,7 +21408,7 @@
 
 [scene76.examine.txt:58] <对话>
 [原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
-[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+[译文] "每天早上，{n}他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
 
 [scene76.examine.txt:59] <对话>
 [原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"
@@ -21452,7 +21452,7 @@
 
 [scene76.examine.txt:89] <对话>
 [原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
-[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+[译文] "每天早上，{n}他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
 
 [scene76.examine.txt:90] <对话>
 [原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"
@@ -21948,7 +21948,7 @@
 
 [scene77ema.present.txt:12] <对话>
 [原文] "You gotta get a lot of calls from{n}alarms... Why was this{n}one so important?"
-[译文] "你一定接到过很多报警电话……为什么这次特别重要？"
+[译文] "你一定接到过很多报警电话…{n}…为什么这次特别重要？"
 
 [scene77ema.present.txt:14] <对话>
 [原文] "Well, not many people have that{n}particular alarm installed,{n}it's pretty expensive..."
@@ -22092,7 +22092,7 @@
 
 [scene77ema.present.txt:74] <对话>
 [原文] "{esmirks}They could have been dropped long before the murder."
-[译文] "{esmirks}它们也可能是早在命案发生之前就掉在那里的。"
+[译文] "{esmirks}它们也可能是早在命案发生之前就掉在那里的{n}。"
 
 [scene77ema.present.txt:76] <对话>
 [原文] "{c099}(...No, that doesn't work! They were in the middle of the layer of snow,)"
@@ -22180,7 +22180,7 @@
 
 [scene77ema.present.txt:114] <对话>
 [原文] "This looks pretty bad for{n}Erlenmeyer... but there still isn't any{n}evidence proving he wasn't framed.)"
-[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
+[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的{n}。"
 
 [scene77ema.present.txt:120] <对话>
 [原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
@@ -22196,7 +22196,7 @@
 
 [scene77ema.present.txt:125] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 [scene77ema.present.txt:126] <对话>
 [原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.
@@ -22284,7 +22284,7 @@
 
 [scene78erlenmeyer.present.txt:36] <对话>
 [原文] "{c099}with the hair...)"
-[译文] "{c099}（可、可这照片上的人是你自己啊！……当然，{n}看发型确实有点像……）"
+[译文] "{c099}（可、可这照片上的人是你自己啊！{n}……当然，{n}看发型确实有点像……）"
 
 [scene78erlenmeyer.present.txt:39] <对话>
 [原文] "It must be cold...{n}without clothes."
@@ -24756,7 +24756,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:152] <对话>
 [原文] "{defense}{ethinking-nobrac}Why did you say you were{n}"probably" asleep?"
-[译文] "{ethinking-nobrac}你为什么说你"大概"在睡觉？"
+[译文] "{ethinking-nobrac}你为什么说你“大概”在睡觉？"
 
 [scene89erlenmeyertestimony1.script.txt:155] <对话>
 [原文] "{prosecutor}Because he {sfx/Ding.ogg}{f}can't prove he was."
@@ -24816,7 +24816,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:204] <对话>
 [原文] "{esad-witness}"{f}You're under {s 5 5}{f}arrest for{n}the murder of Judge Chambers.""
-[译文] "{esad-witness}"{f}你因涉嫌谋杀{n}述之审判长被捕了。"
+[译文] "{esad-witness}“{f}你因涉嫌谋杀{n}述之审判长被捕了。"
 
 [scene89erlenmeyertestimony1.script.txt:205] <对话>
 [原文] "I was handcuffed before I woke up...{p40}{n}I didn't know what was going on..."
@@ -29836,7 +29836,7 @@
 
 [scene94.script.txt:50] <对话>
 [原文] "And {sfx/Dunnn.ogg}{f}{s 10 10}why was Erlenmeyer found{n}in Chambers' blood with his{n}fingerprints on the steering wheel?"
-[译文] "反倒是述之审判长丢了性命？还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
+[译文] "反倒是述之审判长丢了性命？{n}还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
 
 [scene94.script.txt:53] <对话>
 [原文] "{defense}{enormal-nobrac}{p50}...{sfx /Key.ogg}{f}Why indeed?"
@@ -29976,7 +29976,7 @@
 
 [scene94.script.txt:121] <对话>
 [原文] "{prosecutor}{sfx /Ding.ogg}{f}How can you know that? Although we{n}know the Mysterious Bust Killer{n}killed at least 12 victims"
-[译文] "{sfx /Ding.ogg}{f}你怎么能确定？案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
+[译文] "{sfx /Ding.ogg}{f}你怎么能确定？{n}案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
 
 [scene94.script.txt:122] <对话>
 [原文] "he still could've killed many more{n}people with a different method!{n}You {s 5 5}can't prove the contrary!"
@@ -30412,7 +30412,7 @@
 
 [scene96.script.txt:69] <对话>
 [原文] "{c099}(Plus, I have {f}no proof that Judge attacked Erlenmeyer...)"
-[译文] "{c099}（而且，我{f}根本没有证据证明述之攻击了罪幸绍平……）"
+[译文] "{c099}（而且，{n}我{f}根本没有证据证明述之攻击了罪幸绍平…{n}…）"
 
 [scene96.script.txt:70] <对话>
 [原文] "{c099}(There wasn't a weapon or anything.)"
@@ -30892,15 +30892,15 @@
 
 [scene100rheatestimony1.script.txt:18] <对话>
 [原文] "And on that night the defendant{n}tried to kill you, and then you{n}saw him murder the victim?"
-[译文] "案发当晚，被告企图对你行凶，{n}随后你便目击到了他杀害被害人的场面，对吗？"
+[译文] "案发当晚，被告企图对你行凶，{n}随后你便目击到了他杀害被害人的场面，{n}对吗？"
 
 [scene100rheatestimony1.script.txt:20] <对话>
 [原文] "Y-{p15}{s 5 5}Yeah...{p30} I-{p15}{s 5 5}It's hard to think{n}about, but... {p30}{emad}but I {f}have to do{n}what's right!"
-[译文] "是——{p15}{s 5 5}是的……{p30} 我——{p15}{s 5 5}回想起来真的很痛苦，{n}但是……{p30}{emad}但是我{f}必须站出来主持公道！"
+[译文] "是——{p15}{s 5 5}是的……{p30}{n}我——{p15}{s 5 5}回想起来真的很痛苦，{n}但是……{p30}{emad}但是我{f}必须站出来主持公道！"
 
 [scene100rheatestimony1.script.txt:22] <对话>
 [原文] "How brave you are!{p20} Please don't{n}push her too hard, Mr. Justice."
-[译文] "真是太勇敢了！{p20} 质证时可千万别给她施加太大压力啊，{n}王泥喜君。"
+[译文] "真是太勇敢了！{n}{p20} 质证时可千万别给她施加太大压力啊，{n}王泥喜君。"
 
 [scene100rheatestimony1.script.txt:24] <对话>
 [原文] "O-{p15}Okay, Your Honor.{p30}{n}{esweats-nobrac}{c089}(He's eating out of{n}the palm of her hand!)"
@@ -30976,7 +30976,7 @@
 
 [scene100rheatestimony1.script.txt:63] <对话>
 [原文] "{c089}(Pity Rhea, since I'm going{n}to {s 8 8}expose her for what she{n}really is!)"
-[译文] "{c089}（该被可怜的是安挞番才对，因为我马上就要{s 8 8}撕下她的{n}真面目了！）"
+[译文] "{c089}（该被可怜的是安挞番才对，{n}因为我马上就要{s 8 8}撕下她的{n}真面目了！）"
 
 [scene100rheatestimony1.script.txt:65] <对话>
 [原文] "Her testimony seems fairly{n}solid, yet you seem strangely{n}confident...{p30} for once."
@@ -31264,7 +31264,7 @@
 
 [scene100rheatestimony1.script.txt:322] <对话>
 [原文] "Besides, I believe what Ms. Wits{n}actually witnessed is a bit more{n}important than how she thinks"
-[译文] "此外，我认为比起他是如何去墓地的，安挞番女士实际{n}目睹的事情更为关键。"
+[译文] "此外，我认为比起他是如何去墓地的，{n}安挞番女士实际{n}目睹的事情更为关键。"
 
 [scene100rheatestimony1.script.txt:323] <对话>
 [原文] "she got to the cemetery."
@@ -31480,7 +31480,7 @@
 
 [scene100rheatestimony1.script.txt:472] <对话>
 [原文] "{c089}(Poole has not been her usual self{n}since I accused Rhea.{p20} Could she{n}be...{p30} {f}doubting her case?)"
-[译文] "{c089}（自从我指控安挞番以来，{n}直秤就有些反常。{n}{p20}难道她……{p30} {f}也开始怀疑起自己的案子了吗？）"
+[译文] "{c089}（自从我指控安挞番以来，{n}直秤就有些反常。{n}{p20}难道她……{p30} {f}也开始怀疑起自己的案子了吗？{n}）"
 
 [scene100rheatestimony1.script.txt:473] <对话>
 [原文] "{c089}(Strings on the other hand seems{n}oblivious to how suspicious Rhea{n}is, and always questions my logic...)"
@@ -31580,7 +31580,7 @@
 
 [scene100rheatestimony1.script.txt:545] <对话>
 [原文] "that? He looked terrified...{p30}{n}Most sane people probably wouldn't{n}think like that."
-[译文] "他看起来吓坏了……{p30}{n}换作大多数正常人，那种情况下根本不可能想那么多。"
+[译文] "他看起来吓坏了……{p30}{n}换作大多数正常人，{n}那种情况下根本不可能想那么多。"
 
 [scene100rheatestimony1.script.txt:547] <对话>
 [原文] "I suppose, but still: one more{n}testimony {s 8 8}{f}wouldn't change anything{n}for Erlenmeyer, as he'd still be a"
@@ -31676,7 +31676,7 @@
 
 [scene100rheatestimony1.script.txt:594] <对话>
 [原文] "{c089}(Hm...{p30} What do I think about{n}Rhea's theory, {f}'Erlenmeyer{n}was wearing gloves?')"
-[译文] "{c089}（唔……{p30} 安挞番提出的{n}‘罪幸绍平当时戴着手套’这一说法，到底怎么样？）"
+[译文] "{c089}（唔……{p30} 安挞番提出的{n}‘罪幸绍平当时戴着手套’这一说法，{n}到底怎么样？）"
 
 [scene100rheatestimony1.script.txt:598] <选项·无result同步原标签>
 [原文] li It's fine
@@ -31732,7 +31732,7 @@
 
 [scene100rheatestimony1.script.txt:643] <对话>
 [原文] "to put them on when driving the{n}car. {p15}...{s}O-{p15}{sfx/Ding.ogg}{f}{s 5 5}Oh!{p15} I had forgotten!{n}{p15}I didn't see him take them off,"
-[译文] "在开车时重新戴上而已。{p15}……{s}哎——{p15}{sfx/Ding.ogg}{f}{s 5 5}呀！{p15} 我差点忘了！{n}{p15}虽然我没看到他摘下来，"
+[译文] "在开车时重新戴上而已。{n}{p15}……{s}哎——{p15}{sfx/Ding.ogg}{f}{s 5 5}呀！{p15} 我差点忘了！{n}{p15}虽然我没看到他摘下来，"
 
 [scene100rheatestimony1.script.txt:644] <对话>
 [原文] "but I saw him place {sfx/Key.ogg}{f}gloves in his{n}pocket before he took the keys.{p20}{n}{delay1}Yeah... {esmiling2}{delay2}No doubt about it."
@@ -31816,7 +31816,7 @@
 
 [scene100rheatestimony1.script.txt:721] <对话>
 [原文] "Erlenmeyer would wake up and{n}{sfx/Slash.ogg}{f}{s 10 10}kill me! And so..."
-[译文] "我太害怕罪幸绍平会醒过来{sfx/Slash.ogg}{f}{s 10 10}杀了我灭口！所以……"
+[译文] "我太害怕罪幸绍平会醒过来{sfx/Slash.ogg}{f}{s 10 10}杀了我灭口！{n}所以……"
 
 [scene100rheatestimony1.script.txt:730] <对话>
 [原文] "R-{sfx/Ding.ogg}{f}{s 5 5}Really?"
@@ -31836,7 +31836,7 @@
 
 [scene100rheatestimony1.script.txt:738] <对话>
 [原文] "{s 10 10}Settle down, you two.{p20} You can{n}squabble once this trial is over.{n}...{p30}{sfx/Ding.ogg}{f}If it's ever over..."
-[译文] "{s 10 10}肃静，你们两个。{p20} 打情骂俏留到审判结束之后{n}再说。{n}……{p30}{sfx/Ding.ogg}{f}如果这案子还能审得完的话……"
+[译文] "{s 10 10}肃静，你们两个。{n}{p20} 打情骂俏留到审判结束之后{n}再说。{n}……{p30}{sfx/Ding.ogg}{f}如果这案子还能审得完的话……"
 
 [scene100rheatestimony1.script.txt:748] <对话>
 [原文] "{c089}(I now know what Rhea really{n}did...{p30} But {f}{s 5 5}why? {esweats-nobrac}{f}{s 5 5}How could I have{n}been so deceived?)"
@@ -32396,7 +32396,7 @@
 
 [scene101rheatestimony2.script.txt:434] <对话>
 [原文] "was {f}{s 8 8}gone by the time you joined{n}me!{p30} Given the fact that it was{n}so dark, and the color of"
-[译文] "在你加入我的时候已经{f}{s 8 8}不见了！{p30}{n}考虑到当时天那么黑，而且那辆车的颜色是白色的"
+[译文] "在你加入我的时候已经{f}{s 8 8}不见了！{p30}{n}考虑到当时天那么黑，{n}而且那辆车的颜色是白色的"
 
 [scene101rheatestimony2.script.txt:435] <对话>
 [原文] "Chambers' car, you had to be {f}very{n}close to the car or {f}inside it to{n}see that the mirror was broken."
@@ -32436,7 +32436,7 @@
 
 [scene101rheatestimony2.script.txt:462] <对话>
 [原文] "I knew about the rear-view mirror{n}from driving the car then.{p30} I saw{n}Erlenmeyer looking back through"
-[译文] "我就是那时候开车，才直到后视镜的事。{p30} 我看到{n}罪幸透过"
+[译文] "我就是那时候开车，{n}才直到后视镜的事。{p30} 我看到{n}罪幸透过"
 
 [scene101rheatestimony2.script.txt:463] <对话>
 [原文] "the window, and inferred that{n}was the reason."
@@ -32700,7 +32700,7 @@
 
 [scene102.script.txt:38] <对话>
 [原文] "{sfx/Key.ogg}{f}What, surprised by the confession,{n}Polly?{p30} We both know reporting it{n}{f}won't go over in court."
-[译文] "{sfx/Key.ogg}{f}怎么，被我的自白吓到了吗，{n}法介？{p30} 我们心里都清楚，就算你把这话说出去，{n}{f}在法庭上也根本没用。"
+[译文] "{sfx/Key.ogg}{f}怎么，被我的自白吓到了吗，{n}法介？{p30} 我们心里都清楚，{n}就算你把这话说出去，{n}{f}在法庭上也根本没用。"
 
 [scene102.script.txt:39] <对话>
 [原文] "And even if it would...{p30} Strings is{n}{f}eating out of the palm of my hand,{n}and there's no way Poole will go"
@@ -34084,7 +34084,7 @@
 
 [scene108.script.txt:18] <对话>
 [原文] "Testifying against Erlenmeyer,{n}befriending Judge...{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12} you did it for{n}your own benefit!"
-[译文] "指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，全都是为了{n}你自己！"
+[译文] "指证罪幸，{n}跟审判长套近乎……{p30}{epointing-nobrac}{sfx /Shing.ogg}{f}{s 12 12}你做的这一切，{n}全都是为了{n}你自己！"
 
 [scene108.script.txt:19] <对话>
 [原文] "{enormal-nobrac}Of course, this is also{n}the reason you became{n}{sfx/Key.ogg}{f}my assistant."
@@ -34460,7 +34460,7 @@
 
 [scene111.script.txt:40] <对话>
 [原文] "...{p40}{f}like the one that killed Charles."
-[译文] "……{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
+[译文] "……{n}{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
 
 [scene111.script.txt:41] <对话>
 [原文] "After that he comes upon Rhea{n}{s 10 10}burying a victim,"
@@ -36412,7 +36412,7 @@
 
 [scene118.script.txt:61] <对话>
 [原文] "I suppose I can give you a loan{n}if you need...{p30} but I can't guarantee{n}the {s 5 5}interest will be that good."
-[译文] "你要是需要的话，我可以借你钱……{p30}不过我可不敢保证{n}利息{s 5 5}有多优惠哦。"
+[译文] "你要是需要的话，{n}我可以借你钱……{p30}不过我可不敢保证{n}利息{s 5 5}有多优惠哦。"
 
 [scene118.script.txt:63] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?"

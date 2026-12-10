@@ -4,7 +4,7 @@
 
 [scene67.examine.txt:12] <对话>
 [原文] "When I was here the other day, Rhea{n}bragged about all the stuff she{n}could do on the computer..."
-[译文] "前几天我来这里的时候，安挞番吹嘘她能在电脑上做这做那……"
+[译文] "前几天我来这里的时候，{n}安挞番吹嘘她能在电脑上做这做那……"
 
 [scene67.examine.txt:13] <对话>
 [原文] "But it seemed kinda far-fetched."
@@ -16,11 +16,11 @@
 
 [scene67.examine.txt:15] <对话>
 [原文] "...Nah, she'd probably kill me if{n}she found out I looked through{n}her stuff like that."
-[译文] "……算了，她要是发现我翻她东西，可能会杀了我。"
+[译文] "……算了，她要是发现我翻她东西，{n}可能会杀了我。"
 
 [scene67.examine.txt:20] <对话>
 [原文] "Nathan Wits...{n}To me, he's only one victim."
-[译文] "安挞番宾飞……对我来说，他只是一个受害者。"
+[译文] "安挞番宾飞……对我来说，{n}他只是一个受害者。"
 
 [scene67.examine.txt:21] <对话>
 [原文] "To Rhea, he's the only{n}victim that mattered."
@@ -36,7 +36,7 @@
 
 [scene67.examine.txt:24] <对话>
 [原文] "That's my job, and I'll be able to{n}smooth things over with her if he{n}actually didn't do it."
-[译文] "这是我的工作。如果他没有犯罪，我就能和她化解矛盾。"
+[译文] "这是我的工作。如果他没有犯罪，{n}我就能和她化解矛盾。"
 
 [scene67.examine.txt:25] <对话>
 [原文] "I hope..."

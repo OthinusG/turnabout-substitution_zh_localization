@@ -96,7 +96,7 @@
 
 [scene14.script.txt:47] <对话>
 [原文] "That's when Ossie "I'm An Ostrich"{n}Rich's going to escape, see."
-[译文] "到那时候珍士 里奇就会说{n}"我是一只鸵鸟"然后要翻窗飞走了，{n}等着吧"
+[译文] "到那时候珍士 里奇就会说{n}“我是一只鸵鸟”然后要翻窗飞走了，{n}等着吧"
 
 [scene14.script.txt:49] <对话>
 [原文] "I keep telling him ostriches{n}can't fly, but he won't {sfx/Smack.ogg}listen!"

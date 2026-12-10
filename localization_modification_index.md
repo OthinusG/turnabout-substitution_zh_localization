@@ -6,23 +6,23 @@
 
 | 批次 | 范围 | 条数 | 状态 | 告警 | 校验 | commit | 日期 |
 | --- | --- | ---: | :---: | --- | --- | --- | --- |
-| B01 | 系统文本与开场 | 655 | pending | — | — | — | — |
-| B02 | scene3judge.talk–scene12judge.talk | 621 | pending | — | — | — | — |
-| B03 | scene13.examine–scene23.script | 559 | pending | — | — | — | — |
-| B04 | scene24ematestimony1.script–scene33.script | 659 | pending | — | — | — | — |
-| B05 | scene34fishertestimony1.script–scene44.script | 688 | pending | — | — | — | — |
-| B06 | scene45.script–scene56Strings.move | 621 | pending | — | — | — | — |
-| B07 | scene56Strings.present–scene60.talk | 635 | pending | — | — | — | — |
-| B08 | scene60a.script–scene70.move | 697 | pending | — | — | — | — |
-| B09 | scene70ema.examine–scene77ema.move | 674 | pending | — | — | — | — |
-| B10 | scene77ema.present–scene86-presentevidence.script | 614 | pending | — | — | — | — |
-| B11 | scene86-witnesscall.script–scene89erlenmeyertestimony3.script | 622 | pending | — | — | — | — |
-| B12 | scene89erlenmeyertestimony4.script–scene89erlenmeyertestimony7.script | 580 | pending | — | — | — | — |
-| B13 | scene89erlenmeyertestimony9.script–scene98.script | 660 | pending | — | — | — | — |
-| B14 | scene99.script–scene103.script | 676 | pending | — | — | — | — |
-| B15 | scene104.script–scene116.script | 606 | pending | — | — | — | — |
-| B16 | scene117.script–specialendgameover | 165 | pending | — | — | — | — |
-| U01 | PSP 程序界面文本 | 168 | pending | — | — | — | — |
+| B01 | 系统文本与开场 | 655 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B02 | scene3judge.talk–scene12judge.talk | 621 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B03 | scene13.examine–scene23.script | 559 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B04 | scene24ematestimony1.script–scene33.script | 659 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B05 | scene34fishertestimony1.script–scene44.script | 688 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B06 | scene45.script–scene56Strings.move | 621 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B07 | scene56Strings.present–scene60.talk | 635 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B08 | scene60a.script–scene70.move | 697 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B09 | scene70ema.examine–scene77ema.move | 674 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B10 | scene77ema.present–scene86-presentevidence.script | 614 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B11 | scene86-witnesscall.script–scene89erlenmeyertestimony3.script | 622 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B12 | scene89erlenmeyertestimony4.script–scene89erlenmeyertestimony7.script | 580 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B13 | scene89erlenmeyertestimony9.script–scene98.script | 660 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B14 | scene99.script–scene103.script | 676 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B15 | scene104.script–scene116.script | 606 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| B16 | scene117.script–specialendgameover | 165 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
+| U01 | PSP 程序界面文本 | 168 | accepted | 0 | 0 error | HEAD | 2026-12-10 |
 | T01 | 全库人名统一（含 04 界面） | 186 | accepted | 117（95 超宽 + 22 既有半角引号） | 0 error | 257a326 | 2026-12-10 |
 
 验收时填写：实际修改条数、剩余告警数、`validate_corpus.py` 结果、commit 哈希、日期。

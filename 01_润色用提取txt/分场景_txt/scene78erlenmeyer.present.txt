@@ -32,7 +32,7 @@
 
 [scene78erlenmeyer.present.txt:36] <对话>
 [原文] "{c099}with the hair...)"
-[译文] "{c099}（可、可这照片上的人是你自己啊！……当然，{n}看发型确实有点像……）"
+[译文] "{c099}（可、可这照片上的人是你自己啊！{n}……当然，{n}看发型确实有点像……）"
 
 [scene78erlenmeyer.present.txt:39] <对话>
 [原文] "It must be cold...{n}without clothes."

@@ -48,7 +48,7 @@
 
 [scene102.script.txt:38] <对话>
 [原文] "{sfx/Key.ogg}{f}What, surprised by the confession,{n}Polly?{p30} We both know reporting it{n}{f}won't go over in court."
-[译文] "{sfx/Key.ogg}{f}怎么，被我的自白吓到了吗，{n}法介？{p30} 我们心里都清楚，就算你把这话说出去，{n}{f}在法庭上也根本没用。"
+[译文] "{sfx/Key.ogg}{f}怎么，被我的自白吓到了吗，{n}法介？{p30} 我们心里都清楚，{n}就算你把这话说出去，{n}{f}在法庭上也根本没用。"
 
 [scene102.script.txt:39] <对话>
 [原文] "And even if it would...{p30} Strings is{n}{f}eating out of the palm of my hand,{n}and there's no way Poole will go"

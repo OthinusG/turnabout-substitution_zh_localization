@@ -188,7 +188,7 @@
 
 [credits.script.txt:106] <对话>
 [原文] "{sound}{enormal-outofcourt}It's fine, really. {p30}...I expect great{n}things from you...{p30} so {eserious-outofcourt}don't{n}{f}{s 5 5}disappoint me, Lady Justice!{p60}{next}"
-[译文] "{sound}{enormal-outofcourt}真的没关系。{p30}……我对你可是寄予厚望的……{p30} {n}所以{eserious-outofcourt}别{f}{s 5 5}让我失望，正义小弟！{p60}{next}"
+[译文] "{sound}{enormal-outofcourt}真的没关系。{n}{p30}……我对你可是寄予厚望的……{p30} {n}所以{eserious-outofcourt}别{f}{s 5 5}让我失望，正义小弟！{p60}{next}"
 
 [credits.script.txt:114] <对话>
 [原文] "{sound}{c099}{center}Arvron aka{n}Technology Sometimes Sucks{p60}{next}"

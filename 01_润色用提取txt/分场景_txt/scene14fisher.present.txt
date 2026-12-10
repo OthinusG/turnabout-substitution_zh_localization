@@ -12,7 +12,7 @@
 
 [scene14fisher.present.txt:13] <对话>
 [原文] "See, yesterday Kerr "Were-Rabbit"{n}Rabbitt offered me fifty bucks."
-[译文] "你看，昨天同事想溜出去偷懒，塞了我五十块钱封口费。"
+[译文] "你看，昨天同事想溜出去偷懒，{n}塞了我五十块钱封口费。"
 
 [scene14fisher.present.txt:14] <对话>
 [原文] "Well, believe it or{n}not, I {sfx/Smack.ogg}strongly hesitated{n}before I accepted!"

@@ -4,7 +4,7 @@
 
 [scene74rhea.present.txt:9] <对话>
 [原文] "...I can't believe all this time{n}I might have been angry at the{n}wrong person."
-[译文] "……我真不敢相信，这么久以来我可能一直恨错了人。"
+[译文] "……我真不敢相信，{n}这么久以来我可能一直恨错了人。"
 
 [scene74rhea.present.txt:10] <对话>
 [原文] "Nathan would be furious at me{n}if I was..."
@@ -16,11 +16,11 @@
 
 [scene74rhea.present.txt:13] <对话>
 [原文] "I hate to admit it, but the{n}case against Erlenmeyer{n}was pretty compelling..."
-[译文] "我很不想承认，但针对罪幸的案件确实很有说服力……"
+[译文] "我很不想承认，{n}但针对罪幸的案件确实很有说服力……"
 
 [scene74rhea.present.txt:14] <对话>
 [原文] "And you had just lost your{n}brother. It was natural to{n}want to blame someone."
-[译文] "我也不想承认，但针对罪幸的案子确实很有说服力……而且你刚失去弟弟，想找个人怪罪，这很正常。"
+[译文] "我也不想承认，{n}但针对罪幸的案子确实很有说服力……{n}而且你刚失去弟弟，{n}想找个人怪罪，这很正常。"
 
 [scene74rhea.present.txt:16] <对话>
 [原文] "R-Really?{n}{enormal}Thanks..."
@@ -28,7 +28,7 @@
 
 [scene74rhea.present.txt:21] <对话>
 [原文] "I always thought he was the only{n}one who could have done it.{n}He confessed, and knew about"
-[译文] "我始终认为，只有他可能干出这种事。他认了罪，而且知道"
+[译文] "我始终认为，只有他可能干出这种事。{n}他认了罪，而且知道"
 
 [scene74rhea.present.txt:22] <对话>
 [原文] "Nathan's tattoo..."
@@ -36,7 +36,7 @@
 
 [scene74rhea.present.txt:24] <对话>
 [原文] "Well, those photographs of him{n}pretty much confirm he's innocent."
-[译文] "好吧，那些照片基本上已经证明他是清白的了。"
+[译文] "好吧，{n}那些照片基本上已经证明他是清白的了。"
 
 [scene74rhea.present.txt:25] <对话>
 [原文] "He just had to have found out{n}that stuff some other way..."
@@ -44,7 +44,7 @@
 
 [scene74rhea.present.txt:32] <对话>
 [原文] "Rhea, was the fact that all of{n}the victims were unmarried{n}brought up in the trial?"
-[译文] "安挞番，受害者都是未婚的这个事实，在审判中提到过吗？"
+[译文] "安挞番，受害者都是未婚的这个事实，{n}在审判中提到过吗？"
 
 [scene74rhea.present.txt:34] <对话>
 [原文] "Yeah, but the police couldn't{n}figure out what it meant."
@@ -60,7 +60,7 @@
 
 [scene74rhea.present.txt:38] <对话>
 [原文] "Of course, Judge was married.{n}Well, he was a widower,{n}but still..."
-[译文] "当然，法官是已婚的。嗯，他是鳏夫，但……总之。"
+[译文] "当然，法官是已婚的。嗯，{n}他是鳏夫，但……总之。"
 
 [scene74rhea.present.txt:40] <对话>
 [原文] "Then there has to be some{n}{sfx/Key.ogg}{c900}other reason{c} the real serial{n}killer murdered him."

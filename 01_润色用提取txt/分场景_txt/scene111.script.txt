@@ -56,7 +56,7 @@
 
 [scene111.script.txt:40] <对话>
 [原文] "...{p40}{f}like the one that killed Charles."
-[译文] "……{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
+[译文] "……{n}{p40}{f}就跟当年撞死查尔斯的那场事故一模一样。"
 
 [scene111.script.txt:41] <对话>
 [原文] "After that he comes upon Rhea{n}{s 10 10}burying a victim,"

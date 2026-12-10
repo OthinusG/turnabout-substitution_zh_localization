@@ -108,7 +108,7 @@
 
 [scene118.script.txt:61] <对话>
 [原文] "I suppose I can give you a loan{n}if you need...{p30} but I can't guarantee{n}the {s 5 5}interest will be that good."
-[译文] "你要是需要的话，我可以借你钱……{p30}不过我可不敢保证{n}利息{s 5 5}有多优惠哦。"
+[译文] "你要是需要的话，{n}我可以借你钱……{p30}不过我可不敢保证{n}利息{s 5 5}有多优惠哦。"
 
 [scene118.script.txt:63] <对话>
 [原文] "{sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?{p15} {sfx/Ding.ogg}{f}{s 5 5}Huh?"

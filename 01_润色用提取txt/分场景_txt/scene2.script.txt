@@ -80,7 +80,7 @@
 
 [scene2.script.txt:38] <对话>
 [原文] "{c099}(Merry Christmas Apollo! I couldn't{n}buy you a new shirt, but I found you{n}a mother instead!){next}"
-[译文] "{c099}("圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈"){p120}{next}"
+[译文] "{c099}(“圣诞快乐，王泥喜！我没钱{n}给你买新衬衫，不过我给你{n}找了个妈”){p120}{next}"
 
 [scene2.script.txt:39] <对话>
 [原文] "{c099}(Oh, and by the way, this is your{n}sister. Happy?,end quote.){p120}{next}"

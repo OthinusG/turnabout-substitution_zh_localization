@@ -12,7 +12,7 @@
 
 [scene75.examine.txt:18] <对话>
 [原文] "{c099}a reasonably skilled driver. He{n}had to turn a bit while reversing,{n}since the body wasn't in line with"
-[译文] "{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+[译文] "{c099}相当熟练的司机。{n}倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
 
 [scene75.examine.txt:19] <对话>
 [原文] "{c099}the car... Why didn't he just move{n}the body? I guess he was in a{n}hurry from the alarm...)"
@@ -20,7 +20,7 @@
 
 [scene75.examine.txt:24] <对话>
 [原文] "'Here lies Dustin Dewinn, since{n}there isn't enough room to sit.'"
-[译文] ""这里躺着达斯汀·德温，{n}因为没有足够的空间坐着。""
+[译文] "“这里躺着达斯汀·德温，{n}因为没有足够的空间坐着。”"
 
 [scene75.examine.txt:26] <对话>
 [原文] "...Well it's true."
@@ -32,7 +32,7 @@
 
 [scene75.examine.txt:32] <对话>
 [原文] "'Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"
-[译文] ""解放你的身体和灵魂，{n}展开你强大的翅膀，{n}爬上最高的山峰，"
+[译文] "“解放你的身体和灵魂，{n}展开你强大的翅膀，{n}爬上最高的山峰，"
 
 [scene75.examine.txt:33] <对话>
 [原文] "Kick your feet up in the air.{n}You may now live forever,{n}Or return to this earth,"
@@ -40,7 +40,7 @@
 
 [scene75.examine.txt:34] <对话>
 [原文] "Unless you feel good{n}where you are!'"
-[译文] "除非你觉得{n}现在的地方很舒服！""
+[译文] "除非你觉得{n}现在的地方很舒服！“"
 
 [scene75.examine.txt:35] <对话>
 [原文] "...I was expecting something{n}stupid or funny."
@@ -52,7 +52,7 @@
 
 [scene75.examine.txt:42] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] "“苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75.examine.txt:43] <对话>
 [原文] "of a better life.'"
@@ -68,11 +68,11 @@
 
 [scene75.examine.txt:51] <对话>
 [原文] "{c099}(Let's see what pun is on this{n}grave... 'Here lies...{n}{sfx/Key.ogg}{c900}Arthur Chambers{c}.'"
-[译文] "{c099}（让我看看这个墓碑的双关语……'此处长眠……{n}{sfx/Key.ogg}{c900}述之卓佳{c}.'"
+[译文] "{c099}（让我看看这个墓碑的双关语…{n}…'此处长眠……{n}{sfx/Key.ogg}{c900}述之卓佳{c}.'"
 
 [scene75.examine.txt:52] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
-[译文] "{c099}{s}啊啊啊！！这一定是法官{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+[译文] "{c099}{s}啊啊啊！！这一定是法官{n}来墓园的原因！...这会是他在{n}审判后提到的“紧急事务”吗"
 
 [scene75.examine.txt:53] <对话>
 [原文] "{c099}mentioned after the trial? And if{n}it was, why did he come in the{n}middle of the night?"

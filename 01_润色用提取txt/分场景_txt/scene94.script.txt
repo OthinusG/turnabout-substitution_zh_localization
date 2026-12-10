@@ -96,7 +96,7 @@
 
 [scene94.script.txt:50] <对话>
 [原文] "And {sfx/Dunnn.ogg}{f}{s 10 10}why was Erlenmeyer found{n}in Chambers' blood with his{n}fingerprints on the steering wheel?"
-[译文] "反倒是述之审判长丢了性命？还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
+[译文] "反倒是述之审判长丢了性命？{n}还有，{sfx/Dunnn.ogg}{f}{s 10 10}为什么罪幸绍平被发现时{n}倒在述之的血泊里，{n}方向盘上还留着他的指纹？"
 
 [scene94.script.txt:53] <对话>
 [原文] "{defense}{enormal-nobrac}{p50}...{sfx /Key.ogg}{f}Why indeed?"
@@ -236,7 +236,7 @@
 
 [scene94.script.txt:121] <对话>
 [原文] "{prosecutor}{sfx /Ding.ogg}{f}How can you know that? Although we{n}know the Mysterious Bust Killer{n}killed at least 12 victims"
-[译文] "{sfx /Ding.ogg}{f}你怎么能确定？案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
+[译文] "{sfx /Ding.ogg}{f}你怎么能确定？{n}案发现场确实表明，神秘半身像杀手{n}至少杀害了12名受害者，{n}"
 
 [scene94.script.txt:122] <对话>
 [原文] "he still could've killed many more{n}people with a different method!{n}You {s 5 5}can't prove the contrary!"

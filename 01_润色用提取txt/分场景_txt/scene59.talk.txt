@@ -184,7 +184,7 @@
 
 [scene59.talk.txt:76] <对话>
 [原文] "{sfx/oops.wav}But that wasn't my first trial..."
-[译文] "说真的，作为第一次，{sfx/oops.wav}我觉得你表现得相当不错了。"
+[译文] "说真的，作为第一次，{n}{sfx/oops.wav}我觉得你表现得相当不错了。"
 
 [scene59.talk.txt:84] <对话>
 [原文] "I don't suppose that you'll be{n}the one to judge the Chief Justice{n}for what he's done?"

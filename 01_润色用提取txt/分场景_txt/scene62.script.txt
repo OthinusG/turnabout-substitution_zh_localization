@@ -64,7 +64,7 @@
 
 [scene62.script.txt:26] <对话>
 [原文] "Jake Marshall...{p30} was set up. He wasn't{n}the one behind the forgery. {f}{sfx/Key.ogg}I was."
-[译文] "罪门恭介……{p30}是被陷害的。伪造证据的幕后主使不是{n}他。{f}{sfx/Key.ogg}是我。"
+[译文] "罪门恭介……{p30}是被陷害的。{n}伪造证据的幕后主使不是{n}他。{f}{sfx/Key.ogg}是我。"
 
 [scene62.script.txt:30] <对话>
 [原文] "{sfx/shock.ogg}{s}You've got to be kidding me!"
@@ -212,7 +212,7 @@
 
 [scene62.script.txt:79] <对话>
 [原文] "of a certain {c900}legendary defense{n}attorney."
-[译文] "祝你前程似锦。总有一天，{c900}你的名字说不定会比那位{n}传奇辩护律师还响亮。"
+[译文] "祝你前程似锦。总有一天，{n}{c900}你的名字说不定会比那位{n}传奇辩护律师还响亮。"
 
 [scene62.script.txt:81] <对话>
 [原文] "Yeah, won't that be the day.{n}{c099}(Speaking of which, the "legendary{n}defense attorney" is still"

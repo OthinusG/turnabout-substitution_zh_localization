@@ -252,4 +252,4 @@
 
 [scene7ema.present.txt:161] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"

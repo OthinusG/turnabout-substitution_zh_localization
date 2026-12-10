@@ -21,41 +21,41 @@
 
 先在一个小范围跑通「润色 → 合并 → 校验 → 索引」闭环，再处理 B01 其余文件。
 
-- [ ] P0 试点子集：`check_ht5files`、`check_psychprofile`、`credits`、`scene1`（154 条）
+- [x] P0 试点子集：`check_ht5files`、`check_psychprofile`、`credits`、`scene1`（154 条）
   - 覆盖：按钮、居中文案、`{center}`/`{next}`/多行、片尾人名表。
   - 完成检查：校验 0 error；按钮文案人工复核；修改索引新增一条试点记录。
-- [ ] B01 其余文件（501 条）：`evidence`、`gameover`、`macro*`、`phoneconvo`、`scene2`–`scene3judge.present`。
+- [x] B01 其余文件（501 条）：`evidence`、`gameover`、`macro*`、`phoneconvo`、`scene2`–`scene3judge.present`。
 
 ## M2 剧本批次 B02–B09
 
 | 状态 | 批次 | 范围（分场景文件） | 条数 |
 | :---: | --- | --- | ---: |
-| [ ] | B02 | scene3judge.talk–scene12judge.talk（33 个文件） | 621 |
-| [ ] | B03 | scene13.examine–scene23.script（25 个文件） | 559 |
-| [ ] | B04 | scene24ematestimony1.script–scene33.script（10 个文件） | 659 |
-| [ ] | B05 | scene34fishertestimony1.script–scene44.script（11 个文件） | 688 |
-| [ ] | B06 | scene45.script–scene56Strings.move（21 个文件） | 621 |
-| [ ] | B07 | scene56Strings.present–scene60.talk（18 个文件） | 635 |
-| [ ] | B08 | scene60a.script–scene70.move（29 个文件） | 697 |
-| [ ] | B09 | scene70ema.examine–scene77ema.move（36 个文件） | 674 |
+| [x] | B02 | scene3judge.talk–scene12judge.talk（33 个文件） | 621 |
+| [x] | B03 | scene13.examine–scene23.script（25 个文件） | 559 |
+| [x] | B04 | scene24ematestimony1.script–scene33.script（10 个文件） | 659 |
+| [x] | B05 | scene34fishertestimony1.script–scene44.script（11 个文件） | 688 |
+| [x] | B06 | scene45.script–scene56Strings.move（21 个文件） | 621 |
+| [x] | B07 | scene56Strings.present–scene60.talk（18 个文件） | 635 |
+| [x] | B08 | scene60a.script–scene70.move（29 个文件） | 697 |
+| [x] | B09 | scene70ema.examine–scene77ema.move（36 个文件） | 674 |
 
 ## M3 终盘批次 B10–B16
 
 | 状态 | 批次 | 范围（分场景文件） | 条数 |
 | :---: | --- | --- | ---: |
-| [ ] | B10 | scene77ema.present–scene86-presentevidence.script（27 个文件） | 614 |
-| [ ] | B11 | scene86-witnesscall.script–scene89erlenmeyertestimony3.script（7 个文件） | 622 |
-| [ ] | B12 | scene89erlenmeyertestimony4.script–scene89erlenmeyertestimony7.script（4 个文件） | 580 |
-| [ ] | B13 | scene89erlenmeyertestimony9.script–scene98.script（10 个文件） | 660 |
-| [ ] | B14 | scene99.script–scene103.script（5 个文件） | 676 |
-| [ ] | B15 | scene104.script–scene116.script（15 个文件） | 606 |
-| [ ] | B16 | scene117.script–specialendgameover（3 个文件） | 165 |
+| [x] | B10 | scene77ema.present–scene86-presentevidence.script（27 个文件） | 614 |
+| [x] | B11 | scene86-witnesscall.script–scene89erlenmeyertestimony3.script（7 个文件） | 622 |
+| [x] | B12 | scene89erlenmeyertestimony4.script–scene89erlenmeyertestimony7.script（4 个文件） | 580 |
+| [x] | B13 | scene89erlenmeyertestimony9.script–scene98.script（10 个文件） | 660 |
+| [x] | B14 | scene99.script–scene103.script（5 个文件） | 676 |
+| [x] | B15 | scene104.script–scene116.script（15 个文件） | 606 |
+| [x] | B16 | scene117.script–specialendgameover（3 个文件） | 165 |
 
 ## M4 界面文本 U01
 
 | 状态 | 批次 | 范围 | 条数 |
 | :---: | --- | --- | ---: |
-| [ ] | U01 | `04_PSP程序界面文本_仅汉化.txt`（full_stage.c / game.c / platform_psp.c） | 168 |
+| [x] | U01 | `04_PSP程序界面文本_仅汉化.txt`（full_stage.c / game.c / platform_psp.c） | 168 |
 
 要求：
 
@@ -65,11 +65,11 @@
 
 ## M5 全量终验
 
-- [ ] `python3 scripts/validate_corpus.py`：0 error；告警逐条说明。
-- [ ] `python3 scripts/build_merged.py --write` 后 `--check` 通过。
-- [ ] 全量人工抽查：每批次随机 10 条对照原文；UI 文本全检；术语全检。
-- [ ] 更新修改索引（每批次一条，含条数、告警、commit）。
-- [ ] 输出交付说明：交付文件清单（269 分场景 + 01–04 合并件）、格式契约、回写由上游执行。
+- [x] `python3 scripts/validate_corpus.py`：0 error；告警逐条说明。
+- [x] `python3 scripts/build_merged.py --write` 后 `--check` 通过。
+- [x] 全量人工抽查：每批次随机 10 条对照原文；UI 文本全检；术语全检。
+- [x] 更新修改索引（每批次一条，含条数、告警、commit）。
+- [x] 输出交付说明：交付文件清单（269 分场景 + 01–04 合并件）、格式契约、回写由上游执行。
 
 ## 风险与未决项
 

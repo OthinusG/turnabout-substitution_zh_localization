@@ -184,7 +184,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:152] <对话>
 [原文] "{defense}{ethinking-nobrac}Why did you say you were{n}"probably" asleep?"
-[译文] "{ethinking-nobrac}你为什么说你"大概"在睡觉？"
+[译文] "{ethinking-nobrac}你为什么说你“大概”在睡觉？"
 
 [scene89erlenmeyertestimony1.script.txt:155] <对话>
 [原文] "{prosecutor}Because he {sfx/Ding.ogg}{f}can't prove he was."
@@ -244,7 +244,7 @@
 
 [scene89erlenmeyertestimony1.script.txt:204] <对话>
 [原文] "{esad-witness}"{f}You're under {s 5 5}{f}arrest for{n}the murder of Judge Chambers.""
-[译文] "{esad-witness}"{f}你因涉嫌谋杀{n}述之审判长被捕了。"
+[译文] "{esad-witness}“{f}你因涉嫌谋杀{n}述之审判长被捕了。"
 
 [scene89erlenmeyertestimony1.script.txt:205] <对话>
 [原文] "I was handcuffed before I woke up...{p40}{n}I didn't know what was going on..."

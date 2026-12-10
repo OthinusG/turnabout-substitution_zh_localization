@@ -12,7 +12,7 @@
 
 [scene75poole.examine.txt:18] <对话>
 [原文] "{c099}a reasonably skilled driver. He{n}had to turn a bit while reversing,{n}since the body wasn't in line with"
-[译文] "{c099}相当熟练的司机。倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
+[译文] "{c099}相当熟练的司机。{n}倒车时他必须稍微打一下方向，{n}因为尸体不在车的正后方。"
 
 [scene75poole.examine.txt:19] <对话>
 [原文] "{c099}the car... Why didn't he just move{n}the body? I guess he was in a{n}hurry from the alarm...)"
@@ -52,7 +52,7 @@
 
 [scene75poole.examine.txt:45] <对话>
 [原文] "'Sue Flay... She lived with her{n}husband fifty years,{n}and died in the confident hope"
-[译文] ""苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
+[译文] "“苏·弗莱...她与丈夫{n}生活了五十年，{n}带着对美好生活的坚定希望"
 
 [scene75poole.examine.txt:46] <对话>
 [原文] "of a better life.'"
@@ -72,7 +72,7 @@
 
 [scene75poole.examine.txt:55] <对话>
 [原文] "{c099}{s}Aaaaah!! This must be why Judge{n}came to the cemetery! ...Could{n}this be the "urgent matter" he"
-[译文] "{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的"紧急事务"吗"
+[译文] "{c099}{s}啊啊啊！！这一定是审判长{n}来墓园的原因！...这会是他在{n}审判后提到的“紧急事务”吗"
 
 [scene75poole.examine.txt:56] <对话>
 [原文] "{c099}mentioned after the trial? And if{n}it was, why did he come in the{n}middle of the night?"

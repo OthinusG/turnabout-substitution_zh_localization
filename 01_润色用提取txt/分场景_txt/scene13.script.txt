@@ -20,7 +20,7 @@
 
 [scene13.script.txt:17] <对话>
 [原文] "Anyway, he's obviously{n}not here, so{p10}{next}"
-[译文] "……得了吧，怎么可能。{n}{p10}（说真的，眼下我可没心思{next}操心什么职业前途。）"
+[译文] "……得了吧，怎么可能。{n}{p10}（说真的，{n}眼下我可没心思{next}操心什么职业前途。）"
 
 [scene13.script.txt:19] <对话>
 [原文] "{sfx/Ding.ogg}Sounds like a perfect time{n}to take a look around!"
@@ -28,7 +28,7 @@
 
 [scene13.script.txt:21] <对话>
 [原文] "{sfx/oops.wav}Yeah, of course no one's going to{n}blame us for searching the office of{n}the highest-ranking judge in the"
-[译文] "{sfx/oops.wav}是啊，当然了，去搜这个国家最高级别法官的办公室，{n}"
+[译文] "{sfx/oops.wav}是啊，当然了，{n}去搜这个国家最高级别法官的办公室，{n}"
 
 [scene13.script.txt:22] <对话>
 [原文] "country without any kind{n}of warrant. It's not like{n}it's illegal or anything."
@@ -68,4 +68,4 @@
 
 [scene13.script.txt:37] <对话>
 [原文] "{c099}(...Well, I guess there's no{n}harm in looking around a bit...)
-[译文] "{c099}(...好吧，我想稍微四处看看也没什么坏处...)
+[译文] "{c099}(...好吧，{n}我想稍微四处看看也没什么坏处...)

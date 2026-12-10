@@ -120,7 +120,7 @@
 
 [scene96.script.txt:69] <对话>
 [原文] "{c099}(Plus, I have {f}no proof that Judge attacked Erlenmeyer...)"
-[译文] "{c099}（而且，我{f}根本没有证据证明述之攻击了罪幸绍平……）"
+[译文] "{c099}（而且，{n}我{f}根本没有证据证明述之攻击了罪幸绍平…{n}…）"
 
 [scene96.script.txt:70] <对话>
 [原文] "{c099}(There wasn't a weapon or anything.)"

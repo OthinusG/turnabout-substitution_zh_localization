@@ -40,4 +40,4 @@
 
 [scene72ema.present.txt:32] <对话>
 [原文] "so don't pester me with{n}something unless it's{n}relevant... {s}{emu}{sfx/Smack.ogg}scientifically!"
-[译文] "所以别拿无关的事情来烦我……{s}{emu}{sfx/Smack.ogg}要用科学的方式！"
+[译文] "所以别拿无关的事情来烦我…{n}…{s}{emu}{sfx/Smack.ogg}要用科学的方式！"

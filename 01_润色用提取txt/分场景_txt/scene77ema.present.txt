@@ -4,7 +4,7 @@
 
 [scene77ema.present.txt:12] <对话>
 [原文] "You gotta get a lot of calls from{n}alarms... Why was this{n}one so important?"
-[译文] "你一定接到过很多报警电话……为什么这次特别重要？"
+[译文] "你一定接到过很多报警电话…{n}…为什么这次特别重要？"
 
 [scene77ema.present.txt:14] <对话>
 [原文] "Well, not many people have that{n}particular alarm installed,{n}it's pretty expensive..."
@@ -148,7 +148,7 @@
 
 [scene77ema.present.txt:74] <对话>
 [原文] "{esmirks}They could have been dropped long before the murder."
-[译文] "{esmirks}它们也可能是早在命案发生之前就掉在那里的。"
+[译文] "{esmirks}它们也可能是早在命案发生之前就掉在那里的{n}。"
 
 [scene77ema.present.txt:76] <对话>
 [原文] "{c099}(...No, that doesn't work! They were in the middle of the layer of snow,)"
@@ -236,7 +236,7 @@
 
 [scene77ema.present.txt:114] <对话>
 [原文] "This looks pretty bad for{n}Erlenmeyer... but there still isn't any{n}evidence proving he wasn't framed.)"
-[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的。"
+[译文] "这对罪幸来说可不妙……{n}可眼下还是没有任何证据能证明他是被陷害的{n}。"
 
 [scene77ema.present.txt:120] <对话>
 [原文] "{c090}{sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH {sfx/munch.wav}MUNCH"
@@ -252,7 +252,7 @@
 
 [scene77ema.present.txt:125] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 [scene77ema.present.txt:126] <对话>
 [原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.

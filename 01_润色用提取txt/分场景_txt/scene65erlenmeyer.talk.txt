@@ -428,7 +428,7 @@
 
 [scene65erlenmeyer.talk.txt:250] <对话>
 [原文] "Then we have very different{n}definitions of 'right.'{n}You're on your own, Apollo!{sfx\Hush.ogg}"
-[译文] "那么我们对"正确"的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
+[译文] "那么我们对“正确”的定义完全不同。{n}你好自为之吧，法介！{sfx\Hush.ogg}"
 
 [scene65erlenmeyer.talk.txt:259] <对话>
 [原文] "{sfx/evidence.wav}{c099}Strange Defense Request{n}thrown at head by Rhea."

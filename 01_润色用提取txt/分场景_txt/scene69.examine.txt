@@ -16,7 +16,7 @@
 
 [scene69.examine.txt:28] <对话>
 [原文] "{c099}{sfx\evidence.wav}Chambers' Car added to Court{n}Record."
-[译文] "{c099}{sfx\evidence.wav}"述之的车"{n}已加入法庭档案。"
+[译文] "{c099}{sfx\evidence.wav}“述之的车”{n}已加入法庭档案。"
 
 [scene69.examine.txt:31] <对话>
 [原文] "I wonder why the car was parked{n}here, between the graves, in{n}the first place."
@@ -172,7 +172,7 @@
 
 [scene69.examine.txt:175] <对话>
 [原文] "Oh, this one has a poem..." #SILENT OR BEAUTIFUL MUSIC
-[译文] "哦，这上面有首诗..." #SILENT OR BEAUTIFUL MUSIC
+[译文] "哦，{n}这上面有首诗……" #SILENT OR BEAUTIFUL MUSIC
 
 [scene69.examine.txt:177] <对话>
 [原文] "{c090}Free your body and soul,{n}Unfold your powerful wings,{n}Climb up the highest mountains,"

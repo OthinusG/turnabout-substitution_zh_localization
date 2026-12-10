@@ -100,7 +100,7 @@
 
 [scene74rhea.talk.txt:85] <对话>
 [原文] "opportunity to murder Judge than{n}just for "justice." And he had{n}that large bust in his office..."
-[译文] "更合理来谋杀法官，而不是为了"正义"。{n}而且他办公室里有{n}那个大型半身像..."
+[译文] "更合理来谋杀法官，而不是为了“正义”。{n}而且他办公室里有{n}那个大型半身像..."
 
 [scene74rhea.talk.txt:86] <对话>
 [原文] "Of course, he was under police{n}surveillance the moment of the{n}crime."

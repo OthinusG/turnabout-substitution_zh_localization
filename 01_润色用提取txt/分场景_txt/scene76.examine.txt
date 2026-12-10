@@ -44,7 +44,7 @@
 
 [scene76.examine.txt:58] <对话>
 [原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
-[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+[译文] "每天早上，{n}他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
 
 [scene76.examine.txt:59] <对话>
 [原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"
@@ -88,7 +88,7 @@
 
 [scene76.examine.txt:89] <对话>
 [原文] "Every morning he thought that he'd{n}wake up the next morning in this{n}bed. He expected that yesterday,"
-[译文] "每天早上，他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
+[译文] "每天早上，{n}他都以为第二天还能在这张床上醒来。{n}昨天他也这么以为……"
 
 [scene76.examine.txt:90] <对话>
 [原文] "too... He had no idea it would end{n}so abruptly. What's scary is{n}waking up, and not knowing it's"

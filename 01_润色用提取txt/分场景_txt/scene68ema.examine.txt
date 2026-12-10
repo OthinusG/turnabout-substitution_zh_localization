@@ -8,11 +8,11 @@
 
 [scene68ema.examine.txt:14] <对话>
 [原文] "I mean, I know there's a bunch of{n}dead people and it's solemn and all,{n}but still..."
-[译文] "我是说，我知道这里埋着很多死人，很庄严，但……"
+[译文] "我是说，我知道这里埋着很多死人，{n}很庄严，但……"
 
 [scene68ema.examine.txt:15] <对话>
 [原文] "I bet if I take 10 steps back, out{n}of this place, the sky will{n}be blue and sunny."
-[译文] "我敢打赌，只要往回走10步离开这里，外面就是晴空万里。"
+[译文] "我敢打赌，只要往回走10步离开这里，{n}外面就是晴空万里。"
 
 [scene68ema.examine.txt:16] <对话>
 [原文] "...Nope."

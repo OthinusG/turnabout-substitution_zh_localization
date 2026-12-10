@@ -8,7 +8,7 @@
 
 [scene70ema.examine.txt:14] <对话>
 [原文] "...{sfx/Key.ogg}This one's playing video games.{n}Axel... Through, was it?"
-[译文] "……{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
+[译文] "……{n}{sfx/Key.ogg}这位在玩《逆转裁判》的艾利克斯·特露，{n}是叫那个吧"
 
 [scene70ema.examine.txt:20] <对话>
 [原文] "So, I wonder if it's a mannequin{n}again today..."

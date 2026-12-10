@@ -4,7 +4,7 @@
 
 [scene70ema.present.txt:10] <对话>
 [原文] "You gotta get a lot of calls from{n}alarms... Why was this{n}one so important?"
-[译文] "你一定接到过很多报警电话……为什么这次特别重要？"
+[译文] "你一定接到过很多报警电话…{n}…为什么这次特别重要？"
 
 [scene70ema.present.txt:12] <对话>
 [原文] "Well, not many people have that{n}particular alarm installed,{n}it's pretty expensive..."
@@ -348,7 +348,7 @@
 
 [scene70ema.present.txt:211] <对话>
 [原文] "{c099}(...I was about to say 'neither do{n}you,' but then I decided that{n}might not be the best idea.)"
-[译文] "{c099}(...我本来想说"你也不是"，{n}但后来我觉得这可能不是个好主意。)"
+[译文] "{c099}(...我本来想说“你也不是”，{n}但后来我觉得这可能不是个好主意。)"
 
 [scene70ema.present.txt:213] <对话>
 [原文] "...But all right. An extra{n}set of eyes and hands{n}can't hurt. Let's go."
@@ -376,7 +376,7 @@
 
 [scene70ema.present.txt:229] <对话>
 [原文] "{c099}(Thanks a lot. You gave a whole{n}new meaning to the word helpful.)"
-[译文] "{c099}(真是谢谢你了。{n}你给"帮忙"这个词赋予了全新的含义。)"
+[译文] "{c099}(真是谢谢你了。{n}你给“帮忙”这个词赋予了全新的含义。)"
 
 [scene70ema.present.txt:230] <对话>
 [原文] "{c099}(This conversation sounds familiar.)" #MC: You said to add nothing, but I couldn't resist.

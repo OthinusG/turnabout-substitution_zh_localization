@@ -12,15 +12,15 @@
 
 [scene100rheatestimony1.script.txt:18] <对话>
 [原文] "And on that night the defendant{n}tried to kill you, and then you{n}saw him murder the victim?"
-[译文] "案发当晚，被告企图对你行凶，{n}随后你便目击到了他杀害被害人的场面，对吗？"
+[译文] "案发当晚，被告企图对你行凶，{n}随后你便目击到了他杀害被害人的场面，{n}对吗？"
 
 [scene100rheatestimony1.script.txt:20] <对话>
 [原文] "Y-{p15}{s 5 5}Yeah...{p30} I-{p15}{s 5 5}It's hard to think{n}about, but... {p30}{emad}but I {f}have to do{n}what's right!"
-[译文] "是——{p15}{s 5 5}是的……{p30} 我——{p15}{s 5 5}回想起来真的很痛苦，{n}但是……{p30}{emad}但是我{f}必须站出来主持公道！"
+[译文] "是——{p15}{s 5 5}是的……{p30}{n}我——{p15}{s 5 5}回想起来真的很痛苦，{n}但是……{p30}{emad}但是我{f}必须站出来主持公道！"
 
 [scene100rheatestimony1.script.txt:22] <对话>
 [原文] "How brave you are!{p20} Please don't{n}push her too hard, Mr. Justice."
-[译文] "真是太勇敢了！{p20} 质证时可千万别给她施加太大压力啊，{n}王泥喜君。"
+[译文] "真是太勇敢了！{n}{p20} 质证时可千万别给她施加太大压力啊，{n}王泥喜君。"
 
 [scene100rheatestimony1.script.txt:24] <对话>
 [原文] "O-{p15}Okay, Your Honor.{p30}{n}{esweats-nobrac}{c089}(He's eating out of{n}the palm of her hand!)"
@@ -96,7 +96,7 @@
 
 [scene100rheatestimony1.script.txt:63] <对话>
 [原文] "{c089}(Pity Rhea, since I'm going{n}to {s 8 8}expose her for what she{n}really is!)"
-[译文] "{c089}（该被可怜的是安挞番才对，因为我马上就要{s 8 8}撕下她的{n}真面目了！）"
+[译文] "{c089}（该被可怜的是安挞番才对，{n}因为我马上就要{s 8 8}撕下她的{n}真面目了！）"
 
 [scene100rheatestimony1.script.txt:65] <对话>
 [原文] "Her testimony seems fairly{n}solid, yet you seem strangely{n}confident...{p30} for once."
@@ -384,7 +384,7 @@
 
 [scene100rheatestimony1.script.txt:322] <对话>
 [原文] "Besides, I believe what Ms. Wits{n}actually witnessed is a bit more{n}important than how she thinks"
-[译文] "此外，我认为比起他是如何去墓地的，安挞番女士实际{n}目睹的事情更为关键。"
+[译文] "此外，我认为比起他是如何去墓地的，{n}安挞番女士实际{n}目睹的事情更为关键。"
 
 [scene100rheatestimony1.script.txt:323] <对话>
 [原文] "she got to the cemetery."
@@ -600,7 +600,7 @@
 
 [scene100rheatestimony1.script.txt:472] <对话>
 [原文] "{c089}(Poole has not been her usual self{n}since I accused Rhea.{p20} Could she{n}be...{p30} {f}doubting her case?)"
-[译文] "{c089}（自从我指控安挞番以来，{n}直秤就有些反常。{n}{p20}难道她……{p30} {f}也开始怀疑起自己的案子了吗？）"
+[译文] "{c089}（自从我指控安挞番以来，{n}直秤就有些反常。{n}{p20}难道她……{p30} {f}也开始怀疑起自己的案子了吗？{n}）"
 
 [scene100rheatestimony1.script.txt:473] <对话>
 [原文] "{c089}(Strings on the other hand seems{n}oblivious to how suspicious Rhea{n}is, and always questions my logic...)"
@@ -700,7 +700,7 @@
 
 [scene100rheatestimony1.script.txt:545] <对话>
 [原文] "that? He looked terrified...{p30}{n}Most sane people probably wouldn't{n}think like that."
-[译文] "他看起来吓坏了……{p30}{n}换作大多数正常人，那种情况下根本不可能想那么多。"
+[译文] "他看起来吓坏了……{p30}{n}换作大多数正常人，{n}那种情况下根本不可能想那么多。"
 
 [scene100rheatestimony1.script.txt:547] <对话>
 [原文] "I suppose, but still: one more{n}testimony {s 8 8}{f}wouldn't change anything{n}for Erlenmeyer, as he'd still be a"
@@ -796,7 +796,7 @@
 
 [scene100rheatestimony1.script.txt:594] <对话>
 [原文] "{c089}(Hm...{p30} What do I think about{n}Rhea's theory, {f}'Erlenmeyer{n}was wearing gloves?')"
-[译文] "{c089}（唔……{p30} 安挞番提出的{n}‘罪幸绍平当时戴着手套’这一说法，到底怎么样？）"
+[译文] "{c089}（唔……{p30} 安挞番提出的{n}‘罪幸绍平当时戴着手套’这一说法，{n}到底怎么样？）"
 
 [scene100rheatestimony1.script.txt:598] <选项·无result同步原标签>
 [原文] li It's fine
@@ -852,7 +852,7 @@
 
 [scene100rheatestimony1.script.txt:643] <对话>
 [原文] "to put them on when driving the{n}car. {p15}...{s}O-{p15}{sfx/Ding.ogg}{f}{s 5 5}Oh!{p15} I had forgotten!{n}{p15}I didn't see him take them off,"
-[译文] "在开车时重新戴上而已。{p15}……{s}哎——{p15}{sfx/Ding.ogg}{f}{s 5 5}呀！{p15} 我差点忘了！{n}{p15}虽然我没看到他摘下来，"
+[译文] "在开车时重新戴上而已。{n}{p15}……{s}哎——{p15}{sfx/Ding.ogg}{f}{s 5 5}呀！{p15} 我差点忘了！{n}{p15}虽然我没看到他摘下来，"
 
 [scene100rheatestimony1.script.txt:644] <对话>
 [原文] "but I saw him place {sfx/Key.ogg}{f}gloves in his{n}pocket before he took the keys.{p20}{n}{delay1}Yeah... {esmiling2}{delay2}No doubt about it."
@@ -936,7 +936,7 @@
 
 [scene100rheatestimony1.script.txt:721] <对话>
 [原文] "Erlenmeyer would wake up and{n}{sfx/Slash.ogg}{f}{s 10 10}kill me! And so..."
-[译文] "我太害怕罪幸绍平会醒过来{sfx/Slash.ogg}{f}{s 10 10}杀了我灭口！所以……"
+[译文] "我太害怕罪幸绍平会醒过来{sfx/Slash.ogg}{f}{s 10 10}杀了我灭口！{n}所以……"
 
 [scene100rheatestimony1.script.txt:730] <对话>
 [原文] "R-{sfx/Ding.ogg}{f}{s 5 5}Really?"
@@ -956,7 +956,7 @@
 
 [scene100rheatestimony1.script.txt:738] <对话>
 [原文] "{s 10 10}Settle down, you two.{p20} You can{n}squabble once this trial is over.{n}...{p30}{sfx/Ding.ogg}{f}If it's ever over..."
-[译文] "{s 10 10}肃静，你们两个。{p20} 打情骂俏留到审判结束之后{n}再说。{n}……{p30}{sfx/Ding.ogg}{f}如果这案子还能审得完的话……"
+[译文] "{s 10 10}肃静，你们两个。{n}{p20} 打情骂俏留到审判结束之后{n}再说。{n}……{p30}{sfx/Ding.ogg}{f}如果这案子还能审得完的话……"
 
 [scene100rheatestimony1.script.txt:748] <对话>
 [原文] "{c089}(I now know what Rhea really{n}did...{p30} But {f}{s 5 5}why? {esweats-nobrac}{f}{s 5 5}How could I have{n}been so deceived?)"

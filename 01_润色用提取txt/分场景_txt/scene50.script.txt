@@ -36,7 +36,7 @@
 
 [scene50.script.txt:27] <对话>
 [原文] "It refers to {sfx/Key.ogg}{f}{c900}you{c}, Your Honor."
-[译文] "您还没明白吗？{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
+[译文] "您还没明白吗？{n}{sfx/Key.ogg}{f}那个盘子上的信息……指的正是{c900}您{c}，审判长。"
 
 [scene50.script.txt:29] <对话>
 [原文] "Yes, I was already aware of that."

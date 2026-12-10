@@ -276,7 +276,7 @@
 
 [scene56Strings.talk.txt:136] <对话>
 [原文] "No one had an explanation for{n}these Mysterious Bust Killings."
-[译文] "那几起诡异的半身像连环杀人案，谁也说不清是怎么回事。"
+[译文] "那几起诡异的半身像连环杀人案，{n}谁也说不清是怎么回事。"
 
 [scene56Strings.talk.txt:137] <对话>
 [原文] "They were terrifying because{n}they seemed to be completely{n}meaningless, almost random."

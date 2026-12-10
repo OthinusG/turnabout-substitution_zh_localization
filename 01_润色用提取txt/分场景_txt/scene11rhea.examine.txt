@@ -44,7 +44,7 @@
 
 [scene11rhea.examine.txt:42] <对话>
 [原文] "Somehow, I know it'll outlive us all."
-[译文] "不知怎的，我总觉得它能比我们所有人都活得久。"
+[译文] "不知怎的，{n}我总觉得它能比我们所有人都活得久。"
 
 [scene11rhea.examine.txt:47] <对话>
 [原文] "Difficult-looking legal books{n}stand in a formidable row.{n}They mock me."

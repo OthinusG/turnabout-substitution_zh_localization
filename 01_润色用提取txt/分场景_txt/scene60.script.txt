@@ -56,7 +56,7 @@
 
 [scene60.script.txt:27] <对话>
 [原文] "Er...{p30} no, not at all.{c099} (What's with{n}this weird change in her personality?{n}Suddenly, she's being nice.)"
-[译文] "呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？突然对我这么客气。）"
+[译文] "呃……{p30}不，完全不介意。{n}{c099}（她怎么变得这么奇怪？{n}突然对我这么客气。）"
 
 [scene60.script.txt:29] <对话>
 [原文] "Coffee?"

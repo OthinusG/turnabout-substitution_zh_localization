@@ -20,7 +20,7 @@
 
 [scene71.examine.txt:25] <对话>
 [原文] "It reads, 'Larry Butz High{n}School.' W-Wait, {s}{c900}Larry Butz{c}?"
-[译文] "上面写着"矢张政志高校"。等等，{s}{c900}{n}矢张政志{c}？"
+[译文] "上面写着“矢张政志高校”。等等，{s}{c900}{n}矢张政志{c}？"
 
 [scene71.examine.txt:26] <对话>
 [原文] "It couldn't be that guy Mr.{n}Wright warned me about, could{n}it? ...On this plaque it says,"
@@ -28,7 +28,7 @@
 
 [scene71.examine.txt:27] <对话>
 [原文] "'In Honor of Larry Butz,{n}founder of post-existentialist{n}anti-phenomenology..."
-[译文] ""谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。""
+[译文] "“谨以此纪念矢张政志，{n}后存在主义反现象学之父,{n}{c900}泡妞{c}的创始人。”"
 
 [scene71.examine.txt:28] <对话>
 [原文] "of {c900}hot chick dating{c}.'{n}Yeah, definitely him."

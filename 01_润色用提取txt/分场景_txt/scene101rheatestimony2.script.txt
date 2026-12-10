@@ -476,7 +476,7 @@
 
 [scene101rheatestimony2.script.txt:434] <对话>
 [原文] "was {f}{s 8 8}gone by the time you joined{n}me!{p30} Given the fact that it was{n}so dark, and the color of"
-[译文] "在你加入我的时候已经{f}{s 8 8}不见了！{p30}{n}考虑到当时天那么黑，而且那辆车的颜色是白色的"
+[译文] "在你加入我的时候已经{f}{s 8 8}不见了！{p30}{n}考虑到当时天那么黑，{n}而且那辆车的颜色是白色的"
 
 [scene101rheatestimony2.script.txt:435] <对话>
 [原文] "Chambers' car, you had to be {f}very{n}close to the car or {f}inside it to{n}see that the mirror was broken."
@@ -516,7 +516,7 @@
 
 [scene101rheatestimony2.script.txt:462] <对话>
 [原文] "I knew about the rear-view mirror{n}from driving the car then.{p30} I saw{n}Erlenmeyer looking back through"
-[译文] "我就是那时候开车，才直到后视镜的事。{p30} 我看到{n}罪幸透过"
+[译文] "我就是那时候开车，{n}才直到后视镜的事。{p30} 我看到{n}罪幸透过"
 
 [scene101rheatestimony2.script.txt:463] <对话>
 [原文] "the window, and inferred that{n}was the reason."
