@@ -23,7 +23,7 @@
 | B15 | scene104.script–scene116.script | 606 | pending | — | — | — | — |
 | B16 | scene117.script–specialendgameover | 165 | pending | — | — | — | — |
 | U01 | PSP 程序界面文本 | 168 | pending | — | — | — | — |
-| T01 | 全库人名统一（含 04 界面） | 186 | accepted | 117（95 超宽 + 22 既有半角引号） | 0 error | 待回填 | 2026-12-10 |
+| T01 | 全库人名统一（含 04 界面） | 186 | accepted | 117（95 超宽 + 22 既有半角引号） | 0 error | 257a326 | 2026-12-10 |
 
 验收时填写：实际修改条数、剩余告警数、`validate_corpus.py` 结果、commit 哈希、日期。
 
